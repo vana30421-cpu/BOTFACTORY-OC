@@ -21,13 +21,13 @@ class RetrievalTest(unittest.TestCase):
             memory_dir = root / "ai" / "memory"
             memory_dir.mkdir(parents=True)
             doc = memory_dir / "project-memory.md"
-            doc.write_text("# Project\n\nOldPineappleMarker.\n", encoding="utf-8")
+            doc.write_text("# Project\n\nold pineapple.\n", encoding="utf-8")
             store = FileMemoryStore(root)
-            self.assertTrue(store.retrieve("OldPineappleMarker"))
-            doc.write_text("# Project\n\nNewCobaltMarker.\n", encoding="utf-8")
+            self.assertTrue(store.retrieve("old pineapple"))
+            doc.write_text("# Project\n\nnew cobalt.\n", encoding="utf-8")
             store.refresh()
-            self.assertTrue(store.retrieve("NewCobaltMarker"))
-            self.assertEqual(store.retrieve("OldPineappleMarker"), [])
+            self.assertTrue(store.retrieve("new cobalt"))
+            self.assertEqual(store.retrieve("old pineapple"), [])
 
     def test_existing_memory_documents_are_indexed(self) -> None:
         self.assertIn("decision-memory", self.store.stores)
