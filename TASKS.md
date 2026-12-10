@@ -29,3 +29,9 @@
 - Verification: GitHub read-back PASS; runtime tests NOT RUN; CI NOT RUN; merge NOT VERIFIED.
 - Safety: no production deployments, destructive actions, secrets, or external provider calls.
 - Next: run `python runtime/run_tests.py`, inspect CI and PR diff, fix any failures, then update this file with evidence. Do not mark DONE until checks pass and PR is merged or owner accepts it.
+
+
+### Final ledger verification checkpoint — 2026-12-10
+- Request-ledger event read-back: PASS; source evidence and separate runtime-test NOT RUN status recorded.
+- Latest request-ledger commit: `e17c31f534d316a9462d7c65406af91d8484f65a`; latest branch comparison: 21 ahead / 0 behind main.
+- PR #1 remains OPEN / NOT MERGED. Runtime tests and CI remain NOT RUN; do not mark DONE.
