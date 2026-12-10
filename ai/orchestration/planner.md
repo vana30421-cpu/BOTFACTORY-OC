@@ -62,3 +62,16 @@ efficiency.
 
 Reviewed by the [CEO Agent](ceo-agent.md); complex technical plans also reviewed by the relevant
 architect agent.
+
+
+## 12. Lightweight planning by risk tier
+
+Follow the [Adaptive Fast Execution policy](../../handbook/governance/request-execution-standard.md#11-adaptive-fast-execution-mandatory).
+
+- T0: no separate plan document; execute directly with a one-line objective/check when useful.
+- T1: produce a compact checklist with scope, acceptance criteria, risk, and verification. Do not invoke a separate Task Decomposer unless there are real dependencies.
+- T2/T3: create a dependency-aware plan, but include only necessary workstreams and specialists.
+- Never split a task merely to create more agents. A subtask must have a distinct output, owner, or dependency.
+- Mark independent work for concurrent execution immediately; do not serialize unrelated research, inspection, and tests.
+- Prefer the shortest plan that preserves all acceptance criteria. Stop planning once the next safe action is clear.
+- Re-plan only when new evidence changes scope, risk, dependencies, or feasibility.

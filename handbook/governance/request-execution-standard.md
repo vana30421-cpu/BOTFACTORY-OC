@@ -103,3 +103,63 @@ A project request is complete only when:
 - changed files were read back from GitHub;
 - the next step/blocker is explicit;
 - the final response matches observed evidence.
+
+
+## 11. Adaptive Fast Execution (mandatory)
+
+**Objective: reduce elapsed time and unnecessary orchestration without reducing correctness, security, or acceptance criteria.** Speed comes from proportional process, parallel work, focused context, and fewer handoffs—not from skipping necessary verification.
+
+### 11.1 Classify once, then execute
+
+At intake, assign the lowest sufficient tier. Do not run a full planning ceremony before classifying.
+
+| Tier | Typical work | Required execution |
+|---|---|---|
+| **T0 — Direct** | Explanation, lookup, tiny text/config change, isolated low-risk fix | One capable owner executes directly. No Planner/Decomposer/Coordinator chain and no spawned specialist unless a concrete gap appears. |
+| **T1 — Focused** | One bounded feature, bug spanning a few modules, focused audit | One accountable owner; short checklist; add only the specialist or reviewer needed for a specific risk. |
+| **T2 — Complex** | Cross-domain feature, architecture change, broad refactor, multi-system workflow | Planner + concise dependency plan; only necessary specialists; parallelize independent work; targeted independent review. |
+| **T3 — Critical** | Security-sensitive, destructive, production-data, financial, legal, irreversible or high-impact change | Full risk review, required approvals, independent verification, rollback/recovery plan. Never downgrade to save time. |
+
+If uncertainty affects safety or correctness, choose the higher tier. Otherwise choose the lower tier and escalate only when evidence reveals additional complexity.
+
+### 11.2 Minimum orchestration, not maximum headcount
+
+- The accountable executor may combine CEO/planning/coordinator responsibilities for T0 and T1; do not instantiate separate agents just to reproduce reporting hierarchy.
+- Use only agents whose distinct expertise changes the result. A department head is an accountability owner, not an automatic extra execution step.
+- Do not create a subtask for work that one specialist can safely complete in one pass.
+- Decompose only when there are genuinely independent workstreams, distinct ownership, or dependencies that need scheduling.
+- Set a default of one execution pass. Add a second pass only for a concrete blocker, failed check, material ambiguity, or review finding.
+- Never ask multiple agents to independently solve the same problem unless an independent comparison is itself required by the risk tier.
+
+### 11.3 Parallelize real independence
+
+- Start independent research, code inspection, tests, and documentation checks concurrently when tools permit.
+- Keep dependent steps sequential; do not parallelize writes to the same file or shared mutable state.
+- Assign one owner to integrate results and resolve conflicts. Avoid repeated summaries between agents; pass concise findings and exact evidence.
+- Stop optional work once acceptance criteria are met. Do not expand scope to fill available capacity.
+
+### 11.4 Proportionate verification preserves quality
+
+- T0: verify the answer/change directly; run a focused check when applicable.
+- T1: inspect the diff and run relevant targeted tests plus the most likely regression check.
+- T2: run affected tests, relevant regression/security checks, and an independent review of material changes.
+- T3: retain all applicable security, QA, approval, rollback, and production verification gates.
+- Run the smallest test set that gives reliable evidence first; expand only on failure, risk, or changed scope.
+- A check may be marked NOT RUN only with a reason and impact. Never claim a skipped check passed.
+- Company-wide quality gates are risk- and deliverable-specific: do not demand UX, performance, legal, security, documentation, or deployment sign-off when that discipline is not affected. Mandatory security/approval gates still apply whenever their trigger conditions are met.
+- Do not require deployment or monitoring setup for a documentation-only, advisory, or non-deployable task.
+
+### 11.5 Context and memory efficiency
+
+- Refresh mutable repository state and read the complete mandatory control set as required by section 2. Reuse immutable file contents only when the exact commit SHA matches.
+- Read only the implementation path, tests, configuration, and policy sections relevant to the task; do not dump unrelated files or all agent specifications into context.
+- Prefer exact file reads, focused line ranges, and concise evidence notes over copying entire repositories into the prompt.
+- Keep the request ledger event compact. Batch task-state, ledger, and applicable memory writes at the natural completion checkpoint; do not perform redundant intermediate writes after every trivial action.
+- Update durable memory only when a durable fact, decision, constraint, or lesson changed. For no-change requests, record the required compact NO_CHANGE event without manufacturing a lesson or policy proposal.
+- Continuous improvement is evidence-led, not a mandatory essay: record a concise no-change reason when no actionable lesson exists.
+
+### 11.6 Completion and response
+
+- Preserve all acceptance criteria. “Fast” never means incomplete, untested, insecure, or falsely marked done.
+- Report only the material result, changed files, checks with status, and blocker/next step. Use the short owner-facing format by default; expand only when complexity or the user requests it.
+- Track elapsed time, handoffs, rework, first-pass success, and escaped defects by tier. Optimize for lower lead time **without increasing rework or escaped defects**.

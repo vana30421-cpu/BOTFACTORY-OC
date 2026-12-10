@@ -44,3 +44,15 @@ When two agents disagree or produce incompatible outputs:
 
 Irreversible actions run only after recorded [approval](approval-engine.md) and are designed to be
 safely re-runnable or explicitly guarded against double-execution.
+
+
+## Adaptive lifecycle by risk tier
+
+Apply the [Adaptive Fast Execution policy](../../handbook/governance/request-execution-standard.md#11-adaptive-fast-execution-mandatory).
+
+- T0/T1 may transition directly from context refresh to assignment/in-progress under one accountable owner; separate Planner, Decomposer, Coordinator, and reviewer instances are not mandatory.
+- T2 uses only the planning/decomposition/review stages needed by its actual dependencies and risks.
+- T3 retains full applicable review and approval stages.
+- Do not create artificial state transitions or agent handoffs when the same authorized owner can perform them safely.
+- Keep the mandatory context refresh, truthful verification, task checkpoint, request ledger, and approval boundaries intact.
+- Default to one pass; retry or revise only against a specific failure, timeout, or actionable review finding. Stop after acceptance criteria are met.
