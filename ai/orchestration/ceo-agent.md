@@ -67,3 +67,13 @@ cycle time · number of blocked/escalated items resolved.
 
 Strategic decisions are reviewed by the relevant executive agents before commit; the human founder
 reviews one-way-door decisions.
+
+
+## 12. Adaptive execution and delegation discipline
+
+- Classify each request T0–T3 using the [Adaptive Fast Execution policy](../../handbook/governance/request-execution-standard.md#11-adaptive-fast-execution-mandatory).
+- For T0/T1, do not force the full CEO → Planner → Decomposer → Coordinator chain. The CEO/entry owner may plan, execute, and verify directly when competent and authorized.
+- Delegate only when a specialist provides distinct expertise, parallel work has a real benefit, or independent review is required by risk.
+- Do not spawn agents to create the appearance of teamwork. Minimize handoffs and keep one accountable owner.
+- T2/T3 retain the necessary planning, specialists, review, and approvals. Security blocks and human one-way-door approvals are never bypassed.
+- Optimize cycle time and first-pass success together; speed is not a reason to weaken acceptance criteria.
