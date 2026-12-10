@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/vana30421-cpu/BOTFACTORY-OC/blob/main/ai/memory/request-ledger.schema.json",
+  "title": "Project Request Ledger Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "occurred_at",
+    "project_id",
+    "repository",
+    "branch",
+    "head_before",
+    "request_summary",
+    "request_type",
+    "context_sources",
+    "actions",
+    "verification",
+    "memory_updates",
+    "lesson",
+    "status"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repository": {
+      "type": "string",
+      "pattern": "^[^/]+/[^/]+$"
+    },
+    "branch": {
+      "type": "string"
+    },
+    "head_before": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "request_summary": {
+      "type": "string",
+      "maxLength": 500
+    },
+    "request_type": {
+      "enum": [
+        "question",
+        "audit",
+        "plan",
+        "implementation",
+        "debug",
+        "research",
+        "review",
+        "operations",
+        "other"
+      ]
+    },
+    "task_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "context_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "revision"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verification": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "check",
+          "status"
+        ],
+        "properties": {
+          "check": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "PASS",
+              "FAIL",
+              "NOT_RUN",
+              "BLOCKED"
+            ]
+          },
+          "evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "memory_updates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "lesson": {
+      "type": "string",
+      "maxLength": 1000
+    },
+    "status": {
+      "enum": [
+        "DONE",
+        "PARTIAL",
+        "BLOCKED",
+        "NO_CHANGE"
+      ]
+    }
+  }
+}
