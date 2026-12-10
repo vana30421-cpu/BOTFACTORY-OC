@@ -34,7 +34,7 @@ Escaped-defect rate · review turnaround · finding actionability.
 
 ## 11. Review requirements
 This is the review function; its own calibration is audited periodically by the CEO Agent.
- 
+
 
 ## 12. Evidence-Based Review Calibration
 
