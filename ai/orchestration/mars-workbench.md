@@ -45,6 +45,27 @@ A transition is allowed only when its exit gate is satisfied. No agent may skip 
 - **RETROSPECTIVE:** compare expected/actual, record evidence-backed lesson or no-change reason.
 - **DONE:** all acceptance criteria and applicable gates pass. Otherwise report PARTIAL/BLOCKED/FAILED.
 
+
+## 2A. Workflow shown in the owner's MARS screenshots
+
+### New project
+1. Capture the idea, user, problem and measurable goal.
+2. Select the configured LLM/provider through the workbench.
+3. Create an isolated project folder and initialize its project memory.
+4. Create/link the GitHub repository and establish the default branch.
+5. Work only inside that project's folder and memory namespace.
+6. Commit and push a known-good checkpoint.
+
+### Existing project
+1. Select the project and configured LLM/provider.
+2. Open the existing project folder.
+3. Pull the latest GitHub changes.
+4. Read the project's context, task checkpoint and applicable memory.
+5. Continue from the last verified checkpoint.
+6. Commit and push the verified changes.
+
+The screenshot also depicts any-device access, a central MARS work interface, selectable LLMs, per-project independent memory and GitHub synchronization. These are architecture requirements, not proof that the original MARS source code is publicly downloadable.
+
 ## 3. Agent roster and accountability
 
 | Role | Responsibility | Must not do |
