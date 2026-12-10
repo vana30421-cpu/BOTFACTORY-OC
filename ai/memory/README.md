@@ -44,5 +44,6 @@ modified without validation**.
 
 - [Project registry](project-registry.json): cross-project index, repository entrypoints, task trackers and environment boundaries.
 - [Project memory template](project-memory-template.md): bootstrap for isolated project memory.
-- [Request ledger schema](request-ledger.schema.json): audit event shape for every project-related request.
+- [Request ledger](request-ledger.jsonl): append-only events for project-related requests handled by this OS runtime.
+- [Request ledger schema](request-ledger.schema.json): audit event shape for repository-level request tracking.
 - [Universal request protocol](../../handbook/governance/request-execution-standard.md): mandatory read/execute/verify/persist/improve lifecycle.
