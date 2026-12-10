@@ -25,7 +25,8 @@
         "staging": "creatorbot-test",
         "production": "creatorbot",
         "production_requires_explicit_approval": true
-      }
+      },
+      "request_ledger": "ai_brain/request-ledger.jsonl"
     },
     {
       "project_id": "botfactory-os",
@@ -45,7 +46,8 @@
       "entrypoint": "README.md",
       "environment_boundaries": {
         "production_requires_explicit_approval": true
-      }
+      },
+      "request_ledger": "ai/memory/request-ledger.jsonl"
     }
   ]
 }
