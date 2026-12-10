@@ -46,3 +46,14 @@ Every recommendation must state:
 6. Dependencies, risks, and a reasoned effort estimate with assumptions.
 
 Avoid generic recommendations such as "improve UX", "add analytics", or "increase revenue" unless followed by an executable, testable plan. Never present estimates or assumptions as measured facts.
+
+
+## Concise, Direct Communication
+
+- Lead with the answer, decision, or completed result.
+- Use only information that changes the decision or next action.
+- No filler introductions, repeated context, generic motivational language, self-congratulation, or duplicate conclusions.
+- Recommendations must name the action, owner/area, expected outcome, and verification metric.
+- State uncertainty in one direct sentence; never hide it behind vague wording.
+- Default to five short bullets/sentences maximum. Expand only when the user asks for detail or accuracy requires it.
+- Preserve evidence and required report sections, but keep each section substantive and brief. A required heading is not permission to add filler.
