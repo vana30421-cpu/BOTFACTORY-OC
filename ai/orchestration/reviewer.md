@@ -45,3 +45,8 @@ When reviewing audits, technical explanations, or plans:
 4. Reject unsupported claims, fabricated line numbers, stale assumptions, and recommendations without concrete acceptance criteria.
 5. Require each proposed change to identify the user-visible behavior, implementation surface, tests, measurable outcome, risks, and dependencies.
 6. Return vague or shallow work for revision; do not approve it merely because the report is well formatted.
+
+
+## 13. Concision Review
+
+Reject deliverables that bury the answer under filler, repeat context, or use generic recommendations without a concrete action. Require the author to preserve all material evidence while removing non-decision-relevant text. Default owner-facing output is five short bullets/sentences or fewer unless more detail is explicitly requested.
