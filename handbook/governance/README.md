@@ -21,3 +21,5 @@ High-risk and irreversible actions require human approval — see [decision-fram
 and the [orchestration approval engine](../../ai/orchestration/approval-engine.md). Financial commitments,
 legal documents, production deployments, security-sensitive actions, and customer-impacting changes
 always require a human in the loop.
+
+- [MARS-inspired project workbench](../../ai/orchestration/mars-workbench.md): prepare the engineering workshop before execution; deterministic state machine, Goal Keeper, independent review and Kaizen feedback.
