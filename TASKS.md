@@ -1,0 +1,31 @@
+# BOTFACTORY-OC — Project Task State
+
+> Canonical task/checkpoint file for this repository. GitHub source and CI remain implementation truth.
+
+## Project lock
+- Repository: https://github.com/vana30421-cpu/BOTFACTORY-OC
+- Default branch: `main`
+- Project registry: `ai/memory/project-registry.json`
+- Project memory: `ai/memory/project-memory.md`
+- Request ledger: `ai/memory/request-ledger.jsonl`
+- Universal request protocol: `handbook/governance/request-execution-standard.md`
+
+## Active task: Universal project memory and request lifecycle
+- ID: `universal-memory-20261210`
+- Status: IN_PROGRESS / PR OPEN / TESTS NOT RUN
+- Branch: `feat/universal-project-memory-runtime-20261210`
+- PR #1: https://github.com/vana30421-cpu/BOTFACTORY-OC/pull/1
+- Objective: implement fresh context refresh, scoped persistent memory, request ledger, canonical task checkpoints and evidence-based continuous improvement for every project.
+- Scope: governance standard, memory registry/template/schema, Memory Manager/lifecycle wiring, runtime append-only execution ledger and tests.
+- Acceptance criteria:
+  - Every runtime request creates one compact, privacy-conscious JSONL event.
+  - Memory retrieval remains scoped and memory promotion remains policy-gated.
+  - Every external project request follows the repository refresh/read/verify/persist/learn protocol.
+  - No secrets or full prompts are persisted.
+  - Runtime tests pass and PR diff is independently reviewed.
+- Implemented: governance protocol; project registry; project memory template; request-ledger schema and seed event; Memory Manager and lifecycle rules; runtime ledger with tests, enabled by default under `.companyos/runs/request-ledger.jsonl`.
+- Read-back: all 15 changed/added files fetched successfully from the feature branch.
+- Branch comparison at PR creation: 18 commits ahead, 0 behind main.
+- Verification: GitHub read-back PASS; runtime tests NOT RUN; CI NOT RUN; merge NOT VERIFIED.
+- Safety: no production deployments, destructive actions, secrets, or external provider calls.
+- Next: run `python runtime/run_tests.py`, inspect CI and PR diff, fix any failures, then update this file with evidence. Do not mark DONE until checks pass and PR is merged or owner accepts it.
