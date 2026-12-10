@@ -324,3 +324,10 @@ and fill it in. To add an agent, copy [ai/agents/agent-template.md](ai/agents/ag
 ## License
 
 Company OS is released under the [MIT License](LICENSE) — free to clone, customize, and use commercially.
+
+
+## BOTFACTORY autonomous CEO adaptation
+
+- [BOTFACTORY Growth & Resilience Charter](handbook/company/botfactory-growth-charter.md) — monthly financial growth, customer growth, revenue per customer, cash reserve, new revenue streams, resilience, and culture.
+- [Always-on Autonomous Company Runtime](ai/orchestration/autonomous-company-runtime.md) — Cloudflare scheduling, durable execution, dual-model routing, memory, approval boundaries, and 24/7 acceptance criteria.
+- [Founder setup guide](GETTING-STARTED-BOTFACTORY-AI-CEO.md) — how to configure Cloudflare Workers AI Free and Gemini API Free safely.

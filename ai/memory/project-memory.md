@@ -55,3 +55,11 @@ Provide a deterministic, project-isolated operating system for AI-assisted work:
 
 ### Freshness
 Revalidate branch, PR, CI, runtime and deployment state on every request. Source code and tests override this summary when they conflict.
+
+
+### BOTFACTORY AI CEO adaptation — 2026-12-10
+- Owner-approved direction: financial growth targets of +15% minimum, +30% target, +50% ambitious month-over-month; focus levers are Customer Growth, Revenue per Customer, Cash Reserve, and New Revenue Streams.
+- Strategic outcomes: operational independence, opportunity discovery, resilience, corporate culture, and continuous improvement.
+- PR #4 adds the growth charter, expanded CEO mandate, always-on Cloudflare runtime architecture, and founder setup guide for Workers AI Free + Gemini API Free.
+- Current reality at inspection: Python CompanyOS runtime remains request-oriented; no dedicated autonomous CEO Worker or Cloudflare Queues were found in the connected account. No runtime deployment or provider setup has occurred.
+- Safety: preserve BOTFACTORY Creator production/staging boundaries; never send sensitive customer or production data to Gemini Free because Google may use free-tier content to improve products.
