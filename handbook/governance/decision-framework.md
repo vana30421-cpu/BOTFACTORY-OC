@@ -68,3 +68,10 @@ Before recommending a direction, do not limit the search to existing features, c
 5. Recommend a measurable low-cost validation experiment and define a continue/change/stop threshold.
 
 Clearly label hypotheses and estimates. Do not invent market demand, provider capabilities, customer conversion, or revenue forecasts. Do not implement irreversible, costly, customer-facing, or production changes without the required approval.
+
+
+## Validated Existing Revenue Channels — BOTFACTORY Creator
+
+For BOTFACTORY Creator, the owner has confirmed that MGRAM, Trafsly, and PiarFlow are implemented, operational, and have generated meaningful real revenue. Strategy and revenue agents must use this as the baseline.
+
+Do not label these integrations broken, missing, or unimplemented, and do not recommend initial implementation/setup as a default action. Recommend troubleshooting only when there is fresh, concrete evidence of a specific regression or the owner reports a real incident. Otherwise focus on incremental performance and additional revenue opportunities beyond these existing channels.
