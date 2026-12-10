@@ -15,6 +15,20 @@ class RetrievalTest(unittest.TestCase):
     def setUp(self) -> None:
         self.store = FileMemoryStore(support.REPO_ROOT)
 
+    def test_refresh_reloads_changed_memory_files(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            memory_dir = root / "ai" / "memory"
+            memory_dir.mkdir(parents=True)
+            doc = memory_dir / "project-memory.md"
+            doc.write_text("# Project\n\nOriginal context marker.\n", encoding="utf-8")
+            store = FileMemoryStore(root)
+            self.assertTrue(store.retrieve("Original context marker"))
+            doc.write_text("# Project\n\nUpdated context marker.\n", encoding="utf-8")
+            store.refresh()
+            self.assertTrue(store.retrieve("Updated context marker"))
+            self.assertEqual(store.retrieve("Original context marker"), [])
+
     def test_existing_memory_documents_are_indexed(self) -> None:
         self.assertIn("decision-memory", self.store.stores)
         self.assertIn("lessons-learned", self.store.stores)
