@@ -21,3 +21,19 @@ Business Model Canvas · Lean Canvas · [SWOT · PESTLE · Porter's Five Forces]
 revenue model · pricing strategy · customer acquisition strategy · go-to-market plan · risk assessment.
 
 Health of the model is measured through [unit economics](unit-economics.md).
+
+
+## Opportunity Expansion — mandatory exploration
+
+Do not assume the existing revenue model is the only viable one. Evaluate both improvements to current streams and genuinely new options:
+
+- Subscription tiers, usage-based pricing, paid limits, and premium features.
+- Transaction fees, commissions, and payments infrastructure.
+- Marketplace listings, paid placement, promotion, and lead generation.
+- Advertising and sponsorships, with frequency, relevance, and user-trust safeguards.
+- B2B/team plans, white-label, licensing, and API access.
+- Partnerships, bundles, affiliate/referral models, and new standalone products.
+
+For each candidate, estimate incremental revenue and gross margin, identify who pays and for what value, validate willingness to pay, map operational/provider/legal dependencies, and define a small experiment. Avoid double-counting revenue and account for cannibalization, churn, support costs, and concentration risk.
+
+The output must distinguish current measured revenue from modeled scenarios and unvalidated hypotheses. A new stream is a proposal until customer demand and unit economics are demonstrated.
