@@ -141,6 +141,18 @@
         "BLOCKED",
         "NO_CHANGE"
       ]
+    },
+    "review_verdicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Reviewer verdicts observed during the runtime run."
+    },
+    "improvement_candidates": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Count of evidence-backed improvement candidates emitted by the run retrospective."
     }
   }
 }
