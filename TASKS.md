@@ -49,3 +49,10 @@
 
 - Final verification: runtime CI PASS (229 tests) and Docs check PASS on commit `a9d34dc1747c82bd484ba182dd053a7d43b9f50f`; final docs-only head `0636201ba62e788e3ba05d10184d0dddaf5d1e4e` read back. PR #1 mergeable=true, still open at checkpoint.
 - Independent review: runtime refresh is per request; improvement journal is append-only and redacts common credential patterns; memory promotion remains gated; Windows absolute path test fixed cross-platform; no production deployment.
+
+### Merge checkpoint — 2026-12-10
+- Status: MERGED TO MAIN / RUNTIME CI PASS / DOCS CI PASS.
+- PR #1 merged via squash; merge commit: `ec5f4ab69ceaba51ad247309d68b2609adc55641`.
+- Runtime suite: 229 tests PASS on final pre-merge source commit `a9d34dc1747c82bd484ba182dd053a7d43b9f50f`.
+- Docs check: PASS (internal links, structure, authoring conventions) on `0636201ba62e788e3ba05d10184d0dddaf5d1e4e`.
+- No production deployment. Runtime improvements are available in main; external ChatGPT requests still require the active agent to execute the repository persistence protocol.
