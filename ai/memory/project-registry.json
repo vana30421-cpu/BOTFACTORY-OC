@@ -37,7 +37,7 @@
         "ai/memory/README.md",
         "ai/orchestration/execution-lifecycle.md"
       ],
-      "task_tracker": null,
+      "task_tracker": "TASKS.md",
       "memory_paths": [
         "ai/memory/project-memory.md",
         "ai/memory/decision-memory.md",
