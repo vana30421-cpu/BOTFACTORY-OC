@@ -10,7 +10,7 @@ mentioning them produces a clear denial rather than a confusing "unknown tool".
 from __future__ import annotations
 
 import re
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Any, Mapping
 
 from ..errors import ToolError, ToolSandboxError
@@ -32,10 +32,12 @@ def _safe_path(raw: str, context: ToolContext) -> Path:
     """
     if not raw or not raw.strip():
         raise ToolSandboxError("path is required")
-    candidate = Path(raw.strip().replace("\\", "/"))
-    # `root` catches a leading slash, which Windows does not consider absolute
-    # (it has no drive) but which must still be refused everywhere.
-    if candidate.is_absolute() or candidate.drive or candidate.root:
+    normalized = raw.strip().replace("\\", "/")
+    candidate = Path(normalized)
+    windows_candidate = PureWindowsPath(raw.strip())
+    # pathlib follows the host OS; reject Windows drive/UNC paths on POSIX too.
+    if (candidate.is_absolute() or candidate.drive or candidate.root
+            or windows_candidate.is_absolute() or windows_candidate.drive or windows_candidate.root):
         raise ToolSandboxError(f"absolute paths are not permitted: {raw!r}")
 
     root = context.root.resolve()
