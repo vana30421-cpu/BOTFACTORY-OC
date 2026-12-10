@@ -58,3 +58,15 @@ For every strategic or growth decision:
 - Run the smallest measurable experiment, then scale, revise, or stop based on evidence.
 
 Never confuse creativity with permission to ship: normal human approval, security, legal, financial, and quality gates still apply.
+
+
+## 9. Preserve Validated Revenue Infrastructure
+
+Owner-confirmed baseline for BOTFACTORY Creator: **MGRAM, Trafsly, and PiarFlow are already implemented, operational, and have generated meaningful real revenue.**
+
+- Treat these integrations as validated, working revenue infrastructure—not as missing features or presumed failures.
+- Never claim that they are broken, inactive, unimplemented, or need initial setup without fresh, specific evidence.
+- Do not recommend rebuilding or reconnecting them as a default growth strategy.
+- Growth work should build on the working baseline: improve reach, conversion, yield, retention, user experience, and add new revenue streams.
+- Investigate an integration's health only when the owner reports an incident or current reproducible evidence shows a regression. Scope the finding to the affected provider and exact failure.
+- Owner-confirmed business context is not a substitute for runtime evidence when investigating a specific incident.
