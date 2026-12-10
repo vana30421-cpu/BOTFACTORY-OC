@@ -95,6 +95,18 @@ class FileMemoryStore(MemoryStore):
                 df[token] = df.get(token, 0) + 1
         self._idf = {t: math.log(1 + n / (1 + c)) for t, c in df.items()}
 
+    def refresh(self) -> None:
+        """Re-index project memory from disk before each request.
+
+        The index is a cache, never the source of truth. Reset derived state
+        first so removed or renamed sections cannot survive as stale facts.
+        """
+        self._records = []
+        self._proposals = []
+        self._idf = {}
+        self._tokens = {}
+        self._load()
+
     # -- MemoryStore -----------------------------------------------------------
 
     @property

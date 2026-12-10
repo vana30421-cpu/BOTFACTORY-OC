@@ -13,6 +13,7 @@ company [principles](../company/principles.md) into enforceable practice.
 | [universal-output-format.md](universal-output-format.md) | The standard shape of a deliverable |
 | [failure-handling.md](failure-handling.md) | What to do when information is missing |
 | [definition-of-done.md](definition-of-done.md) | When work is truly complete |
+| [request-execution-standard.md](request-execution-standard.md) | Mandatory request lifecycle, project context refresh, task/memory ledger and continuous improvement |
 
 ## Approvals & Human-in-the-Loop
 
@@ -20,3 +21,5 @@ High-risk and irreversible actions require human approval — see [decision-fram
 and the [orchestration approval engine](../../ai/orchestration/approval-engine.md). Financial commitments,
 legal documents, production deployments, security-sensitive actions, and customer-impacting changes
 always require a human in the loop.
+
+- [MARS-inspired project workbench](../../ai/orchestration/mars-workbench.md): prepare the engineering workshop before execution; deterministic state machine, Goal Keeper, independent review and Kaizen feedback.

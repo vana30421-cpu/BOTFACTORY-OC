@@ -15,6 +15,20 @@ class RetrievalTest(unittest.TestCase):
     def setUp(self) -> None:
         self.store = FileMemoryStore(support.REPO_ROOT)
 
+    def test_refresh_reloads_changed_memory_files(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            memory_dir = root / "ai" / "memory"
+            memory_dir.mkdir(parents=True)
+            doc = memory_dir / "project-memory.md"
+            doc.write_text("# Project\n\nold pineapple.\n", encoding="utf-8")
+            store = FileMemoryStore(root)
+            self.assertTrue(store.retrieve("old pineapple"))
+            doc.write_text("# Project\n\nnew cobalt.\n", encoding="utf-8")
+            store.refresh()
+            self.assertTrue(store.retrieve("new cobalt"))
+            self.assertEqual(store.retrieve("old pineapple"), [])
+
     def test_existing_memory_documents_are_indexed(self) -> None:
         self.assertIn("decision-memory", self.store.stores)
         self.assertIn("lessons-learned", self.store.stores)

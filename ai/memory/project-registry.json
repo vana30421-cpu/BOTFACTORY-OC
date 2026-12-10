@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-10",
+  "projects": [
+    {
+      "project_id": "botfactory-creator",
+      "repository": "vana30421-cpu/botfactory",
+      "default_branch": "main",
+      "instructions": [
+        "AGENTS.md",
+        "TASKS.md",
+        "AI_CONTEXT.md",
+        "AI_SPEED.md",
+        "AI_CODE_QUALITY.md",
+        "AI_DEVELOPMENT_EFFICIENCY.md"
+      ],
+      "task_tracker": "TASKS.md",
+      "memory_paths": [
+        "ai_brain/project-memory.md",
+        "ai_brain/lessons-learned.md",
+        "ai_brain/db.json",
+        "creator_memory.json",
+        ".opencode/BRAIN.md"
+      ],
+      "entrypoint": "creatorbot_topup_fixed.js",
+      "environment_boundaries": {
+        "staging": "creatorbot-test",
+        "production": "creatorbot",
+        "production_requires_explicit_approval": true
+      },
+      "request_ledger": "ai_brain/request-ledger.jsonl"
+    },
+    {
+      "project_id": "botfactory-os",
+      "repository": "vana30421-cpu/BOTFACTORY-OC",
+      "default_branch": "main",
+      "instructions": [
+        "handbook/governance/request-execution-standard.md",
+        "ai/memory/README.md",
+        "ai/orchestration/execution-lifecycle.md"
+      ],
+      "task_tracker": "TASKS.md",
+      "memory_paths": [
+        "ai/memory/project-memory.md",
+        "ai/memory/decision-memory.md",
+        "ai/memory/lessons-learned.md",
+        "ai/memory/project-context-cache.md"
+      ],
+      "entrypoint": "README.md",
+      "environment_boundaries": {
+        "production_requires_explicit_approval": true
+      },
+      "request_ledger": "ai/memory/request-ledger.jsonl"
+    }
+  ]
+}

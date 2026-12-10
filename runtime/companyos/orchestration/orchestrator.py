@@ -71,6 +71,18 @@ class Orchestrator:
                 config.root, allow_promotion=config.allow_memory_promotion
             )
         self.memory = memory
+        from ..memory.ledger import RequestLedger
+
+        self.request_ledger = (
+            RequestLedger(config.traces_dir / "request-ledger.jsonl")
+            if config.request_ledger_enabled else None
+        )
+        from ..memory.improvement import ImprovementJournal
+
+        self.improvement_journal = (
+            ImprovementJournal(config.traces_dir / "improvement-journal.jsonl")
+            if config.improvement_journal_enabled else None
+        )
 
     # -- public API ------------------------------------------------------------
 
@@ -82,11 +94,6 @@ class Orchestrator:
         self, request: str, *, cancel: asyncio.Event | None = None
     ) -> RunRecord:
         """Execute a request and return the complete run record."""
-        # Fail fast on a misconfigured provider, before any state is created.
-        # Degrading gracefully is right for a step that fails mid-run; it is
-        # wrong for a run that could never have worked.
-        self.provider.preflight()
-
         run = RunRecord(request=request.strip(), entry_agent=self.entry_agent)
         budget = Budget(self.config.limits)
         scratch = RunScratchpad(run.id)
@@ -108,6 +115,14 @@ class Orchestrator:
         )
 
         try:
+            # Memory files are the source of truth. Refresh the retrieval index
+            # before every request; never carry stale cached context forward.
+            refresh_memory = getattr(self.memory, "refresh", None)
+            if callable(refresh_memory):
+                refresh_memory()
+
+            # Fail fast on a misconfigured provider before planning or spawning.
+            self.provider.preflight()
             await self._execute_run(run, budget, scratch, cancel)
         except asyncio.CancelledError:
             run.status = RunStatus.CANCELLED
@@ -141,6 +156,34 @@ class Orchestrator:
             run.events = self.bus.to_list()
             if sink is not None:
                 sink.close()
+            improvement_record = None
+            if self.improvement_journal is not None:
+                try:
+                    improvement_record = self.improvement_journal.append_run(run)
+                except OSError as exc:
+                    self.bus.emit(EventType.RUN_FAILED, run_id=run.id, message=f"improvement journal write failed: {exc}")
+            if self.request_ledger is not None:
+                task_statuses: dict[str, int] = {}
+                for task in run.graph or []:
+                    key = task.status.value
+                    task_statuses[key] = task_statuses.get(key, 0) + 1
+                proposals = getattr(self.memory, "proposals", lambda: [])()
+                try:
+                    self.request_ledger.append({
+                        "run_id": run.id,
+                        "request_summary": run.request,
+                        "status": run.status.value,
+                        "duration_s": round(run.duration_s, 3),
+                        "entry_agent": self.entry_agent,
+                        "task_count": len(run.graph or []),
+                        "task_statuses": task_statuses,
+                        "memory_proposals": sum(1 for p in proposals if not p.run_id or p.run_id == run.id),
+                        "error_count": len(run.errors),
+                        "review_verdicts": [r.verdict.value for r in run.reviews],
+                        "improvement_candidates": len((improvement_record or {}).get("candidates", [])),
+                    })
+                except OSError as exc:
+                    self.bus.emit(EventType.RUN_FAILED, run_id=run.id, message=f"request ledger write failed: {exc}")
 
         return run
 
