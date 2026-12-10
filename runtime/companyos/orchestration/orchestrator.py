@@ -71,6 +71,12 @@ class Orchestrator:
                 config.root, allow_promotion=config.allow_memory_promotion
             )
         self.memory = memory
+        from ..memory.ledger import RequestLedger
+
+        self.request_ledger = (
+            RequestLedger(config.traces_dir / "request-ledger.jsonl")
+            if config.request_ledger_enabled else None
+        )
 
     # -- public API ------------------------------------------------------------
 
@@ -141,6 +147,26 @@ class Orchestrator:
             run.events = self.bus.to_list()
             if sink is not None:
                 sink.close()
+            if self.request_ledger is not None:
+                task_statuses: dict[str, int] = {}
+                for task in run.graph or []:
+                    key = task.status.value
+                    task_statuses[key] = task_statuses.get(key, 0) + 1
+                proposals = getattr(self.memory, "proposals", lambda: [])()
+                try:
+                    self.request_ledger.append({
+                        "run_id": run.id,
+                        "request_summary": run.request,
+                        "status": run.status.value,
+                        "duration_s": round(run.duration_s, 3),
+                        "entry_agent": self.entry_agent,
+                        "task_count": len(run.graph or []),
+                        "task_statuses": task_statuses,
+                        "memory_proposals": sum(1 for p in proposals if not p.run_id or p.run_id == run.id),
+                        "error_count": len(run.errors),
+                    })
+                except OSError as exc:
+                    self.bus.emit(EventType.RUN_FAILED, run_id=run.id, message=f"request ledger write failed: {exc}")
 
         return run
 
