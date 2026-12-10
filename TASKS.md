@@ -46,3 +46,6 @@
 - Added tests for memory refresh and retrospective persistence/redaction; added PR-triggered Python 3.12 runtime test workflow.
 - Multi-model arena is optional/configurable; no default paid LLM calls. No model-weight self-training. Shared memory promotion remains policy-gated.
 - Checks: GitHub read-back pending; runtime test suite/CI pending; PR is not merged; no deployment.
+
+- Final verification: runtime CI PASS (229 tests) and Docs check PASS on commit `a9d34dc1747c82bd484ba182dd053a7d43b9f50f`; final docs-only head `0636201ba62e788e3ba05d10184d0dddaf5d1e4e` read back. PR #1 mergeable=true, still open at checkpoint.
+- Independent review: runtime refresh is per request; improvement journal is append-only and redacts common credential patterns; memory promotion remains gated; Windows absolute path test fixed cross-platform; no production deployment.
