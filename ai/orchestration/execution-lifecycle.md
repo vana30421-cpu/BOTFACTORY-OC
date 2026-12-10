@@ -6,11 +6,18 @@ retries.
 ## States
 
 ```
-QUEUED → ASSIGNED → IN_PROGRESS → IN_REVIEW → AWAITING_APPROVAL → EXECUTING → DONE
+REQUESTED → CONTEXT_REFRESHED → ASSIGNED → IN_PROGRESS → IN_REVIEW → PERSISTED → AWAITING_APPROVAL → EXECUTING → VERIFIED → DONE
                           │             │              │              │
                           └─ BLOCKED ◄──┴──────────────┴──────────────┘
                           └─ FAILED → (retry) → ASSIGNED
 ```
+
+## Mandatory context and persistence gates
+
+- No project task enters IN_PROGRESS until repository HEAD/inventory, mandatory instructions, canonical task state and relevant project memory have been refreshed.
+- No task enters DONE until the request ledger, canonical task tracker and applicable memory stores have been updated and read back.
+- Informational project requests also receive a ledger event; use NO_CHANGE with a reason when no durable memory/task change is justified.
+- If a connector/runtime cannot write a required store, mark PERSISTENCE BLOCKED; never imply that the memory was updated.
 
 ## Delegation
 
