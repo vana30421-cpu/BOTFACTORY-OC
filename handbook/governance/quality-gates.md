@@ -22,3 +22,17 @@ lifecycle phases, and the [orchestration execution engine](../../ai/orchestratio
 refuses to advance work that has not cleared the relevant gate.
 
 Related: [definition-of-done.md](definition-of-done.md).
+ 
+
+## Evidence and Specificity Gate (mandatory for audits, plans, and reviews)
+
+A repository audit, architecture assessment, or implementation plan cannot pass unless:
+
+- The exact repository, branch, HEAD SHA, scope, and inspected sources are recorded.
+- Findings distinguish verified implementation from partial implementation, UI-only stubs, missing behavior, and unverified areas.
+- Every significant claim has a traceable file/symbol/line or commit-pinned evidence reference where available.
+- Critical user-facing flows are traced end-to-end; a matching identifier or isolated code fragment is not proof of a complete feature.
+- Recommendations identify concrete behavior, implementation surface, acceptance criteria, tests, metrics, risks, and dependencies.
+- Unknowns and inaccessible sources are explicit; no invented code locations, metrics, tests, or runtime results are allowed.
+
+A report that says a feature "already exists" without proving its complete path is rejected. A report that offers only broad aspirations without actionable steps is rejected.
