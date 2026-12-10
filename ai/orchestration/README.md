@@ -73,3 +73,6 @@ Continuous Improvement Engine ──► captures lessons → Memory
 
 The engines enforce [governance](../../handbook/governance/): the [decision framework](../../handbook/governance/decision-framework.md),
 [quality gates](../../handbook/governance/quality-gates.md), and [definition of done](../../handbook/governance/definition-of-done.md).
+
+- [MARS-inspired project workbench](mars-workbench.md): workshop preparation, deterministic state machine, agent roster, optional multi-model arena and Kaizen loop.
+- [Goal Keeper](goal-keeper.md): objective, scope and evidence gate for every state transition.
