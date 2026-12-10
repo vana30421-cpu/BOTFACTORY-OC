@@ -38,3 +38,11 @@ modified without validation**.
 - **Right memory, right scope** — session facts never leak into company memory without promotion.
 - **Retrievable** — everything is tagged for [retrieval](retrieval.md).
 - **Versioned** — memory changes are traceable and reversible.
+
+
+## Project-wide operational memory (mandatory)
+
+- [Project registry](project-registry.json): cross-project index, repository entrypoints, task trackers and environment boundaries.
+- [Project memory template](project-memory-template.md): bootstrap for isolated project memory.
+- [Request ledger schema](request-ledger.schema.json): audit event shape for every project-related request.
+- [Universal request protocol](../../handbook/governance/request-execution-standard.md): mandatory read/execute/verify/persist/improve lifecycle.
