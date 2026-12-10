@@ -40,7 +40,9 @@ modified without validation**.
 - **Versioned** — memory changes are traceable and reversible.
 
 
-## Project-wide operational memory (mandatory)
+## Project-wide operational memory
+- [Project context cache](project-context-cache.md): per-request freshness, incremental indexing, source revisions and conflict handling.
+ (mandatory)
 
 - [Project registry](project-registry.json): cross-project index, repository entrypoints, task trackers and environment boundaries.
 - [Project memory template](project-memory-template.md): bootstrap for isolated project memory.
