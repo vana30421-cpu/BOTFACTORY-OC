@@ -1,3 +1,17 @@
+## BOTFACTORY AI CEO + Growth Charter — 2026-12-10
+- Task ID: botfactory-autonomous-ceo-20261210
+- Status: DOCUMENTATION + GOVERNANCE SPECIFICATION ADDED / PR #4 OPEN / RUNTIME IMPLEMENTATION NOT STARTED / CLOUD SETUP PENDING.
+- Owner approved: monthly revenue growth objectives (+15% minimum, +30% target, +50% ambitious), Customer Growth, Revenue per Customer, Cash Reserve, New Revenue Streams, operational independence, opportunity discovery, resilience, culture, continuous improvement, and a 24/7 cloud CEO design.
+- PR: https://github.com/vana30421-cpu/BOTFACTORY-OC/pull/4
+- Branch: feat/botfactory-autonomous-ceo-20261210
+- Latest branch HEAD at checkpoint: bfe72fd293fb76d99665a8f683fac9992901ea05
+- Added/updated: GETTING-STARTED-BOTFACTORY-AI-CEO.md; handbook/company/botfactory-growth-charter.md; ai/orchestration/autonomous-company-runtime.md; ai/orchestration/ceo-agent.md; README.md; ai/orchestration/README.md; this TASKS checkpoint; request ledger; lessons learned; project memory.
+- Cloudflare read-only inventory: authenticated account has existing Workers and D1 databases; no Queues were listed and no dedicated autonomous CEO Worker was found. Existing Creator staging D1/Worker must not be repurposed for this system.
+- Verification: GitHub read-back of all PR files PASS; PR is open and mergeable at latest read-back; combined commit statuses empty and no PR workflow run was returned at check time (CI NOT RUN/NOT OBSERVED, not PASS).
+- Not done: no runtime code, Worker, Queue, Durable Object, or dedicated D1 resources created; no Gemini key supplied; no AI provider configured; no deployment; no live 24/7 execution.
+- Safety: no production Worker, D1, secrets, payments, billing, or Creator runtime source changed.
+- Next: implement provider routing and durable cloud control plane in isolated work; owner creates Gemini API key and confirms an eligible model; create dedicated non-production resources only after code and migrations are reviewed; staging soak test before declaring 24/7 operational.
+
 ## MARS / Kaizen completion checkpoint — 2026-12-10
 - Status: MERGED TO MAIN / RUNTIME CI PASS / DOCS CI PASS.
 - PR #1 merged as `ec5f4ab69ceaba51ad247309d68b2609adc55641`; current main HEAD at audit: `8eda791ca19d3cf11ff5817a4b3491d69532fedf`.
