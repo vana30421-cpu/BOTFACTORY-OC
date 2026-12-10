@@ -16,6 +16,8 @@
       ],
       "task_tracker": "TASKS.md",
       "memory_paths": [
+        "ai_brain/project-memory.md",
+        "ai_brain/lessons-learned.md",
         "ai_brain/db.json",
         "creator_memory.json",
         ".opencode/BRAIN.md"
@@ -41,7 +43,8 @@
       "memory_paths": [
         "ai/memory/project-memory.md",
         "ai/memory/decision-memory.md",
-        "ai/memory/lessons-learned.md"
+        "ai/memory/lessons-learned.md",
+        "ai/memory/project-context-cache.md"
       ],
       "entrypoint": "README.md",
       "environment_boundaries": {
