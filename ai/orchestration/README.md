@@ -76,3 +76,8 @@ The engines enforce [governance](../../handbook/governance/): the [decision fram
 
 - [MARS-inspired project workbench](mars-workbench.md): workshop preparation, deterministic state machine, agent roster, optional multi-model arena and Kaizen loop.
 - [Goal Keeper](goal-keeper.md): objective, scope and evidence gate for every state transition.
+
+
+## BOTFACTORY always-on operation
+
+- [Autonomous company runtime](autonomous-company-runtime.md): persistent cloud scheduling, queues, dual-model inference, budgets, durable memory, and founder approval boundaries.
