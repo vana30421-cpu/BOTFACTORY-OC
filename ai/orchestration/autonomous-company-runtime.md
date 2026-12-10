@@ -15,7 +15,36 @@ Separate the system into five layers:
 
 Agent instances are ephemeral; company state and work queue are durable. A restart resumes from persisted state, not an in-memory conversation.
 
-## 2. Suggested Cloudflare deployment
+## 2. BOTFACTORY Creator environment separation
+
+BOTFACTORY has two distinct Creator environments. This separation is a hard security and operating boundary for every AI agent, workflow, tool, and deployment.
+
+### Creator Test — AI sandbox
+
+- Purpose: the AI's default execution environment for implementation, experiments, regression checks, callback/button testing, feature trials, migrations rehearsals, and QA.
+- It has no real users and must contain only synthetic/test users and test data.
+- The AI may execute approved, reversible development and testing work here without affecting customers, provided it follows repository rules and least-privilege access.
+- Use only test Worker credentials, test bot tokens, test D1 databases, test payment configuration, and test integrations.
+- Never send real customer broadcasts, trigger real payments/refunds, or use production secrets from this environment.
+- Test data and metrics must never be reported as real customer or business results.
+
+### Creator Production — live customer environment
+
+- Purpose: the live service with real users, customer data, balances, payments, and business activity.
+- Treat production as protected and customer-impacting.
+- AI access is read-only by default. Any production write, deployment, schema/data mutation, configuration or secret change, customer communication, payment/balance action, or campaign requires explicit founder approval and the applicable project release procedure.
+- Never use production as a test environment, even for a quick check.
+
+### Mandatory routing and safeguards
+
+- Every task must declare its target environment (test or production) before tools are selected or work begins.
+- If the task is development, debugging, feature implementation, or regression testing, target Creator Test by default.
+- Deny production credentials and production mutation tools to ordinary test agents. Keep secrets and resource identifiers separate; do not rely on prompt instructions alone.
+- Add environment labels to task records, logs, test reports, deployment artifacts, and memory entries.
+- Block a task if the environment is ambiguous, a test tool resolves to production, or test data appears to contain real customer information.
+- Production deployment is a separate approval-gated release step after test validation. Passing tests in Creator Test does not itself authorize production deployment.
+
+## 3. Suggested Cloudflare deployment
 
 - Workers Cron Triggers wake the control plane on a fixed cadence.
 - Cloudflare Queues dispatch durable asynchronous work with retries and dead-letter handling.
@@ -27,7 +56,7 @@ Agent instances are ephemeral; company state and work queue are durable. A resta
 
 Do not run a long workflow inside one Cron request. Cron enqueues a bounded cycle; queue consumers execute bounded tasks and persist checkpoints. Use idempotency keys, leases, bounded retries, backoff, dead-letter queues, and explicit timeout handling.
 
-## 3. Dual-model strategy: Cloudflare Workers AI + Gemini API
+## 4. Dual-model strategy: Cloudflare Workers AI + Gemini API
 
 ### Cloudflare Workers AI
 - Primary low-cost provider for routine classification, extraction, summaries, simple planning, and short structured tasks.
@@ -50,7 +79,7 @@ Do not run a long workflow inside one Cron request. Cron enqueues a bounded cycl
 - If both are unavailable, preserve the task and checkpoint; do not silently substitute mock output or claim completion.
 - Store provider/model, usage, latency, and outcome metadata, but never store API keys or raw sensitive prompts in telemetry.
 
-## 4. Continuous CEO cycle
+## 5. Continuous CEO cycle
 
 Each bounded cycle:
 1. Acquire a company-level lease; skip if another cycle is active.
@@ -59,7 +88,7 @@ Each bounded cycle:
 4. Detect changes, risks, revenue opportunities, customer pain, and roadmap blockers.
 5. Rank work by customer value, expected contribution margin, confidence, urgency, effort, reversibility, and risk.
 6. Create a bounded task DAG and assign specialist agents.
-7. Execute only tasks whose permissions and prerequisites are satisfied.
+7. Execute only tasks whose permissions and prerequisites are satisfied, using the explicitly declared environment.
 8. Run independent QA, security, and domain review as required.
 9. Persist artifacts, evidence, decisions, usage, and checkpoint.
 10. Update the improvement backlog; do not rewrite shared policy or grant new permissions autonomously.
@@ -67,17 +96,17 @@ Each bounded cycle:
 
 Bound every cycle by wall-clock time, task count, model tokens, provider cost, retry count, and daily budget. No unbounded self-triggering loop.
 
-## 5. Autonomy and approval policy
+## 6. Autonomy and approval policy
 
 ### May run autonomously
 - Read-only research and analysis.
 - Internal reports, plans, documentation, tests, and proposals.
 - Create isolated feature branches and draft pull requests.
-- Reversible changes in an explicitly designated sandbox.
+- Reversible changes in Creator Test using isolated test resources and synthetic data.
 - Non-customer-facing staging work only when project-specific release rules permit it.
 
 ### Requires founder approval
-- Production deployment or rollback affecting customers.
+- Any production deployment or rollback affecting customers.
 - Real payments, balances, refunds, transfers, or financial commitments.
 - Production D1 data/schema changes and secret/config changes.
 - Legal commitments, contracts, public claims, pricing changes, and customer-impacting campaigns.
@@ -86,17 +115,19 @@ Bound every cycle by wall-clock time, task count, model tokens, provider cost, r
 
 Existing BOTFACTORY repository rules remain authoritative. This architecture does not override them.
 
-## 6. Memory and self-improvement
+## 7. Memory and self-improvement
 
-Persist structured records for company state, tasks, decisions, metrics, experiments, lessons, and provider usage. Metrics must include definition, source, time window, and measured/estimated flag. Task records need owner, scope, status, idempotency key, attempts, artifacts, and checkpoint.
+Persist structured records for company state, tasks, decisions, metrics, experiments, lessons, and provider usage. Metrics must include definition, source, time window, and measured/estimated flag. Task records need owner, scope, target environment, status, idempotency key, attempts, artifacts, and checkpoint.
+
+Keep test and production memory logically separated. Test observations, synthetic-user behavior, and QA results must not be merged into production customer memory or financial reporting. Production facts may be read into a restricted analysis context only when authorized and privacy-safe.
 
 After every completed or blocked task, record a retrospective. Changes to prompts, workflows, standards, or runtime code must be proposed, versioned, tested, reviewed, and approved according to repository governance. Never modify model weights or silently rewrite governance.
 
-## 7. Financial growth measurement
+## 8. Financial growth measurement
 
-Use the BOTFACTORY Growth & Resilience Charter. Report month-over-month revenue growth against +15% minimum, +30% target, and +50% ambitious objective, while showing absolute revenue, contribution margin, refunds, retention, and cash reserve. Never optimize top-line revenue at the expense of sustainable economics.
+Use the BOTFACTORY Growth & Resilience Charter. Report month-over-month revenue growth against +15% minimum, +30% target, and +50% ambitious objective, while showing absolute revenue, contribution margin, refunds, retention, and cash reserve. Only verified production business data counts toward company financial KPIs; test activity is excluded. Never optimize top-line revenue at the expense of sustainable economics.
 
-## 8. Required implementation milestones
+## 9. Required implementation milestones
 
 1. Provider adapters: Cloudflare Workers AI and Gemini, with unit tests and provider health checks.
 2. Durable control plane: D1 schema/migrations, task queue, leases, idempotency, checkpoints, retries, dead-letter queue.
@@ -104,10 +135,10 @@ Use the BOTFACTORY Growth & Resilience Charter. Report month-over-month revenue 
 4. Tool permissions: least-privilege GitHub and project tools; read-only by default; separate approval-gated mutation tools.
 5. CEO cycle: metric ingestion, opportunity discovery, delegation, review, memory updates.
 6. Observability: dashboard, budget limits, alerts, audit trail, pause/resume.
-7. Staging validation: provider outages, quota exhaustion, duplicate queue delivery, worker restarts, lease expiry, partial failures, and approval blocks.
+7. Creator Test validation: provider outages, quota exhaustion, duplicate queue delivery, worker restarts, lease expiry, partial failures, approval blocks, and environment-isolation tests using synthetic data.
 8. Production readiness: only after security review, tested recovery, budget controls, and explicit founder approval.
 
-## 9. Definition of operational 24/7
+## 10. Definition of operational 24/7
 
 Do not call the company autonomous until evidence confirms:
 - A deployed scheduler wakes the system without a user request.
@@ -115,6 +146,6 @@ Do not call the company autonomous until evidence confirms:
 - Durable state and checkpoints restore incomplete work.
 - Provider quotas and spend are enforced.
 - CEO cycles cannot overlap or run without bounds.
-- High-risk actions remain approval-gated.
+- Creator Test and Creator Production are technically isolated, with production mutations approval-gated.
 - Alerts and a human pause mechanism work.
-- A multi-hour staging soak test completes with auditable results.
+- A multi-hour Creator Test soak test completes with auditable results.
