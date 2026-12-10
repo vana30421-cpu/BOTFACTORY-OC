@@ -21,7 +21,7 @@ author to separate evidence from opinion and to state confidence explicitly, whi
 [hallucination prevention](../departments/ai-engineering/README.md) and for downstream agents that consume the output.
 
 For long-form deliverables, follow the [universal output format](universal-output-format.md).
- 
+
 
 ## Evidence-Based Repository Analysis and Specific Recommendations
 
