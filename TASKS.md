@@ -35,3 +35,14 @@
 - Request-ledger event read-back: PASS; source evidence and separate runtime-test NOT RUN status recorded.
 - Latest request-ledger commit: `e17c31f534d316a9462d7c65406af91d8484f65a`; latest branch comparison: 21 ahead / 0 behind main.
 - PR #1 remains OPEN / NOT MERGED. Runtime tests and CI remain NOT RUN; do not mark DONE.
+
+
+## MARS-inspired deterministic runtime + Kaizen — 2026-12-10
+- Status: IMPLEMENTED ON FEATURE BRANCH / PR #1 OPEN / RUNTIME CI PENDING.
+- Added MARS-inspired workbench, Goal Keeper, project context cache/freshness policies and populated BOTFACTORY-OC project memory.
+- Runtime now refreshes file-backed memory from disk before each request; stale removed/renamed memory chunks are cleared from the retrieval index.
+- Added persistent `improvement-journal.jsonl` per runtime run: records outcomes, failed tasks, rework, review verdicts, sanitized errors and preventive candidates; no automatic policy/source mutation.
+- Request ledger now records review verdicts and improvement candidate count.
+- Added tests for memory refresh and retrospective persistence/redaction; added PR-triggered Python 3.12 runtime test workflow.
+- Multi-model arena is optional/configurable; no default paid LLM calls. No model-weight self-training. Shared memory promotion remains policy-gated.
+- Checks: GitHub read-back pending; runtime test suite/CI pending; PR is not merged; no deployment.
