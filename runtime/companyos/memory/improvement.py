@@ -17,13 +17,13 @@ from ..ids import iso
 
 _LOCK = threading.Lock()
 _REDACT = re.compile(
-    r"(?i)(bearer\\s+)[A-Za-z0-9._~+/-]+=*|"
-    r"((?:api[_-]?key|token|password|secret)\\s*[:=]\\s*)[^\\s,;]+"
+    r"(?i)(bearer\s+)[A-Za-z0-9._~+/-]+=*|"
+    r"((?:api[_-]?key|token|password|secret)\s*[:=]\s*)[^\s,;]+"
 )
 
 
 def _safe(value: str, limit: int = 240) -> str:
-    return _REDACT.sub(r"\\1[REDACTED]", value).replace("\\n", " ").strip()[:limit]
+    return _REDACT.sub(r"\1[REDACTED]", value).replace("\n", " ").strip()[:limit]
 
 
 class ImprovementJournal:
@@ -59,7 +59,7 @@ class ImprovementJournal:
             "candidates": candidates, "lesson": lesson,
             "promotion": "HUMAN_REVIEW_REQUIRED",
         }
-        payload = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\\n").encode("utf-8")
+        payload = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
         self.path.parent.mkdir(parents=True, exist_ok=True)
         with _LOCK:
             fd = os.open(self.path, os.O_APPEND | os.O_CREAT | os.O_WRONLY, 0o600)
