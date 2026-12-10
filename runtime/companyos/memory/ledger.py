@@ -42,6 +42,8 @@ class RequestLedger:
             "task_statuses": dict(event.get("task_statuses", {})),
             "memory_proposals": int(event.get("memory_proposals", 0)),
             "error_count": int(event.get("error_count", 0)),
+            "review_verdicts": list(event.get("review_verdicts", [])),
+            "improvement_candidates": int(event.get("improvement_candidates", 0)),
         }
         payload = (json.dumps(record, ensure_ascii=False, separators=(",", ":")) + "\n").encode("utf-8")
         self.path.parent.mkdir(parents=True, exist_ok=True)
