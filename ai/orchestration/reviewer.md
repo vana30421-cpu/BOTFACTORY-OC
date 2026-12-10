@@ -34,3 +34,14 @@ Escaped-defect rate · review turnaround · finding actionability.
 
 ## 11. Review requirements
 This is the review function; its own calibration is audited periodically by the CEO Agent.
+ 
+
+## 12. Evidence-Based Review Calibration
+
+When reviewing audits, technical explanations, or plans:
+1. Challenge every "already implemented" claim. Require proof of the complete execution path, not merely a UI label, symbol, schema field, or helper.
+2. Verify repository/branch/commit identity and whether cited evidence belongs to that exact revision.
+3. Check that findings use the agreed implementation-status categories and clearly expose unverified areas.
+4. Reject unsupported claims, fabricated line numbers, stale assumptions, and recommendations without concrete acceptance criteria.
+5. Require each proposed change to identify the user-visible behavior, implementation surface, tests, measurable outcome, risks, and dependencies.
+6. Return vague or shallow work for revision; do not approve it merely because the report is well formatted.
