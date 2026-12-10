@@ -165,6 +165,9 @@ class RuntimeConfig:
     #: *proposed* for promotion to persistent organizational memory.
     allow_memory_promotion: bool = False
 
+    #: Append one privacy-conscious JSONL event for every runtime request.
+    request_ledger_enabled: bool = True
+
     def __post_init__(self) -> None:
         self.limits.validate()
 
@@ -198,7 +201,7 @@ class RuntimeConfig:
         provider = ProviderConfig(**{**data.get("provider", {}), **overrides.pop("provider", {})})
         limits = RuntimeLimits(**{**data.get("limits", {}), **overrides.pop("limits", {})})
 
-        known = {"default_tools", "denied_tools", "readable_dirs", "allow_memory_promotion"}
+        known = {"default_tools", "denied_tools", "readable_dirs", "allow_memory_promotion", "request_ledger_enabled"}
         kwargs = {k: tuple(v) if isinstance(v, list) else v
                   for k, v in data.items() if k in known}
         kwargs.update(overrides)
