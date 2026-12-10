@@ -22,7 +22,7 @@ lifecycle phases, and the [orchestration execution engine](../../ai/orchestratio
 refuses to advance work that has not cleared the relevant gate.
 
 Related: [definition-of-done.md](definition-of-done.md).
- 
+
 
 ## Evidence and Specificity Gate (mandatory for audits, plans, and reviews)
 
