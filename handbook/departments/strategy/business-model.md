@@ -37,3 +37,10 @@ Do not assume the existing revenue model is the only viable one. Evaluate both i
 For each candidate, estimate incremental revenue and gross margin, identify who pays and for what value, validate willingness to pay, map operational/provider/legal dependencies, and define a small experiment. Avoid double-counting revenue and account for cannibalization, churn, support costs, and concentration risk.
 
 The output must distinguish current measured revenue from modeled scenarios and unvalidated hypotheses. A new stream is a proposal until customer demand and unit economics are demonstrated.
+
+
+## Owner-Confirmed BOTFACTORY Creator Baseline
+
+MGRAM, Trafsly, and PiarFlow are existing, operational integrations that have already generated meaningful real revenue, as confirmed by the owner. Treat them as validated monetization channels in all revenue analysis.
+
+Do not present them as broken, unimplemented, or awaiting initial integration unless fresh, specific evidence demonstrates a regression. Do not spend the growth plan on redoing working integrations. Model incremental gains on top of the current revenue base and investigate new customer value, distribution, pricing, products, partnerships, and monetization channels. If a concrete incident is found, identify the exact provider, symptom, evidence, and scope; do not generalize it to the other integrations.
