@@ -1,3 +1,11 @@
+## MARS / Kaizen completion checkpoint — 2026-12-10
+- Status: MERGED TO MAIN / RUNTIME CI PASS / DOCS CI PASS.
+- PR #1 merged as `ec5f4ab69ceaba51ad247309d68b2609adc55641`; current main HEAD at audit: `8eda791ca19d3cf11ff5817a4b3491d69532fedf`.
+- Runtime test run `48523112345`: PASS; Docs run `48523112346`: PASS.
+- Confirmed MARS workbench, Goal Keeper, project-context refresh, append-only runtime request ledger and evidence-based improvement journal on main.
+- This ChatGPT connector request is logged separately; it is not represented as a CompanyOS runtime execution.
+- No deployment or production-side change.
+
 # BOTFACTORY-OC — Project Task State
 
 > Canonical task/checkpoint file for this repository. GitHub source and CI remain implementation truth.

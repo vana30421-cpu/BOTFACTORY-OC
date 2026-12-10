@@ -13,3 +13,9 @@ Written by the [Continuous Improvement Engine](../orchestration/continuous-impro
 
 ## Rule
 **Failure without a recorded lesson is unacceptable.** Every retrospective and [incident report](../../handbook/templates/documents/incident-report.md) contributes here.
+
+
+## 2026-12-10 — Separate connector requests from runtime executions
+- **Observed:** a ChatGPT connector request is not a CompanyOS runtime run and cannot truthfully be inserted into the runtime retrospective as if the orchestrator executed it.
+- **Preventive action:** record external project requests in the project request ledger with their source; reserve runtime ledger/improvement journal for actual orchestrator runs.
+- **Metric:** audit events whose execution surface and provenance are explicit.
