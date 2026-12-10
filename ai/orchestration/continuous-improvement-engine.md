@@ -39,3 +39,8 @@ customer feedback; review findings.
 
 Failure without a recorded lesson is unacceptable. See the post-launch
 [continuous improvement loop](../../handbook/departments/post-launch/README.md).
+
+
+## Per-request feedback gate
+
+Run a compact retrospective after every project-related request, including no-change and blocked outcomes. Compare expected vs actual; record a source-backed lesson or an explicit no-process-change reason in the request ledger. Promote a change to shared prompts/workflows only after review and a measurable acceptance criterion. This engine improves versioned system artifacts; it does not modify model weights or bypass human governance.
