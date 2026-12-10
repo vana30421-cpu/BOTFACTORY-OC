@@ -49,3 +49,5 @@ modified without validation**.
 - [Request ledger](request-ledger.jsonl): append-only events for project-related requests handled by this OS runtime.
 - [Request ledger schema](request-ledger.schema.json): audit event shape for repository-level request tracking.
 - [Universal request protocol](../../handbook/governance/request-execution-standard.md): mandatory read/execute/verify/persist/improve lifecycle.
+
+- Runtime retrospectives are stored in the configured trace directory as `improvement-journal.jsonl`; candidate changes require independent review before promotion.
