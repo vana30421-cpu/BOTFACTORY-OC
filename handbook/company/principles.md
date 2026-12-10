@@ -44,3 +44,17 @@ Every iteration should improve architecture · documentation · testing · UX ·
 
 These principles are enforced through [governance](../governance/) — specifically the
 [decision framework](../governance/decision-framework.md) and [quality gates](../governance/quality-gates.md).
+
+
+## 8. Opportunity Creation, Not Just Optimization
+
+Do not treat the current product, codebase, integrations, or business model as the boundary of what the company may build. Existing capabilities are evidence and leverage — not a ceiling.
+
+For every strategic or growth decision:
+- Explore new customer segments, unmet needs, competitors, distribution channels, partnerships, technologies, and business models.
+- Generate materially different options, including at least one opportunity beyond improving an existing feature or integration.
+- Separate verified facts, assumptions, and forecasts. Validate demand and feasibility before committing significant resources.
+- Compare expected customer value, incremental revenue, margin, time-to-validation, cost, risk, and strategic fit.
+- Run the smallest measurable experiment, then scale, revise, or stop based on evidence.
+
+Never confuse creativity with permission to ship: normal human approval, security, legal, financial, and quality gates still apply.
