@@ -36,3 +36,15 @@ Retrieval relevance · context precision (unused-context ratio) · memory accura
 
 ## 11. Review requirements
 Memory-policy changes reviewed by the CEO Agent.
+
+
+## 12. Per-request persistence contract
+
+For every project-related request, not only code changes:
+1. Read the project registry entry, project memory index, canonical task tracker and relevant decision/lesson records.
+2. Record the request in the project's append-only request ledger with source revisions actually read.
+3. Update the canonical task tracker/checkpoint for actionable work; never create a competing tracker.
+4. Persist validated durable facts/decisions/lessons in their correct scope. If no durable fact changed, record an explicit no-change reason in the ledger.
+5. Read back changed memory files and confirm the commit/branch before reporting.
+
+Never claim automatic persistence when current runtime/tooling cannot write the repository. Mark it BLOCKED and identify the missing write capability; do not fabricate an event.
