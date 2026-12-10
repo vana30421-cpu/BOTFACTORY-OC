@@ -13,6 +13,7 @@ company [principles](../company/principles.md) into enforceable practice.
 | [universal-output-format.md](universal-output-format.md) | The standard shape of a deliverable |
 | [failure-handling.md](failure-handling.md) | What to do when information is missing |
 | [definition-of-done.md](definition-of-done.md) | When work is truly complete |
+| [request-execution-standard.md](request-execution-standard.md) | Mandatory request lifecycle, project context refresh, task/memory ledger and continuous improvement |
 
 ## Approvals & Human-in-the-Loop
 
