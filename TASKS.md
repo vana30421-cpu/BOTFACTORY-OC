@@ -64,3 +64,9 @@
 - Runtime suite: 229 tests PASS on final pre-merge source commit `a9d34dc1747c82bd484ba182dd053a7d43b9f50f`.
 - Docs check: PASS (internal links, structure, authoring conventions) on `0636201ba62e788e3ba05d10184d0dddaf5d1e4e`.
 - No production deployment. Runtime improvements are available in main; external ChatGPT requests still require the active agent to execute the repository persistence protocol.
+
+
+## Connector execution checkpoint — BOTFACTORY Creator seasonal UI — 2026-12-11
+- Status: PARTIAL / BOTFACTORY PR #139 updated / staging Worker version 729 verified / native Node and live Telegram E2E pending.
+- Applied the project request protocol to active Creator branch `feat/creator-2-ui-redesign-20261210`; BOTFACTORY TASKS and request ledger record implementation, checks, staging deployment and remaining QA.
+- BOTFACTORY-OC governance/runtime implementation unchanged; no CompanyOS code changes required.
