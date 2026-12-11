@@ -1,3 +1,10 @@
+## Owner follow-up — AI workforce activation audit — 2026-12-11
+- Status: IN_PROGRESS. GitHub Issues are disabled for this repository (API returned 410); this TASKS.md is the canonical tracker.
+- User feedback: work quality is acceptable, but not all staff roles appear to participate. Audit actual runtime reachability, selection, delegation, execution, artifacts and independent review. Agent definitions alone are not evidence of work.
+- Required: map every registered role to a valid routing path or documented dormant reason; fix registry/index/capability matching and orchestration gaps; prove parallel execution, result collection, failure reporting and truthful completion statuses with deterministic tests.
+- Do not launch every agent indiscriminately. Activate relevant staff for the task; maintain founder approval boundaries.
+- Complete in one continuous cycle; update memory, request ledger, improvement journal and test evidence. No interim “not completed” lists.
+
 ## MARS / Kaizen completion checkpoint — 2026-12-10
 - Status: MERGED TO MAIN / RUNTIME CI PASS / DOCS CI PASS.
 - PR #1 merged as `ec5f4ab69ceaba51ad247309d68b2609adc55641`; current main HEAD at audit: `8eda791ca19d3cf11ff5817a4b3491d69532fedf`.
