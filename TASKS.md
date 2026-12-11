@@ -86,3 +86,27 @@
 - Status: PARTIAL / BOTFACTORY PR #139 updated / staging Worker version 729 verified / native Node and live Telegram E2E pending.
 - Applied the project request protocol to active Creator branch `feat/creator-2-ui-redesign-20261210`; BOTFACTORY TASKS and request ledger record implementation, checks, staging deployment and remaining QA.
 - BOTFACTORY-OC governance/runtime implementation unchanged; no CompanyOS code changes required.
+
+## Performance initiative — 50× lead-time reduction experiment — 2026-12-11
+- Status: IN_PROGRESS / DESIGN EVIDENCE COLLECTED; runtime implementation and benchmarks NOT RUN.
+- Objective: reduce time from request intake to verified deliverable by up to 50× on eligible repetitive/low-complexity work, without reducing correctness, security, acceptance criteria, or Founder approval boundaries. 50× is an experimental target, not a blanket promise.
+- Verified bottleneck in `runtime/companyos/orchestration/orchestrator.py`: every request currently executes serial PLAN → DECOMPOSE → SELECT → EXECUTE → REVIEW → SYNTHESIZE stages. This means even a one-step request pays for separate planning, decomposition, review, and synthesis provider calls.
+- Verified existing capability: `runtime/companyos/orchestration/scheduler.py` already executes independent DAG tasks concurrently, but concurrency is capped by `max_parallel`; `runtime/README.md` documents default limits including max_parallel=4 and max_agents=12.
+- Verified policy/runtime gap: `handbook/governance/request-execution-standard.md` and `ai/orchestration/execution-lifecycle.md` already authorize a minimal T0/T1 lifecycle, but the inspected orchestrator pipeline does not yet branch around the mandatory planner/decomposer stages.
+- Priority implementation tracks:
+  1. Add a deterministic T0/T1 fast path for bounded, low-risk tasks: skip separate Planner/Decomposer calls when a single-task graph and explicit acceptance contract can be built safely; preserve specialist selection, tool grants, result capture, ledger, and truthful status.
+  2. Keep independent review for changes where risk/impact warrants it; do not remove security, money, auth, data, production, or irreversible-action gates. For T0 informational/no-change work, use proportionate direct verification.
+  3. Add per-stage latency/token/tool-call telemetry and benchmark fixtures by tier; record p50/p95 lead time, first-pass success, rework, and escaped defects.
+  4. Optimize context refresh and registry/spec loading with commit-SHA keyed immutable caches only; mutable HEAD/CI/deploy/provider state must always be refreshed.
+  5. Tune parallelism from measured provider rate limits and resource budgets; do not simply raise concurrency blindly.
+  6. For BOTFACTORY Creator, reuse TASKS checkpoints and branch/PR evidence; batch independent GitHub reads and run targeted tests before full release gates.
+- Acceptance criteria:
+  - Baseline and optimized runs use the same request fixtures, provider/model, machine, and verification criteria.
+  - Fast path is selected only for demonstrably low-risk requests; T2/T3 retain required orchestration and approval gates.
+  - Deterministic tests prove routing, task graph, reviewer policy, ledger persistence, cancellation, failure propagation, and no privilege escalation.
+  - Benchmarks report actual speedup per tier; claim 50× only for a measured class where the ratio is demonstrated.
+  - No increase in rework, escaped defects, skipped required checks, or security findings.
+  - Independent code review and runtime CI pass before merge.
+- Ownership: CEO is DRI; runtime/architecture owner implements; QA/performance reviewer independently validates. Actual agent instances are NOT INSTRUMENTED for this connector session and must not be reported as active.
+- Current evidence sources: `runtime/companyos/orchestration/orchestrator.py` (serial pipeline), `runtime/companyos/orchestration/scheduler.py` (DAG concurrency), `runtime/README.md` (limits), `handbook/governance/request-execution-standard.md` §11, `ai/orchestration/execution-lifecycle.md`.
+- Next action: inspect existing runtime tests and config defaults, implement the lowest-risk fast path on a feature branch, then run comparative benchmarks and full runtime tests.
