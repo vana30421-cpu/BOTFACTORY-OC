@@ -1,3 +1,12 @@
+## Runtime performance — guarded T0/T1 fast path — 2026-12-11
+- Status: IMPLEMENTED ON FEATURE BRANCH; runtime tests NOT RUN; benchmark NOT RUN.
+- Branch: `perf/t0-t1-fast-path`; base: `main` at `7a8bd1eb762834a987a567b2d49f59405095af8f`.
+- Change: short, clearly informational requests with strict prefix/length/risk-term guards bypass Planner and Task Decomposer model calls and construct a validated one-task graph deterministically.
+- Full orchestration remains for actionable, sensitive, long, ambiguous and non-allowlisted requests. Specialist selection, execution, reviewer loop, approval gates, synthesis, request ledger and improvement journal remain in place.
+- Added deterministic routing tests. They are authored but NOT RUN in this connector session.
+- Benchmark/CI: NOT RUN. No measured speedup claim. No production deployment.
+- Next: execute runtime tests, add baseline/fast-path benchmarks, review classifier edge cases, then open PR after tests pass.
+
 ## Owner follow-up — user-facing ownership and time reporting — 2026-12-11
 - Status: GOVERNANCE UPDATE IN PROGRESS.
 - User requires every update to state who is accountable, which actual staff/agents execute each workstream, who independently reviews, who speaks to the user, and time/ETA.
