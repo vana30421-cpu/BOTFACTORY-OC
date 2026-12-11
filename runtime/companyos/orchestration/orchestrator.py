@@ -215,20 +215,46 @@ class Orchestrator:
         )
         scheduler = DAGScheduler(self.config, self.bus, run.id)
 
-        # 1. PLAN ---------------------------------------------------------------
+        # T0/T1 fast lane: deterministic, single-task informational requests
+        # skip two planning model round-trips. Risky/actionable requests always
+        # use the full planner + decomposer pipeline.
         self._set_status(run, RunStatus.PLANNING)
-        plan, plan_usage = await planner.plan(run.request, run_id=run.id)
+        if self._is_t0_t1_fast_path(run.request):
+            detected = caps.extract(run.request)
+            ranked = sorted(detected.items(), key=lambda item: (-item[1], item[0]))
+            required = [ranked[0][0]] if ranked else ["operations.process"]
+            plan = {
+                "objective": run.request,
+                "success_criteria": ["Answer the bounded informational request accurately."],
+                "strategy": "T0/T1 deterministic single-task fast path.",
+                "required_capabilities": required,
+                "divisions": sorted(caps.divisions_for(required)),
+                "risks": [],
+                "parallelizable": False,
+                "fast_path": "t0_t1",
+            }
+            task = Task(
+                objective=run.request,
+                description="Bounded informational response; no external state changes or tool actions.",
+                required_capabilities=required,
+                acceptance_criteria=["Directly answer the request; state uncertainty where evidence is insufficient."],
+            )
+            graph = TaskGraph([task])
+            self.bus.emit(EventType.PLAN_CREATED, run_id=run.id, agent_id="orchestration/planner",
+                          message=run.request[:120], data={"required_capabilities": required, "fast_path": True})
+            self.bus.emit(EventType.TASKS_DECOMPOSED, run_id=run.id, agent_id="orchestration/task-decomposer",
+                          message="1 task in 1 wave (fast path)", data={"tasks": [{"id": task.id, "objective": task.objective, "dependencies": []}], "waves": [[task.id]], "fast_path": True})
+        else:
+            plan, plan_usage = await planner.plan(run.request, run_id=run.id)
+            budget.charge_tokens(plan_usage.total)
+            max_tasks = max(1, self.config.limits.max_agents - _REVIEWER_RESERVE)
+            graph, decompose_usage = await decomposer.decompose(
+                run.request, plan, run_id=run.id, max_tasks=max_tasks
+            )
+            budget.charge_tokens(decompose_usage.total)
         run.plan = plan
-        budget.charge_tokens(plan_usage.total)
-
-        # 2. DECOMPOSE ----------------------------------------------------------
-        max_tasks = max(1, self.config.limits.max_agents - _REVIEWER_RESERVE)
-        graph, decompose_usage = await decomposer.decompose(
-            run.request, plan, run_id=run.id, max_tasks=max_tasks
-        )
         run.graph = graph
         run.root_task_id = graph.tasks[0].id if len(graph) else None
-        budget.charge_tokens(decompose_usage.total)
 
         # 3. SELECT -------------------------------------------------------------
         self._set_status(run, RunStatus.SPAWNING)
@@ -410,6 +436,24 @@ class Orchestrator:
         return rework
 
     # -- helpers ---------------------------------------------------------------
+
+    @staticmethod
+    def _is_t0_t1_fast_path(request: str) -> bool:
+        """Allow only short, clearly informational requests with no action intent."""
+        normalized = " ".join(request.lower().split())
+        if not normalized or len(normalized) > 500:
+            return False
+        prefixes = ("what is ", "what are ", "define ", "explain ", "summarize ", "translate ")
+        if not normalized.startswith(prefixes):
+            return False
+        blocked = (
+            "deploy", "delete", "remove", "modify", "change", "create", "implement",
+            "install", "execute", "run ", "production", "database", "credential",
+            "password", "token", "authentication", "authorization", "payment",
+            "security", "medical", "diagnos", "legal", "invest", "financial",
+            "transfer", "send ", "publish", "commit", "merge",
+        )
+        return not any(term in normalized for term in blocked)
 
     def _set_status(self, run: RunRecord, status: RunStatus) -> None:
         run.status = status
