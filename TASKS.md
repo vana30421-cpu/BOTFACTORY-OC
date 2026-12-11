@@ -1,3 +1,12 @@
+## Owner follow-up — user-facing ownership and time reporting — 2026-12-11
+- Status: GOVERNANCE UPDATE IN PROGRESS.
+- User requires every update to state who is accountable, which actual staff/agents execute each workstream, who independently reviews, who speaks to the user, and time/ETA.
+- DRI: project CEO by default; exactly one accountable owner per request. CEO is the single user-facing spokesperson; specialists report evidence to CEO.
+- Each workstream tracks owner, actually activated contributors, reviewer, deliverable/acceptance criteria, status, ISO 8601 start/checkpoint timestamps with timezone, measured elapsed time, ETA basis/confidence, blocker, and next action.
+- Separate measured elapsed from forecast remaining time; show critical path and parallel ETAs; reforecast with reason after scope/dependency changes.
+- Never invent agents, timing, deadlines, background execution, or notifications. If telemetry is absent, mark NOT INSTRUMENTED. A requested countdown is not a promise.
+- Governance sources: handbook/governance/communication-rules.md and universal-output-format.md.
+
 ## Owner follow-up — AI workforce activation audit — 2026-12-11
 - Status: IN_PROGRESS. GitHub Issues are disabled for this repository (API returned 410); this TASKS.md is the canonical tracker.
 - User feedback: work quality is acceptable, but not all staff roles appear to participate. Audit actual runtime reachability, selection, delegation, execution, artifacts and independent review. Agent definitions alone are not evidence of work.
