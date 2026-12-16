@@ -12,3 +12,5 @@ Cross-cutting guides and repository meta-documentation.
 
 See also the top-level [README](../../README.md) (hub), [STRUCTURE.md](../../STRUCTURE.md) (map), and
 [GLOSSARY.md](../../GLOSSARY.md) (vocabulary).
+
+- [Self-development](self-development.md) — continuous improvement loop connected to the GitHub repository.

@@ -1,3 +1,8 @@
+## Self-development playbook — 2026-12-16
+- Status: IN_PROGRESS.
+- Added handbook/guides/self-development.md defining the continuous improvement loop tied to GitHub repository vana30421-cpu/BOTFACTORY-OC.
+- Next: apply the loop after each task and publish verified lessons to main.
+
 ## Owner follow-up — user-facing ownership and time reporting — 2026-12-11
 - Status: GOVERNANCE UPDATE IN PROGRESS.
 - User requires every update to state who is accountable, which actual staff/agents execute each workstream, who independently reviews, who speaks to the user, and time/ETA.
