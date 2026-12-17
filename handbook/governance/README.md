@@ -14,6 +14,7 @@ company [principles](../company/principles.md) into enforceable practice.
 | [failure-handling.md](failure-handling.md) | What to do when information is missing |
 | [definition-of-done.md](definition-of-done.md) | When work is truly complete |
 | [request-execution-standard.md](request-execution-standard.md) | Mandatory request lifecycle, project context refresh, task/memory ledger and continuous improvement |
+| [AI operating modes](../../ai/orchestration/ai-operating-modes.md) | Two AI modes, simultaneous work, shared queue, leases and free schedulers |
 
 ## Approvals & Human-in-the-Loop
 

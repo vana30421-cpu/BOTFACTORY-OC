@@ -42,6 +42,9 @@ modified without validation**.
 
 ## Project-wide operational memory
 - [Project context cache](project-context-cache.md): per-request freshness, incremental indexing, source revisions and conflict handling.
+- [AI task queue](ai-task-queue.json): shared queue for interactive and autonomous tasks.
+- [AI task leases](ai-task-leases.json): active leases and conflict prevention.
+- [AI run journal](ai-run-journal.jsonl): append-only cycle and lesson records.
  (mandatory)
 
 - [Project registry](project-registry.json): cross-project index, repository entrypoints, task trackers and environment boundaries.

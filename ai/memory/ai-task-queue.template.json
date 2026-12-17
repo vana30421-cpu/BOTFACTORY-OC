@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": null,
+  "tasks": [
+    {
+      "task_id": "example-autonomous-001",
+      "mode": "autonomous",
+      "title": "Example reversible improvement",
+      "scope": [
+        "ai/memory"
+      ],
+      "files": [
+        "ai/memory/lessons-learned.md"
+      ],
+      "risk": "reversible",
+      "status": "queued",
+      "priority": 10,
+      "created_at": "2026-12-17T00:00:00Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": [
+        "The change is verified",
+        "A lesson is recorded"
+      ],
+      "model_tier": "cheap"
+    }
+  ]
+}

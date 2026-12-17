@@ -115,3 +115,9 @@
 - Ownership: CEO is DRI; runtime/architecture owner implements; QA/performance reviewer independently validates. Actual agent instances are NOT INSTRUMENTED for this connector session and must not be reported as active.
 - Current evidence sources: `runtime/companyos/orchestration/orchestrator.py` (serial pipeline), `runtime/companyos/orchestration/scheduler.py` (DAG concurrency), `runtime/README.md` (limits), `handbook/governance/request-execution-standard.md` §11, `ai/orchestration/execution-lifecycle.md`.
 - Next action: inspect existing runtime tests and config defaults, implement the lowest-risk fast path on a feature branch, then run comparative benchmarks and full runtime tests.
+## AI operating modes - 2026-12-17
+- Status: IMPLEMENTED (local, not pushed).
+- Objective: add frictionless interactive mode and fully autonomous mode, simultaneous operation, shared queue/lease state, free local and backup schedulers, and tests.
+- Scope: ai/orchestration/ai-operating-modes.md, ai/orchestration/ai-modes.config.json, ai/memory/ai-task-queue*.json, ai/memory/ai-task-leases*.json, ai/memory/ai-run-journal.jsonl, scripts/ai_mode_cycle.py, scripts/install-ai-mode-scheduler.ps1, .github/workflows/ai-mode-cycle.yml, runtime/tests/test_ai_mode_state.py.
+- Verification: python scripts/ai_mode_cycle.py --check PASS; runtime tests pending.
+- Safety: no production, secrets, payments or irreversible actions changed.

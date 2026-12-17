@@ -76,3 +76,4 @@ The engines enforce [governance](../../handbook/governance/): the [decision fram
 
 - [MARS-inspired project workbench](mars-workbench.md): workshop preparation, deterministic state machine, agent roster, optional multi-model arena and Kaizen loop.
 - [Goal Keeper](goal-keeper.md): objective, scope and evidence gate for every state transition.
+- [AI operating modes](ai-operating-modes.md): frictionless interactive mode, fully autonomous mode, simultaneous operation, shared queue and lease rules.
