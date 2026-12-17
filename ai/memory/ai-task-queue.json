@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-17T18:43:10.269648Z",
+  "updated_at": "2026-12-17T18:43:51.935240Z",
   "tasks": [
     {
       "task_id": "auto-kaizen-ai-engineering-1797531592",
@@ -235,6 +235,94 @@
       "acceptance": "file ai/memory/kaizen-finance.md updated",
       "model_tier": "cheap",
       "department": "finance",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-hardware-1797533001",
+      "mode": "autonomous",
+      "title": "Kaizen: refresh hardware department context",
+      "scope": [
+        "ai/memory/kaizen-hardware.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-hardware.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:43:21.738516Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-hardware.md updated",
+      "model_tier": "cheap",
+      "department": "hardware",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-hr-1797533001",
+      "mode": "autonomous",
+      "title": "Audit: hr review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-hr.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-hr.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:43:21.738541Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-hr.md updated",
+      "model_tier": "cheap",
+      "department": "hr",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-investor-relations-1797533001",
+      "mode": "autonomous",
+      "title": "Audit: investor-relations review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-investor-relations.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-investor-relations.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:43:21.738555Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-investor-relations.md updated",
+      "model_tier": "cheap",
+      "department": "investor-relations",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-legal-1797533001",
+      "mode": "autonomous",
+      "title": "Audit: legal review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-legal.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-legal.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:43:21.738566Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-legal.md updated",
+      "model_tier": "cheap",
+      "department": "legal",
       "ceo_priority": 5,
       "cofounder_approved": false
     }

@@ -120,7 +120,7 @@ def scan_departments(root):
 def gen_tasks(root,scans,queue):
     existing={t.get("title") for t in queue.get("tasks",[])}
     created=[]; queued=len([t for t in queue.get("tasks",[]) if t.get("status")=="queued"])
-    slot=max(0,2-queued)
+    slot=max(0,4-queued)
     for s in scans:
         if slot<=0: break
         if s["task_title"] in existing: continue
