@@ -189,7 +189,6 @@ def scan_botfactory(root):
     # department findings derived from module presence
     findings={
       "engineering":"core worker 52k lines, 124 functions; review complexity",
-      "qa":"39 test files; verify coverage of earn/broadcast/payments",
       "security":"webhook secrets and token handling; audit constant-time compares",
       "finance":"refBalance payouts, freeze 24h release; withdraw path",
       "product":"creator earn UX, rich blocks, cabinet",
@@ -238,16 +237,14 @@ def run_autonomous(root,apply):
     oc_scans=scan_departments(root)
     bf_scans,bf_summary=scan_botfactory(root)
     by_dept={}
-    for sc in oc_scans:
-        by_dept[sc["department"]]=dict(sc)
+    for sc in oc_scans: by_dept[sc["department"]]=dict(sc)
     for sc in bf_scans:
         d=sc["department"]
         if d in by_dept:
             by_dept[d]["finding"]=by_dept[d]["finding"]+" | "+sc["finding"]
             by_dept[d]["task_title"]=sc["task_title"]
             by_dept[d]["source"]="botfactory+oc"
-        else:
-            by_dept[d]=dict(sc)
+        else: by_dept[d]=dict(sc)
     scans=list(by_dept.values())
     executors=detect_executors(); avail=next((n for n in EXECUTORS if executors.get(n)),None)
     epath=executors.get(avail) if avail else None
@@ -272,34 +269,51 @@ def run_autonomous(root,apply):
                     "task_title":s["task_title"],"executor_available":avail,
                     "ceo_decision":"prioritized","cofounder_decision":"approved" if s["department"] in ("engineering","security","finance") else "review"})
         created=gen_tasks(root,scans,q) if apply else []
-        task=select_task(q,leases)
-        if task is not None and apply and epath:
+        maxp=int(config.get("budget",{}).get("max_parallel",4))
+        batch=[]
+        cand=[t for t in q.get("tasks",[]) if t.get("mode")=="autonomous" and t.get("status")=="queued"
+              and t.get("risk")=="reversible" and deps_done(q,t)]
+        cand.sort(key=lambda x:(-int(x.get("priority",0)),x.get("created_at","")))
+        for t in cand:
+            if len(batch)>=maxp: break
+            if any(overlap(t,l) for l in leases): continue
+            if any(overlap(t,b) for b in batch): continue
+            batch.append(t)
+        if batch and apply and epath:
             lock.write_text(str(os.getpid()))
             try:
-                lease=acquire(task,"autonomous",int(config["leases"]["ttl_minutes"]),"ai-autonomous-cycle")
-                ld["leases"].append(lease); task["status"]="leased"
+                for t in batch:
+                    l=acquire(t,"autonomous",int(config["leases"]["ttl_minutes"]),"ai-autonomous-cycle")
+                    ld["leases"].append(l); t["status"]="leased"
                 q["updated_at"]=cur.isoformat().replace("+00:00","Z"); ld["updated_at"]=cur.isoformat().replace("+00:00","Z")
                 dump_json(qp,q); dump_json(lp,ld)
-                task["status"]="in_progress"; dump_json(qp,q)
-                er=execute_task(root,task,epath,180)
-                task["status"]="done" if er.get("ok") else "blocked"
-                result="executed_task" if er.get("ok") else "blocked_execution"
-                tid=task["task_id"]
-                append_journal(jp,{"occurred_at":now().isoformat().replace("+00:00","Z"),"mode":"autonomous",
-                    "result":result,"task_id":tid,"department":task.get("department"),"execution":er,
-                    "expired_leases":[l.get("lease_id") for l in exp]})
-                ld["leases"]=[l for l in ld["leases"] if l.get("task_id")!=task["task_id"]]
+                for t in batch: t["status"]="in_progress"
+                dump_json(qp,q)
+                from concurrent.futures import ThreadPoolExecutor,as_completed
+                results={}
+                with ThreadPoolExecutor(max_workers=maxp) as ex:
+                    fut={ex.submit(execute_task,root,t,epath,30):t for t in batch}
+                    for f in as_completed(fut):
+                        t=fut[f]; results[t["task_id"]]=f.result()
+                for t in batch:
+                    er=results.get(t["task_id"],{})
+                    t["status"]="done" if er.get("ok") else "blocked"
+                    append_journal(jp,{"occurred_at":now().isoformat().replace("+00:00","Z"),"mode":"autonomous",
+                        "result":"executed_task" if er.get("ok") else "blocked_execution",
+                        "task_id":t["task_id"],"department":t.get("department"),"execution":er})
+                ld["leases"]=[l for l in ld["leases"] if l.get("task_id") not in {t["task_id"] for t in batch}]
+                result="executed_batch"
+                tid=",".join(t["task_id"] for t in batch)
                 q["updated_at"]=now().isoformat().replace("+00:00","Z"); ld["updated_at"]=now().isoformat().replace("+00:00","Z")
                 dump_json(qp,q); dump_json(lp,ld)
             finally:
                 lock.unlink(missing_ok=True)
-        elif task is not None and apply and not epath:
+        elif batch and apply and not epath:
             append_journal(jp,{"occurred_at":cur.isoformat().replace("+00:00","Z"),"mode":"autonomous",
-                "result":"blocked_no_executor","task_id":task["task_id"],"department":task.get("department"),
-                "available_executors":executors})
-            result="blocked_no_executor"; tid=task["task_id"]
-        elif task is not None:
-            tid=task["task_id"]; result="selected_task"
+                "result":"blocked_no_executor","tasks":[t["task_id"] for t in batch],"available_executors":executors})
+            result="blocked_no_executor"; tid=",".join(t["task_id"] for t in batch)
+        elif batch:
+            tid=",".join(t["task_id"] for t in batch); result="selected_batch"
         else:
             result="no_queued_task"
     if apply:
@@ -307,6 +321,7 @@ def run_autonomous(root,apply):
         dump_json(qp,q); dump_json(lp,ld)
     print(f"autonomous cycle: {result}"+(f" ({tid})" if tid else ""))
     print(f"departments scanned: {len(scans)}")
+    print(f"workers used: {len(batch) if 'batch' in locals() else 0}")
     print(f"executor available: {avail or 'NONE'}")
     print(f"executors: {executors}")
     return 0
