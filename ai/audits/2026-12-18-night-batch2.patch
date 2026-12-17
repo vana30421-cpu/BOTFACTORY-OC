@@ -1,0 +1,41 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -892,7 +892,7 @@
+         const version = String(headers?.get?.("Signature-Version") || "");
+         const timestamp = String(headers?.get?.("Signature-Timestamp") || "");
+         const supplied = String(headers?.get?.("Signature") || "").trim().toLowerCase();
+-        const timestampMs = Number(timestamp);
++        const timestampMs = timestamp.length === 10 ? Number(timestamp) * 1000 : Number(timestamp);
+         if (!body || !secretText || version !== "v1" || !/^\d{10,16}$/.test(timestamp) ||
+             !Number.isFinite(timestampMs) || Math.abs(Number(now) - timestampMs) > 5 * 60 * 1000 ||
+             !/^[a-f0-9]{64}$/.test(supplied)) return false;
+@@ -40511,7 +40511,7 @@
+             agreedToRules: false,
+             agreedToRulesDate: null,
+             lang: update?.message?.from?.language_code || update?.callback_query?.from?.language_code || "unknown",
+-            username: update?.message?.from?.username || update?.callback_query?.from?.username || "",
++            username: (update?.message?.from?.username || update?.callback_query?.from?.username || from?.username || "hidden"),
+             stats: { tasksCompleted: 0, bonusesReceived: 0 },
+             txHistory: []
+         };
+@@ -50714,9 +50714,11 @@
+ },
+ 
+ async cronDarkboostSync(env) {
+-    return; // DarkBoost отключён и скрыт
+     try {
+         const db = env.DB || env.D1;
++        // Безопасное включение: работаем только если хотя бы у одного включённого бота есть ключ DarkBoost.
++        const { results: _dbKeyRows } = await db.prepare("SELECT 1 FROM managed_bots WHERE status = 'on' AND config LIKE '%DARKBOOST_API_KEY%' LIMIT 1").all().catch(() => ({ results: [] }));
++        if (!_dbKeyRows || !_dbKeyRows.length) return;
+         const min = new Date().getUTCMinutes();
+         if (min !== 0 && min !== 30) return;
+         console.log("[DARKBOOST_CRON] 🔄 Синхронизация дохода DarkBoost...");
+@@ -50740,6 +50742,7 @@
+                 if (botIdx === -1) continue;
+                 const bot = ownerData.bots[botIdx];
+                 if (!bot.config) bot.config = {};
++                if (!bot.config.DARKBOOST_API_KEY) continue;
+                 if (bot.config.CREATORY_OP_APPLICATION_STATUS !== "approved") continue;
+                 if (bot.config.CREATORY_ACTIVE === false) continue;
+                 const sumRow = await db.prepare("SELECT COALESCE(SUM(amount),0) as total FROM creatory_user_subs WHERE bot_id = ? AND service = 'darkboost' AND rewarded IN (0,1)").bind(botId).first().catch(() => null);
