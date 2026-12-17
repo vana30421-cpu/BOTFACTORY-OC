@@ -1,0 +1,36 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -5267,7 +5267,7 @@
+                     if (!d.cryptoPayToken || !d.botToken) continue;
+                     const reserveKey = `SYSTEM_RESERVE_${d.botId}`;
+                     let reserve = await this.getDBUser(reserveKey, env) || { balance: 0, history: [] };
+-                    if (reserve.balance < d.amount) continue;
++                    if (Number(reserve.balance || 0) < Number(d.amount || 0)) continue;
+                     const transferRes = await fetch("https://pay.crypt.bot/api/transfer", {
+                         method: "POST",
+                         headers: { "Crypto-Pay-API-Token": d.cryptoPayToken, "Content-Type": "application/json" },
+@@ -13748,6 +13748,7 @@
+ 
+ if (isSuperAdmin && (user.state === "wait_del_marketer" || user.state === "wait_del_helper") && text && !isCallback) {
+     const delId = text.trim();
++    if (!/^\d+$/.test(delId)) return await this.sendMsg(chatId, "❌ ID должен быть числом.", token);
+     const exists = await env.DB.prepare("SELECT user_id FROM marketers WHERE user_id = ?").bind(delId).first().catch(() => null);
+     if (!exists) return await this.sendMsg(chatId, "⚠️ Этот ID не является маркетологом.", token);
+     await env.DB.prepare("DELETE FROM marketers WHERE user_id = ?").bind(delId).run().catch(() => {});
+@@ -38902,7 +38903,7 @@
+         const { results: mktRows } = await env.DB.prepare("SELECT * FROM marketers ORDER BY added_at DESC").all().catch(() => ({ results: [] }));
+         let msg = `👨‍💻 <b>Управление сотрудниками</b>\n\n`;
+         msg += `👑 <b>Супер-админы:</b>\n`;
+-        CREATOR_CONFIG.ADMIN_IDS.forEach((a, i) => { msg += `${i+1}. <code>${a}</code> 👑\n`; });
++        (Array.isArray(CREATOR_CONFIG.ADMIN_IDS) ? CREATOR_CONFIG.ADMIN_IDS : []).forEach((a, i) => { msg += `${i+1}. <code>${a}</code> 👑\n`; });
+         msg += `\n📊 <b>Маркетологи:</b>\n`;
+         if (!mktRows || mktRows.length === 0) msg += "   Список пуст.\n";
+         else mktRows.forEach((m, i) => {
+@@ -48481,6 +48482,7 @@
+         const accountId = env.CF_ACCOUNT_ID || cfg.CF_ACCOUNT_ID;
+         if (!cfToken || !accountId) return { ok: false, reason: "no_cf_creds" };
+         const workerName = cfg.WORKER_NAME || env.CREATOR_WORKER_NAME || "creatorbot";
++        if (!/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,62}$/.test(String(workerName))) return { ok: false, reason: "invalid_worker_name" };
+         const dbName = cfg.D1_DATABASE_NAME || env.D1_DATABASE_NAME || "botdata";
+         const headers = { Authorization: `Bearer ${cfToken}` };
+         const listRes = await fetch(`https://api.cloudflare.com/client/v4/accounts/${accountId}/d1/database?name=${encodeURIComponent(dbName)}`, { headers });
