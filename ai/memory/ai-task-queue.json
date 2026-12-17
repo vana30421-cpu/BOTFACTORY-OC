@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-17T18:42:29.096621Z",
+  "updated_at": "2026-12-17T18:43:10.269648Z",
   "tasks": [
     {
       "task_id": "auto-kaizen-ai-engineering-1797531592",
@@ -205,7 +205,7 @@
         "ai/memory/kaizen-engineering.md"
       ],
       "risk": "reversible",
-      "status": "queued",
+      "status": "done",
       "priority": 5,
       "created_at": "2026-12-17T18:41:58.910078Z",
       "owner": "ai-autonomous-cycle",
@@ -213,6 +213,28 @@
       "acceptance": "file ai/memory/kaizen-engineering.md updated",
       "model_tier": "cheap",
       "department": "engineering",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-finance-1797532960",
+      "mode": "autonomous",
+      "title": "Audit: finance review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-finance.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-finance.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:42:40.124037Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-finance.md updated",
+      "model_tier": "cheap",
+      "department": "finance",
       "ceo_priority": 5,
       "cofounder_approved": false
     }

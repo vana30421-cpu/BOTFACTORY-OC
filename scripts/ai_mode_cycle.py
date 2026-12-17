@@ -125,7 +125,7 @@ def gen_tasks(root,scans,queue):
         if slot<=0: break
         if s["task_title"] in existing: continue
         dept=s["department"]; tid=f"auto-kaizen-{dept}-{int(now().timestamp())}"
-        t={"task_id":tid,"mode":"autonomous","title":s["task_title"],"scope":["ai/memory"],
+        t={"task_id":tid,"mode":"autonomous","title":s["task_title"],"scope":[f"ai/memory/kaizen-{dept}.md"],
            "files":[f"ai/memory/kaizen-{dept}.md"],"risk":"reversible","status":"queued","priority":5,
            "created_at":now().isoformat().replace("+00:00","Z"),"owner":"ai-autonomous-cycle","depends_on":[],
            "acceptance":f"file ai/memory/kaizen-{dept}.md updated","model_tier":"cheap","department":dept,
