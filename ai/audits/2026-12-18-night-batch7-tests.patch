@@ -1,0 +1,20 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -2576,7 +2576,7 @@
+         bots: { title: "🤖 Управление ботами", description: "Поиск, список, фильтры, карточки, состояние и управление ботами.", buttons: [button("Найти бота", "cr_adm_bot_search"), button("Все боты и фильтры", "cr_adm_bot_manage"), button("Топ ботов", "cr_adm_top_bots")] },
+         users: { title: "👥 Пользователи", description: "Поиск, профиль, балансы, история, рефералы и боты пользователя.", buttons: [button("Найти пользователя", "cr_adm_user_search"), button("Статистика пользователей", "cr_st_users")] },
+         finance: { title: "💳 Финансы", description: "Финансовая статистика, заявки на вывод и дополнительный доход Creator.", buttons: [button("Финансовая статистика", "cr_st_fin"), button("Заявки на вывод", "cr_adm_withdrawals"), button("Доход Creator / ОП", "cr_adm_extra_stats")] },
+-        marketing: { title: "📣 Маркетинг", description: "Рассылки, аудитории, промокоды и заявки партнёрских сервисов.", buttons: [button("Рассылки и аудитории", "cr_adm_bc_menu"), button("Промокоды", "cr_adm_promo_menu"), button("Заявки ОП", "cr_adm_creatory_apps"), button("Trafsly", "cr_adm_trafsly")] },
++        marketing: { title: "📣 Маркетинг", description: "Рассылки, аудитории, промокоды и заявки партнёрских сервисов. Новые сервисы (FlowLinks, Flowly, Trafix, Axionna, HiViews, FreeAd, Pulsar, NeoAds, DarkBoost) подключаются в настройках бота.", buttons: [button("Рассылки и аудитории", "cr_adm_bc_menu"), button("Промокоды", "cr_adm_promo_menu"), button("Заявки ОП", "cr_adm_creatory_apps"), button("Trafsly", "cr_adm_trafsly")] },
+         analytics: { title: "📊 Аналитика", description: "Сводные показатели, продажи VIP и хостинга, топ ботов и HTML-дашборд.", buttons: [button("Общая статистика", "cr_adm_stats"), button("Топ ботов", "cr_adm_top_bots"), button("Продажи VIP", "cr_st_vip"), button("Продажи хостинга", "cr_st_hosting"), button("Дополнительный доход", "cr_adm_extra_stats"), button("HTML-дашборд 10.4", "cr_adm_widget_dashboard")] },
+         search: { title: "🔎 Поиск", description: "Поиск пользователей и ботов по ID или username.", buttons: [button("Найти пользователя", "cr_adm_user_search"), button("Найти бота", "cr_adm_bot_search")] },
+         monitoring: { title: "📡 Мониторинг", description: "Состояние платформы, пороги, уведомления и диагностика.", buttons: [button("Мониторинг", "cr_adm_monitor"), button("Настройки мониторинга", "cr_adm_mon_settings"), button("Алерты", "cr_adm_alerts"), button("Справка по мониторингу", "cr_adm_mon_help")] },
+@@ -40957,7 +40957,7 @@
+     if (kb.inline_keyboard.length === 0) {
+         return await this.sendMsg(chatId, "📭 <b>Задания от партнёрских сервисов отключены.</b>\n\nАдминистратор может включить сервисы в конфигурации бота (страница 5).", token);
+     }
+-    return await this.sendMsg(chatId, "💰 <b>Выполняйте задания сторонних сервисов и получайте деньги на баланс!</b>\n\nВыберите платформу:", token, kb);
++    return await this.sendMsg(chatId, "💰 <b>Выполняйте задания сторонних сервисов и получайте деньги на баланс!</b>\n\n<i>Награда и статус подключения — в настройках бота.</i>\n\nВыберите платформу:", token, kb);
+ }
+ 
+     // 2. Просмотр заданий конкретного сервиса
