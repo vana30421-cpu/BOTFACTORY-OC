@@ -1,0 +1,20 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -40933,7 +40933,16 @@
+         bothub: "🤖 BotHub",
+         piarflow: "🔗 PiarFlow",
+         mgram: "🎯 MGRAM",
+-
++        trafsly: "🚀 Trafsly",
++        flowlinks: "🔗 FlowLinks",
++        flowly: "🌊 Flowly",
++        trafix: "⚡ Trafix",
++        axionna: "🔮 Axionna",
++        hiviews: "👁 HiViews",
++        freead: "🆓 FreeAd",
++        pulsar: "✨ Pulsar",
++        neoads: "🆕 NeoAds",
++        darkboost: "🌑 DarkBoost",
+     };
+     const svcList = [...TASK_SERVICES];
+     if (botConfig.PIARFLOW_TASKS_MODE === true) svcList.push("piarflow");
