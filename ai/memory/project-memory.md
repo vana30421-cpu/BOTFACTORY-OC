@@ -39,6 +39,7 @@ Provide a deterministic, project-isolated operating system for AI-assisted work:
 - Agent memory writes are proposals by default. Persistent promotion is policy-gated.
 - Each runtime execution writes a request-ledger event and an improvement retrospective when enabled.
 - Improvement journal records observed failures/rework and preventive candidates; it does not self-edit shared policies or source code.
+- AI operating modes define interactive frictionless work, fully autonomous work, simultaneous operation, repository-backed queue/leases and free local plus backup schedulers.
 - Multi-provider LLM arena is optional; no default paid provider calls or model-weight self-training.
 - Production, destructive and irreversible actions retain explicit approval gates.
 

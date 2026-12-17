@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-17",
+  "modes": {
+    "interactive_frictionless": {
+      "priority": 100,
+      "consult_owner_for": [
+        "taste",
+        "money",
+        "irreversible",
+        "production_risk"
+      ],
+      "requires_lease": true
+    },
+    "autonomous": {
+      "priority": 10,
+      "cycle_interval_minutes": 1,
+      "backup_cycle_interval_minutes": 5,
+      "allowed_risk": "reversible",
+      "requires_lease": true
+    }
+  },
+  "triage": {
+    "routine": {
+      "model_tier": "cheap",
+      "deterministic_first": true
+    },
+    "complex": {
+      "model_tier": "strong",
+      "requires_review": true
+    }
+  },
+  "budget": {
+    "max_agents": 12,
+    "max_parallel": 4,
+    "max_iterations": 2,
+    "max_total_tokens": 400000,
+    "max_context_chars": 24000
+  },
+  "paths": {
+    "queue": "ai/memory/ai-task-queue.json",
+    "leases": "ai/memory/ai-task-leases.json",
+    "journal": "ai/memory/ai-run-journal.jsonl",
+    "config": "ai/orchestration/ai-modes.config.json"
+  },
+  "leases": {
+    "ttl_minutes": 3,
+    "heartbeat_minutes": 1,
+    "max_scope_overlap": 0
+  },
+  "scheduler": {
+    "local_interval_minutes": 1,
+    "backup_interval_minutes": 5,
+    "no_paid_server": true
+  },
+  "escalation": {
+    "money": true,
+    "production": true,
+    "irreversible": true,
+    "secrets": true,
+    "legal": true,
+    "people": true
+  }
+}

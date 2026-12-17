@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": null,
+  "leases": [
+    {
+      "lease_id": "example-lease-001",
+      "task_id": "example-autonomous-001",
+      "mode": "autonomous",
+      "scope": [
+        "ai/memory"
+      ],
+      "files": [
+        "ai/memory/lessons-learned.md"
+      ],
+      "owner": "ai-autonomous-cycle",
+      "acquired_at": "2026-12-17T00:00:00Z",
+      "expires_at": "2026-12-17T00:03:00Z",
+      "heartbeat_at": "2026-12-17T00:00:00Z"
+    }
+  ]
+}
