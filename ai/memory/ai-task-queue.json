@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-17T18:43:51.935240Z",
+  "updated_at": "2026-12-17T19:28:27.800996Z",
   "tasks": [
     {
       "task_id": "auto-kaizen-ai-engineering-1797531592",
@@ -323,6 +323,182 @@
       "acceptance": "file ai/memory/kaizen-legal.md updated",
       "model_tier": "cheap",
       "department": "legal",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-marketing-1797533062",
+      "mode": "autonomous",
+      "title": "Audit: marketing review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-marketing.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-marketing.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:44:22.811455Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-marketing.md updated",
+      "model_tier": "cheap",
+      "department": "marketing",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-operations-1797533062",
+      "mode": "autonomous",
+      "title": "Audit: operations review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-operations.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-operations.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:44:22.811490Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-operations.md updated",
+      "model_tier": "cheap",
+      "department": "operations",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-post-launch-1797533062",
+      "mode": "autonomous",
+      "title": "Audit: post-launch review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-post-launch.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-post-launch.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:44:22.811507Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-post-launch.md updated",
+      "model_tier": "cheap",
+      "department": "post-launch",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-product-1797533062",
+      "mode": "autonomous",
+      "title": "Audit: product review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-product.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-product.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:44:22.811520Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-product.md updated",
+      "model_tier": "cheap",
+      "department": "product",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-research-1797533249",
+      "mode": "autonomous",
+      "title": "Audit: research review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-research.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-research.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:47:29.833049Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-research.md updated",
+      "model_tier": "cheap",
+      "department": "research",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-sales-1797533249",
+      "mode": "autonomous",
+      "title": "Audit: sales review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-sales.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-sales.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:47:29.833095Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-sales.md updated",
+      "model_tier": "cheap",
+      "department": "sales",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-security-1797533249",
+      "mode": "autonomous",
+      "title": "Audit: security review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-security.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-security.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:47:29.833118Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-security.md updated",
+      "model_tier": "cheap",
+      "department": "security",
+      "ceo_priority": 5,
+      "cofounder_approved": false
+    },
+    {
+      "task_id": "auto-kaizen-strategy-1797533249",
+      "mode": "autonomous",
+      "title": "Audit: strategy review of botfactory",
+      "scope": [
+        "ai/memory/kaizen-strategy.md"
+      ],
+      "files": [
+        "ai/memory/kaizen-strategy.md"
+      ],
+      "risk": "reversible",
+      "status": "done",
+      "priority": 5,
+      "created_at": "2026-12-17T18:47:29.833134Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-strategy.md updated",
+      "model_tier": "cheap",
+      "department": "strategy",
       "ceo_priority": 5,
       "cofounder_approved": false
     }

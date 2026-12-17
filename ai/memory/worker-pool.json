@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "current_workers": 20,
+  "last_scaled_date": "2026-12-17",
+  "history": [
+    {
+      "date": "2026-12-17",
+      "workers": 20,
+      "scaled_from": null,
+      "factor": 1.0
+    }
+  ],
+  "last_summary_date": null
+}

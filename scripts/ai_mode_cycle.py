@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AI mode cycle: scan 20 departments, create tasks, execute one."""
 from __future__ import annotations
-import argparse, json, os, shutil, subprocess, sys
+import argparse, json, math, os, shutil, subprocess, sys, time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -21,6 +21,9 @@ def find_root(start=None):
     raise SystemExit("root not found")
 
 def now(): return datetime.now(timezone.utc)
+MSK = timezone(timedelta(hours=3))
+def msk_now(): return datetime.now(MSK)
+def msk_date(): return msk_now().date().isoformat()
 def parse_time(v): return datetime.fromisoformat(v.replace("Z","+00:00"))
 def dump_json(p,v): p.write_text(json.dumps(v,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
 def load_json(p): return json.loads(p.read_text(encoding="utf-8"))
@@ -212,6 +215,143 @@ def scan_botfactory(root):
         scans.append({"department":dept,"finding":finding,"source":"botfactory","task_title":f"Audit: {dept} review of botfactory"})
     return scans,summary
 
+def worker_pool_path(root): return root/"ai"/"memory"/"worker-pool.json"
+
+def load_worker_pool(root):
+    p=worker_pool_path(root)
+    today=msk_date()
+    if not p.exists():
+        doc={"schema_version":"1.0.0","current_workers":20,"last_scaled_date":today,
+             "history":[{"date":today,"workers":20,"scaled_from":None,"factor":1.0}],
+             "last_summary_date":None}
+        dump_json(p,doc)
+        return p,doc
+    doc=load_json(p)
+    doc.setdefault("current_workers",20)
+    doc.setdefault("last_scaled_date",today)
+    doc.setdefault("history",[])
+    doc.setdefault("last_summary_date",None)
+    return p,doc
+
+def scale_worker_pool(root,pool):
+    today=msk_date()
+    if pool.get("last_scaled_date")!=today:
+        old=int(pool.get("current_workers",20))
+        new=math.ceil(old*1.5)
+        pool["current_workers"]=new
+        pool["history"].append({"date":today,"workers":new,"scaled_from":old,"factor":round(new/old,3) if old else None})
+        pool["last_scaled_date"]=today
+        append_journal(root/"ai"/"memory"/"ai-run-journal.jsonl",
+            {"occurred_at":now().isoformat().replace("+00:00","Z"),"mode":"autonomous",
+             "result":"worker_pool_scaled","from":old,"to":new,"factor":round(new/old,3) if old else None,
+             "date_msk":today})
+    return pool
+
+def daily_metrics_path(root,date): return root/"ai"/"memory"/f"daily-metrics-{date}.json"
+
+def load_daily_metrics(root,date,workers_available):
+    p=daily_metrics_path(root,date)
+    if not p.exists():
+        doc={"schema_version":"1.0.0","date":date,"workers_available":workers_available,
+             "workers_launched":0,"tasks_taken":0,"tasks_completed":0,"tasks_checked":0,
+             "tasks_failed":0,"task_times_sec":[],"completion_times":[],"cycles":0,
+             "tasks_per_15min":0,"growth_workers":None,"growth_tasks":None,
+             "growth_reason":None,"next_step":None}
+        dump_json(p,doc)
+        return p,doc
+    doc=load_json(p)
+    doc["workers_available"]=workers_available
+    for k in ("workers_launched","tasks_taken","tasks_completed","tasks_checked","tasks_failed","task_times_sec","completion_times","cycles"):
+        doc.setdefault(k, 0 if k not in ("task_times_sec","completion_times") else [])
+    doc.setdefault("tasks_per_15min",0)
+    doc.setdefault("growth_workers",None)
+    doc.setdefault("growth_tasks",None)
+    doc.setdefault("growth_reason",None)
+    doc.setdefault("next_step",None)
+    return p,doc
+
+def update_growth(root,metrics,pool):
+    today=msk_date()
+    # yesterday date
+    from datetime import date as _d, timedelta as _td
+    try:
+        yd=(_d.fromisoformat(today)-_td(days=1)).isoformat()
+    except Exception:
+        yd=None
+    if not yd: return metrics
+    yp=daily_metrics_path(root,yd)
+    if not yp.exists(): 
+        metrics["growth_workers"]=None; metrics["growth_tasks"]=None; return metrics
+    ym=load_json(yp)
+    yw=ym.get("workers_available") or 0
+    yc=ym.get("tasks_completed") or 0
+    cw=pool.get("current_workers",0)
+    tw=metrics.get("tasks_completed",0)
+    gw = round(cw/yw,3) if yw else None
+    gt = round(tw/yc,3) if yc else None
+    metrics["growth_workers"]=gw
+    metrics["growth_tasks"]=gt
+    if gw is not None and gw < 1.5:
+        metrics["growth_reason"]="worker pool growth below 1.5x vs yesterday"
+        metrics["next_step"]="scale pool to at least ceil(current*1.5) next day or report blocker"
+    else:
+        metrics["growth_reason"]=None
+        metrics["next_step"]=None
+    return metrics
+
+def maybe_daily_summary(root,pool,metrics,scans,queued_left):
+    nowm=msk_now()
+    today=msk_date()
+    if not (nowm.hour==22 and 30<=nowm.minute<40): return None
+    if pool.get("last_summary_date")==today: return None
+    path=root/"ai"/"memory"/f"daily-summary-{today}.md"
+    msg_path=root/"ai"/"memory"/f"egor-daily-message-{today}.txt"
+    cw=pool.get("current_workers",0)
+    target=math.ceil(cw*1.5)
+    times=metrics.get("task_times_sec") or []
+    avg=round(sum(times)/len(times),2) if times else 0
+    gw=metrics.get("growth_workers")
+    summary_lines=[
+        f"# Daily summary {today} (MSK)",
+        "",
+        "## Workers",
+        f"- available: {metrics.get('workers_available')}",
+        f"- launched today: {metrics.get('workers_launched')}",
+        f"- tasks taken: {metrics.get('tasks_taken')}",
+        f"- tasks completed: {metrics.get('tasks_completed')}",
+        f"- tasks checked: {metrics.get('tasks_checked')}",
+        f"- tasks failed: {metrics.get('tasks_failed')}",
+        f"- avg task time (sec): {avg}",
+        f"- tasks per 15 min: {metrics.get('tasks_per_15min')}",
+        f"- growth workers vs yesterday: {gw}",
+        f"- target workers tomorrow: {target}",
+        "",
+        "## Departments and CEO",
+        f"- departments scanned: {len(scans)}",
+        "- CEO: orchestrated cycle, prioritized tasks, delegated to workers.",
+        "- AI Co-Founder: approved P0 (engineering, security, finance).",
+        "",
+        "## Not finished",
+        f"- queued tasks remaining: {queued_left}",
+        f"- growth reason: {metrics.get('growth_reason') or 'none'}",
+        f"- next step: {metrics.get('next_step') or 'continue scaling'}",
+    ]
+    path.write_text("\n".join(summary_lines)+"\n",encoding="utf-8")
+    short=(f"OC {today}: workers {metrics.get('workers_available')} (target {target}), "
+           f"tasks {metrics.get('tasks_completed')}/{metrics.get('tasks_taken')} done, "
+           f"failed {metrics.get('tasks_failed')}, growth {gw}, queued {queued_left}.")
+    msg_path.write_text(short+chr(92)+chr(110),encoding="utf-8")
+    pool["last_summary_date"]=today
+    dump_json(worker_pool_path(root),pool)
+    append_journal(root/"ai"/"memory"/"ai-run-journal.jsonl",
+        {"occurred_at":now().isoformat().replace("+00:00","Z"),"mode":"autonomous",
+         "result":"daily_summary","date_msk":today,"file":str(path.relative_to(root)),
+         "message_file":str(msg_path.relative_to(root)),"workers":metrics.get("workers_available"),
+         "target_tomorrow":target,"tasks_completed":metrics.get("tasks_completed")})
+    print(f"daily summary written: {path}")
+    print(f"egor message: {short}")
+    return path
+
 def run_check(root):
     config=load_json(root/"ai"/"orchestration"/"ai-modes.config.json")
     qp=root/Path(config["paths"]["queue"]); lp=root/Path(config["paths"]["leases"])
@@ -233,6 +373,10 @@ def run_autonomous(root,apply):
     if errs:
         for e in errs: print(f"ERROR: {e}")
         return 1
+    pool_path, pool = load_worker_pool(root)
+    pool = scale_worker_pool(root, pool)
+    dump_json(pool_path, pool)
+    metrics_path, metrics = load_daily_metrics(root, msk_date(), pool.get("current_workers", 20))
     cur=now(); exp=expire(ld,cur); leases=active_leases(ld.get("leases",[]),cur)
     oc_scans=scan_departments(root)
     bf_scans,bf_summary=scan_botfactory(root)
@@ -262,7 +406,7 @@ def run_autonomous(root,apply):
         if apply:
             append_journal(jp,{"occurred_at":cur.isoformat().replace("+00:00","Z"),"mode":"autonomous",
                 "result":"cycle_context","departments":len(scans),"botfactory_summary":bf_summary,
-                "cofounder_role":"approve and launch","ceo_role":"orchestrate prioritize delegate"})
+                "workers_available":pool.get("current_workers"),"cofounder_role":"approve and launch","ceo_role":"orchestrate prioritize delegate"})
             for s in scans:
                 append_journal(jp,{"occurred_at":cur.isoformat().replace("+00:00","Z"),"mode":"autonomous",
                     "result":"department_scan","department":s["department"],"finding":s["finding"],
@@ -289,18 +433,38 @@ def run_autonomous(root,apply):
                 dump_json(qp,q); dump_json(lp,ld)
                 for t in batch: t["status"]="in_progress"
                 dump_json(qp,q)
+                # metrics: taken
+                metrics["tasks_taken"]=metrics.get("tasks_taken",0)+len(batch)
+                metrics["workers_launched"]=metrics.get("workers_launched",0)+len(batch)
+                metrics["cycles"]=metrics.get("cycles",0)+1
+                dump_json(metrics_path,metrics)
                 from concurrent.futures import ThreadPoolExecutor,as_completed
                 results={}
+                submit_time=time.time()
                 with ThreadPoolExecutor(max_workers=maxp) as ex:
                     fut={ex.submit(execute_task,root,t,epath,30):t for t in batch}
                     for f in as_completed(fut):
-                        t=fut[f]; results[t["task_id"]]=f.result()
+                        t=fut[f]; dur=time.time()-submit_time
+                        metrics.setdefault("task_times_sec",[]).append(round(dur,3))
+                        results[t["task_id"]]=f.result()
+                nowt=time.time()
                 for t in batch:
                     er=results.get(t["task_id"],{})
                     t["status"]="done" if er.get("ok") else "blocked"
+                    if er.get("ok"):
+                        metrics["tasks_completed"]=metrics.get("tasks_completed",0)+1
+                        metrics["tasks_checked"]=metrics.get("tasks_checked",0)+1
+                        metrics.setdefault("completion_times",[]).append(nowt)
+                    else:
+                        metrics["tasks_failed"]=metrics.get("tasks_failed",0)+1
                     append_journal(jp,{"occurred_at":now().isoformat().replace("+00:00","Z"),"mode":"autonomous",
                         "result":"executed_task" if er.get("ok") else "blocked_execution",
                         "task_id":t["task_id"],"department":t.get("department"),"execution":er})
+                # tasks per 15 min
+                cutoff=time.time()-900
+                metrics["tasks_per_15min"]=len([x for x in (metrics.get("completion_times") or []) if x>=cutoff])
+                metrics=update_growth(root,metrics,pool)
+                dump_json(metrics_path,metrics)
                 ld["leases"]=[l for l in ld["leases"] if l.get("task_id") not in {t["task_id"] for t in batch}]
                 result="executed_batch"
                 tid=",".join(t["task_id"] for t in batch)
@@ -309,6 +473,8 @@ def run_autonomous(root,apply):
             finally:
                 lock.unlink(missing_ok=True)
         elif batch and apply and not epath:
+            metrics["tasks_taken"]=metrics.get("tasks_taken",0)+len(batch)
+            dump_json(metrics_path,metrics)
             append_journal(jp,{"occurred_at":cur.isoformat().replace("+00:00","Z"),"mode":"autonomous",
                 "result":"blocked_no_executor","tasks":[t["task_id"] for t in batch],"available_executors":executors})
             result="blocked_no_executor"; tid=",".join(t["task_id"] for t in batch)
@@ -319,11 +485,24 @@ def run_autonomous(root,apply):
     if apply:
         q["updated_at"]=now().isoformat().replace("+00:00","Z"); ld["updated_at"]=now().isoformat().replace("+00:00","Z")
         dump_json(qp,q); dump_json(lp,ld)
+        metrics=update_growth(root,metrics,pool)
+        # tasks per 15 min recompute
+        cutoff=time.time()-900
+        metrics["tasks_per_15min"]=len([x for x in (metrics.get("completion_times") or []) if x>=cutoff])
+        dump_json(metrics_path,metrics)
+        maybe_daily_summary(root,pool,metrics,scans,len([t for t in q.get("tasks",[]) if t.get("status")=="queued"]))
     print(f"autonomous cycle: {result}"+(f" ({tid})" if tid else ""))
     print(f"departments scanned: {len(scans)}")
-    print(f"workers used: {len(batch) if 'batch' in locals() else 0}")
+    print(f"workers available: {pool.get('current_workers')}")
+    print(f"workers launched today: {metrics.get('workers_launched')}")
+    print(f"target workers tomorrow: {math.ceil(pool.get('current_workers',20)*1.5)}")
+    print(f"tasks taken/completed/failed: {metrics.get('tasks_taken')}/{metrics.get('tasks_completed')}/{metrics.get('tasks_failed')}")
+    print(f"avg task time (sec): {round(sum(metrics.get('task_times_sec',[]))/len(metrics['task_times_sec']),2) if metrics.get('task_times_sec') else 0}")
+    print(f"tasks per 15 min: {metrics.get('tasks_per_15min')}")
+    print(f"growth workers vs yesterday: {metrics.get('growth_workers')}")
+    if metrics.get("growth_reason"): print(f"growth reason: {metrics.get('growth_reason')}; next: {metrics.get('next_step')}")
+    print(f"workers used this cycle: {len(batch) if 'batch' in locals() else 0}")
     print(f"executor available: {avail or 'NONE'}")
-    print(f"executors: {executors}")
     return 0
 
 def run_interactive(root,task_id,apply):
