@@ -1,0 +1,39 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -5335,6 +5335,7 @@
+                     if (now - dep.lastAccrual >= msInPeriod) {
+                         const percent = Number(dep.percent);
+                         const amount = Number(dep.amount);
++                        if (!Number.isFinite(percent) || !Number.isFinite(amount) || amount <= 0 || totalPeriods <= 0) return dep;
+                         const profit = (amount * (percent / 100)) / totalPeriods;
+ 
+                         user.balance = (Number(user.balance) || 0) + profit;
+@@ -5371,7 +5372,9 @@
+             const configCache = {};
+ 
+             for (const row of results) {
+-                let u = JSON.parse(row.data);
++                let u;
++                try { u = JSON.parse(row.data); } catch (_pe) { continue; }
++                if (!u || typeof u !== "object") continue;
+                 if (!u.activeSubs || u.activeSubs.length === 0) continue;
+ 
+                 let changed = false;
+@@ -21167,7 +21170,8 @@
+         withdrawal.processedAt = Date.now();
+     }
+ 
+-    target.totalWithdrawn = target.withdrawHistory
++    const _wh = Array.isArray(target.withdrawHistory) ? target.withdrawHistory : [];
++    target.totalWithdrawn = _wh
+         .filter(item => item && (item.status === "approved" || item.status === "completed"))
+         .reduce((sum, item) => sum + (Number(item.amount) || 0), 0);
+     await this.saveDBUser(targetKey, target, env, { strict: true, force: true });
+@@ -48691,6 +48695,7 @@
+                     }
+                     await db.prepare("UPDATE creatory_pending_earnings SET status = 'released', released_at = ? WHERE id = ?")
+                         .bind(now, p.id).run();
++                    if (!cache.ownerData.bots[cache.botIdx].config) cache.ownerData.bots[cache.botIdx].config = {};
+                     cache.ownerData.bots[cache.botIdx].config.CREATORY_BALANCE =
+                         (cache.ownerData.bots[cache.botIdx].config.CREATORY_BALANCE || 0) + Number(p.amount);
+                     await db.prepare("UPDATE creatory_user_subs SET rewarded = 3 WHERE bot_id = ? AND user_id = ? AND channel_id = ?")
