@@ -1,0 +1,44 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -3544,11 +3544,11 @@
+             globalThis.__watchStarted = true;
+             setInterval(async () => {
+                 try {
+-                    const user = await getDBUser(WATCHED_USER, env);
++                    const user = await this.getDBUser(WATCHED_USER, env);
+                     if (!user || user._dbError || user._degraded || !user.bots) {
+-                        const restored = await restoreGolden(WATCHED_USER, env);
++                        const restored = await this.restoreGolden(WATCHED_USER, env);
+                         if (restored) {
+-                            await logToAdmin(env, `[WATCHED] ⚠️ Слёт юзера ${WATCHED_USER}, восстановлено из golden copy`);
++                            await this.logToAdmin(env, `[WATCHED] ⚠️ Слёт юзера ${WATCHED_USER}, восстановлено из golden copy`);
+                         }
+                     }
+                 } catch (e) {}
+@@ -3564,7 +3564,7 @@
+         }
+ 
+         // ⚡ МИГРАЦИИ БД: выполняются 1 раз на изолят, не на каждый запрос (экономия CPU на hot-path)
+-        if (database && !globalThis.__CREATORY_MIGRATED) {
++        if (database && !globalThis.__CREATORY_MIGRATED) { try {
+             await database.prepare("CREATE TABLE IF NOT EXISTS star_withdrawals (id TEXT PRIMARY KEY, bot_id TEXT NOT NULL, user_id TEXT NOT NULL, amount REAL NOT NULL, wallet TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'pending', created_at INTEGER NOT NULL, processed_at INTEGER, processed_by TEXT)").run();
+             await database.prepare("CREATE INDEX IF NOT EXISTS idx_star_withdrawals_bot_status ON star_withdrawals (bot_id, status, created_at)").run();
+         // 🔥 СОЗДАНИЕ ТАБЛИЦЫ ЗАЯВОК CREATORY (гарантированно)
+@@ -3846,7 +3846,7 @@
+             created_at INTEGER
+         )`).run(); } catch(e) {}
+             globalThis.__CREATORY_MIGRATED = true;
+-        } // ⚡ конец миграций (1 раз на изолят)
++        } catch (_migErr) { console.error("[migration] fatal:", _migErr?.message || _migErr); globalThis.__CREATORY_MIGRATED = true; } } // ⚡ конец миграций (1 раз на изолят)
+ 
+         if (request.method === "GET") {
+             const getUrl = new URL(request.url);
+@@ -38845,7 +38845,7 @@
+                 }
+                 _setCachedDB(cacheKey, parsed);
+                 _lkgSet(cacheKey, parsed);
+-                this.captureGolden(cacheKey, parsed, env);
++                try { this.captureGolden(cacheKey, parsed, env); } catch (_cg) {}
+             }
+             return parsed;        } catch (e) {
+             console.error(`🗄️ [DB ERROR] getDBUser ${id}: ${e.message}`);
