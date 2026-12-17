@@ -1,0 +1,57 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -2734,7 +2734,7 @@
+     let withdrawn24h = 0;
+     for (let i = txArr.length - 1; i >= 0; i--) {
+         const t = txArr[i];
+-        if (!t || t.date < dayAgo) break;
++        if (!t || !t.date || t.date < dayAgo) break;
+         if (t.amount < 0 && t.desc && (t.desc.includes("вывод") || t.desc.includes("Вывод"))) {
+             withdrawn24h += Math.abs(Number(t.amount) || 0);
+         }
+@@ -4072,7 +4072,7 @@
+                         {
+                             const uId = String(data.label || "").trim();
+                             if (!uId) return new Response("Bad Request", { status: 400 });
+-                            const amount = parseFloat(data.withdraw_amount || data.amount);
++                            const amount = parseFloat(data.withdraw_amount != null ? data.withdraw_amount : data.amount);
+                             if (!Number.isFinite(amount) || amount <= 0) return new Response("Bad Request", { status: 400 });
+                             const database = env.DB || env.D1;
+                             
+@@ -20567,6 +20567,9 @@
+ 
+                             const paidAmount = Number(user.temp_paid) || 0;
+                             delete user.temp_paid;
++                            delete user.temp_template;
++                            delete user.tempCustomType;
++                            delete user.tempCustomTitle;
+                             await this.saveDBUser(userId, user, env);
+ 
+                             if (user.referrer && String(user.referrer) !== String(userId) && paidAmount > 0) {
+@@ -36051,13 +36054,15 @@
+         if (!promoSys.codes[code]) return await this.sendMsg(chatId, "❌ Чек не найден или введен неверно.", token, { inline_keyboard: [[{ text: "⬅️ Назад", callback_data: "pr_back_to_cabinet" }]] });
+         
+         const promo = promoSys.codes[code];
++        const promoAmount = Number(promo && promo.amount);
++        if (!Number.isFinite(promoAmount) || promoAmount <= 0) return await this.sendMsg(chatId, "❌ Чек повреждён.", token, { inline_keyboard: [[{ text: "⬅️ Назад", callback_data: "pr_back_to_cabinet" }]] });
+         if (promo.uses <= 0) return await this.sendMsg(chatId, "❌ Лимит активаций этого чека исчерпан.", token, { inline_keyboard: [[{ text: "⬅️ Назад", callback_data: "pr_back_to_cabinet" }]] });
+         if (promo.usedBy && promo.usedBy.includes(String(userId))) return await this.sendMsg(chatId, "❌ Вы уже активировали этот чек.", token, { inline_keyboard: [[{ text: "⬅️ Назад", callback_data: "pr_back_to_cabinet" }]] });
+ 
+         const targetBalance = promo.type === 'ad' ? 'adBalance' : 'balance';
+-        user[targetBalance] = (user[targetBalance] || 0) + promo.amount;
++        user[targetBalance] = (user[targetBalance] || 0) + promoAmount;
+         if (targetBalance === 'balance') {
+-            user.promoEarned = (user.promoEarned || 0) + promo.amount;
++            user.promoEarned = (user.promoEarned || 0) + promoAmount;
+         }
+         user.state = "idle";
+         await this.saveDBUser(userKey, user, env);
+@@ -36068,7 +36073,7 @@
+         await this.saveDBUser(promoSysKey, promoSys, env);
+ 
+         const balanceName = promo.type === 'ad' ? 'рекламный баланс' : 'основной баланс';
+-        return await this.sendMsg(chatId, `🎁 <b>Ура! Чек активирован.</b>\nНа ваш ${balanceName} зачислено: <b>${promo.amount} ₽</b>`, token, {
++        return await this.sendMsg(chatId, `🎁 <b>Ура! Чек активирован.</b>\nНа ваш ${balanceName} зачислено: <b>${promoAmount} ₽</b>`, token, {
+             inline_keyboard: [[{ text: "🏠 В кабинет", callback_data: "pr_back_to_cabinet" }]]
+         });
+     }
