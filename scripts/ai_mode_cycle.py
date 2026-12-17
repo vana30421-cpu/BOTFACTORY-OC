@@ -8,7 +8,7 @@ from typing import Any
 
 ROOT_MARKERS = (("ai", "agents"), ("ai", "orchestration"))
 EXECUTORS = ("claude", "codex", "freebuff", "opencode")
-OPENCODE = Path("/c/Users/vana3/AppData/Local/Programs/ai.opencode.desktop/resources/opencode-cli.exe")
+OPENCODE = Path("C:/Users/vana3/AppData/Local/Programs/ai.opencode.desktop/resources/opencode-cli.exe")
 CHEAP = "google/gemini-3.5-flash-lite"
 STRONG = "google/gemini-3.1-pro-preview"
 
