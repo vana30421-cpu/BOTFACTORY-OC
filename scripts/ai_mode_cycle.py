@@ -196,7 +196,7 @@ def run_autonomous(root,apply):
                 q["updated_at"]=cur.isoformat().replace("+00:00","Z"); ld["updated_at"]=cur.isoformat().replace("+00:00","Z")
                 dump_json(qp,q); dump_json(lp,ld)
                 task["status"]="in_progress"; dump_json(qp,q)
-                er=execute_task(root,task,epath,90)
+                er=execute_task(root,task,epath,180)
                 task["status"]="done" if er.get("ok") else "blocked"
                 result="executed_task" if er.get("ok") else "blocked_execution"
                 tid=task["task_id"]

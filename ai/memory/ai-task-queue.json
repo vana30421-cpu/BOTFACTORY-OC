@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-17T18:21:38.262881Z",
+  "updated_at": "2026-12-17T18:25:36.184653Z",
   "tasks": [
     {
       "task_id": "auto-kaizen-ai-engineering-1797531592",
@@ -33,7 +33,7 @@
         "ai/memory/kaizen-customer-success.md"
       ],
       "risk": "reversible",
-      "status": "queued",
+      "status": "blocked",
       "priority": 5,
       "created_at": "2026-12-17T18:19:52.723719Z",
       "owner": "ai-autonomous-cycle",
@@ -41,6 +41,26 @@
       "acceptance": "file ai/memory/kaizen-customer-success.md updated",
       "model_tier": "cheap",
       "department": "customer-success"
+    },
+    {
+      "task_id": "auto-kaizen-data-1797531756",
+      "mode": "autonomous",
+      "title": "Kaizen: refresh data department context",
+      "scope": [
+        "ai/memory"
+      ],
+      "files": [
+        "ai/memory/kaizen-data.md"
+      ],
+      "risk": "reversible",
+      "status": "queued",
+      "priority": 5,
+      "created_at": "2026-12-17T18:22:36.109856Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-data.md updated",
+      "model_tier": "cheap",
+      "department": "data"
     }
   ]
 }
