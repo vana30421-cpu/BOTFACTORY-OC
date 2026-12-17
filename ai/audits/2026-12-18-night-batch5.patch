@@ -1,0 +1,30 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -4070,7 +4070,8 @@
+                             return new Response("Unauthorized", { status: 401 });
+                         }
+                         {
+-                            const uId = String(data.label);
++                            const uId = String(data.label || "").trim();
++                            if (!uId) return new Response("Bad Request", { status: 400 });
+                             const amount = parseFloat(data.withdraw_amount || data.amount);
+                             if (!Number.isFinite(amount) || amount <= 0) return new Response("Bad Request", { status: 400 });
+                             const database = env.DB || env.D1;
+@@ -48434,7 +48435,7 @@
+     try {
+         const token = env.BOT_TOKEN;
+         const workerUrl = String(env.WORKER_URL || globalThis.__lastWorkerUrl || "").replace(/\/+$/, "");
+-        if (!token || !workerUrl || workerUrl.includes("placeholder")) return false;
++        if (!token || !workerUrl || workerUrl.includes("placeholder") || !/^https?:\/\//i.test(workerUrl)) return false;
+         const infoRes = await fetch("https://api.telegram.org/bot" + token + "/getWebhookInfo");
+         const info = await infoRes.json().catch(() => ({}));
+         const cur = String(info?.result?.url || "").replace(/\/+$/, "");
+@@ -50417,7 +50418,7 @@
+             else if (sync && sync.error) console.log(`[MGRAM_CRON] ⚠️ Синк статусов: ${sync.error}`);
+         } catch(e) { console.log(`[MGRAM_CRON] ⚠️ Синк статусов: ${e.message}`); }
+         const sysData = await this.getDBUser("SYSTEM_GLOBAL", env) || { config: {} };
+-        const commissionPercent = Number(sysData.config?.MGRAM_COMMISSION ?? 10);
++        const commissionPercent = Number.isFinite(Number(sysData.config?.MGRAM_COMMISSION)) ? Number(sysData.config.MGRAM_COMMISSION) : 10;
+         const mgramOwnerCache = globalThis.__mgramOwnerCache || (globalThis.__mgramOwnerCache = new Map());
+         const { results: botRows } = await db.prepare(
+             "SELECT token, owner_id, partner_id FROM mgram_bots WHERE status = 'approved'"
