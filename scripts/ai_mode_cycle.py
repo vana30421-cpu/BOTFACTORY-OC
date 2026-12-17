@@ -1,343 +1,285 @@
 #!/usr/bin/env python3
-"""Run one AI mode cycle over the repository-backed queue and leases."""
-
+"""AI mode cycle: scan 20 departments, create tasks, execute one."""
 from __future__ import annotations
-
-import argparse
-import json
-import subprocess
-import sys
+import argparse, json, os, shutil, subprocess, sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
 ROOT_MARKERS = (("ai", "agents"), ("ai", "orchestration"))
+EXECUTORS = ("claude", "codex", "freebuff", "opencode")
+OPENCODE = Path("/c/Users/vana3/AppData/Local/Programs/ai.opencode.desktop/resources/opencode-cli.exe")
+CHEAP = "google/gemini-3.5-flash-lite"
+STRONG = "google/gemini-3.1-pro-preview"
 
-
-def find_root(start: Path | None = None) -> Path:
+def find_root(start=None):
     here = (start or Path.cwd()).resolve()
-    for candidate in (here, *here.parents):
-        if all(candidate.joinpath(*parts).is_dir() for parts in ROOT_MARKERS):
-            return candidate
-    raise SystemExit(f"CompanyOS root not found above {here}")
+    for c in (here, *here.parents):
+        if all(c.joinpath(*p).is_dir() for p in ROOT_MARKERS):
+            return c
+    raise SystemExit("root not found")
 
-
-def now() -> datetime:
-    return datetime.now(timezone.utc)
-
-
-def parse_time(value: str) -> datetime:
-    return datetime.fromisoformat(value.replace("Z", "+00:00"))
-
-
-def dump_json(path: Path, value: Any) -> None:
-    path.write_text(json.dumps(value, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-
-
-def load_json(path: Path) -> Any:
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def active_leases(leases: list[dict[str, Any]], current: datetime) -> list[dict[str, Any]]:
-    result = []
-    for lease in leases:
+def now(): return datetime.now(timezone.utc)
+def parse_time(v): return datetime.fromisoformat(v.replace("Z","+00:00"))
+def dump_json(p,v): p.write_text(json.dumps(v,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
+def load_json(p): return json.loads(p.read_text(encoding="utf-8"))
+def active_leases(leases,cur):
+    r=[]
+    for l in leases:
         try:
-            if parse_time(lease["expires_at"]) > current:
-                result.append(lease)
-        except (KeyError, ValueError):
-            continue
-    return result
-
-
-def scopes_overlap(left: dict[str, Any], right: dict[str, Any]) -> bool:
-    left_scope = set(left.get("scope", [])) | set(left.get("files", []))
-    right_scope = set(right.get("scope", [])) | set(right.get("files", []))
-    return bool(left_scope & right_scope)
-
-
-def validate_state(queue: dict[str, Any], leases_doc: dict[str, Any], config: dict[str, Any]) -> list[str]:
-    errors: list[str] = []
-    for key in ("schema_version", "tasks"):
-        if key not in queue:
-            errors.append(f"queue missing {key}")
-    for key in ("schema_version", "leases"):
-        if key not in leases_doc:
-            errors.append(f"leases missing {key}")
-    for key in ("schema_version", "modes", "paths", "leases", "scheduler"):
-        if key not in config:
-            errors.append(f"config missing {key}")
-
-    task_ids = [task.get("task_id") for task in queue.get("tasks", [])]
-    if len(task_ids) != len(set(task_ids)):
-        errors.append("duplicate task_id in queue")
-
-    required_task = {
-        "task_id", "mode", "title", "scope", "files", "risk", "status",
-        "priority", "created_at", "owner", "depends_on", "acceptance", "model_tier",
-    }
-    for task in queue.get("tasks", []):
-        missing = required_task - set(task)
-        if missing:
-            errors.append(f"task {task.get('task_id', '?')} missing {sorted(missing)}")
-
-    required_lease = {
-        "lease_id", "task_id", "mode", "scope", "files", "owner",
-        "acquired_at", "expires_at", "heartbeat_at",
-    }
-    for lease in leases_doc.get("leases", []):
-        missing = required_lease - set(lease)
-        if missing:
-            errors.append(f"lease {lease.get('lease_id', '?')} missing {sorted(missing)}")
-
-    known_tasks = set(task_ids)
-    for lease in leases_doc.get("leases", []):
-        if lease.get("task_id") not in known_tasks:
-            errors.append(f"lease {lease.get('lease_id', '?')} references unknown task")
-
-    current = now()
-    leases = active_leases(leases_doc.get("leases", []), current)
-    for i, left in enumerate(leases):
-        for right in leases[i + 1:]:
-            if scopes_overlap(left, right):
-                errors.append(f"active leases overlap: {left['lease_id']} and {right['lease_id']}")
-
-    return errors
-
-
-def expire_leases(leases_doc: dict[str, Any], current: datetime) -> list[dict[str, Any]]:
-    expired = []
-    kept = []
-    for lease in leases_doc.get("leases", []):
+            if parse_time(l["expires_at"])>cur: r.append(l)
+        except (KeyError,ValueError): pass
+    return r
+def overlap(a,b):
+    la=set(a.get("scope",[]))|set(a.get("files",[]))
+    lb=set(b.get("scope",[]))|set(b.get("files",[]))
+    return bool(la&lb)
+def validate(queue,leases,config):
+    e=[]
+    for k in ("schema_version","tasks"):
+        if k not in queue: e.append(f"queue missing {k}")
+    for k in ("schema_version","leases"):
+        if k not in leases: e.append(f"leases missing {k}")
+    for k in ("schema_version","modes","paths","leases","scheduler"):
+        if k not in config: e.append(f"config missing {k}")
+    ids=[t.get("task_id") for t in queue.get("tasks",[])]
+    if len(ids)!=len(set(ids)): e.append("duplicate task_id")
+    req={"task_id","mode","title","scope","files","risk","status","priority","created_at","owner","depends_on","acceptance","model_tier"}
+    for t in queue.get("tasks",[]):
+        m=req-set(t)
+        if m: e.append(f"task {t.get('task_id','?')} missing {sorted(m)}")
+    rlease={"lease_id","task_id","mode","scope","files","owner","acquired_at","expires_at","heartbeat_at"}
+    for l in leases.get("leases",[]):
+        m=rlease-set(l)
+        if m: e.append(f"lease {l.get('lease_id','?')} missing {sorted(m)}")
+    known=set(ids)
+    for l in leases.get("leases",[]):
+        if l.get("task_id") not in known: e.append(f"lease {l.get('lease_id','?')} unknown task")
+    cur=now(); ls=active_leases(leases.get("leases",[]),cur)
+    for i,a in enumerate(ls):
+        for b in ls[i+1:]:
+            if overlap(a,b): e.append(f"overlap {a['lease_id']} {b['lease_id']}")
+    return e
+def expire(leases_doc,cur):
+    exp=[]; kept=[]
+    for l in leases_doc.get("leases",[]):
         try:
-            if parse_time(lease["expires_at"]) <= current:
-                expired.append(lease)
-            else:
-                kept.append(lease)
-        except (KeyError, ValueError):
-            kept.append(lease)
-    leases_doc["leases"] = kept
-    leases_doc["updated_at"] = current.isoformat().replace("+00:00", "Z")
-    return expired
-
-
-def task_done(queue: dict[str, Any], task_id: str) -> bool:
-    for task in queue.get("tasks", []):
-        if task.get("task_id") == task_id:
-            return task.get("status") == "done"
+            if parse_time(l["expires_at"])<=cur: exp.append(l)
+            else: kept.append(l)
+        except (KeyError,ValueError): kept.append(l)
+    leases_doc["leases"]=kept
+    leases_doc["updated_at"]=cur.isoformat().replace("+00:00","Z")
+    return exp
+def done(q,tid):
+    for t in q.get("tasks",[]):
+        if t.get("task_id")==tid: return t.get("status")=="done"
     return False
+def deps_done(q,t): return all(done(q,d) for d in t.get("depends_on",[]))
+def select_task(q,leases):
+    c=[]
+    for t in q.get("tasks",[]):
+        if t.get("mode")!="autonomous": continue
+        if t.get("status")!="queued": continue
+        if t.get("risk")!="reversible": continue
+        if not deps_done(q,t): continue
+        if any(overlap(t,l) for l in leases): continue
+        c.append(t)
+    if not c: return None
+    c.sort(key=lambda x:(-int(x.get("priority",0)),x.get("created_at","")))
+    return c[0]
+def append_journal(p,e): 
+    with p.open("a",encoding="utf-8") as h: h.write(json.dumps(e,ensure_ascii=False)+"\n")
+def acquire(task,mode,ttl,owner):
+    cur=now(); ex=cur+timedelta(minutes=ttl)
+    return {"lease_id":f"{task['task_id']}-{int(cur.timestamp())}","task_id":task["task_id"],"mode":mode,
+            "scope":list(task.get("scope",[])),"files":list(task.get("files",[])),"owner":owner,
+            "acquired_at":cur.isoformat().replace("+00:00","Z"),"expires_at":ex.isoformat().replace("+00:00","Z"),
+            "heartbeat_at":cur.isoformat().replace("+00:00","Z")}
+def read_text(p,limit=1000):
+    try:
+        if not p.exists() or not p.is_file(): return ""
+        return p.read_text(encoding="utf-8",errors="replace")[:limit]
+    except Exception: return ""
+def detect_executors():
+    found={}
+    for n in EXECUTORS:
+        path=shutil.which(n)
+        if path is None and n=="opencode" and OPENCODE.exists(): path=str(OPENCODE)
+        found[n]=path
+    return found
+def scan_departments(root):
+    scans=[]
+    for d in sorted(p for p in (root/"handbook"/"departments").iterdir() if p.is_dir()):
+        m=read_text(d/"mission.md",500)
+        finding="handbook present"
+        if not m.strip(): finding="missing mission.md"
+        elif "TODO" in m or "TBD" in m: finding="placeholder in mission"
+        scans.append({"department":d.name,"finding":finding,"task_title":f"Kaizen: refresh {d.name} department context"})
+    return scans
+def gen_tasks(root,scans,queue):
+    existing={t.get("title") for t in queue.get("tasks",[])}
+    created=[]; queued=len([t for t in queue.get("tasks",[]) if t.get("status")=="queued"])
+    slot=max(0,2-queued)
+    for s in scans:
+        if slot<=0: break
+        if s["task_title"] in existing: continue
+        dept=s["department"]; tid=f"auto-kaizen-{dept}-{int(now().timestamp())}"
+        t={"task_id":tid,"mode":"autonomous","title":s["task_title"],"scope":["ai/memory"],
+           "files":[f"ai/memory/kaizen-{dept}.md"],"risk":"reversible","status":"queued","priority":5,
+           "created_at":now().isoformat().replace("+00:00","Z"),"owner":"ai-autonomous-cycle","depends_on":[],
+           "acceptance":f"file ai/memory/kaizen-{dept}.md updated","model_tier":"cheap","department":dept}
+        queue["tasks"].append(t); existing.add(s["task_title"]); created.append(t); slot-=1
+    return created
+def execute_task(root,task,exec_path,timeout=90):
+    dept=task.get("department","general"); target=root/"ai"/"memory"/f"kaizen-{dept}.md"; rel=target.relative_to(root).as_posix()
+    prompt=(f"Working dir {root}. Task: {task['title']}. Acceptance: {task['acceptance']}. "
+            f"Create or update only {rel} with a short kaizen note for department '{dept}': timestamp, one concrete reversible improvement idea, under 120 words. No other files.")
+    model=CHEAP if task.get("model_tier")=="cheap" else STRONG
+    cmd=[exec_path,"run","--auto","--archived","--model",model,prompt]
+    try:
+        proc=subprocess.run(cmd,cwd=str(root),capture_output=True,text=True,timeout=timeout)
+        return {"ok":target.exists() and proc.returncode==0,"returncode":proc.returncode,"target":rel,
+                "stdout_tail":(proc.stdout or "")[-200:],"stderr_tail":(proc.stderr or "")[-200:]}
+    except subprocess.TimeoutExpired:
+        return {"ok":False,"error":"timeout","target":rel}
+    except Exception as ex:
+        return {"ok":False,"error":str(ex),"target":rel}
 
-
-def dependencies_done(queue: dict[str, Any], task: dict[str, Any]) -> bool:
-    return all(task_done(queue, dep) for dep in task.get("depends_on", []))
-
-
-def select_autonomous_task(queue: dict[str, Any], leases: list[dict[str, Any]]) -> dict[str, Any] | None:
-    candidates = []
-    for task in queue.get("tasks", []):
-        if task.get("mode") != "autonomous":
-            continue
-        if task.get("status") != "queued":
-            continue
-        if task.get("risk") != "reversible":
-            continue
-        if not dependencies_done(queue, task):
-            continue
-        if any(scopes_overlap(task, lease) for lease in leases):
-            continue
-        candidates.append(task)
-    if not candidates:
-        return None
-    candidates.sort(key=lambda item: (-int(item.get("priority", 0)), item.get("created_at", "")))
-    return candidates[0]
-
-
-def append_journal(path: Path, event: dict[str, Any]) -> None:
-    with path.open("a", encoding="utf-8") as handle:
-        handle.write(json.dumps(event, ensure_ascii=False) + "\n")
-
-
-def acquire_lease(task: dict[str, Any], mode: str, ttl_minutes: int, owner: str) -> dict[str, Any]:
-    current = now()
-    expiry = current + timedelta(minutes=ttl_minutes)
-    return {
-        "lease_id": f"{task['task_id']}-{int(current.timestamp())}",
-        "task_id": task["task_id"],
-        "mode": mode,
-        "scope": list(task.get("scope", [])),
-        "files": list(task.get("files", [])),
-        "owner": owner,
-        "acquired_at": current.isoformat().replace("+00:00", "Z"),
-        "expires_at": expiry.isoformat().replace("+00:00", "Z"),
-        "heartbeat_at": current.isoformat().replace("+00:00", "Z"),
-    }
-
-
-def run_check(root: Path) -> int:
-    config = load_json(root / "ai" / "orchestration" / "ai-modes.config.json")
-    queue = load_json(root / Path(config["paths"]["queue"]))
-    leases_doc = load_json(root / Path(config["paths"]["leases"]))
-    errors = validate_state(queue, leases_doc, config)
-    if errors:
-        for error in errors:
-            print(f"ERROR: {error}")
+def run_check(root):
+    config=load_json(root/"ai"/"orchestration"/"ai-modes.config.json")
+    qp=root/Path(config["paths"]["queue"]); lp=root/Path(config["paths"]["leases"])
+    q=load_json(qp); l=load_json(lp)
+    errs=validate(q,l,config)
+    if errs:
+        for e in errs: print(f"ERROR: {e}")
         return 1
     print("AI mode state: OK")
-    print(f"queued tasks: {len([t for t in queue['tasks'] if t.get('status') == 'queued'])}")
-    print(f"active leases: {len(active_leases(leases_doc['leases'], now()))}")
+    print(f"queued tasks: {len([t for t in q['tasks'] if t.get('status')=='queued'])}")
+    print(f"active leases: {len(active_leases(l['leases'],now()))}")
     return 0
 
-
-def run_autonomous(root: Path, apply: bool) -> int:
-    config = load_json(root / "ai" / "orchestration" / "ai-modes.config.json")
-    queue_path = root / Path(config["paths"]["queue"])
-    leases_path = root / Path(config["paths"]["leases"])
-    journal_path = root / Path(config["paths"]["journal"])
-    queue = load_json(queue_path)
-    leases_doc = load_json(leases_path)
-
-    errors = validate_state(queue, leases_doc, config)
-    if errors:
-        for error in errors:
-            print(f"ERROR: {error}")
+def run_autonomous(root,apply):
+    config=load_json(root/"ai"/"orchestration"/"ai-modes.config.json")
+    qp=root/Path(config["paths"]["queue"]); lp=root/Path(config["paths"]["leases"]); jp=root/Path(config["paths"]["journal"])
+    q=load_json(qp); ld=load_json(lp)
+    errs=validate(q,ld,config)
+    if errs:
+        for e in errs: print(f"ERROR: {e}")
         return 1
-
-    current = now()
-    expired = expire_leases(leases_doc, current)
-    leases = active_leases(leases_doc.get("leases", []), current)
-
-    result = "no_task"
-    task_id = None
-    interactive_active = any(lease.get("mode") == "interactive" for lease in leases)
-
-    if interactive_active:
-        result = "skipped_interactive_priority"
+    cur=now(); exp=expire(ld,cur); leases=active_leases(ld.get("leases",[]),cur)
+    scans=scan_departments(root)
+    executors=detect_executors(); avail=next((n for n in EXECUTORS if executors.get(n)),None)
+    epath=executors.get(avail) if avail else None
+    interactive=any(l.get("mode")=="interactive" for l in leases)
+    result="no_task"; tid=None
+    lock=root/"ai"/"memory"/"ai-cycle.lock"
+    if lock.exists():
+        try:
+            pid=int(lock.read_text().strip()); os.kill(pid,0)
+            print("autonomous cycle: skipped_locked"); return 0
+        except (ValueError,OSError,ProcessLookupError): lock.unlink(missing_ok=True)
+    if interactive:
+        result="skipped_interactive_priority"
     else:
-        task = select_autonomous_task(queue, leases)
-        if task is not None and apply:
-            lease = acquire_lease(task, "autonomous", int(config["leases"]["ttl_minutes"]), "ai-autonomous-cycle")
-            leases_doc["leases"].append(lease)
-            task["status"] = "leased"
-            task_id = task["task_id"]
-            result = "leased_task"
+        if apply:
+            for s in scans:
+                append_journal(jp,{"occurred_at":cur.isoformat().replace("+00:00","Z"),"mode":"autonomous",
+                    "result":"department_scan","department":s["department"],"finding":s["finding"],
+                    "task_title":s["task_title"],"executor_available":avail})
+        created=gen_tasks(root,scans,q) if apply else []
+        task=select_task(q,leases)
+        if task is not None and apply and epath:
+            lock.write_text(str(os.getpid()))
+            try:
+                lease=acquire(task,"autonomous",int(config["leases"]["ttl_minutes"]),"ai-autonomous-cycle")
+                ld["leases"].append(lease); task["status"]="leased"
+                q["updated_at"]=cur.isoformat().replace("+00:00","Z"); ld["updated_at"]=cur.isoformat().replace("+00:00","Z")
+                dump_json(qp,q); dump_json(lp,ld)
+                task["status"]="in_progress"; dump_json(qp,q)
+                er=execute_task(root,task,epath,90)
+                task["status"]="done" if er.get("ok") else "blocked"
+                result="executed_task" if er.get("ok") else "blocked_execution"
+                tid=task["task_id"]
+                append_journal(jp,{"occurred_at":now().isoformat().replace("+00:00","Z"),"mode":"autonomous",
+                    "result":result,"task_id":tid,"department":task.get("department"),"execution":er,
+                    "expired_leases":[l.get("lease_id") for l in exp]})
+                ld["leases"]=[l for l in ld["leases"] if l.get("task_id")!=task["task_id"]]
+                q["updated_at"]=now().isoformat().replace("+00:00","Z"); ld["updated_at"]=now().isoformat().replace("+00:00","Z")
+                dump_json(qp,q); dump_json(lp,ld)
+            finally:
+                lock.unlink(missing_ok=True)
+        elif task is not None and apply and not epath:
+            append_journal(jp,{"occurred_at":cur.isoformat().replace("+00:00","Z"),"mode":"autonomous",
+                "result":"blocked_no_executor","task_id":task["task_id"],"department":task.get("department"),
+                "available_executors":executors})
+            result="blocked_no_executor"; tid=task["task_id"]
         elif task is not None:
-            task_id = task["task_id"]
-            result = "selected_task"
-
+            tid=task["task_id"]; result="selected_task"
+        else:
+            result="no_queued_task"
     if apply:
-        queue["updated_at"] = current.isoformat().replace("+00:00", "Z")
-        leases_doc["updated_at"] = current.isoformat().replace("+00:00", "Z")
-        dump_json(queue_path, queue)
-        dump_json(leases_path, leases_doc)
-        append_journal(journal_path, {
-            "occurred_at": current.isoformat().replace("+00:00", "Z"),
-            "mode": "autonomous",
-            "result": result,
-            "task_id": task_id,
-            "expired_leases": [lease.get("lease_id") for lease in expired],
-            "active_leases": [lease.get("lease_id") for lease in leases],
-        })
-
-    print(f"autonomous cycle: {result}" + (f" ({task_id})" if task_id else ""))
+        q["updated_at"]=now().isoformat().replace("+00:00","Z"); ld["updated_at"]=now().isoformat().replace("+00:00","Z")
+        dump_json(qp,q); dump_json(lp,ld)
+    print(f"autonomous cycle: {result}"+(f" ({tid})" if tid else ""))
+    print(f"departments scanned: {len(scans)}")
+    print(f"executor available: {avail or 'NONE'}")
+    print(f"executors: {executors}")
     return 0
 
-
-def run_interactive(root: Path, task_id: str | None, apply: bool) -> int:
-    config = load_json(root / "ai" / "orchestration" / "ai-modes.config.json")
-    queue_path = root / Path(config["paths"]["queue"])
-    leases_path = root / Path(config["paths"]["leases"])
-    journal_path = root / Path(config["paths"]["journal"])
-    queue = load_json(queue_path)
-    leases_doc = load_json(leases_path)
-
-    errors = validate_state(queue, leases_doc, config)
-    if errors:
-        for error in errors:
-            print(f"ERROR: {error}")
+def run_interactive(root,task_id,apply):
+    config=load_json(root/"ai"/"orchestration"/"ai-modes.config.json")
+    qp=root/Path(config["paths"]["queue"]); lp=root/Path(config["paths"]["leases"]); jp=root/Path(config["paths"]["journal"])
+    q=load_json(qp); ld=load_json(lp)
+    errs=validate(q,ld,config)
+    if errs:
+        for e in errs: print(f"ERROR: {e}")
         return 1
-
     if not task_id:
-        print("interactive mode requires --task-id")
-        return 2
-
-    task = next((item for item in queue.get("tasks", []) if item.get("task_id") == task_id), None)
+        print("interactive mode requires --task-id"); return 2
+    task=next((i for i in q.get("tasks",[]) if i.get("task_id")==task_id),None)
     if task is None:
-        print(f"task not found: {task_id}")
-        return 2
-
-    current = now()
-    expired = expire_leases(leases_doc, current)
-    leases = active_leases(leases_doc.get("leases", []), current)
-
-    if any(scopes_overlap(task, lease) for lease in leases):
-        print(f"task blocked by active lease: {task_id}")
-        return 1
-
+        print(f"task not found: {task_id}"); return 2
+    cur=now(); exp=expire(ld,cur); leases=active_leases(ld.get("leases",[]),cur)
+    if any(overlap(task,l) for l in leases):
+        print(f"task blocked by active lease: {task_id}"); return 1
     if apply:
-        lease = acquire_lease(task, "interactive", int(config["leases"]["ttl_minutes"]), "egor-interactive")
-        leases_doc["leases"].append(lease)
-        task["status"] = "leased"
-        queue["updated_at"] = current.isoformat().replace("+00:00", "Z")
-        leases_doc["updated_at"] = current.isoformat().replace("+00:00", "Z")
-        dump_json(queue_path, queue)
-        dump_json(leases_path, leases_doc)
-        append_journal(journal_path, {
-            "occurred_at": current.isoformat().replace("+00:00", "Z"),
-            "mode": "interactive",
-            "result": "leased_task",
-            "task_id": task_id,
-            "expired_leases": [lease.get("lease_id") for lease in expired],
-            "active_leases": [lease.get("lease_id") for lease in leases],
-        })
+        lease=acquire(task,"interactive",int(config["leases"]["ttl_minutes"]),"egor-interactive")
+        ld["leases"].append(lease); task["status"]="leased"
+        q["updated_at"]=cur.isoformat().replace("+00:00","Z"); ld["updated_at"]=cur.isoformat().replace("+00:00","Z")
+        dump_json(qp,q); dump_json(lp,ld)
+        append_journal(jp,{"occurred_at":cur.isoformat().replace("+00:00","Z"),"mode":"interactive",
+            "result":"leased_task","task_id":task_id,"expired_leases":[l.get("lease_id") for l in exp],
+            "active_leases":[l.get("lease_id") for l in leases]})
     print(f"interactive cycle: leased {task_id}")
     return 0
 
-
-def git_commit(root: Path, push: bool) -> int:
-    paths = [
-        "ai/memory/ai-task-queue.json",
-        "ai/memory/ai-task-leases.json",
-        "ai/memory/ai-run-journal.jsonl",
-    ]
-    subprocess.run(["git", "-C", str(root), "add", *paths], check=True)
-    status = subprocess.run(["git", "-C", str(root), "status", "--porcelain"], capture_output=True, text=True, check=True)
-    if not status.stdout.strip():
-        print("nothing to commit")
-        return 0
-    subprocess.run(["git", "-C", str(root), "commit", "-m", "chore(ai-modes): update shared queue and leases"], check=True)
-    if push:
-        subprocess.run(["git", "-C", str(root), "push"], check=True)
+def git_commit(root,push):
+    subprocess.run(["git","-C",str(root),"add","-A"],check=True)
+    st=subprocess.run(["git","-C",str(root),"status","--porcelain"],capture_output=True,text=True,check=True)
+    if not st.stdout.strip():
+        print("nothing to commit"); return 0
+    subprocess.run(["git","-C",str(root),"commit","-m","chore(ai-modes): autonomous cycle scan, tasks and execution"],check=True)
+    if push: subprocess.run(["git","-C",str(root),"push"],check=True)
     return 0
 
-
-def main(argv: list[str]) -> int:
-    parser = argparse.ArgumentParser(description="Run one AI mode cycle.")
-    parser.add_argument("--mode", choices=("autonomous", "interactive"), default="autonomous")
-    parser.add_argument("--task-id", default=None)
-    parser.add_argument("--check", action="store_true", help="Validate state only.")
-    parser.add_argument("--apply", action="store_true", help="Write state and journal.")
-    parser.add_argument("--commit", action="store_true", help="Commit state files.")
-    parser.add_argument("--push", action="store_true", help="Push after commit.")
-    args = parser.parse_args(argv)
-
-    root = find_root()
-    if args.check:
-        return run_check(root)
-
-    if args.mode == "autonomous":
-        code = run_autonomous(root, args.apply)
-    else:
-        code = run_interactive(root, args.task_id, args.apply)
-    if code != 0:
-        return code
-
-    if args.commit:
-        try:
-            git_commit(root, args.push)
-        except subprocess.CalledProcessError as exc:
-            print(f"git failed: {exc}")
-            return 1
+def main(argv):
+    p=argparse.ArgumentParser(description="Run one AI mode cycle.")
+    p.add_argument("--mode",choices=("autonomous","interactive"),default="autonomous")
+    p.add_argument("--task-id",default=None)
+    p.add_argument("--check",action="store_true")
+    p.add_argument("--apply",action="store_true")
+    p.add_argument("--commit",action="store_true")
+    p.add_argument("--push",action="store_true")
+    a=p.parse_args(argv)
+    root=find_root()
+    if a.check: return run_check(root)
+    code=run_autonomous(root,a.apply) if a.mode=="autonomous" else run_interactive(root,a.task_id,a.apply)
+    if code!=0: return code
+    if a.commit:
+        try: git_commit(root,a.push)
+        except subprocess.CalledProcessError as ex:
+            print(f"git failed: {ex}"); return 1
     return 0
 
-
-if __name__ == "__main__":
+if __name__=="__main__":
     raise SystemExit(main(sys.argv[1:]))

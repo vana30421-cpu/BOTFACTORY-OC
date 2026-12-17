@@ -1,5 +1,46 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-17T17:38:08.254948Z",
-  "tasks": []
+  "updated_at": "2026-12-17T18:19:52.724076Z",
+  "tasks": [
+    {
+      "task_id": "auto-kaizen-ai-engineering-1797531592",
+      "mode": "autonomous",
+      "title": "Kaizen: refresh ai-engineering department context",
+      "scope": [
+        "ai/memory"
+      ],
+      "files": [
+        "ai/memory/kaizen-ai-engineering.md"
+      ],
+      "risk": "reversible",
+      "status": "queued",
+      "priority": 5,
+      "created_at": "2026-12-17T18:19:52.723697Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-ai-engineering.md updated",
+      "model_tier": "cheap",
+      "department": "ai-engineering"
+    },
+    {
+      "task_id": "auto-kaizen-customer-success-1797531592",
+      "mode": "autonomous",
+      "title": "Kaizen: refresh customer-success department context",
+      "scope": [
+        "ai/memory"
+      ],
+      "files": [
+        "ai/memory/kaizen-customer-success.md"
+      ],
+      "risk": "reversible",
+      "status": "queued",
+      "priority": 5,
+      "created_at": "2026-12-17T18:19:52.723719Z",
+      "owner": "ai-autonomous-cycle",
+      "depends_on": [],
+      "acceptance": "file ai/memory/kaizen-customer-success.md updated",
+      "model_tier": "cheap",
+      "department": "customer-success"
+    }
+  ]
 }

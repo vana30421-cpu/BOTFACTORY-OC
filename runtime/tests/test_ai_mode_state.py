@@ -32,8 +32,8 @@ class AiModeStateTest(unittest.TestCase):
     def test_state_files_parse(self) -> None:
         queue = json.loads((support.REPO_ROOT / "ai" / "memory" / "ai-task-queue.json").read_text(encoding="utf-8"))
         leases = json.loads((support.REPO_ROOT / "ai" / "memory" / "ai-task-leases.json").read_text(encoding="utf-8"))
-        self.assertEqual(queue["tasks"], [])
-        self.assertEqual(leases["leases"], [])
+        self.assertIsInstance(queue["tasks"], list)
+        self.assertIsInstance(leases["leases"], list)
 
     def test_cycle_check_passes(self) -> None:
         result = subprocess.run(
