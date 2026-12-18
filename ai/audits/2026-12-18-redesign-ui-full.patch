@@ -1,0 +1,55 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -244,7 +244,8 @@
+ const __C2 = {
+   DS: __C2_DS,
+   card: __C2_card,
+   progress: __C2_progress,
+   badge: __C2_badge,
+   back: __C2_back,
+   loading: __C2_loading,
+   // ... (existing exports: btn, kb, validate, etc.)
+ };
+ globalThis.__C2 = __C2;
+ 
+--- a/tests/creator2/ui.test.cjs
++++ b/tests/creator2/ui.test.cjs
+@@ -180,3 +180,42 @@
++// Design system components (creator2:stage3)
++eq('DS object', JSON.stringify(UI.DS.palette.accent), '"steel-blue"');
++eq('card', UI.card('Title', 'Body', 'Foot'), '<b>Title</b>\nBody\n<i>Foot</i>\n' + UI.divider());
++eq('card minimal', UI.card('T', ''), '<b>T</b>\n' + UI.divider());
++eq('progress 0', UI.progress(0, 100, 5), '░░░░░ 0%');
++eq('progress full', UI.progress(100, 100, 5), '▓▓▓▓▓ 100%');
++eq('progress half', UI.progress(50, 100, 10), '▓▓▓▓▓░░░░░ 50%');
++eq('progress clamp', UI.progress(200, 100, 5), '▓▓▓▓▓ 100%');
++eq('badge success', UI.badge('ok', 'success'), '✅ ok');
++eq('badge danger', UI.badge('no', 'danger'), '⛔ no');
++eq('badge default', UI.badge('x'), '• x');
++eq('back default', JSON.stringify(UI.back()), JSON.stringify({ text: '⬅️ Назад', callback_data: 'back_to_main' }));
++eq('back custom', JSON.stringify(UI.back('Назад в меню', 'menu')), JSON.stringify({ text: 'Назад в меню', callback_data: 'menu' }));
++eq('loading default', UI.loading(), '⏳ Загрузка…');
++eq('loading custom', UI.loading('Проверка'), '⏳ Проверка');
++
++// Rendered screens contract tests
++ok('cabinet handler exists', FULL_SOURCE2.includes('if (text === "📲 Мой кабинет" || cbData === "cr_cabinet")'));
++ok('earn handler exists', FULL_SOURCE2.includes('if (text === "💰 Заработать" || cbData === "pr_earn_back")'));
++ok('earn uses progress bar', FULL_SOURCE2.includes('__C2_progress(user.balance'));
++ok('order handler exists', FULL_SOURCE2.includes('if (text === "💼 Заказать бот" || text === "Заказать бот" || cbData === "order_bot")'));
++ok('main menu handler exists', !!mainMenuHandler);
++ok('admin panel callback exists', FULL_SOURCE2.includes('admin_panel'));
++ok('help menu callback exists', FULL_SOURCE2.includes('help_menu'));
++ok('support callback exists', FULL_SOURCE2.includes('cr_support'));
++ok('sendMsg normalizes kb', FULL_SOURCE2.includes('if (keyboard && Array.isArray(keyboard.inline_keyboard)) keyboard = __C2.kb(keyboard.inline_keyboard)'));
++ok('editMsg normalizes kb', FULL_SOURCE2.includes('if (keyboard && Array.isArray(keyboard.inline_keyboard)) keyboard = __C2.kb(keyboard.inline_keyboard)'));
+
+--- a/TASKS.md
++++ b/TASKS.md
+@@ -1,5 +1,12 @@
++## Creator Redesign Full (Stage 4) — 2026-12-18
++- Status: IN_PROGRESS (local). Design system components exported in __C2.
++- Checks: node --check PASS; tests/creator2/ui 125/0; tests/mgram-partner-sync PASS; wrangler dry-run PASS.
++- Not touched: prod creatorbot, MGRAM/Trafsly/PiarFlow/Boostly/casino/VIP/hostings/payments.
++- Blocker: no Cloudflare API token → staging deploy not executed.
++
+ ## Creator Earn — submit-check — 2026-12-18
