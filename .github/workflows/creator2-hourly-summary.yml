@@ -1,0 +1,12 @@
+name: creator2-hourly-summary
+on:
+  schedule:
+    - cron: '50 17 * * *'
+  workflow_dispatch: {}
+jobs:
+  summary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write hourly growth check
+        run: echo "growth check $(date -u)" >> ai/memory/growth/2026-12-18.md
