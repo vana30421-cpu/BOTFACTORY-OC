@@ -3,7 +3,7 @@
 import json, os, urllib.request, datetime
 
 REPOS = ["vana30421-cpu/BOTFACTORY-OC", "vana30421-cpu/botfactory"]
-GOAL = 36
+GOAL = 54
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(minutes=60)).isoformat()
