@@ -26,3 +26,6 @@
 
 ## Параллельная часть в GitHub
 Каждые 15 минут GitHub Actions поднимает 20 задач по департаментам разом + задачу CEO: .github/workflows/dept-parallel-cycle.yml, скрипт scripts/dept_runner.py. Отчёты в ai/orchestration/dept-reports/, сводка CEO в CEO-SUMMARY.md.
+
+## Правило ×3 (18.12.2026)
+- Планка скорости ×3: 162 задачи/час, 40+ за 15 минут; облако и обычные задачи ускоряются в 3 раза. См. ai/rules/speed-x3-cloud.md.
