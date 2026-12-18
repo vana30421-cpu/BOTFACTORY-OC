@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { repository: vana30421-cpu/botfactory, token: "${{ secrets.GH_TOKEN }}" }
-      - run: python3 /dev/stdin <<'PY'
-PY
+        with:
+          repository: vana30421-cpu/botfactory
+          token: ${{ secrets.GH_TOKEN }}
       - run: git clone -q https://github.com/vana30421-cpu/BOTFACTORY-OC.git oc && python3 oc/scripts/inline_text_audit.py creatorbot_topup_fixed.js
