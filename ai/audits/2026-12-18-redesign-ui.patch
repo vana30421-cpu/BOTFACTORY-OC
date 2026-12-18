@@ -1,0 +1,6 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ design system
++ __C2_DS tokens, __C2_card, __C2_progress, __C2_badge, __C2_back, __C2_loading
+@@ earn screen
++ progress bar via __C2_progress
