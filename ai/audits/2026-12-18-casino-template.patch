@@ -1,8 +1,8 @@
 --- a/creatorbot_topup_fixed.js
 +++ b/creatorbot_topup_fixed.js
 @@ -12578,12 +12578,8 @@
-                 name="🎰 ML-бот"; price=100; oldPrice="199"; ex=cfg.exML||"ML_Example_Bot"; 
-                 desc=cfg.descML || "🤖 <b>ML-бот</b> — ...";
+                     name="Ⓜ️ ML-бот"; price=100; oldPrice="199"; ex=cfg.exML||"ML_Example_Bot"; 
+                     desc=cfg.descML || "Ⓜ️ <b>ML-бот</b> — бот который позволяет:\n\n🗣 <b>Администраторам</b> — создать оборот денег и заработать, выплачивая инвесторам с последующих инвестиций инвесторов.\n\n🚸 <b>Пользователям</b> — даёт возможность заработать, на инвестициях, своих рефералах и другое.";
                  } else if (tpl === "casino") { 
 -                    if (!CREATOR_CONFIG.ADMIN_IDS?.includes(String(userId))) { // 🔒 только админам
 -                        const _nl = cfg.NEWS_LINK || cfg.NOTIFY_CHANNEL || "";
@@ -12,4 +12,239 @@
 -                    desc=cfg.descCasino || "🎰 <b>Казино</b> — азартный бот с играми и системой выплат.";
 +                    name="🎰 Казино"; price=cfg.priceCasino||100; oldPrice="199"; ex=cfg.exCasino||"Casino_Example_Bot"; 
 +                    desc=cfg.descCasino || "🎰 <b>Казино</b> — азартный бот с играми (кубик, crash, слоты) и системой выплат.";
-                 }
+                 }                 else if (tpl === "custom") {
+                     return await this.editMsg(chatId, messageId,
+                         `🧠 <b>ИИ-Креатор [Бета]</b>\n\n` +
+@@ -22867,12 +22863,228 @@
+     // ===================== КАЗИНО: ЗАГЛУШКА =====================
+     async handleCasinoBot(update, userId, chatId, token, env, ctx) {
+         const cb = update.callback_query;
++        const cbData = cb?.data || "";
++        const textIn = String(update.message?.text || "").trim();
+         const msgId = cb?.message?.message_id || update.message?.message_id;
++        const db = env.DB || env.D1;
++        const botId = String(token).split(":")[0];
+         if (cb) { try { await this.api(token, "answerCallbackQuery", { callback_query_id: cb.id }); } catch (_e) {} }
+-        const kb = { inline_keyboard: [[{ text: "📣 Новости", url: "https://t.me/BotFactoryCRnew" }]] };
+-        const msg = "⌛ <b>В разработке</b>\n\nСледите за новостями в @BotFactoryCRnew";
+-        if (cb) return await this.editMsg(chatId, msgId, msg, token, kb);
+-        return await this.sendMsg(chatId, msg, token, kb);
++
++        // DB table for players
++        try { await db.prepare("CREATE TABLE IF NOT EXISTS casino_players (bot_token TEXT, user_id TEXT, balance REAL DEFAULT 0, history TEXT, PRIMARY KEY(bot_token,user_id))").run(); } catch (_e) {}
++
++        const mb = await _getCachedMB(token, db).catch(() => null);
++        const ownerId = String(mb?.ownerId || "");
++        let CFG = {};
++        try {
++            if (ownerId) {
++                const owner = await _rawGetDB(ownerId, db);
++                const fb = (owner?.bots || []).find(b => String(b.token) === String(token));
++                if (fb?.config && typeof fb.config === "object") CFG = fb.config;
++            }
++        } catch (_e) {}
++        const admins = (Array.isArray(CREATOR_CONFIG?.ADMIN_IDS) ? CREATOR_CONFIG.ADMIN_IDS : []).map(String);
++        const botAdmins = Array.isArray(CFG.ADMIN_IDS) ? CFG.ADMIN_IDS.map(String) : String(CFG.ADMIN_IDS || "").split(/[,;\s]+/).map(x=>x.trim()).filter(Boolean);
++        const isAdmin = admins.includes(String(userId)) || (ownerId && ownerId === String(userId)) || botAdmins.includes(String(userId));
++
++        const cur = CFG.CURRENCY || "₽";
++        const minBet = Number(CFG.CASINO_MIN_BET || 1);
++        const maxBet = Number(CFG.CASINO_MAX_BET || 1000);
++        const diceCoeff = Number(CFG.CASINO_DICE_COEFF || 2);
++        const crashCoeff = Number(CFG.CASINO_CRASH_COEFF || 2);
++        const slotsCoeff = Number(CFG.CASINO_SLOTS_COEFF || 5);
++
++        async function getPlayer() {
++            let row = await db.prepare("SELECT balance, history FROM casino_players WHERE bot_token = ? AND user_id = ?").bind(token, String(userId)).first().catch(() => null);
++            if (!row) {
++                await db.prepare("INSERT INTO casino_players (bot_token, user_id, balance, history) VALUES (?,?,0,'[]')").bind(token, String(userId)).run().catch(()=>{});
++                row = { balance: 0, history: "[]" };
++            }
++            let hist = [];
++            try { hist = JSON.parse(row.history || "[]"); } catch (_e) { hist = []; }
++            return { balance: Number(row.balance || 0), history: Array.isArray(hist) ? hist : [] };
++        }
++        async function savePlayer(p) {
++            await db.prepare("UPDATE casino_players SET balance = ?, history = ? WHERE bot_token = ? AND user_id = ?").bind(p.balance, JSON.stringify(p.history.slice(-20)), token, String(userId)).run().catch(()=>{});
++        }
++        async function addHistory(p, entry) {
++            p.history = p.history || [];
++            p.history.push({ date: Date.now(), ...entry });
++            if (p.history.length > 20) p.history = p.history.slice(-20);
++        }
++
++        // Admin text commands
++        if (textIn.startsWith("/addbalance") || textIn.startsWith("/subbalance") || textIn.startsWith("/setminbet") || textIn.startsWith("/setmaxbet") || textIn.startsWith("/setdice") || textIn.startsWith("/setcrash") || textIn.startsWith("/setslots")) {
++            if (!isAdmin) return await this.sendMsg(chatId, "❌ Нет доступа.", token);
++            const parts = textIn.split(/\s+/);
++            if (textIn.startsWith("/addbalance") || textIn.startsWith("/subbalance")) {
++                const target = parts[1];
++                const amt = parseFloat(parts[2]);
++                if (!target || isNaN(amt)) return await this.sendMsg(chatId, "Использование: /addbalance <userId> <amount> или /subbalance <userId> <amount>", token);
++                const sign = textIn.startsWith("/subbalance") ? -1 : 1;
++                let row = await db.prepare("SELECT balance, history FROM casino_players WHERE bot_token = ? AND user_id = ?").bind(token, String(target)).first().catch(()=>null);
++                if (!row) { await db.prepare("INSERT INTO casino_players (bot_token, user_id, balance, history) VALUES (?,?,0,'[]')").bind(token, String(target)).run().catch(()=>{}); row = { balance: 0, history: "[]" }; }
++                const newBal = Number(row.balance || 0) + sign * amt;
++                await db.prepare("UPDATE casino_players SET balance = ? WHERE bot_token = ? AND user_id = ?").bind(newBal, token, String(target)).run().catch(()=>{});
++                return await this.sendMsg(chatId, `✅ Баланс пользователя ${target}: ${newBal.toFixed(2)} ${cur}`, token);
++            }
++            // config setters
++            const val = parseFloat(parts[1]);
++            if (isNaN(val)) return await this.sendMsg(chatId, "Укажите число.", token);
++            let key = "";
++            if (textIn.startsWith("/setminbet")) key = "CASINO_MIN_BET";
++            else if (textIn.startsWith("/setmaxbet")) key = "CASINO_MAX_BET";
++            else if (textIn.startsWith("/setdice")) key = "CASINO_DICE_COEFF";
++            else if (textIn.startsWith("/setcrash")) key = "CASINO_CRASH_COEFF";
++            else if (textIn.startsWith("/setslots")) key = "CASINO_SLOTS_COEFF";
++            if (ownerId) {
++                const owner = await _rawGetDB(ownerId, db);
++                const fb = (owner?.bots || []).find(b => String(b.token) === String(token));
++                if (fb) { fb.config = fb.config || {}; fb.config[key] = val; await db.prepare("UPDATE creators SET data = ? WHERE userId = ?").bind(JSON.stringify(owner), ownerId).run().catch(()=>{}); }
++            }
++            return await this.sendMsg(chatId, `✅ ${key} = ${val}`, token);
++        }
++
++        // Admin menu
++        if (cbData === "casino_admin") {
++            if (!isAdmin) return await this.alert(cb?.id, "❌ Нет доступа.", token, true);
++            const stats = await db.prepare("SELECT COUNT(*) as c, COALESCE(SUM(balance),0) as s FROM casino_players WHERE bot_token = ?").bind(token).first().catch(()=>({c:0,s:0}));
++            const kb = { inline_keyboard: [
++                [{ text: "📊 Статистика", callback_data: "casino_admin_stats" }],
++                [{ text: "📜 Логи (последние)", callback_data: "casino_admin_logs" }],
++                [{ text: "⬅️ Меню", callback_data: "casino_menu" }]
++            ] };
++            const msg = `🛠 <b>Админ-панель казино</b>\n\nИгроков: ${stats?.c || 0}\nСумма балансов: ${Number(stats?.s||0).toFixed(2)} ${cur}\nМин. ставка: ${minBet}\nМакс. ставка: ${maxBet}\nКоэф. кубик: x${diceCoeff}\nКоэф. crash: x${crashCoeff}\nКоэф. слоты: x${slotsCoeff}\n\nКоманды:\n/addbalance <id> <sum>\n/subbalance <id> <sum>\n/setminbet <n> /setmaxbet <n>\n/setdice <n> /setcrash <n> /setslots <n>`;
++            if (cb) return await this.editMsg(chatId, msgId, msg, token, kb);
++            return await this.sendMsg(chatId, msg, token, kb);
++        }
++        if (cbData === "casino_admin_stats") {
++            if (!isAdmin) return await this.alert(cb?.id, "❌ Нет доступа.", token, true);
++            const stats = await db.prepare("SELECT COUNT(*) as c, COALESCE(SUM(balance),0) as s FROM casino_players WHERE bot_token = ?").bind(token).first().catch(()=>({c:0,s:0}));
++            const msg = `📊 Игроков: ${stats?.c || 0}, сумма балансов: ${Number(stats?.s||0).toFixed(2)} ${cur}`;
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "⬅️ Назад", callback_data: "casino_admin" }]] });
++        }
++        if (cbData === "casino_admin_logs") {
++            if (!isAdmin) return await this.alert(cb?.id, "❌ Нет доступа.", token, true);
++            const rows = await db.prepare("SELECT user_id, history FROM casino_players WHERE bot_token = ?").bind(token).all().catch(()=>({results:[]}));
++            const lines = [];
++            (rows.results || []).forEach(r => {
++                let h = [];
++                try { h = JSON.parse(r.history || "[]"); } catch(_e){}
++                h.slice(-3).forEach(e => lines.push(`${r.user_id}: ${e.game || "?"} ${e.result || ""} ${Number(e.amount||0).toFixed(2)}`));
++            });
++            const msg = "📜 Последние игры:\n" + (lines.slice(-20).join("\n") || "Пусто");
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "⬅️ Назад", callback_data: "casino_admin" }]] });
++        }
++
++        // Main menu
++        if (!cbData || cbData === "casino_menu" || textIn === "/start") {
++            const p = await getPlayer();
++            const kb = { inline_keyboard: [
++                [{ text: "🎲 Кубик", callback_data: "casino_game_dice" }, { text: "🚀 Crash", callback_data: "casino_game_crash" }],
++                [{ text: "🎰 Слоты", callback_data: "casino_game_slots" }],
++                [{ text: "💰 Баланс", callback_data: "casino_balance" }, { text: "📜 История", callback_data: "casino_history" }],
++                [{ text: "💳 Пополнить", callback_data: "casino_deposit" }, { text: "💸 Вывести", callback_data: "casino_withdraw" }]
++            ] };
++            if (isAdmin) kb.inline_keyboard.push([{ text: "🛠 Админ", callback_data: "casino_admin" }]);
++            const msg = `🎰 <b>Казино</b>\n\nБаланс: ${p.balance.toFixed(2)} ${cur}\nВыберите игру:`;
++            if (cb) return await this.editMsg(chatId, msgId, msg, token, kb);
++            return await this.sendMsg(chatId, msg, token, kb);
++        }
++        if (cbData === "casino_balance") {
++            const p = await getPlayer();
++            const msg = `💰 Баланс: ${p.balance.toFixed(2)} ${cur}`;
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++        }
++        if (cbData === "casino_history") {
++            const p = await getPlayer();
++            const lines = (p.history || []).slice(-10).reverse().map(e => `${new Date(e.date).toLocaleTimeString()} ${e.game}: ${e.result} ${Number(e.amount||0).toFixed(2)}`);
++            const msg = "📜 История:\n" + (lines.join("\n") || "Пусто");
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++        }
++        if (cbData === "casino_deposit" || cbData === "casino_withdraw") {
++            const msg = cbData === "casino_deposit" ? "💳 Пополнение: обратитесь к администратору." : "💸 Вывод: обратитесь к администратору.";
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++        }
++
++        // Game selection menus
++        if (cbData === "casino_game_dice") {
++            const kb = { inline_keyboard: [
++                [{ text: `1 ${cur}`, callback_data: "casino_dice_1" }, { text: `5 ${cur}`, callback_data: "casino_dice_5" }],
++                [{ text: `10 ${cur}`, callback_data: "casino_dice_10" }, { text: `50 ${cur}`, callback_data: "casino_dice_50" }],
++                [{ text: "⬅️ Меню", callback_data: "casino_menu" }]
++            ] };
++            return await this.editMsg(chatId, msgId, `🎲 Кубик. Выберите ставку (выигрыш x${diceCoeff}):`, token, kb);
++        }
++        if (cbData === "casino_game_crash") {
++            const kb = { inline_keyboard: [
++                [{ text: `1 ${cur}`, callback_data: "casino_crash_1" }, { text: `5 ${cur}`, callback_data: "casino_crash_5" }],
++                [{ text: `10 ${cur}`, callback_data: "casino_crash_10" }, { text: `50 ${cur}`, callback_data: "casino_crash_50" }],
++                [{ text: "⬅️ Меню", callback_data: "casino_menu" }]
++            ] };
++            return await this.editMsg(chatId, msgId, `🚀 Crash. Выберите ставку (выигрыш x${crashCoeff}):`, token, kb);
++        }
++        if (cbData === "casino_game_slots") {
++            const kb = { inline_keyboard: [
++                [{ text: `1 ${cur}`, callback_data: "casino_slots_1" }, { text: `5 ${cur}`, callback_data: "casino_slots_5" }],
++                [{ text: `10 ${cur}`, callback_data: "casino_slots_10" }, { text: `50 ${cur}`, callback_data: "casino_slots_50" }],
++                [{ text: "⬅️ Меню", callback_data: "casino_menu" }]
++            ] };
++            return await this.editMsg(chatId, msgId, `🎰 Слоты. Выберите ставку (выигрыш x${slotsCoeff}):`, token, kb);
++        }
++
++        // Dice play
++        if (cbData.startsWith("casino_dice_")) {
++            const bet = parseFloat(cbData.split("_").pop());
++            if (isNaN(bet) || bet < minBet || bet > maxBet) return await this.editMsg(chatId, msgId, "❌ Некорректная ставка.", token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++            const p = await getPlayer();
++            if (p.balance < bet) return await this.editMsg(chatId, msgId, "❌ Недостаточно средств.", token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++            const roll = Math.floor(Math.random() * 6) + 1;
++            const win = roll >= 4;
++            p.balance += win ? bet * (diceCoeff - 1) : -bet;
++            await addHistory(p, { game: "dice", result: win ? "WIN" : "LOSE", amount: win ? bet * diceCoeff : -bet, roll });
++            await savePlayer(p);
++            const msg = `🎲 Выпало: ${roll}\n${win ? "✅ Выигрыш" : "❌ Проигрыш"}\nБаланс: ${p.balance.toFixed(2)} ${cur}`;
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "🔄 Ещё", callback_data: "casino_game_dice" }, { text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++        }
++        // Crash play
++        if (cbData.startsWith("casino_crash_")) {
++            const bet = parseFloat(cbData.split("_").pop());
++            if (isNaN(bet) || bet < minBet || bet > maxBet) return await this.editMsg(chatId, msgId, "❌ Некорректная ставка.", token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++            const p = await getPlayer();
++            if (p.balance < bet) return await this.editMsg(chatId, msgId, "❌ Недостаточно средств.", token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++            const crashPoint = (Math.random() * 4 + 1).toFixed(2);
++            const cashout = (Math.random() * (Number(crashPoint) - 1) + 1).toFixed(2);
++            const win = Number(cashout) < Number(crashPoint);
++            p.balance += win ? bet * (Number(cashout) - 1) : -bet;
++            await addHistory(p, { game: "crash", result: win ? "WIN" : "LOSE", amount: win ? bet * Number(cashout) : -bet, crash: crashPoint, cashout });
++            await savePlayer(p);
++            const msg = `🚀 Crash: ${crashPoint}x, выход: ${cashout}x\n${win ? "✅ Выигрыш" : "💥 Краш"}\nБаланс: ${p.balance.toFixed(2)} ${cur}`;
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "🔄 Ещё", callback_data: "casino_game_crash" }, { text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++        }
++        // Slots play
++        if (cbData.startsWith("casino_slots_")) {
++            const bet = parseFloat(cbData.split("_").pop());
++            if (isNaN(bet) || bet < minBet || bet > maxBet) return await this.editMsg(chatId, msgId, "❌ Некорректная ставка.", token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++            const p = await getPlayer();
++            if (p.balance < bet) return await this.editMsg(chatId, msgId, "❌ Недостаточно средств.", token, { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++            const emojis = ["🍒","🍋","🔔","⭐","7️⃣"];
++            const a = emojis[Math.floor(Math.random()*emojis.length)];
++            const b = emojis[Math.floor(Math.random()*emojis.length)];
++            const c = emojis[Math.floor(Math.random()*emojis.length)];
++            const win = a === b && b === c;
++            p.balance += win ? bet * (slotsCoeff - 1) : -bet;
++            await addHistory(p, { game: "slots", result: win ? "WIN" : "LOSE", amount: win ? bet * slotsCoeff : -bet, combo: `${a}${b}${c}` });
++            await savePlayer(p);
++            const msg = `${a} | ${b} | ${c}\n${win ? "✅ Джекпот!" : "❌ Проигрыш"}\nБаланс: ${p.balance.toFixed(2)} ${cur}`;
++            return await this.editMsg(chatId, msgId, msg, token, { inline_keyboard: [[{ text: "🔄 Ещё", callback_data: "casino_game_slots" }, { text: "⬅️ Меню", callback_data: "casino_menu" }]] });
++        }
++
++        // default
++        const p = await getPlayer();
++        const kb = { inline_keyboard: [[{ text: "⬅️ Меню", callback_data: "casino_menu" }]] };
++        if (cb) return await this.editMsg(chatId, msgId, `🎰 Баланс: ${p.balance.toFixed(2)} ${cur}`, token, kb);
++        return await this.sendMsg(chatId, `🎰 Баланс: ${p.balance.toFixed(2)} ${cur}`, token, kb);
+     },
+ 
+     // ===================== ML-БОТ (эталон 1-в-1) =====================
