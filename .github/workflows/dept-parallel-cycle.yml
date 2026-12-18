@@ -1,6 +1,6 @@
 name: dept-parallel-cycle
 
-# Каждые 15 минут все 20 департаментов работают одновременно (матрица jobs), CEO собирает и коммитит один раз.
+# Каждые 15 минут: все 20 департаментов работают одновременно (20 потоков), затем CEO.
 on:
   schedule:
     - cron: "*/15 * * * *"
@@ -10,61 +10,16 @@ permissions:
   contents: write
 
 jobs:
-  department:
-    name: dept-${{ matrix.department }}
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      max-parallel: 20
-      matrix:
-        department:
-          - ai-engineering
-          - customer-success
-          - data
-          - design
-          - devops
-          - documentation
-          - engineering
-          - finance
-          - hardware
-          - hr
-          - investor-relations
-          - legal
-          - marketing
-          - operations
-          - post-launch
-          - product
-          - research
-          - sales
-          - security
-          - strategy
-    steps:
-      - uses: actions/checkout@v4
-      - name: Department runner
-        run: python3 scripts/dept_runner.py "${{ matrix.department }}"
-      - name: Upload department report
-        uses: actions/upload-artifact@v4
-        with:
-          name: dept-${{ matrix.department }}
-          path: ai/orchestration/dept-reports/${{ matrix.department }}.md
-          if-no-files-found: warning
-
-  ceo:
-    name: ceo-control
-    needs: department
-    if: always()
+  cycle:
+    name: dept-parallel-cycle
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Collect department reports
-        continue-on-error: true
-        uses: actions/download-artifact@v4
+      - uses: actions/setup-python@v5
         with:
-          pattern: dept-*
-          path: ai/orchestration/dept-reports
-          merge-multiple: true
-      - name: CEO summary and control
-        run: python3 scripts/dept_runner.py ceo
+          python-version: "3.x"
+      - name: Run all departments in parallel + CEO
+        run: python3 scripts/dept_parallel.py
       - name: Commit reports once
         run: |
           git config user.name "BOTFACTORY dept runner"
