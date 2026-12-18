@@ -1,0 +1,14 @@
+name: Security Gate Scan
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: vana30421-cpu/botfactory
+          token: ${{ secrets.GH_TOKEN }}
+      - run: git clone -q https://github.com/vana30421-cpu/BOTFACTORY-OC.git oc && python3 oc/scripts/security_gate_scan.py creatorbot_topup_fixed.js
