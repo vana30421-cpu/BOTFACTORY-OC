@@ -1,0 +1,4 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ fetch entry
++ global security-gate: callback validation, admin prefix check, rate limit, webhook secret check
