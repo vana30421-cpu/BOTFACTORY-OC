@@ -1,0 +1,65 @@
+name: Creator 2.0 Check
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Clone botfactory
+        env:
+          TOKEN: ${{ secrets.BOTFACTORY_TOKEN }}
+        run: |
+          git clone "https://x-access-token:${TOKEN}@github.com/vana30421-cpu/botfactory.git" botfactory
+          cd botfactory
+          SHA=$(git rev-parse HEAD)
+          echo "BOTFACTORY_SHA=$SHA" >> $GITHUB_ENV
+
+      - name: Syntax check
+        id: syntax
+        run: |
+          cd botfactory
+          if node --check creatorbot_topup_fixed.js; then echo "syntax=pass" >> $GITHUB_OUTPUT; else echo "syntax=fail" >> $GITHUB_OUTPUT; exit 1; fi
+
+      - name: UI tests
+        id: tests
+        run: |
+          cd botfactory
+          if node tests/creator2/ui.test.cjs; then echo "tests=pass" >> $GITHUB_OUTPUT; else echo "tests=fail" >> $GITHUB_OUTPUT; exit 1; fi
+
+      - name: Staging smoke
+        id: smoke
+        run: |
+          code=$(curl -s -o /dev/null -w "%{http_code}" https://creatorbot-test.vana30421.workers.dev/)
+          echo "code=$code" >> $GITHUB_OUTPUT
+          test "$code" = "200"
+
+      - name: Write result
+        if: always()
+        run: |
+          mkdir -p ai/memory/growth
+          STATUS="PASS"
+          if [ "${{ steps.syntax.outcome }}" != "success" ] || [ "${{ steps.tests.outcome }}" != "success" ] || [ "${{ steps.smoke.outcome }}" != "success" ]; then STATUS="FAIL"; fi
+          printf '{\n  "ts": "%s",\n  "status": "%s",\n  "sha": "%s",\n  "syntax": "%s",\n  "tests": "%s",\n  "smoke": "%s",\n  "smoke_code": "%s"\n}\n' "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$STATUS" "${{ env.BOTFACTORY_SHA }}" "${{ steps.syntax.outcome }}" "${{ steps.tests.outcome }}" "${{ steps.smoke.outcome }}" "${{ steps.smoke.outputs.code }}" > ai/memory/growth/creator2-check.json
+          cat ai/memory/growth/creator2-check.json
+
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ai/memory/growth/creator2-check.json
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "chore: creator2 check $(date -u +%Y-%m-%dT%H:%M:%SZ)" && git push; fi
