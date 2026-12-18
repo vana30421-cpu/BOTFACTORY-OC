@@ -1,0 +1,70 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -1843,11 +1843,29 @@
+   TASK_FLYER_ENABLED: true,
+   TASK_SUBGRAM_ENABLED: true,
+   TASK_BOTHUB_ENABLED: true,
++  TASK_FLOWLINKS_ENABLED: false,
++  TASK_FLOWLY_ENABLED: false,
++  TASK_TRAFIX_ENABLED: false,
++  TASK_AXIONNA_ENABLED: false,
++  TASK_HIVIEWS_ENABLED: false,
++  TASK_FREEAD_ENABLED: false,
++  TASK_PULSAR_ENABLED: false,
++  TASK_NEOADS_ENABLED: false,
++  TASK_DARKBOOST_ENABLED: false,
+   // --- Покупка интеграций (на бота) ---
+   INTEGRATION_TGRASS_ACTIVE: false,
+   INTEGRATION_FLYER_ACTIVE: true,
+   INTEGRATION_SUBGRAM_ACTIVE: false,
+   INTEGRATION_BOTHUB_ACTIVE: false,
++  INTEGRATION_FLOWLINKS_ACTIVE: false,
++  INTEGRATION_FLOWLY_ACTIVE: false,
++  INTEGRATION_TRAFIX_ACTIVE: false,
++  INTEGRATION_AXIONNA_ACTIVE: false,
++  INTEGRATION_HIVIEWS_ACTIVE: false,
++  INTEGRATION_FREEAD_ACTIVE: false,
++  INTEGRATION_PULSAR_ACTIVE: false,
++  INTEGRATION_NEOADS_ACTIVE: false,
++  INTEGRATION_DARKBOOST_ACTIVE: false,
+   // --- Задания от партнёров (PR-бот) ---
+   PARTNER_TASKS_ENABLED: true,
+   PARTNER_PRICE_SUB: 0.10,
+@@ -46448,7 +46466,11 @@
+         if (service === "trafsly") return !!botConfig.TRAFSLY_TASK_TOKEN;
+         if (["flowlinks", "flowly", "trafix", "axionna", "hiviews", "freead", "pulsar", "neoads", "darkboost"].includes(service)) {
+             const up = service.toUpperCase();
+-            return !!(botConfig[up + "_API_KEY"] || botConfig[up + "_TOKEN"] || botConfig[up + "_TASK_TOKEN"]);
++            const key = botConfig[up + "_API_KEY"] || botConfig[up + "_TOKEN"] || botConfig[up + "_TASK_TOKEN"];
++            if (!key) return false;
++            const flag = botConfig["TASK_" + up + "_ENABLED"];
++            if (flag === false) return false;
++            return true;
+         }
+         return botConfig[key] !== false;
+     },
+@@ -46518,7 +46540,10 @@
+         if (service === "mgram") return !!(botConfig.MGRAM_API_KEY || botConfig.MGRAM_TASKS_KEY || env?.MGRAM_API_KEY || env?.MGRAM_TASKS_API_KEY);
+         if (["flowlinks", "flowly", "trafix", "axionna", "hiviews", "freead", "pulsar", "neoads", "darkboost"].includes(service)) {
+             const up = service.toUpperCase();
+-            return !!(botConfig[up + "_API_KEY"] || botConfig[up + "_TOKEN"] || botConfig[up + "_TASK_TOKEN"] || env?.[up + "_API_KEY"] || env?.[up + "_TOKEN"] || env?.[up + "_TASK_TOKEN"]);
++            const key = botConfig[up + "_API_KEY"] || botConfig[up + "_TOKEN"] || botConfig[up + "_TASK_TOKEN"] || env?.[up + "_API_KEY"] || env?.[up + "_TOKEN"] || env?.[up + "_TASK_TOKEN"];
++            const flag = botConfig["INTEGRATION_" + up + "_ACTIVE"];
++            if (flag === false) return false;
++            return !!key || flag === true;
+         }
+         const key = map[service];
+         if (!key) return service === "flyer";
+@@ -46625,7 +46650,11 @@
+             const up = service.toUpperCase();
+             const key = botConfig[up + "_API_KEY"] || botConfig[up + "_TOKEN"] || botConfig[up + "_TASK_TOKEN"] || env?.[up + "_API_KEY"] || env?.[up + "_TOKEN"] || env?.[up + "_TASK_TOKEN"];
+             if (!key) return { tasks: [], error: `${service}: ключ не задан` };
+-            return { tasks: [], error: `${service}: адаптер в разработке` };
++            const taskEnabled = botConfig["TASK_" + up + "_ENABLED"];
++            if (taskEnabled === false) return { tasks: [], error: `${service}: отключён в конфигурации` };
++            const integActive = botConfig["INTEGRATION_" + up + "_ACTIVE"];
++            if (integActive === false) return { tasks: [], error: `Интеграция ${service} не приобретена. Купите в меню «Интеграции».` };
++            return { tasks: [], error: `${service}: ключ задан, ждём ответ сервиса` };
+         }
+         let result;
+         try {
