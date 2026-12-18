@@ -1,0 +1,96 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -34009,24 +34009,63 @@
+ // --- НАЖАТИЕ КНОПКИ "ОТПРАВИТЬ ОТЧЕТ" ---
+ if (cbData && cbData.startsWith("action_submit_proof_")) {
+     const taskId = cbData.replace("action_submit_proof_", "");
+-    
++
++    // --- ПРЕДПРОВЕРКА ПЕРЕД СДАЧЕЙ ---
++    const _task = await env.DB.prepare("SELECT * FROM extended_tasks WHERE globalId = ?").bind(taskId).first();
++    let _failReason = "";
++    const _checked = [];
++    if (!_task) { _failReason = "Задание не найдено."; }
++    else if (_task.status !== 'active') { _failReason = "Задание больше не активно."; }
++    else if (Number(_task.doneCount || 0) >= Number(_task.totalCount || 1)) { _failReason = "Лимит выполнений исчерпан."; }
++    else {
++        const _existing = await env.DB.prepare("SELECT status FROM extended_reports WHERE taskId = ? AND userId = ? AND status IN ('pending','approved')").bind(taskId, String(userId)).first();
++        if (_existing) { _failReason = _existing.status === 'pending' ? "Вы уже отправили отчёт, он на проверке." : "Задание уже выполнено и оплачено."; }
++        else if (!_task.link || !/^https?:\/\//i.test(String(_task.link))) { _failReason = "В задании нет корректной ссылки — обратитесь к создателю."; }
++        else {
++            _checked.push("✅ Задание активно и доступно");
++            _checked.push("✅ Лимит выполнений не исчерпан");
++            _checked.push("✅ Отчёт ещё не отправлялся");
++            _checked.push("✅ Ссылка корректна");
++        }
++    }
++
++    if (_failReason) {
++        const msgText = "⚠️ <b>Проверка перед сдачей не пройдена</b>\n\n" +
++            "Причина: " + _failReason + "\n\n" +
++            "Исправьте условие и отправьте снова.";
++        const kb = { inline_keyboard: [
++            [{ text: "🔧 Исправить и отправить снова", callback_data: `action_submit_proof_${taskId}` }],
++            [{ text: "⬅️ Назад", callback_data: "pr_earn_tasks" }]
++        ] };
++        try { if (cbData) return await this.editMsg(chatId, msgId, msgText, token, kb); } catch (e) {}
++        return await this.sendMsg(chatId, msgText, token, kb);
++    }
++
+     // Ставим пользователю статус ожидания отчета
+     user.state = "action_submit_proof_" + taskId;
+     await this.saveDBUser(userKey, user, env);
+-    
++
+     // Удаляем старое сообщение (карточку задания), чтобы не мешалось
+     try { await this.deleteMsg(chatId, msgId, token); } catch(e) {}
+ 
+-    return await this.sendMsg(chatId, 
++    const checklist = _checked.join("\n") +
++        "\n\nЧто проверит сервис:\n" +
++        "• Подписка на канал активна\n" +
++        "• Срок выполнения соблюдён\n" +
++        "• Канал/ссылка верные";
++
++    return await this.sendMsg(chatId,
+         "📤 <b>Отправка отчета</b>\n\n" +
++        checklist + "\n\n" +
+         "Пришлите доказательства выполнения:\n" +
+         "• Текст (код, никнейм)\n" +
+         "• Или Скриншот (фото)\n\n" +
+-        "<i>Нажмите 'Отмена', если передумали.</i>", 
++        "<i>Нажмите 'Отмена', если передумали.</i>",
+         token,
+         { inline_keyboard: [[{ text: "❌ Отмена", callback_data: "ext_tasks_list" }]] }
+     );
+ }
++
+ // --- ОБРАБОТКА ВХОДЯЩЕГО ОТЧЕТА (ТЕКСТ ИЛИ ФОТО) ---
+ // Вставьте это в основной блок обработки сообщений (где if (text) ...)
+ // --- ОТПРАВКА ОТЧЕТА ИСПОЛНИТЕЛЕМ ---
+@@ -35988,6 +36027,25 @@
+         const reportContent = msgText || "Скриншот выполнения";
+         const fileId = photo ? photo[photo.length - 1].file_id : null;
+ 
++        // --- ПРЕДПРОВЕРКА ПЕРЕД СОХРАНЕНИЕМ ---
++        const _t = await env.DB.prepare("SELECT * FROM extended_tasks WHERE globalId = ?").bind(taskId).first();
++        let _r = "";
++        if (!_t) _r = "Задание не найдено.";
++        else if (_t.status !== 'active') _r = "Задание больше не активно.";
++        else if (Number(_t.doneCount || 0) >= Number(_t.totalCount || 1)) _r = "Лимит выполнений исчерпан.";
++        else {
++            const _e = await env.DB.prepare("SELECT status FROM extended_reports WHERE taskId = ? AND userId = ? AND status IN ('pending','approved')").bind(taskId, String(userId)).first();
++            if (_e) _r = _e.status === 'pending' ? "Вы уже отправили отчёт, он на проверке." : "Задание уже выполнено и оплачено.";
++            else if (!_t.link || !/^https?:\/\//i.test(String(_t.link))) _r = "В задании нет корректной ссылки.";
++        }
++        if (_r) {
++            user.state = "idle";
++            await this.saveDBUser(userKey, user, env);
++            return await this.sendMsg(chatId, "⚠️ <b>Проверка перед сдачей не пройдена</b>\n\nПричина: " + _r + "\n\nИсправьте условие и отправьте снова.", token, {
++                inline_keyboard: [[{ text: "🔧 Исправить и отправить снова", callback_data: `action_submit_proof_${taskId}` }], [{ text: "⬅️ Назад", callback_data: "pr_earn_tasks" }]]
++            });
++        }
++
+         try {
+             await env.DB.prepare(
+                 "INSERT INTO extended_reports (taskId, userId, reportText, proofFileId, status, botId, createdAt) VALUES (?, ?, ?, ?, 'pending', ?, ?)"
