@@ -1,0 +1,88 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -33308,6 +33308,7 @@
+                 [{ text: `👤 Вступить в группу +${tasksStats.group.price}${cur}`, callback_data: "pr_earn_group" }],
+                 [{ text: `📝 Задания + ${cur}`, callback_data: "pr_earn_tasks" }],
+                 [{ text: `🎯 Умный подбор`, callback_data: "pr_earn_smart" }],
++                [{ text: `📊 Отчёт за неделю`, callback_data: "pr_earn_weekly" }],
+                 ...(botConfig.PARTNER_TASKS_ENABLED !== false ? [[{ text: "🤝 Задания от партнёров", callback_data: "pr_partner_tasks" }]] : []),
+                 [{ text: `🎁 Получить бонус +${bonusSum}${cur}`, callback_data: "menu_daily_reward" }]
+             ]
+@@ -36601,6 +36602,77 @@
+     return await this.sendMsg(chatId, smartText, token, smartKb);
+ }
+ 
++// ==========================================
++// 📊 ОТЧЁТ ЗА НЕДЕЛЮ (ЗАРАБОТОК)
++// ==========================================
++if (cbData === "pr_earn_weekly" || cbData === "pr_weekly_report" || cbData === "pr_earn_report") {
++    const weekMs = 7 * 24 * 60 * 60 * 1000;
++    const cutoff = Date.now() - weekMs;
++    const { results: _wkReports } = await env.DB.prepare(
++        "SELECT taskId, status, createdAt FROM extended_reports WHERE userId = ? AND botId = ? AND createdAt >= ?"
++    ).bind(String(userId), prBotIdentifier, cutoff).all();
++    const wkReports = _wkReports || [];
++    const approved = wkReports.filter(r => r.status === 'approved');
++    const rejected = wkReports.filter(r => r.status === 'rejected');
++    const pending = wkReports.filter(r => r.status === 'pending');
++
++    const taskIds = [...new Set(approved.map(r => r.taskId))];
++    const taskMap = {};
++    for (const tid of taskIds) {
++        try {
++            const t = await env.DB.prepare("SELECT globalId, reward, desc, description FROM extended_tasks WHERE globalId = ?").bind(tid).first();
++            if (t) taskMap[tid] = t;
++        } catch (e) {}
++    }
++
++    const incomeByTask = {};
++    let totalEarned = 0;
++    for (const r of approved) {
++        const t = taskMap[r.taskId];
++        const reward = parseFloat(t && t.reward) || 0;
++        totalEarned += reward;
++        if (!incomeByTask[r.taskId]) incomeByTask[r.taskId] = { taskId: r.taskId, reward: 0, count: 0, desc: (t && (t.desc || t.description)) || 'Задание' };
++        incomeByTask[r.taskId].reward += reward;
++        incomeByTask[r.taskId].count += 1;
++    }
++    const top3 = Object.values(incomeByTask).sort((a, b) => b.reward - a.reward).slice(0, 3);
++
++    const cur = botConfig.CURRENCY || "₽";
++    const minWithdraw = parseFloat(botConfig.MIN_WITHDRAW || 10) || 10;
++    const balance = parseFloat((user && user.balance) || 0) || 0;
++
++    if (wkReports.length === 0 || approved.length === 0) {
++        const msgText = "📊 <b>Отчёт за неделю</b>\n\nДанных пока мало: за последние 7 дней нет выполненных заданий.\nВыполните первое задание, чтобы увидеть статистику и доход.";
++        const kb = { inline_keyboard: [[{ text: "📝 Задания", callback_data: "pr_earn_tasks" }], [{ text: "⬅️ Назад", callback_data: "pr_earn_back" }]] };
++        try { if (cbData) return await this.editMsg(chatId, msgId, msgText, token, kb); } catch (e) {}
++        return await this.sendMsg(chatId, msgText, token, kb);
++    }
++
++    const topText = top3.length ? top3.map((t, i) => `${i + 1}. 💰 ${t.reward.toFixed(2)} ${cur} — ${String(t.desc).slice(0, 50)} (${t.count} шт.)`).join("\n") : "—";
++
++    const steps = [];
++    if (pending.length > 0) steps.push(`Дождитесь проверки ${pending.length} отчётов — после одобрения деньги поступят на баланс.`);
++    if (rejected.length > 0) steps.push(`Пересмотрите ${rejected.length} отклонённых заданий и отправьте корректные отчёты.`);
++    if (balance < minWithdraw) steps.push(`Наберите минимум ${minWithdraw.toFixed(2)} ${cur} для вывода (сейчас ${balance.toFixed(2)} ${cur}).`);
++    if (balance >= minWithdraw) steps.push("Запросите вывод средств в разделе «Вывести».");
++    if (steps.length === 0) steps.push("Выполните ещё задания, чтобы увеличить доход.");
++    while (steps.length < 2) steps.push("Поддерживайте качество отчётов — это ускоряет одобрение.");
++    const stepsText = steps.slice(0, 2).map((s, i) => `${i + 1}. ${s}`).join("\n");
++
++    const reportText = `📊 <b>Отчёт за неделю</b>\n\n` +
++        `💰 <b>Заработано:</b> ${totalEarned.toFixed(2)} ${cur} (за 7 дней)\n` +
++        `✅ <b>Выполнено:</b> ${approved.length}\n` +
++        `❌ <b>Отклонено:</b> ${rejected.length}\n\n` +
++        `🏆 <b>Топ-3 по доходу:</b>\n${topText}\n\n` +
++        `🎯 <b>Следующие шаги:</b>\n${stepsText}`;
++    const kb = { inline_keyboard: [[{ text: "📝 Задания", callback_data: "pr_earn_tasks" }], [{ text: "⬅️ Назад", callback_data: "pr_earn_back" }]] };
++    if (cbData) {
++        try { return await this.editMsg(chatId, msgId, reportText, token, kb); }
++        catch (e) { await this.deleteMsg(chatId, msgId, token); return await this.sendMsg(chatId, reportText, token, kb); }
++    }
++    return await this.sendMsg(chatId, reportText, token, kb);
++}
++
+ // --- ОДОБРЕНИЕ ОТЧЕТА СОЗДАТЕЛЕМ ---
+ if (cbData && cbData.startsWith("admin_report_app_")) {
+     const rId = cbData.split("_")[3]; // ID отчета в базе reports
