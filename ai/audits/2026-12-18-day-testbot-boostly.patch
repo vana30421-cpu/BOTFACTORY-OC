@@ -1,0 +1,8 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ Earn menu
++ прогресс до мин. вывода, быстрые задания, заморозка 24ч
++ кнопка Boostly задания
+@@ Boostly
++ OP gate в fetch (fail-open)
++ обработчик pr_earn_boostly / pr_earn_boostly_check
