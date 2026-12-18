@@ -1,0 +1,15 @@
+name: Casino Hub Smoke
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: vana30421-cpu/botfactory
+          token: ${{ secrets.GH_TOKEN }}
+      - run: node --check creatorbot_topup_fixed.js && node tests/casino.test.cjs
+      - run: git clone -q https://github.com/vana30421-cpu/BOTFACTORY-OC.git oc && python3 oc/scripts/casino_smoke.py creatorbot_topup_fixed.js
