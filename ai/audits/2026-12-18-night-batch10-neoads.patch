@@ -1,0 +1,29 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -46213,7 +46213,7 @@
+ 
+     isTaskServiceEnabled(botConfig, service) {
+         if (service === "mgram") return botConfig?.MGRAM_API_KEY ? botConfig?.OP_MGRAM_ENABLED !== false : false;
+-        const map = { tgrass: "TASK_TGRASS_ENABLED", tggrass: "TASK_TGRASS_ENABLED", flyer: "TASK_FLYER_ENABLED", subgram: "TASK_SUBGRAM_ENABLED", bothub: "TASK_BOTHUB_ENABLED", taskfly: "TASK_TASKFLY_ENABLED", piarflow: "TASK_PIARFLOW_ENABLED", trafsly: "TRAFSLY_TASK_TOKEN", flowlinks: "TASK_FLOWLINKS_ENABLED", flowly: "TASK_FLOWLY_ENABLED", trafix: "TASK_TRAFIX_ENABLED", axionna: "TASK_AXIONNA_ENABLED", hiviews: "TASK_HIVIEWS_ENABLED", freead: "TASK_FREEAD_ENABLED", pulsar: "TASK_PULSAR_ENABLED", neoads: "TASK_NEODS_ENABLED", darkboost: "TASK_DARKBOOST_ENABLED" };
++        const map = { tgrass: "TASK_TGRASS_ENABLED", tggrass: "TASK_TGRASS_ENABLED", flyer: "TASK_FLYER_ENABLED", subgram: "TASK_SUBGRAM_ENABLED", bothub: "TASK_BOTHUB_ENABLED", taskfly: "TASK_TASKFLY_ENABLED", piarflow: "TASK_PIARFLOW_ENABLED", trafsly: "TRAFSLY_TASK_TOKEN", flowlinks: "TASK_FLOWLINKS_ENABLED", flowly: "TASK_FLOWLY_ENABLED", trafix: "TASK_TRAFIX_ENABLED", axionna: "TASK_AXIONNA_ENABLED", hiviews: "TASK_HIVIEWS_ENABLED", freead: "TASK_FREEAD_ENABLED", pulsar: "TASK_PULSAR_ENABLED", neoads: "TASK_NEOADS_ENABLED", darkboost: "TASK_DARKBOOST_ENABLED" };
+         const key = map[service];
+         if (!key) return false;
+         if (service === "trafsly") return !!botConfig.TRAFSLY_TASK_TOKEN;
+@@ -46283,7 +46283,7 @@
+         return p[source] !== undefined ? p[source] : 3;
+     },
+     isIntegrationActive(botConfig, service) {
+-        const map = { tgrass: "INTEGRATION_TGRASS_ACTIVE", flyer: "INTEGRATION_FLYER_ACTIVE", subgram: "INTEGRATION_SUBGRAM_ACTIVE", bothub: "INTEGRATION_BOTHUB_ACTIVE", piarflow: "INTEGRATION_PIARFLOW_ACTIVE", trafsly: "INTEGRATION_TRAFSLY_ACTIVE", mgram: "INTEGRATION_MGRAM_ACTIVE", flowlinks: "INTEGRATION_FLOWLINKS_ACTIVE", flowly: "INTEGRATION_FLOWLY_ACTIVE", trafix: "INTEGRATION_TRAFIX_ACTIVE", axionna: "INTEGRATION_AXIONNA_ACTIVE", hiviews: "INTEGRATION_HIVIEWS_ACTIVE", freead: "INTEGRATION_FREEAD_ACTIVE", pulsar: "INTEGRATION_PULSAR_ACTIVE", neoads: "INTEGRATION_NEODS_ACTIVE", darkboost: "INTEGRATION_DARKBOOST_ACTIVE" };
++        const map = { tgrass: "INTEGRATION_TGRASS_ACTIVE", flyer: "INTEGRATION_FLYER_ACTIVE", subgram: "INTEGRATION_SUBGRAM_ACTIVE", bothub: "INTEGRATION_BOTHUB_ACTIVE", piarflow: "INTEGRATION_PIARFLOW_ACTIVE", trafsly: "INTEGRATION_TRAFSLY_ACTIVE", mgram: "INTEGRATION_MGRAM_ACTIVE", flowlinks: "INTEGRATION_FLOWLINKS_ACTIVE", flowly: "INTEGRATION_FLOWLY_ACTIVE", trafix: "INTEGRATION_TRAFIX_ACTIVE", axionna: "INTEGRATION_AXIONNA_ACTIVE", hiviews: "INTEGRATION_HIVIEWS_ACTIVE", freead: "INTEGRATION_FREEAD_ACTIVE", pulsar: "INTEGRATION_PULSAR_ACTIVE", neoads: "INTEGRATION_NEOADS_ACTIVE", darkboost: "INTEGRATION_DARKBOOST_ACTIVE" };
+         if (service === "trafsly") return !!botConfig.TRAFSLY_TASK_TOKEN;
+         if (service === "mgram") return !!(botConfig.MGRAM_API_KEY || botConfig.MGRAM_TASKS_KEY || env?.MGRAM_API_KEY || env?.MGRAM_TASKS_API_KEY);
+         if (["flowlinks", "flowly", "trafix", "axionna", "hiviews", "freead", "pulsar", "neoads", "darkboost"].includes(service)) {
+@@ -46300,7 +46300,7 @@
+         return apiField && botConfig[apiField] ? true : false;
+     },
+     getServiceReward(botConfig, service) {
+-        const rewards = { tgrass: botConfig.REWARD_TGRASS, tggrass: botConfig.REWARD_TGRASS, flyer: botConfig.REWARD_FLYER, subgram: botConfig.REWARD_SUBGRAM, bothub: botConfig.REWARD_BOTHUB, taskfly: botConfig.REW_SUB, piarflow: botConfig.REW_SUB, trafsly: botConfig.CREATORY_REWARD_PER_SUB || 0.60, mgram: botConfig.REWARD_MGRAM || 0.2, flowlinks: botConfig.REWARD_FLOWLINKS || botConfig.REW_SUB || 0.2, flowly: botConfig.REWARD_FLOWLY || botConfig.REW_SUB || 0.2, trafix: botConfig.REWARD_TRAFIX || botConfig.REW_SUB || 0.2, axionna: botConfig.REWARD_AXIONNA || botConfig.REW_SUB || 0.2, hiviews: botConfig.REWARD_HIVIEWS || botConfig.REW_SUB || 0.2, freead: botConfig.REWARD_FREEAD || botConfig.REW_SUB || 0.2, pulsar: botConfig.REWARD_PULSAR || botConfig.REW_SUB || 0.2, neoads: botConfig.REWARD_NEODS || botConfig.REW_SUB || 0.2, darkboost: botConfig.REWARD_DARKBOOST || botConfig.REW_SUB || 0.2 };
++        const rewards = { tgrass: botConfig.REWARD_TGRASS, tggrass: botConfig.REWARD_TGRASS, flyer: botConfig.REWARD_FLYER, subgram: botConfig.REWARD_SUBGRAM, bothub: botConfig.REWARD_BOTHUB, taskfly: botConfig.REW_SUB, piarflow: botConfig.REW_SUB, trafsly: botConfig.CREATORY_REWARD_PER_SUB || 0.60, mgram: botConfig.REWARD_MGRAM || 0.2, flowlinks: botConfig.REWARD_FLOWLINKS || botConfig.REW_SUB || 0.2, flowly: botConfig.REWARD_FLOWLY || botConfig.REW_SUB || 0.2, trafix: botConfig.REWARD_TRAFIX || botConfig.REW_SUB || 0.2, axionna: botConfig.REWARD_AXIONNA || botConfig.REW_SUB || 0.2, hiviews: botConfig.REWARD_HIVIEWS || botConfig.REW_SUB || 0.2, freead: botConfig.REWARD_FREEAD || botConfig.REW_SUB || 0.2, pulsar: botConfig.REWARD_PULSAR || botConfig.REW_SUB || 0.2, neoads: botConfig.REWARD_NEOADS || botConfig.REWARD_NEODS || botConfig.REW_SUB || 0.2, darkboost: botConfig.REWARD_DARKBOOST || botConfig.REW_SUB || 0.2 };
+         return rewards[service] || botConfig.REW_SUB || 0.2;
+     },
+     async logTaskServiceError(chatId, token, service, error, details = "") {
