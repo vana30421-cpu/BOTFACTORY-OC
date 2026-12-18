@@ -1,0 +1,12 @@
+name: button-smoke-15min
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch: {}
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check staging worker alive
+        run: python3 scripts/button_smoke.py

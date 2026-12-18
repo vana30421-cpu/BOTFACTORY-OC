@@ -22,3 +22,7 @@
 - Старший состав (executive): 14
 - Департаменты (20): 96
 - Всего: 110
+
+## Рост 21:00 (18.12)
+- +Button Smoke Agent (devops): ai/agents/devops/button-smoke-agent.md — живой smoke staging каждые 15 мин.
+- Всего: 117.
