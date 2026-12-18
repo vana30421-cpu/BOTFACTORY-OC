@@ -1,0 +1,64 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -5504,6 +5504,61 @@
+ 
+ 
+ 
++            // --- НАПОМИНАНИЕ ЗА 2 ЧАСА ДО КОНЦА УДЕРЖАНИЯ ПОДПИСКИ ---
++            try {
++                const _tgUserId = String(row.userId).split('_').pop();
++                const _TWOH = 2 * 60 * 60 * 1000;
++                if (u.activeSubs && u.activeSubs.length) {
++                    for (const _sub of u.activeSubs) {
++                        if (!_sub || !_sub.botToken || !_sub.expireAt) continue;
++                        const _end = Number(_sub.expireAt);
++                        if (!Number.isFinite(_end)) continue;
++                        if (_sub.holdReminded) continue;
++                        if (now >= _end - _TWOH && now < _end) {
++                            try {
++                                await fetch(`https://api.telegram.org/bot${_sub.botToken}/sendMessage`, {
++                                    method: 'POST', headers: { 'Content-Type': 'application/json' },
++                                    body: JSON.stringify({
++                                        chat_id: _tgUserId,
++                                        text: '⏳ <b>Не отписывайся ещё 2 ч</b>, задание скоро закроется.',
++                                        parse_mode: 'HTML',
++                                        reply_markup: { inline_keyboard: [[{ text: '📋 Статус задания', callback_data: 'pr_earn_tasks' }]] }
++                                    })
++                                } catch (e) {}
++                                _sub.holdReminded = true;
++                                changed = true;
++                            }
++                        }
++                    }
++                }
++                if (u.activeTaskSubs && u.activeTaskSubs.length) {
++                    for (const _ts of u.activeTaskSubs) {
++                        if (!_ts || !ts.notToken || !_ts.completedAt) continue;
++                        const _end2 = Number(_ts.notCompletedAt) + 86400000;
++                        if (!Number.isFinite(_end2)) continue;
++                        if (_ts.holdReminded) continue;
++                        if (now >= _end2 - _TWOH && now < _end2) {
++                            try {
++                                await fetch(`https://api.telegram.org/bot${_ts.botToken}/sendMessage`, {
++                                    method: 'POST', headers: { 'Content-Type': 'application/json' },
++                                    body: JSON.stringify({
++                                        chat_id: _tgUserId,
++                                        text: '⏳ <b>Не отп�hсыванся ѵщѝ 2 ч?//b>, задание скоро закроется※,
++                                        parse_mode: 'HTML',
++                                        reply_markup: { inline_keyboard: [[{ text: '📋 Статус задания', callback_data: 'ext_tasks_pending' }]] }
++                                    })
++                                });
++                                _ts.holdReminded = true;
++                                changed = true;
++                            } catch (e) {}
++                        }
++                    }
++                }
++                if (changed) {
++                    await database.prepare("UPDATE creators SET data = ? WHERE userId = ?").bind(JSON.stringify(u), row.userId).run();
++                }
++            } catch (e) {}
++
+             // --- ПРОВЕРКА ОТПИСОК ОТ PIARFLOW + TRAFSLY КАНАЛОВ (ОДИН ПРОХОД ВМЕСТО ДВУХ) ---
+             try {
+                 const sysGlobPF = await this.getDBUser("SYSTEM_GLOBAL", env);
