@@ -34,3 +34,7 @@
 ## Рост 22:00 (18.12)
 - +Webhook Integrations Agent (engineering): ai/agents/engineering/webhook-integrations-agent.md — вебхуки отписок и Boostly.
 - Всего: 118.
+
+## Рост 23:00 (18.12)
+- +Menu Entry Guardian Agent (design): ai/agents/design/menu-entry-guardian-agent.md — все входы открывают новый дизайн.
+- Всего: 119.

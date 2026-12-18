@@ -1,0 +1,32 @@
+name: main-syntax-15min
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check syntax of main bot code
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/main_syntax_check.py
+      - name: Commit check result
+        if: always()
+        run: |
+          git config user.name "BOTFACTORY syntax"
+          git config user.email "botfactory-syntax@users.noreply.github.com"
+          git add ai/memory/growth/main-syntax-check.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "syntax-check: $(date -u +%H:%MZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 3
+          done
+          exit 1
