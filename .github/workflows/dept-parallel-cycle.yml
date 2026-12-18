@@ -1,0 +1,76 @@
+name: dept-parallel-cycle
+
+# Каждые 15 минут все 20 департаментов и CEO работают одновременно (матрица jobs).
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  department:
+    name: dept-${{ matrix.department }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        department:
+          - ai-engineering
+          - customer-success
+          - data
+          - design
+          - devops
+          - documentation
+          - engineering
+          - finance
+          - hardware
+          - hr
+          - investor-relations
+          - legal
+          - marketing
+          - operations
+          - post-launch
+          - product
+          - research
+          - sales
+          - security
+          - strategy
+    steps:
+      - uses: actions/checkout@v4
+      - name: Department runner
+        run: python3 scripts/dept_runner.py "${{ matrix.department }}"
+      - name: Commit department report
+        run: |
+          git config user.name "BOTFACTORY dept runner"
+          git config user.email "botfactory-dept@users.noreply.github.com"
+          git add ai/orchestration/dept-reports || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "dept cycle: ${{ matrix.department }} ($(date -u +%H:%MZ))"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 3
+          done
+          echo "push failed"; exit 1
+
+  ceo:
+    name: ceo-control
+    needs: department
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: CEO summary and control
+        run: python3 scripts/dept_runner.py ceo
+      - name: Commit CEO summary
+        run: |
+          git config user.name "BOTFACTORY dept runner"
+          git config user.email "botfactory-dept@users.noreply.github.com"
+          git add ai/orchestration/dept-reports || true
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "dept cycle: CEO summary ($(date -u +%H:%MZ))"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 3
+          done
+          echo "push failed"; exit 1
