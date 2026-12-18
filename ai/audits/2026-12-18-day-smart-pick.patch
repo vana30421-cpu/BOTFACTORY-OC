@@ -1,0 +1,6 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -33306,6 +33306,7 @@
+                 [{ text: `📝 Задания + ${cur}`, callback_data: "pr_earn_tasks" }],
++                [{ text: `🎯 Умный подбор`, callback_data: "pr_earn_smart" }],
+                 ...(botConfig.PARTNER_TASKS_ENABLED !== false ? [[{ text: "🤝 Задания от партнёров", callback_data: "pr_partner_tasks" }]] : []),
