@@ -1,0 +1,15 @@
+--- a/creatorbot_topup_fixed.js
++++ b/creatorbot_topup_fixed.js
+@@ -12578,12 +12578,8 @@
+                 name="🎰 ML-бот"; price=100; oldPrice="199"; ex=cfg.exML||"ML_Example_Bot"; 
+                 desc=cfg.descML || "🤖 <b>ML-бот</b> — ...";
+                 } else if (tpl === "casino") { 
+-                    if (!CREATOR_CONFIG.ADMIN_IDS?.includes(String(userId))) { // 🔒 только админам
+-                        const _nl = cfg.NEWS_LINK || cfg.NOTIFY_CHANNEL || "";
+-                        return await this.editMsg(chatId, messageId, `🎰 <b>Казино — в разработке</b>\n\nШаблон скоро будет доступен.\n${_nl ? `📢 Следите за релизом в канале новостей: ${_nl}` : "📢 Следите за новостями в канале новостей."}`, token, { inline_keyboard: [[{ text: "⬅️ Назад", callback_data: "order_bot" }]] });
+-                    }
+-                    name="🎰 Казино"; price=100; oldPrice="199"; ex=cfg.exCasino||"Casino_Example_Bot"; 
+-                    desc=cfg.descCasino || "🎰 <b>Казино</b> — азартный бот с играми и системой выплат.";
++                    name="🎰 Казино"; price=cfg.priceCasino||100; oldPrice="199"; ex=cfg.exCasino||"Casino_Example_Bot"; 
++                    desc=cfg.descCasino || "🎰 <b>Казино</b> — азартный бот с играми (кубик, crash, слоты) и системой выплат.";
+                 }
