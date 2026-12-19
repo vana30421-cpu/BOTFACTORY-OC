@@ -53,3 +53,8 @@
 - +Ad Window Watchdog Agent (operations): ai/agents/operations/ad-window-watchdog-agent.md — проверка окна рекламы до кликов, не более 1 попытки за цикл при «окно устарело».
 - +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /app, /widget/28.png) за один запуск.
 - Всего: 127.
+
+## Рост 16:00 (19.12)
+- +Data Restore Agent (devops): ai/agents/devops/data-restore-agent.md — проверка отката D1 из бэкапа на копии.
+- +автоматизация .github/workflows/speed-plus-10-15min.yml — проверка скорости +10%/час каждые 15 минут с записью истории.
+- Всего: 128.
