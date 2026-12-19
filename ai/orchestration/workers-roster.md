@@ -95,3 +95,7 @@
 ## Рост 23:00 (19.12)
 - +Telegram Callback Doctor (devops): ai/agents/devops/telegram-callback-doctor-agent.md — ни одно нажатие не остаётся без ответа.
 - Всего: 136.
+
+## Рост 00:00 (20.12)
+- +Health Verifier (qa): ai/agents/qa/health-verifier-agent.md — внешние ответы воркера и кэш.
+- Всего: 137.
