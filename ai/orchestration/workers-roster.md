@@ -87,3 +87,7 @@
 ## Рост 21:30 (19.12, вне :00 по новому правилу пачек)
 - +Batch Composer (operations): ai/agents/operations/batch-composer-agent.md — каждые 25 минут сам собирает пачку минимум из 10 задач по 12 типам задач Егора.
 - Всего: 134.
+
+## Рост 22:00 (19.12)
+- +Callback Live Checker (qa): ai/agents/qa/callback-live-checker-agent.md + tools/live-click.cjs (нажатие без веб-телеграма).
+- Всего: 135.
