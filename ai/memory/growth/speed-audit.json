@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T15:01:21.844510+00:00",
+  "checked_at": "2026-12-19T15:15:39.730072+00:00",
   "goal_10pct_next_hour": 16,
   "prev_hour": 14,
   "long_goal": 88,
@@ -7,11 +7,11 @@
   "repos": [
     [
       "vana30421-cpu/BOTFACTORY-OC",
-      7
+      8
     ],
     [
       "vana30421-cpu/botfactory",
-      7
+      6
     ]
   ],
   "status": "BELOW_GOAL"
