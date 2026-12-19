@@ -73,3 +73,8 @@
 - +Requests Screen Designer (product): ai/agents/product/requests-screen-designer-agent.md — проектирует экран «Заявки» для админа: список, фильтры, карточка, поиск по номеру.
 - +автоматизация tools/suite-check.cjs — один прогон всех тестов Creator (ui, manage-rich, casino, tech-mode, earn-unsub, invoice-flows) с кратким итогом.
 - Всего: 131.
+
+## Рост 20:00 (19.12)
+- +Webhook Delivery Auditor (devops): ai/agents/devops/webhook-delivery-auditor-agent.md — каждый цикл проверяет, что вебхук бота принимает message и callback_query.
+- +автоматизация tools/webhook-delivery-check.cjs — таблица по ботам: allowed_updates, pending, last_error, ok; exit 1 при отклонении.
+- Всего: 132.
