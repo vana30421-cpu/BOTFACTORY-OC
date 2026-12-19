@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-19T14:01:51.046171+00:00",
+  "checked_at": "2026-12-19T14:20:46.572278+00:00",
   "goal_10pct_next_hour": 17,
   "prev_hour": 15,
   "long_goal": 88,
-  "real_commits_last_hour": 12,
+  "real_commits_last_hour": 11,
   "repos": [
     [
       "vana30421-cpu/BOTFACTORY-OC",
-      8
+      5
     ],
     [
       "vana30421-cpu/botfactory",
-      4
+      6
     ]
   ],
   "status": "BELOW_GOAL"
