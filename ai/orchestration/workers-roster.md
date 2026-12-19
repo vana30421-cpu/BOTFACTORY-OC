@@ -99,3 +99,7 @@
 ## Рост 00:00 (20.12)
 - +Health Verifier (qa): ai/agents/qa/health-verifier-agent.md — внешние ответы воркера и кэш.
 - Всего: 137.
+
+## Рост 01:00 (20.12)
+- +Screen Live Verifier (qa): ai/agents/qa/screen-live-verifier-agent.md — экран считается готовым после живого нажатия.
+- Всего: 138.
