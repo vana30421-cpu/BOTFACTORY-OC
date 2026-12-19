@@ -91,3 +91,7 @@
 ## Рост 22:00 (19.12)
 - +Callback Live Checker (qa): ai/agents/qa/callback-live-checker-agent.md + tools/live-click.cjs (нажатие без веб-телеграма).
 - Всего: 135.
+
+## Рост 23:00 (19.12)
+- +Telegram Callback Doctor (devops): ai/agents/devops/telegram-callback-doctor-agent.md — ни одно нажатие не остаётся без ответа.
+- Всего: 136.
