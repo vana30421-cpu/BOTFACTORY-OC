@@ -48,3 +48,8 @@
 - +Full Suite Agent (qa): ai/agents/qa/full-suite-agent.md — полный регресс всех тестов Creator.
 - +автоматизация full-suite-30min.yml — полный набор тестов каждые 30 минут.
 - Всего: 126.
+
+## Рост 15:00 (19.12)
+- +Ad Window Watchdog Agent (operations): ai/agents/operations/ad-window-watchdog-agent.md — проверка окна рекламы до кликов, не более 1 попытки за цикл при «окно устарело».
+- +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /app, /widget/28.png) за один запуск.
+- Всего: 127.
