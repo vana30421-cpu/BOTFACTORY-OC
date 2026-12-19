@@ -43,3 +43,8 @@
 - +Telegram Tasks Agent (operations): ai/agents/operations/telegram-tasks-agent.md — задания и отписки Telegram-ботов, фиксация блокеров.
 - +автоматизация staging-health-15min.yml — проверка /, /mini, /app и /mini-api/me каждые 15 минут.
 - Всего: 125.
+
+## Рост 10:00 (19.12)
+- +Full Suite Agent (qa): ai/agents/qa/full-suite-agent.md — полный регресс всех тестов Creator.
+- +автоматизация full-suite-30min.yml — полный набор тестов каждые 30 минут.
+- Всего: 126.

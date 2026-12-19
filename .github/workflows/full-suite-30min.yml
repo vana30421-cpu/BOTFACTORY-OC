@@ -1,0 +1,22 @@
+name: Full Suite 30min
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+jobs:
+  suite:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: vana30421-cpu/botfactory
+          token: ${{ secrets.GH_TOKEN }}
+      - name: Full regression
+        run: |
+          set -e
+          node --check creatorbot_topup_fixed.js
+          node tests/creator2/ui.test.cjs
+          node tests/creator2/creator-rich-buttons.test.cjs
+          node tests/creator2/button_audit.test.cjs
+          node tests/creator2/mini-app.test.cjs
+          node tests/casino.test.cjs
