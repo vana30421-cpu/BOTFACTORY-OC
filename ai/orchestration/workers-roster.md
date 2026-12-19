@@ -68,3 +68,8 @@
 - +Invoice Expiry Watchdog (finance): ai/agents/finance/invoice-expiry-watchdog-agent.md — следит, что каждый неоплаченный счёт через 60 минут даёт админу сообщение с номером, и что номер есть во всех потоках.
 - +автоматизация tools/invoice-flows-check.cjs — проверяет в коде, что все потоки счетов пишут в creator_invoices и показывают номер.
 - Всего: 130.
+
+## Рост 19:00 (19.12)
+- +Requests Screen Designer (product): ai/agents/product/requests-screen-designer-agent.md — проектирует экран «Заявки» для админа: список, фильтры, карточка, поиск по номеру.
+- +автоматизация tools/suite-check.cjs — один прогон всех тестов Creator (ui, manage-rich, casino, tech-mode, earn-unsub, invoice-flows) с кратким итогом.
+- Всего: 131.
