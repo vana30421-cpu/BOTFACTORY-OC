@@ -4,7 +4,7 @@ import json, os, urllib.request, datetime
 
 REPOS = ["vana30421-cpu/BOTFACTORY-OC", "vana30421-cpu/botfactory"]
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-GOAL = 54  # планка 18.12.2026: ×1.5 к прошлой цели 24 задачи/час
+GOAL = 88  # планка 19.12.2026: ×2 к 44 задачам/час (22 задачи за 15 минут)
 
 
 def get(url):
