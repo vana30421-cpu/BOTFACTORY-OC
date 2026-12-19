@@ -63,3 +63,8 @@
 - +Widget Watermark QA (design): ai/agents/design/widget-watermark-qa-agent.md — проверка, что водяные знаки BOTFACTORY и FORNAVE есть на виджете и читаются на фоне.
 - +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging и проверяет размер и наличие полосы водяных знаков.
 - Всего: 129.
+
+## Рост 18:00 (19.12)
+- +Invoice Expiry Watchdog (finance): ai/agents/finance/invoice-expiry-watchdog-agent.md — следит, что каждый неоплаченный счёт через 60 минут даёт админу сообщение с номером, и что номер есть во всех потоках.
+- +автоматизация tools/invoice-flows-check.cjs — проверяет в коде, что все потоки счетов пишут в creator_invoices и показывают номер.
+- Всего: 130.
