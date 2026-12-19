@@ -83,3 +83,7 @@
 - +Web Login QA (qa): ai/agents/qa/web-login-qa-agent.md — проверяет, что веб-версия не висит на «Загрузка профиля...» без входа.
 - +автоматизация tools/web-login-check.cjs — 10 проверок /mini и /mini-api без токена, exit 1 при провале.
 - Всего: 133.
+
+## Рост 21:30 (19.12, вне :00 по новому правилу пачек)
+- +Batch Composer (operations): ai/agents/operations/batch-composer-agent.md — каждые 25 минут сам собирает пачку минимум из 10 задач по 12 типам задач Егора.
+- Всего: 134.
