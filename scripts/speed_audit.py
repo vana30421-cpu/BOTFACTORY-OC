@@ -22,8 +22,23 @@ for repo in REPOS:
     total += n
     rows.append((repo, n))
 
-status = "OK" if total >= GOAL else "BELOW_GOAL"
-out = {"checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(), "goal": GOAL, "real_commits_last_hour": total, "repos": rows, "status": status}
+# Цель Егора 19.12.2026: каждый час реальная скорость +10% к прошлому часу.
+now = datetime.datetime.now(datetime.timezone.utc)
+hour_key = now.strftime("%Y-%m-%dT%H")
+hist_path = "ai/memory/growth/speed-history.json"
+try:
+    hist = json.load(open(hist_path)) if os.path.exists(hist_path) else {}
+except Exception:
+    hist = {}
+prev_vals = [v for k, v in hist.items() if k < hour_key and v > 0]
+prev_hour = prev_vals[-1] if prev_vals else 10
+target_10pct = -(-prev_hour * 110 // 100)  # ceil(+10%)
+status = "OK" if total >= target_10pct else "BELOW_GOAL"
+out = {"checked_at": now.isoformat(), "goal_10pct_next_hour": target_10pct, "prev_hour": prev_hour, "long_goal": GOAL,
+       "real_commits_last_hour": total, "repos": rows, "status": status}
 print(json.dumps(out, ensure_ascii=False))
 with open("ai/memory/growth/speed-audit.json", "w") as f:
     json.dump(out, f, ensure_ascii=False, indent=2)
+hist[hour_key] = max(total, hist.get(hour_key, 0))
+with open(hist_path, "w") as f:
+    json.dump(dict(sorted(hist.items())), f, ensure_ascii=False, indent=2)
