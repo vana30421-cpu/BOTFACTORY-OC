@@ -103,3 +103,7 @@
 ## Рост 01:00 (20.12)
 - +Screen Live Verifier (qa): ai/agents/qa/screen-live-verifier-agent.md — экран считается готовым после живого нажатия.
 - Всего: 138.
+
+## Рост 02:00 (20.12)
+- +Earn Anti-Fraud (product): ai/agents/product/earn-antifraud-agent.md.
+- Всего: 139.
