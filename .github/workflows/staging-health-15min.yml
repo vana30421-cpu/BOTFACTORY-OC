@@ -1,0 +1,20 @@
+name: Staging Health
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check staging endpoints
+        run: |
+          set -e
+          for p in / /mini /app; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "https://creatorbot-test.vana30421.workers.dev$p")
+            echo "$p -> $code"
+            test "$code" = "200"
+          done
+          code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 -X POST "https://creatorbot-test.vana30421.workers.dev/mini-api/me")
+          echo "POST /mini-api/me -> $code"
+          test "$code" = "200"

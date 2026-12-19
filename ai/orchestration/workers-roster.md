@@ -38,3 +38,8 @@
 ## Рост 23:00 (18.12)
 - +Menu Entry Guardian Agent (design): ai/agents/design/menu-entry-guardian-agent.md — все входы открывают новый дизайн.
 - Всего: 119.
+
+## Рост 08:00 (19.12)
+- +Telegram Tasks Agent (operations): ai/agents/operations/telegram-tasks-agent.md — задания и отписки Telegram-ботов, фиксация блокеров.
+- +автоматизация staging-health-15min.yml — проверка /, /mini, /app и /mini-api/me каждые 15 минут.
+- Всего: 125.
