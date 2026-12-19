@@ -78,3 +78,8 @@
 - +Webhook Delivery Auditor (devops): ai/agents/devops/webhook-delivery-auditor-agent.md — каждый цикл проверяет, что вебхук бота принимает message и callback_query.
 - +автоматизация tools/webhook-delivery-check.cjs — таблица по ботам: allowed_updates, pending, last_error, ok; exit 1 при отклонении.
 - Всего: 132.
+
+## Рост 21:00 (19.12)
+- +Web Login QA (qa): ai/agents/qa/web-login-qa-agent.md — проверяет, что веб-версия не висит на «Загрузка профиля...» без входа.
+- +автоматизация tools/web-login-check.cjs — 10 проверок /mini и /mini-api без токена, exit 1 при провале.
+- Всего: 133.
