@@ -32,7 +32,7 @@ except Exception:
     hist = {}
 prev_vals = [v for k, v in hist.items() if k < hour_key and v > 0]
 prev_hour = prev_vals[-1] if prev_vals else 10
-target_10pct = -(-prev_hour * 110 // 100)  # ceil(+10%)
+target_10pct = -(-prev_hour * 11 // 10)  # ceil(+10%)
 status = "OK" if total >= target_10pct else "BELOW_GOAL"
 out = {"checked_at": now.isoformat(), "goal_10pct_next_hour": target_10pct, "prev_hour": prev_hour, "long_goal": GOAL,
        "real_commits_last_hour": total, "repos": rows, "status": status}
