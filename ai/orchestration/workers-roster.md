@@ -58,3 +58,8 @@
 - +Data Restore Agent (devops): ai/agents/devops/data-restore-agent.md — проверка отката D1 из бэкапа на копии.
 - +автоматизация .github/workflows/speed-plus-10-15min.yml — проверка скорости +10%/час каждые 15 минут с записью истории.
 - Всего: 128.
+
+## Рост 17:00 (19.12)
+- +Widget Watermark QA (design): ai/agents/design/widget-watermark-qa-agent.md — проверка, что водяные знаки BOTFACTORY и FORNAVE есть на виджете и читаются на фоне.
+- +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging и проверяет размер и наличие полосы водяных знаков.
+- Всего: 129.
