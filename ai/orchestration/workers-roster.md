@@ -152,3 +152,7 @@
 ## Рост 15:00 (20.12)
 - +Screen Smoke Agent (qa): ai/agents/qa/screen-smoke-agent.md, tools/log-deploy.sh.
 - Всего: 150.
+
+## Рост 16:00 (20.12)
+- +Earn Screens QA (qa): ai/agents/qa/earn-screens-qa-agent.md, tools/check-earn-screens.cjs.
+- Всего: 151.
