@@ -163,6 +163,10 @@
 - +Earn Report Agent (customer-success): отчёт по подпискам из telegram/*.json, автоматизация tools/subs-report.cjs.
 - Всего: 153.
 
+## Рост 03:00 (20.12)
+- +Button-Smoke Agent (qa): после каждого деплоя жмёт 20 ключевых экранов на staging и пишет, где текст «Ошибка»; автоматизация tools/button-smoke.cjs.
+- Всего: 155.
+
 ## Рост 20:00 (20.12)
 - +Next Fix Agent (engineering): tools/next-fixes.cjs выдаёт по одной находке на департамент для блока правок.
 - Всего: 154.
