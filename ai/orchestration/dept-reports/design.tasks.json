@@ -1,22 +1,21 @@
 {
- "at": "2026-12-20T20:16+03:00",
+ "at": "2026-12-20T20:45+03:00",
  "department": "design",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. PNG упоминаний: 21; creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath.match(/^\\/widget\\/(\\d+)\\.png$/);; tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);; oc-repo/ai/orchestration/workers-roster.md:54: PNG widget fallback — - +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /; oc-repo/ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging; oc-repo/ai/orchestration/dept-reports/design.md:17: PNG widget fallback — - creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath; ASCII/emoji таблиц: 20; Много ASCII-таблиц: 20; ai/agents/design/ux-research-agent.md: запрет PNG fallback",
- "checked_files": 104,
- "checked_lines": 439506,
- "found": 20,
+ "finding": "модель недоступна, реальных задач 0. PNG упоминаний: 17; tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);; tools/cycle-fast-check.cjs:11: PNG widget fallback — ['GET /widget/28.png', ''],; ai/agents/qa/web-login-qa-agent.md:14: PNG widget fallback — 5. Виджет `/widget/<globalId>.png` по-прежнему 200.; ai/agents/design/widget-watermark-qa-agent.md:6: PNG widget fallback — 1. Скачать staging /widget/<id>.png и проверить, что PNG 840x520 и отдаёт 200.; ai/memory/cycles/2026-12-19-1500.md:10: PNG widget fallback — - `tools/cycle-fast-check.cjs`: GET / 200, /mini 200, /app 200, /widget/28.png 2; ASCII/emoji таблиц: 0; ai/agents/design/ux-research-agent.md: запрет PNG fallback",
+ "checked_files": 11,
+ "checked_lines": 349,
+ "found": 17,
  "files_changed": 1,
  "findings": [
-  "PNG упоминаний: 21",
-  "creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath.match(/^\\/widget\\/(\\d+)\\.png$/);",
+  "PNG упоминаний: 17",
   "tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);",
-  "oc-repo/ai/orchestration/workers-roster.md:54: PNG widget fallback — - +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /",
-  "oc-repo/ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging",
-  "oc-repo/ai/orchestration/dept-reports/design.md:17: PNG widget fallback — - creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath",
-  "ASCII/emoji таблиц: 20",
-  "Много ASCII-таблиц: 20",
+  "tools/cycle-fast-check.cjs:11: PNG widget fallback — ['GET /widget/28.png', ''],",
+  "ai/agents/qa/web-login-qa-agent.md:14: PNG widget fallback — 5. Виджет `/widget/<globalId>.png` по-прежнему 200.",
+  "ai/agents/design/widget-watermark-qa-agent.md:6: PNG widget fallback — 1. Скачать staging /widget/<id>.png и проверить, что PNG 840x520 и отдаёт 200.",
+  "ai/memory/cycles/2026-12-19-1500.md:10: PNG widget fallback — - `tools/cycle-fast-check.cjs`: GET / 200, /mini 200, /app 200, /widget/28.png 2",
+  "ASCII/emoji таблиц: 0",
   "ai/agents/design/ux-research-agent.md: запрет PNG fallback"
  ]
 }

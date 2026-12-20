@@ -1,6 +1,6 @@
 # Отчёт департамента post-launch
 
-- Время (МСК): 2026-12-20 20:16
+- Время (МСК): 2026-12-20 20:45
 - Ролей в департаменте: 11
 - Задач в очереди: 0
 - Проверено файлов: 1
@@ -14,11 +14,11 @@ Post-launch: 1 файлов, 151 строк, находок 0.
 
 ## Находки (файл:строка)
 - CHANGELOG.md: 151 строк
-- Упоминаний version: 10
+- Упоминаний version: 9
 - CHANGELOG.md: post-launch checklist updated
 
 ## Задачи в работу
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. CHANGELOG.md: 151 строк; Упоминаний version: 10; CHANGELOG.md: post-launch checklist updated
+модель недоступна, реальных задач 0. CHANGELOG.md: 151 строк; Упоминаний version: 9; CHANGELOG.md: post-launch checklist updated
