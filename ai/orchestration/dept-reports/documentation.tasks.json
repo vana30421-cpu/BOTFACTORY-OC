@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-20T16:56+03:00",
+ "department": "documentation",
+ "ok": true,
+ "tasks": [
+  {
+   "title": "Создать PROMPT.md для documentation",
+   "why": "нет заполненных промптов по фреймворку",
+   "done_when": "файл ai/agents/documentation/PROMPT.md с 7 пунктами и примером"
+  }
+ ],
+ "finding": "Проверка без модели: ролей 3, PROMPT.md нет, слабых описаний 0, задач в очереди 0."
+}

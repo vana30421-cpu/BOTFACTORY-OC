@@ -1,0 +1,13 @@
+{
+ "at": "2026-12-20T16:56+03:00",
+ "department": "finance",
+ "ok": true,
+ "tasks": [
+  {
+   "title": "Создать PROMPT.md для finance",
+   "why": "нет заполненных промптов по фреймворку",
+   "done_when": "файл ai/agents/finance/PROMPT.md с 7 пунктами и примером"
+  }
+ ],
+ "finding": "Проверка без модели: ролей 6, PROMPT.md нет, слабых описаний 0, задач в очереди 0."
+}
