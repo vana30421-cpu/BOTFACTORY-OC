@@ -1,4 +1,4 @@
-# Задачи департаментов на цикл 2026-12-20 16:56 МСК
+# Задачи департаментов на цикл 2026-12-20 16:57 МСК
 
 - [ai-engineering] Создать PROMPT.md для ai-engineering — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/ai-engineering/PROMPT.md с 7 пунктами и примером)
 - [customer-success] Создать PROMPT.md для customer-success — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/customer-success/PROMPT.md с 7 пунктами и примером)
@@ -10,13 +10,13 @@
 - [finance] Создать PROMPT.md для finance — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/finance/PROMPT.md с 7 пунктами и примером)
 - [hardware] Создать PROMPT.md для hardware — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/hardware/PROMPT.md с 7 пунктами и примером)
 - [hr] Создать PROMPT.md для hr — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/hr/PROMPT.md с 7 пунктами и примером)
-- [investor-relations] Создать PROMPT.md для investor-relations — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/investor-relations/PROMPT.md с 7 пунктами и примером)
+- [investor-relations] Улучшить продукт по направлению investor-relations — проверка чистая, нужна задача на следующий цикл (готово, когда: изменение в разделе Creatora с деплоем на staging)
 - [legal] Создать PROMPT.md для legal — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/legal/PROMPT.md с 7 пунктами и примером)
-- [marketing] Создать PROMPT.md для marketing — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/marketing/PROMPT.md с 7 пунктами и примером)
+- [marketing] Улучшить продукт по направлению marketing — проверка чистая, нужна задача на следующий цикл (готово, когда: изменение в разделе Creatora с деплоем на staging)
 - [operations] Создать PROMPT.md для operations — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/operations/PROMPT.md с 7 пунктами и примером)
 - [post-launch] Создать PROMPT.md для post-launch — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/post-launch/PROMPT.md с 7 пунктами и примером)
 - [product] Создать PROMPT.md для product — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/product/PROMPT.md с 7 пунктами и примером)
-- [research] Создать PROMPT.md для research — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/research/PROMPT.md с 7 пунктами и примером)
-- [sales] Создать PROMPT.md для sales — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/sales/PROMPT.md с 7 пунктами и примером)
+- [research] Улучшить продукт по направлению research — проверка чистая, нужна задача на следующий цикл (готово, когда: изменение в разделе Creatora с деплоем на staging)
+- [sales] Улучшить продукт по направлению sales — проверка чистая, нужна задача на следующий цикл (готово, когда: изменение в разделе Creatora с деплоем на staging)
 - [security] Создать PROMPT.md для security — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/security/PROMPT.md с 7 пунктами и примером)
-- [strategy] Создать PROMPT.md для strategy — нет заполненных промптов по фреймворку (готово, когда: файл ai/agents/strategy/PROMPT.md с 7 пунктами и примером)
+- [strategy] Улучшить продукт по направлению strategy — проверка чистая, нужна задача на следующий цикл (готово, когда: изменение в разделе Creatora с деплоем на staging)
