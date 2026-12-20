@@ -13,7 +13,7 @@ jobs:
       - name: Run live selfcheck
         env:
           SELFCHECK_URL: https://creatorbot-test.vana30421.workers.dev
-          SELFCHECK_KEY: ${{ secrets.SELFCHECK_KEY }}
+          SELFCHECK_KEY: ${{ vars.SELFCHECK_KEY }}
         run: |
           curl -s -m 90 "$SELFCHECK_URL/selfcheck?key=$SELFCHECK_KEY&nc=$RANDOM" -o out.json
           cat out.json
