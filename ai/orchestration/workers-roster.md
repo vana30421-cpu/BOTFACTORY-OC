@@ -158,3 +158,7 @@
 - Всего: 151.
 
 - 152 Cycle Proof Agent — читает PROOF.md, выдаёт «работало деп X/20» и скорость задач/час; автоматизация tools/cycle-proof.cjs в каждом цикле.
+
+## Рост 19:00 (20.12)
+- +Earn Report Agent (customer-success): отчёт по подпискам из telegram/*.json, автоматизация tools/subs-report.cjs.
+- Всего: 153.
