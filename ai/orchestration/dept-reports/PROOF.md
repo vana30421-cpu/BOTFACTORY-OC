@@ -3,3 +3,6 @@
 | Время МСК | Работало деп | Находок | Изменено файлов | Брак |
 |---|---|---|---|---|
 | 2026-12-20 18:22 | 20/20 | 378 | 0 | нет |
+| 2026-12-20 18:25 | 3/20 | 5 | 3 | ai-engineering, customer-success, data, design, devops, documentation, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, research, sales, strategy |
+| 2026-12-20 18:26 | 3/20 | 381 | 3 | ai-engineering, customer-success, data, design, devops, documentation, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, research, sales, strategy |
+| 2026-12-20 18:26 | 3/20 | 381 | 3 | ai-engineering, customer-success, data, design, devops, documentation, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, research, sales, strategy |

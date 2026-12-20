@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "operations",
- "ok": true,
+ "ok": false,
  "tasks": [],
  "finding": "Скриптов (sh+py): 18; Упоминаний cron/таймеров: 20; Лог-файлов: 0",
  "checked_files": 18,
- "checked_lines": 1831,
+ "checked_lines": 1849,
  "found": 0,
  "files_changed": 0,
  "findings": [

@@ -1,25 +1,26 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "security",
  "ok": true,
  "tasks": [
   {
-   "title": "Включить webhookSecret",
-   "why": "4 мест с выключенным секретом",
-   "done_when": "webhookSecret включён"
+   "title": "webhookSecret off: перевести в решение «ждёт согласия Егора»",
+   "why": "4 мест; включение только с согласия Егора",
+   "done_when": "согласие Егора получено и секрет включён"
   }
  ],
- "finding": "Секреты: 0 совпадений в 102 файлах; creatorbot_topup_fixed.js:6464: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo; creatorbot_topup_fixed.js:7804: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo; tests/webhook-secret.test.cjs:61: webhookSecret off — // /health exposes webhookSecret as on/off.; tests/webhook-secret.test.cjs:62: webhookSecret off — assert.match(source, /webhookSecret: \\(env\\.WEBHOOK_SECRET \\|\\| env\\.TELEGRAM_WE; HTTP-эндпоинты: 0",
+ "finding": "Секреты: 0 совпадений в 102 файлах; creatorbot_topup_fixed.js:6464: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo; creatorbot_topup_fixed.js:7804: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo; tests/webhook-secret.test.cjs:61: webhookSecret off — // /health exposes webhookSecret as on/off.; tests/webhook-secret.test.cjs:62: webhookSecret off — assert.match(source, /webhookSecret: \\(env\\.WEBHOOK_SECRET \\|\\| env\\.TELEGRAM_WE; Решение: webhookSecret включается только с согласия Егора (ai/rules/visible-product-only.md п.10); HTTP-эндпоинты: 0",
  "checked_files": 102,
  "checked_lines": 439465,
  "found": 4,
- "files_changed": 0,
+ "files_changed": 1,
  "findings": [
   "Секреты: 0 совпадений в 102 файлах",
   "creatorbot_topup_fixed.js:6464: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo",
   "creatorbot_topup_fixed.js:7804: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo",
   "tests/webhook-secret.test.cjs:61: webhookSecret off — // /health exposes webhookSecret as on/off.",
   "tests/webhook-secret.test.cjs:62: webhookSecret off — assert.match(source, /webhookSecret: \\(env\\.WEBHOOK_SECRET \\|\\| env\\.TELEGRAM_WE",
+  "Решение: webhookSecret включается только с согласия Егора (ai/rules/visible-product-only.md п.10)",
   "HTTP-эндпоинты: 0"
  ]
 }

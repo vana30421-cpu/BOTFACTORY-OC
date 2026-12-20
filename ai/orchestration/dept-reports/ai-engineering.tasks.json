@@ -1,7 +1,7 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "ai-engineering",
- "ok": true,
+ "ok": false,
  "tasks": [
   {
    "title": "Дописать слабые промпты",
@@ -9,13 +9,13 @@
    "done_when": "все промпты >= 80 строк"
   }
  ],
- "finding": "oc-repo/scripts/dept_runner.py:193: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" in line:; Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md",
+ "finding": "oc-repo/scripts/dept_runner.py:201: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" in line:; Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md",
  "checked_files": 210,
  "checked_lines": 8705,
  "found": 194,
  "files_changed": 0,
  "findings": [
-  "oc-repo/scripts/dept_runner.py:193: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" in line:",
+  "oc-repo/scripts/dept_runner.py:201: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" in line:",
   "Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md"
  ]
 }

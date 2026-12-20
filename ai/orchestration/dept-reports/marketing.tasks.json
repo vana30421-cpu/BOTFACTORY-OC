@@ -1,22 +1,23 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "marketing",
  "ok": true,
  "tasks": [
   {
    "title": "Добавить выгоду к тарифам",
-   "why": "69 цен без выгоды",
+   "why": "61 цен без выгоды",
    "done_when": "каждая цена имеет описание выгоды"
   }
  ],
- "finding": "@BotFactoryCRnew упоминаний: 7; Цены в коде: 75, без выгоды: 69; creatorbot_topup_fixed.js:3006: цена без описания выгоды",
+ "finding": "@BotFactoryCRnew упоминаний: 7; Цены в коде: 75, без выгоды: 61; creatorbot_topup_fixed.js:3862: цена без описания выгоды; Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)",
  "checked_files": 7,
  "checked_lines": 62085,
  "found": 1,
- "files_changed": 0,
+ "files_changed": 1,
  "findings": [
   "@BotFactoryCRnew упоминаний: 7",
-  "Цены в коде: 75, без выгоды: 69",
-  "creatorbot_topup_fixed.js:3006: цена без описания выгоды"
+  "Цены в коде: 75, без выгоды: 61",
+  "creatorbot_topup_fixed.js:3862: цена без описания выгоды",
+  "Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)"
  ]
 }

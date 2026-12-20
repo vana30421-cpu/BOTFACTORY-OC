@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "documentation",
- "ok": true,
+ "ok": false,
  "tasks": [],
  "finding": "Markdown-файлов: 1231; README.md есть",
  "checked_files": 1231,
- "checked_lines": 29651,
+ "checked_lines": 29748,
  "found": 0,
  "files_changed": 0,
  "findings": [

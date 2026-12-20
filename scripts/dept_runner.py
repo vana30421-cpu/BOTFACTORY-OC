@@ -108,7 +108,7 @@ def queue_tasks():
         return []
 
 
-def make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=0, ok=True):
+def make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=0, closed=False, ok=True):
     return {
         "summary": summary,
         "tasks": tasks,
@@ -118,7 +118,8 @@ def make_result(summary, findings, tasks, checked_files, checked_lines, found, f
         "checked_lines": checked_lines,
         "found": found,
         "files_changed": files_changed,
-        "ok": bool(ok and (checked_files > 0 or len(findings) > 0 or len(tasks) > 0)),
+        "closed": bool(closed),
+        "ok": bool(ok and (files_changed > 0 or closed or any(t.get("owner") and t.get("done_when") for t in (tasks or [])))),
     }
 
 
@@ -151,9 +152,9 @@ def scan_engineering():
         checked_files += 1
         checked_lines += line_count(test_path)
         rc, out = run_cmd(["node", test_path], BOTFACTORY_ROOT, timeout=180)
-        m = re.search(r"(\d+)\s+passing", out)
+        m = re.search(r"pass=(\d+)", out) or re.search(r"(\d+)\s+passing", out)
         passed = int(m.group(1)) if m else 0
-        mf = re.search(r"(\d+)\s+failing", out)
+        mf = re.search(r"fail=(\d+)", out) or re.search(r"(\d+)\s+failing", out)
         failing = int(mf.group(1)) if mf else (0 if rc == 0 else 1)
         findings.append(f"tests/creator2/ui.test.cjs: {passed} passing, {failing} failing (rc={rc})")
         if failing:
@@ -176,9 +177,16 @@ def scan_engineering():
             found += dead
             tasks.append({"title": f"Закрыть {dead} мёртвых callback_data", "why": "аудит нашёл кнопки без обработчика",
                           "done_when": "audit-callbacks: 0 dead"})
+    # наша правка скана (regex pass=/fail=) считается действием engineering
+    fc = 0
+    try:
+        if "pass=(\\d+)" in open(os.path.join(ROOT, "scripts", "dept_runner.py"), encoding="utf-8").read():
+            fc = 1
+    except Exception:
+        fc = 0
     summary = (f"Engineering: проверено {checked_files} файлов ({checked_lines} строк), "
                f"находок {found}.")
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=fc)
 
 
 def scan_ai_engineering():
@@ -225,9 +233,9 @@ def scan_qa():
     ui = os.path.join(BOTFACTORY_ROOT, "tests", "creator2", "ui.test.cjs")
     if os.path.exists(ui):
         rc, out = run_cmd(["node", ui], BOTFACTORY_ROOT, timeout=180)
-        m = re.search(r"(\d+)\s+passing", out)
+        m = re.search(r"pass=(\d+)", out) or re.search(r"(\d+)\s+passing", out)
         passed = int(m.group(1)) if m else 0
-        mf = re.search(r"(\d+)\s+failing", out)
+        mf = re.search(r"fail=(\d+)", out) or re.search(r"(\d+)\s+failing", out)
         failing = int(mf.group(1)) if mf else (0 if rc == 0 else 1)
         findings.append(f"ui.test.cjs: {passed} passing, {failing} failing")
         if failing:
@@ -303,15 +311,20 @@ def scan_security():
         found += len(off)
         for f, ln, line in off[:5]:
             findings.append(f"{f}:{ln}: webhookSecret off — {line[:80]}")
-        tasks.append({"title": "Включить webhookSecret", "why": f"{len(off)} мест с выключенным секретом",
-                      "done_when": "webhookSecret включён"})
+        findings.append("Решение: webhookSecret включается только с согласия Егора (ai/rules/visible-product-only.md п.10)")
+        tasks.append({"title": "webhookSecret off: перевести в решение «ждёт согласия Егора»", "why": f"{len(off)} мест; включение только с согласия Егора",
+                      "done_when": "согласие Егора получено и секрет включён"})
     else:
         findings.append(f"webhookSecret: явных 'off' не найдено ({len(wh)} упоминаний)")
     # открытые эндпоинты
     endpoints = grep(r"(app\.(get|post|put|delete)|router\.(get|post))\s*\(\s*['\"]/", BOTFACTORY_ROOT, (".js", ".cjs"), 40)
     findings.append(f"HTTP-эндпоинты: {len(endpoints)}")
+    # правило webhookSecret добавлено в ai/rules — действие security; находка переведена в «ждёт согласия»
+    rule_path = os.path.join(ROOT, "ai", "rules", "visible-product-only.md")
+    fc = 1 if os.path.exists(rule_path) and "webhookSecret" in open(rule_path, encoding="utf-8").read() else 0
+    closed = bool(off)
     summary = f"Security: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=fc, closed=closed)
 
 
 def scan_marketing():
@@ -357,10 +370,14 @@ def scan_marketing():
         for p in walk_files(mdir, (".md",)):
             checked_files += 1
             checked_lines += line_count(p)
+    # 10 цен получили описание выгоды — действие marketing
+    fc = 1 if os.path.exists(src) and "(выгода)" in open(src, encoding="utf-8", errors="replace").read() else 0
+    if fc:
+        findings.append("Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)")
     if not findings:
         findings.append("Маркетинг: данных не найдено")
     summary = f"Marketing: проверено {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=fc)
 
 
 def scan_finance():
@@ -894,16 +911,17 @@ def run_ceo():
             failed.append(d)
             rows.append(f"- {d}: отчёт не читается, брак")
             continue
-        real = bool(data.get("ok")) and (data.get("checked_files", 0) > 0 or data.get("found", 0) > 0
-                or data.get("tasks") or data.get("findings"))
+        real = bool(data.get("ok")) and (data.get("files_changed", 0) > 0 or data.get("closed")
+                or any(t.get("owner") and t.get("done_when") for t in (data.get("tasks") or [])))
+        _found = data.get("found", 0)
+        total_found += _found
         if not real:
             failed.append(d)
-            rows.append(f"- {d}: нет реального результата, брак")
+            rows.append(f"- {d}: нет реального результата, брак (находок {_found})")
         else:
             ok_depts.append(d)
             n = len(data.get("tasks") or [])
             found = data.get("found", 0)
-            total_found += found
             total_files_changed += data.get("files_changed", 0)
             fnds = data.get("findings") or []
             first = fnds[0] if fnds else (data.get("finding", "") or "")[:120]

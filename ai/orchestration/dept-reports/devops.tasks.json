@@ -1,7 +1,7 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "devops",
- "ok": true,
+ "ok": false,
  "tasks": [],
  "finding": "GitHub workflows: 4; wrangler.toml: staging creatorbot-test описан; tools/*.sh: 2",
  "checked_files": 7,

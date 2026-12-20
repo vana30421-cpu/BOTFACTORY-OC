@@ -1,7 +1,7 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "strategy",
- "ok": true,
+ "ok": false,
  "tasks": [],
  "finding": "Файлов в plans/: 1; TASKS.md: 123 строк",
  "checked_files": 2,

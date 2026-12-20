@@ -1,7 +1,7 @@
 {
- "at": "2026-12-20T18:21+03:00",
+ "at": "2026-12-20T18:26+03:00",
  "department": "product",
- "ok": true,
+ "ok": false,
  "tasks": [],
  "finding": "Уникальных callback_data: 939; Вызовов sendMessage/editMessageText: 93",
  "checked_files": 1,
