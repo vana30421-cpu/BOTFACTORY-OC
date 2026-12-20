@@ -1,13 +1,21 @@
 {
- "at": "2026-12-20T18:01+03:00",
+ "at": "2026-12-20T18:21+03:00",
  "department": "hr",
  "ok": true,
  "tasks": [
   {
-   "title": "Улучшить продукт по направлению hr",
-   "why": "проверка чистая, нужна задача на следующий цикл",
-   "done_when": "изменение в разделе Creatora с деплоем на staging"
+   "title": "Дописать слабые роли",
+   "why": "150 ролей",
+   "done_when": "все роли >= 80 строк"
   }
  ],
- "finding": "Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0."
+ "finding": "Департаментов: 25, ролей всего: 150; Слабые роли (<80 строк): 150 — investor-relations/board-governance-agent, investor-relations/cap-table-agent, investor-relations/investor-reporting-agent, operations/ad-window-watchdog-agent, operations/batch-composer-agent, operations/knowledge-management-agent, operations/process-optimization-agent, operations/project-management-agent",
+ "checked_files": 150,
+ "checked_lines": 7511,
+ "found": 150,
+ "files_changed": 0,
+ "findings": [
+  "Департаментов: 25, ролей всего: 150",
+  "Слабые роли (<80 строк): 150 — investor-relations/board-governance-agent, investor-relations/cap-table-agent, investor-relations/investor-reporting-agent, operations/ad-window-watchdog-agent, operations/batch-composer-agent, operations/knowledge-management-agent, operations/process-optimization-agent, operations/project-management-agent"
+ ]
 }

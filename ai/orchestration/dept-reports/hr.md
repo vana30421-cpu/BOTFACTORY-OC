@@ -1,15 +1,22 @@
 # Отчёт департамента hr
 
-- Время (МСК): 2026-12-20 18:01
+- Время (МСК): 2026-12-20 18:21
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Модель: openai/gpt-4o-mini, режим: local-check
+- Проверено файлов: 150
+- Проверено строк: 7511
+- Найдено: 150
+- Изменено файлов: 0
 
 ## Итог цикла
-Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+HR: проверено 150 ролей, находок 150.
+
+## Находки (файл:строка)
+- Департаментов: 25, ролей всего: 150
+- Слабые роли (<80 строк): 150 — investor-relations/board-governance-agent, investor-relations/cap-table-agent, investor-relations/investor-reporting-agent, operations/ad-window-watchdog-agent, operations/batch-composer-agent, operations/knowledge-management-agent, operations/process-optimization-agent, operations/project-management-agent
 
 ## Задачи в работу
-- Улучшить продукт по направлению hr — проверка чистая, нужна задача на следующий цикл — готово, когда: изменение в разделе Creatora с деплоем на staging
+- Дописать слабые роли — 150 ролей — готово, когда: все роли >= 80 строк
 
 ## Находка
-Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+Департаментов: 25, ролей всего: 150; Слабые роли (<80 строк): 150 — investor-relations/board-governance-agent, investor-relations/cap-table-agent, investor-relations/investor-reporting-agent, operations/ad-window-watchdog-agent, operations/batch-composer-agent, operations/knowledge-management-agent, operations/process-optimization-agent, operations/project-management-agent

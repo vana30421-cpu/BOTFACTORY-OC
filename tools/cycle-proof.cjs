@@ -7,7 +7,7 @@ const rows = fs.readFileSync(p, 'utf8').split('\n').filter(l => l.startsWith('| 
 const n = Number(process.argv[2] || 4);
 const tail = rows.slice(-n);
 console.log(tail.join('\n'));
-const parse = l => { const c = l.split('|').map(s => s.trim()).filter(Boolean); return { d: c[0], deps: c[1], tasks: c[2] }; };
+const parse = l => { const c = l.split('|').map(s => s.trim()).filter(Boolean); return { d: c[0], deps: c[1], tasks: c[2] }; }; // c[2] = находок
 const last = parse(tail[tail.length - 1]);
 const minutes = n > 1 ? (new Date(last.d.replace(' ', 'T') + ':00+03:00') - new Date(parse(tail[0]).d.replace(' ', 'T') + ':00+03:00')) / 60000 : 15;
 const tasks = tail.reduce((s, l) => s + Number(parse(l).tasks), 0);

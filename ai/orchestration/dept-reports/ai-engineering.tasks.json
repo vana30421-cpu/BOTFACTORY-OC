@@ -1,13 +1,21 @@
 {
- "at": "2026-12-20T18:01+03:00",
+ "at": "2026-12-20T18:21+03:00",
  "department": "ai-engineering",
  "ok": true,
  "tasks": [
   {
-   "title": "Улучшить продукт по направлению ai-engineering",
-   "why": "проверка чистая, нужна задача на следующий цикл",
-   "done_when": "изменение в разделе Creatora с деплоем на staging"
+   "title": "Дописать слабые промпты",
+   "why": "193 файлов короче 80 строк",
+   "done_when": "все промпты >= 80 строк"
   }
  ],
- "finding": "Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0."
+ "finding": "oc-repo/scripts/dept_runner.py:193: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" in line:; Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md",
+ "checked_files": 210,
+ "checked_lines": 8705,
+ "found": 194,
+ "files_changed": 0,
+ "findings": [
+  "oc-repo/scripts/dept_runner.py:193: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" in line:",
+  "Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md"
+ ]
 }

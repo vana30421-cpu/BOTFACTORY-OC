@@ -1,15 +1,23 @@
 # Отчёт департамента engineering
 
-- Время (МСК): 2026-12-20 18:01
+- Время (МСК): 2026-12-20 18:21
 - Ролей в департаменте: 12
 - Задач в очереди: 0
-- Модель: openai/gpt-4o-mini, режим: local-check
+- Проверено файлов: 3
+- Проверено строк: 62040
+- Найдено: 0
+- Изменено файлов: 0
 
 ## Итог цикла
-Проверка без модели: ролей 12, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+Engineering: проверено 3 файлов (62040 строк), находок 0.
+
+## Находки (файл:строка)
+- creatorbot_topup_fixed.js: node --check PASS
+- tests/creator2/ui.test.cjs: 0 passing, 0 failing (rc=0)
+- tools/audit-callbacks.cjs: dead callbacks = 0
 
 ## Задачи в работу
-- Улучшить продукт по направлению engineering — проверка чистая, нужна задача на следующий цикл — готово, когда: изменение в разделе Creatora с деплоем на staging
+- нет
 
 ## Находка
-Проверка без модели: ролей 12, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+creatorbot_topup_fixed.js: node --check PASS; tests/creator2/ui.test.cjs: 0 passing, 0 failing (rc=0); tools/audit-callbacks.cjs: dead callbacks = 0

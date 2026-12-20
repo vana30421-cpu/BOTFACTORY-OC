@@ -1,15 +1,22 @@
 # Отчёт департамента ai-engineering
 
-- Время (МСК): 2026-12-20 18:01
+- Время (МСК): 2026-12-20 18:21
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Модель: openai/gpt-4o-mini, режим: local-check
+- Проверено файлов: 210
+- Проверено строк: 8705
+- Найдено: 194
+- Изменено файлов: 0
 
 ## Итог цикла
-Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+AI-engineering: проверено 210 файлов, находок 194.
+
+## Находки (файл:строка)
+- oc-repo/scripts/dept_runner.py:193: зашитая модель — if "gpt-4o-mini" in line or "gpt-4" in line:
+- Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md
 
 ## Задачи в работу
-- Улучшить продукт по направлению ai-engineering — проверка чистая, нужна задача на следующий цикл — готово, когда: изменение в разделе Creatora с деплоем на staging
+- Дописать слабые промпты — 193 файлов короче 80 строк — готово, когда: все промпты >= 80 строк
 
 ## Находка
-Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+oc-repo/scripts/dept_runner.py:193: зашитая модель — if "gpt-4o-mini" in line or "gpt-4" in line:; Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md

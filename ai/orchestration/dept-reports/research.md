@@ -1,15 +1,26 @@
 # Отчёт департамента research
 
-- Время (МСК): 2026-12-20 18:01
+- Время (МСК): 2026-12-20 18:21
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Модель: openai/gpt-4o-mini, режим: local-check
+- Проверено файлов: 108
+- Проверено строк: 439776
+- Найдено: 5
+- Изменено файлов: 0
 
 ## Итог цикла
-Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+Research: 108 файлов, 439776 строк, находок 5.
+
+## Находки (файл:строка)
+- TODO/FIXME/XXX/HACK: 8
+- oc-repo/scripts/dept_runner.py:334: if len(nxt.strip()) < 20 or "TODO" in nxt or "placeholder" in nxt.lower():
+- oc-repo/scripts/dept_runner.py:500: empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO
+- oc-repo/scripts/dept_runner.py:501: findings.append(f"Пустых/TODO строк: {len(empty)}")
+- oc-repo/scripts/dept_runner.py:684: todo_hits = grep(r"(TODO|FIXME|XXX|HACK)", BOTFACTORY_ROOT, (".js", ".cjs", ".md
+- oc-repo/scripts/dept_runner.py:689: findings.append(f"TODO/FIXME/XXX/HACK: {len(todo_hits)}")
 
 ## Задачи в работу
-- Улучшить продукт по направлению research — проверка чистая, нужна задача на следующий цикл — готово, когда: изменение в разделе Creatora с деплоем на staging
+- Разобрать TODO/FIXME — 8 пометок — готово, когда: 0 TODO/FIXME
 
 ## Находка
-Проверка без модели: ролей 4, PROMPT.md есть, слабых описаний 0, задач в очереди 0.
+TODO/FIXME/XXX/HACK: 8; oc-repo/scripts/dept_runner.py:334: if len(nxt.strip()) < 20 or "TODO" in nxt or "placeholder" in nxt.lower():; oc-repo/scripts/dept_runner.py:500: empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO; oc-repo/scripts/dept_runner.py:501: findings.append(f"Пустых/TODO строк: {len(empty)}"); oc-repo/scripts/dept_runner.py:684: todo_hits = grep(r"(TODO|FIXME|XXX|HACK)", BOTFACTORY_ROOT, (".js", ".cjs", ".md; oc-repo/scripts/dept_runner.py:689: findings.append(f"TODO/FIXME/XXX/HACK: {len(todo_hits)}")

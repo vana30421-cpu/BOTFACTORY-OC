@@ -1,15 +1,27 @@
 # Отчёт департамента data
 
-- Время (МСК): 2026-12-20 18:01
+- Время (МСК): 2026-12-20 18:21
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Модель: openai/gpt-4o-mini, режим: local-check
+- Проверено файлов: 102
+- Проверено строк: 439465
+- Найдено: 7
+- Изменено файлов: 0
 
 ## Итог цикла
-Проверка без модели: ролей 4, PROMPT.md нет, слабых описаний 0, задач в очереди 0.
+Data: 102 файлов, 439465 строк, находок 7.
+
+## Находки (файл:строка)
+- SQL/D1 упоминаний: 40
+- SQL-файлов: 0
+- test-base.js:720: возможная интерполяция в SQL — "SELECT " +
+- test-base.js:954: возможная интерполяция в SQL — "SELECT COUNT(*) AS users, " +
+- test-base.js:975: возможная интерполяция в SQL — "SELECT COALESCE(SUM(amount), 0) AS income_today " +
+- test-base.js:1283: возможная интерполяция в SQL — await _mig("UPDATE creators SET userId = ? WHERE userId = ?", `LOGS_${newId}`, `
+- test-base.js:1341: возможная интерполяция в SQL — const sql = "UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js
 
 ## Задачи в работу
-- Создать PROMPT.md для data — нет заполненных промптов по фреймворку — готово, когда: файл ai/agents/data/PROMPT.md с 7 пунктами и примером
+- Параметризовать SQL-запросы — 7 с интерполяцией — готово, когда: 0 интерполяций
 
 ## Находка
-Проверка без модели: ролей 4, PROMPT.md нет, слабых описаний 0, задач в очереди 0.
+SQL/D1 упоминаний: 40; SQL-файлов: 0; test-base.js:720: возможная интерполяция в SQL — "SELECT " +; test-base.js:954: возможная интерполяция в SQL — "SELECT COUNT(*) AS users, " +; test-base.js:975: возможная интерполяция в SQL — "SELECT COALESCE(SUM(amount), 0) AS income_today " +; test-base.js:1283: возможная интерполяция в SQL — await _mig("UPDATE creators SET userId = ? WHERE userId = ?", `LOGS_${newId}`, `; test-base.js:1341: возможная интерполяция в SQL — const sql = "UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js

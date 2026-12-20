@@ -1,13 +1,15 @@
 {
- "at": "2026-12-20T18:01+03:00",
+ "at": "2026-12-20T18:21+03:00",
  "department": "documentation",
  "ok": true,
- "tasks": [
-  {
-   "title": "Улучшить продукт по направлению documentation",
-   "why": "проверка чистая, нужна задача на следующий цикл",
-   "done_when": "изменение в разделе Creatora с деплоем на staging"
-  }
- ],
- "finding": "Проверка без модели: ролей 3, PROMPT.md есть, слабых описаний 0, задач в очереди 0."
+ "tasks": [],
+ "finding": "Markdown-файлов: 1231; README.md есть",
+ "checked_files": 1231,
+ "checked_lines": 29651,
+ "found": 0,
+ "files_changed": 0,
+ "findings": [
+  "Markdown-файлов: 1231",
+  "README.md есть"
+ ]
 }

@@ -1,13 +1,25 @@
 {
- "at": "2026-12-20T18:01+03:00",
+ "at": "2026-12-20T18:21+03:00",
  "department": "security",
  "ok": true,
  "tasks": [
   {
-   "title": "Улучшить продукт по направлению security",
-   "why": "проверка чистая, нужна задача на следующий цикл",
-   "done_when": "изменение в разделе Creatora с деплоем на staging"
+   "title": "Включить webhookSecret",
+   "why": "4 мест с выключенным секретом",
+   "done_when": "webhookSecret включён"
   }
  ],
- "finding": "Проверка без модели: ролей 5, PROMPT.md есть, слабых описаний 0, задач в очереди 0."
+ "finding": "Секреты: 0 совпадений в 102 файлах; creatorbot_topup_fixed.js:6464: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo; creatorbot_topup_fixed.js:7804: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo; tests/webhook-secret.test.cjs:61: webhookSecret off — // /health exposes webhookSecret as on/off.; tests/webhook-secret.test.cjs:62: webhookSecret off — assert.match(source, /webhookSecret: \\(env\\.WEBHOOK_SECRET \\|\\| env\\.TELEGRAM_WE; HTTP-эндпоинты: 0",
+ "checked_files": 102,
+ "checked_lines": 439465,
+ "found": 4,
+ "files_changed": 0,
+ "findings": [
+  "Секреты: 0 совпадений в 102 файлах",
+  "creatorbot_topup_fixed.js:6464: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo",
+  "creatorbot_topup_fixed.js:7804: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo",
+  "tests/webhook-secret.test.cjs:61: webhookSecret off — // /health exposes webhookSecret as on/off.",
+  "tests/webhook-secret.test.cjs:62: webhookSecret off — assert.match(source, /webhookSecret: \\(env\\.WEBHOOK_SECRET \\|\\| env\\.TELEGRAM_WE",
+  "HTTP-эндпоинты: 0"
+ ]
 }

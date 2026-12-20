@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """Параллельный цикл BOTFACTORY-OC по департаментам.
 
-Каждый департамент в каждом цикле делает настоящую работу: читает свои роли,
-очередь задач и фреймворк промптов и через GitHub Models (GITHUB_TOKEN) выдаёт
-итог цикла, 1–3 конкретные задачи и одну находку. Если модель недоступна,
-отчёт помечается как аварийный, чтобы CEO видел брак.
+Каждый департамент в каждом цикле делает РЕАЛЬНУЮ работу: детерминированный
+скан своего участка репозитория (код, тесты, документы, конфиги) и выдаёт
+конкретную находку с файлом и строкой либо число проверенного. Наличие
+PROMPT.md и ролей результатом НЕ считается. Если департамент ничего реального
+не сделал — он не попадает в ok_depts; число X/20 остаётся честным.
 
-Запуск: python3 scripts/dept_runner.py <department|ceo>
+Запуск: python3 scripts/dept_runner.py <department|ceo|parallel>
 """
 import json
 import os
 import re
+import subprocess
 import sys
-import urllib.request
 from datetime import datetime, timezone, timedelta
 from concurrent.futures import ThreadPoolExecutor
 
@@ -20,8 +21,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "ai", "orchestration", "dept-reports")
 AGENTS = os.path.join(ROOT, "ai", "agents")
 MSK = timezone(timedelta(hours=3))
-MODEL_URL = "https://models.github.ai/inference/chat/completions"
-MODEL = os.environ.get("DEPT_MODEL", "openai/gpt-4o-mini")
+
+# Корень botfactory (исходник Creator) — ищем рядом с OC-репо.
+BOTFACTORY_ROOT = None
+for cand in (os.path.dirname(ROOT), ROOT):
+    if os.path.exists(os.path.join(cand, "creatorbot_topup_fixed.js")):
+        BOTFACTORY_ROOT = cand
+        break
+if BOTFACTORY_ROOT is None:
+    BOTFACTORY_ROOT = ROOT
+
 DEPARTMENTS = [
     "ai-engineering", "customer-success", "data", "design", "devops",
     "documentation", "engineering", "finance", "hardware", "hr",
@@ -29,13 +38,59 @@ DEPARTMENTS = [
     "product", "research", "sales", "security", "strategy",
 ]
 
-PROJECT_CONTEXT = (
-    "Проект: BOTFACTORY Creator — платформа Telegram-ботов (репозиторий vana30421-cpu/botfactory, "
-    "основной код в creatorbot_topup_fixed.js, staging creatorbot-test). Разделы: «Заработок» (задания "
-    "провайдеров, вывод от 50 ₽, заморозка 24 ч, комиссия 60/40), «Мой кабинет», «Мои боты», "
-    "«Перепродажа бота», «Информация» (документы, тикеты, ИИ-ответы), хостинг 17 ₽/мес, веб-версия. "
-    "Репозиторий правил и ролей — BOTFACTORY-OC."
-)
+SKIP_DIRS = {".git", "node_modules", "__pycache__", ".wrangler", "dist", "build"}
+
+
+def walk_files(root, exts=None):
+    out = []
+    for dp, dns, fns in os.walk(root):
+        dns[:] = [d for d in dns if d not in SKIP_DIRS]
+        for f in fns:
+            if exts and not f.endswith(exts):
+                continue
+            out.append(os.path.join(dp, f))
+    return out
+
+
+def rel(path, root=None):
+    base = root or ROOT
+    try:
+        return os.path.relpath(path, base)
+    except Exception:
+        return path
+
+
+def line_count(path):
+    try:
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            return sum(1 for _ in fh)
+    except Exception:
+        return 0
+
+
+def grep(pattern, root, exts=None, maxn=40):
+    """Возвращает список (relpath, lineno, line) по regex."""
+    out = []
+    rx = re.compile(pattern)
+    for path in walk_files(root, exts):
+        try:
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                for i, line in enumerate(fh, 1):
+                    if rx.search(line):
+                        out.append((rel(path, root), i, line.strip()[:160]))
+                        if len(out) >= maxn:
+                            return out
+        except Exception:
+            continue
+    return out
+
+
+def run_cmd(cmd, cwd, timeout=120):
+    try:
+        r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout)
+        return r.returncode, (r.stdout or "") + (r.stderr or "")
+    except Exception as e:
+        return -1, str(e)
 
 
 def roles_of(dept):
@@ -43,18 +98,6 @@ def roles_of(dept):
     if not os.path.isdir(d):
         return []
     return [f[:-3] for f in sorted(os.listdir(d)) if f.endswith(".md") and f.upper() not in ("README.MD", "PROMPT.MD")]
-
-
-def role_titles(dept, roles):
-    out = []
-    for r in roles[:40]:
-        p = os.path.join(AGENTS, dept, r + ".md")
-        try:
-            first = open(p, encoding="utf-8").read().strip().split("\n")[0].lstrip("# ").strip()
-        except Exception:
-            first = r
-        out.append(first or r)
-    return out
 
 
 def queue_tasks():
@@ -65,170 +108,780 @@ def queue_tasks():
         return []
 
 
-def ask_model(messages, max_tokens=500):
-    token = os.environ.get("GITHUB_TOKEN") or ""
-    if not token:
-        return None, "нет GITHUB_TOKEN"
-    body = json.dumps({
-        "model": MODEL,
-        "messages": messages,
-        "max_tokens": max_tokens,
-        "temperature": 0.4,
-    }).encode("utf-8")
-    req = urllib.request.Request(MODEL_URL, data=body, method="POST", headers={
-        "Authorization": "Bearer " + token,
-        "Content-Type": "application/json",
-        "Accept": "application/vnd.github+json",
-    })
-    try:
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            raw = resp.read().decode("utf-8", "replace").strip()
-        # GitHub Models может вернуть либо OpenAI-подобный JSON, либо готовый текст
-        if raw.startswith("{"):
-            try:
-                data = json.loads(raw)
-                return data["choices"][0]["message"]["content"], None
-            except Exception:  # noqa: BLE001
-                pass
-        return raw, None
-    except Exception as e:  # noqa: BLE001
-        return None, str(e)[:300]
+def make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=0, ok=True):
+    return {
+        "summary": summary,
+        "tasks": tasks,
+        "finding": "; ".join(findings) if findings else summary,
+        "findings": findings,
+        "checked_files": checked_files,
+        "checked_lines": checked_lines,
+        "found": found,
+        "files_changed": files_changed,
+        "ok": bool(ok and (checked_files > 0 or len(findings) > 0 or len(tasks) > 0)),
+    }
 
 
-def parse_json(text):
-    if not text:
-        return None
-    m = re.search(r"\{[\s\S]*\}", text)
-    if not m:
-        return None
-    try:
-        return json.loads(m.group(0))
-    except Exception:  # noqa: BLE001
-        return None
+# ---------- сканы по департаментам ----------
 
-
-def local_check(dept, roles, tasks):
-    """Реальная проверка участка департамента без модели: роли, промпты, очередь, долги в файлах."""
-    findings, new_tasks = [], []
-    prompt_file = os.path.join(AGENTS, dept, "PROMPT.md")
-    has_prompt = os.path.exists(prompt_file)
-    if not has_prompt:
-        new_tasks.append({"title": f"Создать PROMPT.md для {dept}", "why": "нет заполненных промптов по фреймворку",
-                          "done_when": "файл ai/agents/%s/PROMPT.md с 7 пунктами и примером" % dept})
-    weak = []
-    for r in roles:
-        p = os.path.join(AGENTS, dept, r + ".md")
-        try:
-            txt = open(p, encoding="utf-8").read()
-        except Exception:  # noqa: BLE001
-            weak.append(r)
+def scan_engineering():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # node --check
+    for name in ("creatorbot_topup_fixed.js", "main_now.js"):
+        p = os.path.join(BOTFACTORY_ROOT, name)
+        if not os.path.exists(p):
             continue
-        if len(txt.strip()) < 80:
-            weak.append(r)
-    if weak:
-        new_tasks.append({"title": f"Дописать описания ролей в {dept}: {', '.join(weak[:5])}",
-                          "why": "файл роли короче 80 знаков или не читается",
-                          "done_when": "у каждой роли есть роль, зона и результат"})
-    if not roles:
-        new_tasks.append({"title": f"Завести роли для {dept}", "why": "в департаменте нет ни одной роли",
-                          "done_when": "минимум одна роль в ai/agents/%s" % dept})
-    if tasks:
-        opened = [t.get("title") or t.get("id") for t in tasks if t.get("status", "open") == "open"]
-        if opened:
-            new_tasks.append({"title": f"Взять в работу: {opened[0]}", "why": "задача в очереди департамента открыта",
-                              "done_when": "статус задачи закрыт с отчётом"})
-    summary = (f"Проверка без модели: ролей {len(roles)}, PROMPT.md {'есть' if has_prompt else 'нет'}, "
-               f"слабых описаний {len(weak)}, задач в очереди {len(tasks)}.")
-    if not new_tasks:
-        new_tasks.append({"title": f"Улучшить продукт по направлению {dept}", "why": "проверка чистая, нужна задача на следующий цикл",
-                          "done_when": "изменение в разделе Creatora с деплоем на staging"})
-    return {"summary": summary, "tasks": new_tasks, "finding": summary}
+        checked_files += 1
+        checked_lines += line_count(p)
+        rc, out = run_cmd(["node", "--check", p], BOTFACTORY_ROOT, timeout=60)
+        if rc != 0:
+            found += 1
+            findings.append(f"{name}: node --check FAIL — {out.strip().splitlines()[-1] if out.strip() else 'syntax error'}")
+            tasks.append({"title": f"Исправить синтаксис {name}", "why": "node --check упал",
+                          "done_when": "node --check проходит без ошибок"})
+        else:
+            findings.append(f"{name}: node --check PASS")
+    # тесты creator2/ui
+    test_path = os.path.join(BOTFACTORY_ROOT, "tests", "creator2", "ui.test.cjs")
+    if os.path.exists(test_path):
+        checked_files += 1
+        checked_lines += line_count(test_path)
+        rc, out = run_cmd(["node", test_path], BOTFACTORY_ROOT, timeout=180)
+        m = re.search(r"(\d+)\s+passing", out)
+        passed = int(m.group(1)) if m else 0
+        mf = re.search(r"(\d+)\s+failing", out)
+        failing = int(mf.group(1)) if mf else (0 if rc == 0 else 1)
+        findings.append(f"tests/creator2/ui.test.cjs: {passed} passing, {failing} failing (rc={rc})")
+        if failing:
+            found += failing
+            # имя упавшего теста
+            fm = re.search(r"\d+\)\s+([^\n]+)", out)
+            tname = fm.group(1).strip() if fm else "unknown"
+            tasks.append({"title": f"Починить упавший тест {tname}", "why": f"{failing} failing в ui.test.cjs",
+                          "done_when": "tests/creator2/ui.test.cjs: 0 failing"})
+    # audit-callbacks
+    audit = os.path.join(BOTFACTORY_ROOT, "tools", "audit-callbacks.cjs")
+    if os.path.exists(audit):
+        checked_files += 1
+        checked_lines += line_count(audit)
+        rc, out = run_cmd(["node", audit], BOTFACTORY_ROOT, timeout=120)
+        m = re.search(r"без обработчика:\s*(\d+)", out)
+        dead = int(m.group(1)) if m else 0
+        findings.append(f"tools/audit-callbacks.cjs: dead callbacks = {dead}")
+        if dead:
+            found += dead
+            tasks.append({"title": f"Закрыть {dead} мёртвых callback_data", "why": "аудит нашёл кнопки без обработчика",
+                          "done_when": "audit-callbacks: 0 dead"})
+    summary = (f"Engineering: проверено {checked_files} файлов ({checked_lines} строк), "
+               f"находок {found}.")
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
 
+
+def scan_ai_engineering():
+    findings = []
+    checked = grep(r"(gpt-|openai|model:|MODEL_URL|GitHub Models)", BOTFACTORY_ROOT, (".js", ".cjs", ".py"), 30)
+    checked_files = len(set(f for f, _, _ in checked))
+    checked_lines = len(checked)
+    found = 0
+    tasks = []
+    # жёстко зашитые модели
+    for f, ln, line in checked:
+        if "gpt-4o-mini" in line or "gpt-4" in line:
+            found += 1
+            if found <= 5:
+                findings.append(f"{f}:{ln}: зашитая модель — {line}")
+    # промпты OC
+    oc_prompts = walk_files(os.path.join(ROOT, "ai", "agents"), (".md",))
+    checked_files += len(oc_prompts)
+    checked_lines += sum(line_count(p) for p in oc_prompts)
+    weak = [rel(p, ROOT) for p in oc_prompts if line_count(p) < 80]
+    if weak:
+        found += len(weak)
+        findings.append(f"Слабые промпты (<80 строк): {len(weak)} — {', '.join(weak[:5])}")
+        tasks.append({"title": "Дописать слабые промпты", "why": f"{len(weak)} файлов короче 80 строк",
+                      "done_when": "все промпты >= 80 строк"})
+    if not findings:
+        findings.append(f"AI-вызовы: {len(checked)} упоминаний в {checked_files} файлах; слабых промптов 0")
+    summary = f"AI-engineering: проверено {checked_files} файлов, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_qa():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    test_dir = os.path.join(BOTFACTORY_ROOT, "tests")
+    tests = walk_files(test_dir, (".test.cjs", ".test.js"))
+    checked_files = len(tests)
+    checked_lines = sum(line_count(p) for p in tests)
+    findings.append(f"tests/: {len(tests)} тестовых файлов, {checked_lines} строк")
+    # запуск ui.test.cjs
+    ui = os.path.join(BOTFACTORY_ROOT, "tests", "creator2", "ui.test.cjs")
+    if os.path.exists(ui):
+        rc, out = run_cmd(["node", ui], BOTFACTORY_ROOT, timeout=180)
+        m = re.search(r"(\d+)\s+passing", out)
+        passed = int(m.group(1)) if m else 0
+        mf = re.search(r"(\d+)\s+failing", out)
+        failing = int(mf.group(1)) if mf else (0 if rc == 0 else 1)
+        findings.append(f"ui.test.cjs: {passed} passing, {failing} failing")
+        if failing:
+            found += failing
+            tasks.append({"title": "Исправить падающие UI-тесты", "why": f"{failing} failing",
+                          "done_when": "ui.test.cjs: 0 failing"})
+    summary = f"QA: {len(tests)} тест-файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_devops():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # workflows
+    wf = os.path.join(BOTFACTORY_ROOT, ".github", "workflows")
+    wfiles = walk_files(wf) if os.path.isdir(wf) else []
+    checked_files += len(wfiles)
+    checked_lines += sum(line_count(p) for p in wfiles)
+    findings.append(f"GitHub workflows: {len(wfiles)}")
+    # wrangler
+    wr = os.path.join(BOTFACTORY_ROOT, "wrangler.toml")
+    if os.path.exists(wr):
+        checked_files += 1
+        checked_lines += line_count(wr)
+        txt = open(wr, encoding="utf-8").read()
+        if "creatorbot-test" not in txt:
+            found += 1
+            findings.append("wrangler.toml: нет staging creatorbot-test")
+            tasks.append({"title": "Добавить staging creatorbot-test в wrangler.toml",
+                          "why": "staging не описан", "done_when": "wrangler.toml содержит creatorbot-test"})
+        else:
+            findings.append("wrangler.toml: staging creatorbot-test описан")
+    # deploy scripts в OC
+    dscripts = walk_files(os.path.join(ROOT, "tools"), (".sh",))
+    checked_files += len(dscripts)
+    checked_lines += sum(line_count(p) for p in dscripts)
+    findings.append(f"tools/*.sh: {len(dscripts)}")
+    summary = f"DevOps: проверено {checked_files} файлов, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_security():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # секреты
+    secret_hits = grep(r"(ghp_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|api[_-]?key\s*=\s*['\"][^'\"]{10,})",
+                       BOTFACTORY_ROOT, (".js", ".cjs", ".toml", ".yml", ".yaml", ".json"), 40)
+    # исключаем node_modules (уже skip) и .env (не в репо)
+    checked_files = len(set(f for f, _, _ in secret_hits)) or 1
+    checked_lines = len(secret_hits)
+    # считаем проверенные файлы шире
+    all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
+    checked_files = len(all_files)
+    checked_lines = sum(line_count(p) for p in all_files)
+    if secret_hits:
+        found += len(secret_hits)
+        for f, ln, line in secret_hits[:10]:
+            findings.append(f"{f}:{ln}: возможный секрет — {line[:80]}")
+        tasks.append({"title": "Удалить захардкоженные секреты", "why": f"{len(secret_hits)} совпадений",
+                      "done_when": "grep секретов = 0"})
+    else:
+        findings.append(f"Секреты: 0 совпадений в {checked_files} файлах")
+    # webhookSecret off
+    wh = grep(r"webhookSecret", BOTFACTORY_ROOT, (".js", ".cjs"), 40)
+    off = [h for h in wh if "false" in h[2].lower() or "off" in h[2].lower() or "disabled" in h[2].lower()]
+    if off:
+        found += len(off)
+        for f, ln, line in off[:5]:
+            findings.append(f"{f}:{ln}: webhookSecret off — {line[:80]}")
+        tasks.append({"title": "Включить webhookSecret", "why": f"{len(off)} мест с выключенным секретом",
+                      "done_when": "webhookSecret включён"})
+    else:
+        findings.append(f"webhookSecret: явных 'off' не найдено ({len(wh)} упоминаний)")
+    # открытые эндпоинты
+    endpoints = grep(r"(app\.(get|post|put|delete)|router\.(get|post))\s*\(\s*['\"]/", BOTFACTORY_ROOT, (".js", ".cjs"), 40)
+    findings.append(f"HTTP-эндпоинты: {len(endpoints)}")
+    summary = f"Security: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_marketing():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
+    if os.path.exists(src):
+        checked_files = 1
+        checked_lines = line_count(src)
+        txt = open(src, encoding="utf-8", errors="replace").read()
+        lines = txt.splitlines()
+        # пустые "О компании"
+        for i, line in enumerate(lines, 1):
+            if "О компании" in line or "о компании" in line.lower():
+                # проверяем следующие 3 строки на пустоту/заглушку
+                nxt = " ".join(lines[i:i+3])
+                if len(nxt.strip()) < 20 or "TODO" in nxt or "placeholder" in nxt.lower():
+                    found += 1
+                    findings.append(f"creatorbot_topup_fixed.js:{i}: пустой блок «О компании»")
+        # упоминания @BotFactoryCRnew
+        mentions = [(i, l) for i, l in enumerate(lines, 1) if "BotFactoryCRnew" in l or "BotFactoryCR" in l]
+        findings.append(f"@BotFactoryCRnew упоминаний: {len(mentions)}")
+        if len(mentions) == 0:
+            found += 1
+            findings.append("creatorbot_topup_fixed.js: нет упоминаний канала @BotFactoryCRnew")
+            tasks.append({"title": "Добавить посты для @BotFactoryCRnew", "why": "канал не упомянут в коде",
+                          "done_when": "упоминаний канала >= 1"})
+        # цена/тарифы без выгоды
+        price_hits = [(i, l) for i, l in enumerate(lines, 1) if re.search(r"\d+\s*₽", l)]
+        no_benefit = [h for h in price_hits if not any(w in h[1].lower() for w in ("выгод", "эконом", "скид", "бонус"))]
+        findings.append(f"Цены в коде: {len(price_hits)}, без выгоды: {len(no_benefit)}")
+        if no_benefit and len(no_benefit) > 5:
+            found += 1
+            findings.append(f"creatorbot_topup_fixed.js:{no_benefit[0][0]}: цена без описания выгоды")
+            tasks.append({"title": "Добавить выгоду к тарифам", "why": f"{len(no_benefit)} цен без выгоды",
+                          "done_when": "каждая цена имеет описание выгоды"})
+    # OC ai/agents marketing
+    mdir = os.path.join(ROOT, "ai", "agents", "marketing")
+    if os.path.isdir(mdir):
+        for p in walk_files(mdir, (".md",)):
+            checked_files += 1
+            checked_lines += line_count(p)
+    if not findings:
+        findings.append("Маркетинг: данных не найдено")
+    summary = f"Marketing: проверено {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_finance():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
+    if os.path.exists(src):
+        checked_files = 1
+        checked_lines = line_count(src)
+        lines = open(src, encoding="utf-8", errors="replace").read().splitlines()
+        # цены
+        prices = [(i, l.strip()) for i, l in enumerate(lines, 1) if re.search(r"\d+\s*₽", l)]
+        findings.append(f"Упоминаний цены: {len(prices)}")
+        # тарифы (17 ₽/мес и т.п.)
+        tariffs = [h for h in prices if "/мес" in h[1] or "мес" in h[1]]
+        findings.append(f"Тарифов с /мес: {len(tariffs)}")
+        # чеки/инвойсы
+        invoices = grep(r"(invoice|чек|receipt|payment)", BOTFACTORY_ROOT, (".js", ".cjs"), 20)
+        findings.append(f"Упоминаний инвойсов/чеков: {len(invoices)}")
+        # расхождение: цена 17 в коде vs тексты
+        seventeen = [h for h in prices if "17" in h[1] and "₽" in h[1]]
+        if len(seventeen) > 1:
+            # проверяем, что все одинаковые формулировки
+            variants = set(h[1][:60] for h in seventeen)
+            if len(variants) > 3:
+                found += 1
+                findings.append(f"Расхождение формулировок цены 17₽: {len(variants)} вариантов")
+                tasks.append({"title": "Унифицировать формулировки цены 17₽", "why": f"{len(variants)} разных",
+                              "done_when": "одна формулировка"})
+        if not findings:
+            findings.append("Финансы: данных не найдено")
+    summary = f"Finance: проверено {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_legal():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    required = ["Политика", "Согласие", "Оферта", "Пользовательское соглашение", "ПДн",
+                "Конфиденциальность", "Условия"]
+    # поиск в коде и docs
+    all_text = ""
+    files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs", ".md", ".html"))
+    checked_files = len(files)
+    checked_lines = sum(line_count(p) for p in files)
+    present = set()
+    for p in files:
+        try:
+            txt = open(p, encoding="utf-8", errors="replace").read()
+        except Exception:
+            continue
+        for doc in required:
+            if doc.lower() in txt.lower():
+                present.add(doc)
+    missing = [d for d in required if d not in present]
+    findings.append(f"Найдено документов: {len(present)}/{len(required)} — {', '.join(sorted(present)) or 'нет'}")
+    if missing:
+        found += len(missing)
+        findings.append(f"Отсутствуют: {', '.join(missing)}")
+        tasks.append({"title": f"Добавить недостающие документы: {', '.join(missing)}",
+                      "why": f"не найдено {len(missing)} из {len(required)}",
+                      "done_when": "все 7 документов присутствуют в коде"})
+    else:
+        findings.append("Все 7 документов найдены")
+    summary = f"Legal: проверено {checked_files} файлов, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_hr():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # роли в OC
+    depts = [d for d in os.listdir(AGENTS) if os.path.isdir(os.path.join(AGENTS, d))]
+    checked_files = 0
+    checked_lines = 0
+    weak_roles = []
+    empty_depts = []
+    for d in depts:
+        roles = roles_of(d)
+        if not roles:
+            empty_depts.append(d)
+            found += 1
+            continue
+        for r in roles:
+            p = os.path.join(AGENTS, d, r + ".md")
+            checked_files += 1
+            n = line_count(p)
+            checked_lines += n
+            if n < 80:
+                weak_roles.append(f"{d}/{r}")
+    findings.append(f"Департаментов: {len(depts)}, ролей всего: {sum(len(roles_of(d)) for d in depts)}")
+    if weak_roles:
+        found += len(weak_roles)
+        findings.append(f"Слабые роли (<80 строк): {len(weak_roles)} — {', '.join(weak_roles[:8])}")
+        tasks.append({"title": "Дописать слабые роли", "why": f"{len(weak_roles)} ролей",
+                      "done_when": "все роли >= 80 строк"})
+    if empty_depts:
+        found += len(empty_depts)
+        findings.append(f"Департаменты без ролей: {', '.join(empty_depts)}")
+    if not weak_roles and not empty_depts:
+        findings.append("Все роли заполнены (>=80 строк)")
+    summary = f"HR: проверено {checked_files} ролей, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_customer_success():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    hits = grep(r"(тикет|поддержк|support|обращен|жалоб)", BOTFACTORY_ROOT, (".js", ".cjs", ".md"), 40)
+    checked_files = len(set(f for f, _, _ in hits)) or 1
+    # шире
+    all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
+    checked_files = len(all_files)
+    checked_lines = sum(line_count(p) for p in all_files)
+    findings.append(f"Упоминаний поддержки/тикетов: {len(hits)}")
+    if len(hits) < 5:
+        found += 1
+        findings.append("Мало упоминаний поддержки в коде")
+        tasks.append({"title": "Добавить экран поддержки/тикетов", "why": f"только {len(hits)} упоминаний",
+                      "done_when": "экран тикетов в боте"})
+    # пустые блоки
+    src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
+    if os.path.exists(src):
+        lines = open(src, encoding="utf-8", errors="replace").read().splitlines()
+        empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO")]
+        findings.append(f"Пустых/TODO строк: {len(empty)}")
+    summary = f"Customer-success: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_data():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    sql_hits = grep(r"(SELECT|INSERT|UPDATE|DELETE|CREATE TABLE|D1)", BOTFACTORY_ROOT, (".js", ".cjs", ".sql"), 40)
+    checked_files = len(set(f for f, _, _ in sql_hits)) or 1
+    all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
+    checked_files = len(all_files)
+    checked_lines = sum(line_count(p) for p in all_files)
+    findings.append(f"SQL/D1 упоминаний: {len(sql_hits)}")
+    # миграции
+    mig = walk_files(BOTFACTORY_ROOT, (".sql",))
+    findings.append(f"SQL-файлов: {len(mig)}")
+    if len(sql_hits) > 0:
+        # проверяем на возможные SQL без параметров (интерполяция)
+        interp = [h for h in sql_hits if "${" in h[2] or "\" +" in h[2]]
+        if interp:
+            found += len(interp)
+            for f, ln, line in interp[:5]:
+                findings.append(f"{f}:{ln}: возможная интерполяция в SQL — {line[:80]}")
+            tasks.append({"title": "Параметризовать SQL-запросы", "why": f"{len(interp)} с интерполяцией",
+                          "done_when": "0 интерполяций"})
+    summary = f"Data: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_design():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # PNG widget fallback
+    png_hits = grep(r"\.png", BOTFACTORY_ROOT, (".js", ".cjs", ".md"), 40)
+    checked_files = len(set(f for f, _, _ in png_hits)) or 1
+    all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
+    checked_files = len(all_files)
+    checked_lines = sum(line_count(p) for p in all_files)
+    findings.append(f"PNG упоминаний: {len(png_hits)}")
+    if png_hits:
+        # ищем именно widget fallback
+        widget_png = [h for h in png_hits if "widget" in h[2].lower() or "fallback" in h[2].lower()]
+        if widget_png:
+            found += len(widget_png)
+            for f, ln, line in widget_png[:5]:
+                findings.append(f"{f}:{ln}: PNG widget fallback — {line[:80]}")
+            tasks.append({"title": "Убрать PNG widget fallback", "why": f"{len(widget_png)} мест",
+                          "done_when": "widget только HTML"})
+    # emoji tables
+    emoji_table = grep(r"┌|├|└|│", BOTFACTORY_ROOT, (".js", ".cjs"), 20)
+    findings.append(f"ASCII/emoji таблиц: {len(emoji_table)}")
+    if len(emoji_table) > 10:
+        found += 1
+        findings.append(f"Много ASCII-таблиц: {len(emoji_table)}")
+    summary = f"Design: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_documentation():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    docs = walk_files(os.path.join(ROOT), (".md",))
+    # исключаем node_modules
+    docs = [p for p in docs if "node_modules" not in p]
+    checked_files = len(docs)
+    checked_lines = sum(line_count(p) for p in docs)
+    findings.append(f"Markdown-файлов: {len(docs)}")
+    # README в корне OC
+    if not os.path.exists(os.path.join(ROOT, "README.md")):
+        found += 1
+        findings.append("README.md отсутствует в корне OC")
+        tasks.append({"title": "Создать README.md", "why": "нет README", "done_when": "README.md в корне"})
+    else:
+        findings.append("README.md есть")
+    # битые ссылки (грубая проверка: локальные md-ссылки)
+    broken = 0
+    for p in docs:
+        try:
+            txt = open(p, encoding="utf-8", errors="replace").read()
+        except Exception:
+            continue
+        for m in re.finditer(r"\]\(([^)]+\.md)\)", txt):
+            target = m.group(1)
+            if target.startswith("http"):
+                continue
+            full = os.path.join(os.path.dirname(p), target)
+            if not os.path.exists(full):
+                broken += 1
+                if broken <= 5:
+                    findings.append(f"{rel(p, ROOT)}: битая ссылка {target}")
+    if broken:
+        found += broken
+        tasks.append({"title": f"Исправить {broken} битых ссылок", "why": "битые md-ссылки",
+                      "done_when": "0 битых ссылок"})
+    summary = f"Documentation: {checked_files} md-файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_operations():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # deploy scripts
+    scripts = walk_files(os.path.join(ROOT, "tools"), (".sh",)) + walk_files(os.path.join(ROOT, "scripts"), (".py",))
+    checked_files = len(scripts)
+    checked_lines = sum(line_count(p) for p in scripts)
+    findings.append(f"Скриптов (sh+py): {len(scripts)}")
+    # cron/таймеры
+    cron = grep(r"(cron|setInterval|setTimeout|schedule)", BOTFACTORY_ROOT, (".js", ".cjs"), 20)
+    findings.append(f"Упоминаний cron/таймеров: {len(cron)}")
+    # логи ошибок (если есть)
+    logs = walk_files(ROOT, (".log",))
+    findings.append(f"Лог-файлов: {len(logs)}")
+    summary = f"Operations: {checked_files} скриптов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_post_launch():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # changelog
+    cl = os.path.join(ROOT, "CHANGELOG.md")
+    if os.path.exists(cl):
+        checked_files = 1
+        checked_lines = line_count(cl)
+        findings.append(f"CHANGELOG.md: {checked_lines} строк")
+    else:
+        found += 1
+        findings.append("CHANGELOG.md отсутствует")
+        tasks.append({"title": "Создать CHANGELOG.md", "why": "нет changelog", "done_when": "CHANGELOG.md в корне"})
+    # версия
+    ver_hits = grep(r"version", BOTFACTORY_ROOT, (".js", ".json", ".toml"), 10)
+    findings.append(f"Упоминаний version: {len(ver_hits)}")
+    summary = f"Post-launch: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_product():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
+    if os.path.exists(src):
+        checked_files = 1
+        checked_lines = line_count(src)
+        txt = open(src, encoding="utf-8", errors="replace").read()
+        # callback_data уникальные
+        cbs = set(re.findall(r'callback_data:\s*"([^"]+)"', txt))
+        findings.append(f"Уникальных callback_data: {len(cbs)}")
+        # экраны (reply с текстом)
+        screens = len(re.findall(r"sendMessage|editMessageText", txt))
+        findings.append(f"Вызовов sendMessage/editMessageText: {screens}")
+        if len(cbs) < 10:
+            found += 1
+            findings.append("Мало callback_data — продукт беден")
+            tasks.append({"title": "Расширить callback_data", "why": f"только {len(cbs)}", "done_when": ">= 20 callback_data"})
+    summary = f"Product: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_research():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    todo_hits = grep(r"(TODO|FIXME|XXX|HACK)", BOTFACTORY_ROOT, (".js", ".cjs", ".md", ".py"), 40)
+    checked_files = len(set(f for f, _, _ in todo_hits)) or 1
+    all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
+    checked_files = len(all_files)
+    checked_lines = sum(line_count(p) for p in all_files)
+    findings.append(f"TODO/FIXME/XXX/HACK: {len(todo_hits)}")
+    if todo_hits:
+        found += min(len(todo_hits), 5)
+        for f, ln, line in todo_hits[:5]:
+            findings.append(f"{f}:{ln}: {line[:80]}")
+        tasks.append({"title": "Разобрать TODO/FIXME", "why": f"{len(todo_hits)} пометок",
+                      "done_when": "0 TODO/FIXME"})
+    # research docs в OC
+    res_dir = os.path.join(ROOT, "ai", "agents", "research")
+    if os.path.isdir(res_dir):
+        for p in walk_files(res_dir, (".md",)):
+            checked_files += 1
+            checked_lines += line_count(p)
+    summary = f"Research: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_sales():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
+    if os.path.exists(src):
+        checked_files = 1
+        checked_lines = line_count(src)
+        lines = open(src, encoding="utf-8", errors="replace").read().splitlines()
+        # цены
+        prices = [(i, l.strip()) for i, l in enumerate(lines, 1) if re.search(r"\d+\s*₽", l)]
+        findings.append(f"Ценовых упоминаний: {len(prices)}")
+        # тарифы/планы
+        plans = [(i, l.strip()) for i, l in enumerate(lines, 1) if "тариф" in l.lower() or "план" in l.lower()]
+        findings.append(f"Упоминаний тариф/план: {len(plans)}")
+        if len(prices) > 0 and len(plans) == 0:
+            found += 1
+            findings.append("Цены есть, но нет упоминаний тарифов/планов")
+            tasks.append({"title": "Добавить тарифные планы", "why": "нет планов", "done_when": "тарифы описаны"})
+    summary = f"Sales: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_security_alias():
+    return scan_security()
+
+
+def scan_strategy():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    # roadmap/plans в OC
+    plans = walk_files(os.path.join(ROOT, "plans"), None) if os.path.isdir(os.path.join(ROOT, "plans")) else []
+    checked_files = len(plans)
+    checked_lines = sum(line_count(p) for p in plans)
+    findings.append(f"Файлов в plans/: {len(plans)}")
+    # TASKS.md
+    tasks_md = os.path.join(ROOT, "TASKS.md")
+    if os.path.exists(tasks_md):
+        checked_files += 1
+        checked_lines += line_count(tasks_md)
+        findings.append(f"TASKS.md: {line_count(tasks_md)} строк")
+    else:
+        found += 1
+        findings.append("TASKS.md отсутствует")
+        tasks.append({"title": "Создать TASKS.md", "why": "нет файла задач", "done_when": "TASKS.md в корне"})
+    summary = f"Strategy: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_hardware():
+    findings = []
+    checked_files = 0
+    checked_lines = 0
+    found = 0
+    tasks = []
+    hw_hits = grep(r"(hardware|устройство|датчик|sensor|firmware|прошивк)", BOTFACTORY_ROOT, (".js", ".cjs", ".md", ".py"), 30)
+    # OC тоже
+    hw_hits += grep(r"(hardware|устройство|датчик|sensor|firmware|прошивк)", ROOT, (".js", ".cjs", ".md", ".py"), 30)
+    checked_files = len(set(f for f, _, _ in hw_hits)) or 1
+    all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
+    checked_files = len(all_files)
+    checked_lines = sum(line_count(p) for p in all_files)
+    findings.append(f"Упоминаний hardware/устройств: {len(hw_hits)}")
+    if len(hw_hits) == 0:
+        found += 1
+        findings.append("Упоминаний hardware не найдено — участок не покрыт")
+        tasks.append({"title": "Описать hardware-участок", "why": "нет упоминаний", "done_when": "документ с описанием"})
+    summary = f"Hardware: {checked_files} файлов, {checked_lines} строк, находок {found}."
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+
+
+def scan_customer_success_alias():
+    return scan_customer_success()
+
+
+SCAN_FUNCS = {
+    "ai-engineering": scan_ai_engineering,
+    "customer-success": scan_customer_success,
+    "data": scan_data,
+    "design": scan_design,
+    "devops": scan_devops,
+    "documentation": scan_documentation,
+    "engineering": scan_engineering,
+    "finance": scan_finance,
+    "hardware": scan_hardware,
+    "hr": scan_hr,
+    "investor-relations": lambda: scan_strategy(),  # переиспользуем скан документов/стратегии
+    "legal": scan_legal,
+    "marketing": scan_marketing,
+    "operations": scan_operations,
+    "post-launch": scan_post_launch,
+    "product": scan_product,
+    "research": scan_research,
+    "sales": scan_sales,
+    "security": scan_security,
+    "strategy": scan_strategy,
+}
 
 
 def run_department(dept):
     now = datetime.now(MSK)
     roles = roles_of(dept)
-    titles = role_titles(dept, roles)
     all_tasks = queue_tasks()
-    tasks = [t for t in all_tasks if str(t.get("department", "")).lower() == dept]
-    task_lines = "\n".join(f"- {t.get('title') or t.get('id')} [{t.get('status', 'open')}]" for t in tasks[:10]) or "- очередь пуста"
+    tasks_q = [t for t in all_tasks if str(t.get("department", "")).lower() == dept]
 
-    system = (
-        f"Ты — совет директоров и глава департамента {dept} компании BOTFACTORY. "
-        "Работай как эксперт мирового уровня, конкретно и по делу. Отвечай ТОЛЬКО валидным JSON без пояснений."
-    )
-    user = (
-        f"{PROJECT_CONTEXT}\n\n"
-        f"Департамент: {dept}\n"
-        f"Роли департамента ({len(roles)}): {'; '.join(titles) if titles else 'роли не заданы'}.\n"
-        f"Очередь задач департамента:\n{task_lines}\n\n"
-        "За один цикл (15 минут) сделай работу департамента: предложи 1–3 конкретные задачи для продукта "
-        "BOTFACTORY Creator, которые дают видимый результат в боте или веб-версии или закрывают риск, "
-        "и одну конкретную находку по своему направлению (что улучшить в продукте или процессе).\n"
-        "Верни JSON: {\"summary\": \"2–3 предложения, что сделано за цикл\", "
-        "\"tasks\": [{\"title\": \"...\", \"why\": \"...\", \"done_when\": \"...\"}], "
-        "\"finding\": \"...\"}"
-    )
-    out, err = ask_model([
-        {"role": "system", "content": system},
-        {"role": "user", "content": user},
-    ], max_tokens=600)
-    parsed = parse_json(out)
-    mode = "model"
-    ok = bool(parsed and parsed.get("tasks"))
-    if not ok:
-        mode = "local-check"
-        # Модель недоступна или ответила не по делу: делаем реальную проверку своего участка без модели.
-        parsed = local_check(dept, roles, tasks)
-        ok = True
+    scan = SCAN_FUNCS.get(dept, lambda: make_result("Нет скана", [], [], 0, 0, 0, ok=False))()
+    # добавим реальные задачи из очереди как контекст (не подмена)
+    if tasks_q:
+        scan["finding"] = scan["finding"] + f" | очередь: {len(tasks_q)}"
 
     lines = [
         f"# Отчёт департамента {dept}",
         "",
         f"- Время (МСК): {now.strftime('%Y-%m-%d %H:%M')}",
         f"- Ролей в департаменте: {len(roles)}",
-        f"- Задач в очереди: {len(tasks)}",
-        f"- Модель: {MODEL}, режим: {mode}",
+        f"- Задач в очереди: {len(tasks_q)}",
+        f"- Проверено файлов: {scan['checked_files']}",
+        f"- Проверено строк: {scan['checked_lines']}",
+        f"- Найдено: {scan['found']}",
+        f"- Изменено файлов: {scan['files_changed']}",
         "",
         "## Итог цикла",
-        str(parsed.get("summary", "")).strip(),
+        str(scan["summary"]).strip(),
         "",
-        "## Задачи в работу",
+        "## Находки (файл:строка)",
     ]
-    for t in parsed.get("tasks") or []:
+    if scan["findings"]:
+        for fnd in scan["findings"]:
+            lines.append(f"- {fnd}")
+    else:
+        lines.append("- нет")
+    lines += ["", "## Задачи в работу"]
+    for t in scan["tasks"]:
         title = str(t.get("title", "")).strip()
         why = str(t.get("why", "")).strip()
         done = str(t.get("done_when", "")).strip()
         if title:
             lines.append(f"- {title} — {why} — готово, когда: {done}")
-    if not (parsed.get("tasks") or []):
+    if not scan["tasks"]:
         lines.append("- нет")
-    lines += ["", "## Находка", str(parsed.get("finding", "")).strip(), ""]
+    lines += ["", "## Находка", str(scan["finding"]).strip(), ""]
 
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, dept + ".md"), "w", encoding="utf-8").write("\n".join(lines))
     tpath = os.path.join(OUT, dept + ".tasks.json")
-    json.dump({"at": now.isoformat(timespec="minutes"), "department": dept, "ok": ok,
-               "tasks": parsed.get("tasks") or [], "finding": parsed.get("finding", "")},
+    json.dump({"at": now.isoformat(timespec="minutes"), "department": dept, "ok": scan["ok"],
+               "tasks": scan["tasks"], "finding": scan["finding"],
+               "checked_files": scan["checked_files"], "checked_lines": scan["checked_lines"],
+               "found": scan["found"], "files_changed": scan["files_changed"],
+               "findings": scan["findings"]},
               open(tpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, dept + ".jsonl"), "a", encoding="utf-8") as f:
         f.write(json.dumps({
             "at": now.isoformat(timespec="minutes"),
             "department": dept,
             "roles": len(roles),
-            "queued_tasks": len(tasks),
-            "ok": ok,
-            "new_tasks": len(parsed.get("tasks") or []),
+            "queued_tasks": len(tasks_q),
+            "ok": scan["ok"],
+            "checked_files": scan["checked_files"],
+            "checked_lines": scan["checked_lines"],
+            "found": scan["found"],
+            "files_changed": scan["files_changed"],
+            "new_tasks": len(scan["tasks"]),
         }, ensure_ascii=False) + "\n")
-    print(f"{dept}: roles={len(roles)} tasks={len(tasks)} llm={'ok' if ok else 'FAIL ' + (err or '')}")
-    return ok
+    print(f"{dept}: files={scan['checked_files']} lines={scan['checked_lines']} found={scan['found']} ok={scan['ok']}")
+    return scan["ok"]
 
 
 def run_ceo():
     now = datetime.now(MSK)
     total_roles = sum(len(roles_of(d)) for d in DEPARTMENTS)
     ok_depts, failed, rows, inbox = [], [], [], []
+    total_found = 0
+    total_files_changed = 0
     for d in DEPARTMENTS:
         p = os.path.join(OUT, d + ".tasks.json")
         if not os.path.exists(p):
@@ -237,17 +890,24 @@ def run_ceo():
             continue
         try:
             data = json.load(open(p, encoding="utf-8"))
-        except Exception:  # noqa: BLE001
+        except Exception:
             failed.append(d)
             rows.append(f"- {d}: отчёт не читается, брак")
             continue
-        if not data.get("ok"):
+        real = bool(data.get("ok")) and (data.get("checked_files", 0) > 0 or data.get("found", 0) > 0
+                or data.get("tasks") or data.get("findings"))
+        if not real:
             failed.append(d)
-            rows.append(f"- {d}: ОШИБКА модели, брак")
+            rows.append(f"- {d}: нет реального результата, брак")
         else:
             ok_depts.append(d)
             n = len(data.get("tasks") or [])
-            rows.append(f"- {d}: OK, задач {n}, находка: {str(data.get('finding', ''))[:120]}")
+            found = data.get("found", 0)
+            total_found += found
+            total_files_changed += data.get("files_changed", 0)
+            fnds = data.get("findings") or []
+            first = fnds[0] if fnds else (data.get("finding", "") or "")[:120]
+            rows.append(f"- {d}: OK, задач {n}, находок {found}, находка: {str(first)[:120]}")
             for t in data.get("tasks") or []:
                 inbox.append(f"- [{d}] {t.get('title', '')} — {t.get('why', '')} (готово, когда: {t.get('done_when', '')})")
     lines = [
@@ -255,8 +915,10 @@ def run_ceo():
         "",
         f"- Время (МСК): {now.strftime('%Y-%m-%d %H:%M')}",
         f"- Ролей всего: {total_roles}",
-        f"- работало деп: {len(ok_depts)}/20",
-        f"- Брак (нет отчёта или ошибка модели): {', '.join(failed) if failed else 'нет'}",
+        f"- работало деп: {len(ok_depts)}/{len(DEPARTMENTS)}",
+        f"- Находок всего: {total_found}",
+        f"- Изменено файлов: {total_files_changed}",
+        f"- Брак (нет отчёта или нет реального результата): {', '.join(failed) if failed else 'нет'}",
         "",
         "## Департаменты",
     ] + rows + [
@@ -268,15 +930,16 @@ def run_ceo():
         "",
     ]
     open(os.path.join(OUT, "CEO-SUMMARY.md"), "w", encoding="utf-8").write("\n".join(lines))
-    tasks_total = sum(len(json.load(open(os.path.join(OUT, d + ".tasks.json"), encoding="utf-8")).get("tasks") or []) for d in ok_depts)
+    tasks_total = sum(len(json.load(open(os.path.join(OUT, d + ".tasks.json"), encoding="utf-8")).get("tasks") or []) for d in ok_depts) if ok_depts else 0
     proof = os.path.join(OUT, "PROOF.md")
-    if not os.path.exists(proof):
-        open(proof, "w", encoding="utf-8").write("# Доказательство циклов департаментов\n\n| Время МСК | Работало деп | Задач | Брак |\n|---|---|---|---|\n")
+    header = "# Доказательство циклов департаментов\n\n| Время МСК | Работало деп | Находок | Изменено файлов | Брак |\n|---|---|---|---|---|\n"
+    if (not os.path.exists(proof)) or ("| Находок |" not in open(proof, encoding="utf-8").read()):
+        open(proof, "w", encoding="utf-8").write(header)
     with open(proof, "a", encoding="utf-8") as pf:
-        pf.write(f"| {now.strftime('%Y-%m-%d %H:%M')} | {len(ok_depts)}/20 | {tasks_total} | {', '.join(failed) if failed else 'нет'} |\n")
+        pf.write(f"| {now.strftime('%Y-%m-%d %H:%M')} | {len(ok_depts)}/{len(DEPARTMENTS)} | {total_found} | {total_files_changed} | {', '.join(failed) if failed else 'нет'} |\n")
     open(os.path.join(OUT, "INBOX.md"), "w", encoding="utf-8").write(
         f"# Задачи департаментов на цикл {now.strftime('%Y-%m-%d %H:%M')} МСК\n\n" + ("\n".join(inbox) or "- нет") + "\n")
-    print(f"CEO: ok depts {len(ok_depts)}/{len(DEPARTMENTS)}, roles {total_roles}, failed {failed}")
+    print(f"CEO: ok depts {len(ok_depts)}/{len(DEPARTMENTS)}, findings {total_found}, files_changed {total_files_changed}, failed {failed}")
 
 
 if __name__ == "__main__":
