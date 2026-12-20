@@ -115,3 +115,8 @@
 ## Рост 04:00 (20.12)
 - +Label Collision Checker (qa): ai/agents/qa/label-collision-checker-agent.md.
 - Всего: 141.
+
+## Рост 05:00 (20.12)
+- +Selfcheck Watcher (qa): ai/agents/qa/selfcheck-watcher-agent.md.
+- +Автоматизация: .github/workflows/staging-selfcheck.yml каждые 30 минут.
+- Всего: 142.

@@ -1,0 +1,20 @@
+name: staging-selfcheck
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+jobs:
+  selfcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run live selfcheck
+        env:
+          SELFCHECK_URL: https://creatorbot-test.vana30421.workers.dev
+          SELFCHECK_KEY: ${{ secrets.SELFCHECK_KEY }}
+        run: |
+          curl -s -m 90 "$SELFCHECK_URL/selfcheck?key=$SELFCHECK_KEY&nc=$RANDOM" -o out.json
+          cat out.json
+          node -e 'const r=require("./out.json");console.log(`ok ${r.okCount}/${r.total}, failed ${r.failedCount}, ${r.tookMs} ms`);process.exit(r.failedCount?1:0)'
