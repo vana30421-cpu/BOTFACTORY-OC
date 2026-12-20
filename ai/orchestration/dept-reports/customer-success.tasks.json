@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T20:01+03:00",
+ "at": "2026-12-20T20:16+03:00",
  "department": "customer-success",
  "ok": true,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40; Пустых/TODO строк: 5069; creatorbot_topup_fixed.js: текст премиум-поддержки дополнен инструкцией",
- "checked_files": 102,
- "checked_lines": 439465,
+ "checked_files": 104,
+ "checked_lines": 439506,
  "found": 0,
  "files_changed": 1,
  "findings": [

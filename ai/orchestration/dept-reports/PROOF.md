@@ -15,3 +15,4 @@
 | 2026-12-20 18:53 | 6/20 | 381 | 6 | ai-engineering, data, design, devops, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, sales, strategy |
 | 2026-12-20 19:00 | 19/20 | 381 | 20 | finance |
 | 2026-12-20 20:02 | 20/20 | 381 | 21 | нет |
+| 2026-12-20 20:16 | 20/20 | 381 | 21 | нет |
