@@ -124,3 +124,7 @@
 ## Рост 06:00 (20.12)
 - +Backup Verifier (dev): ai/agents/dev/backup-verifier-agent.md.
 - Всего: 143.
+
+## Рост 06:30 (20.12)
+- +Deploy Runner (dev): ai/agents/dev/deploy-runner-agent.md, tools/deploy-staging.sh.
+- Всего: 144.
