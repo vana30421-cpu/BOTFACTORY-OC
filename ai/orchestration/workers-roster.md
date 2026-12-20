@@ -128,3 +128,7 @@
 ## Рост 06:30 (20.12)
 - +Deploy Runner (dev): ai/agents/dev/deploy-runner-agent.md, tools/deploy-staging.sh.
 - Всего: 144.
+
+## Рост 07:00 (20.12)
+- +Daily Metrics Reporter (product): ai/agents/product/daily-metrics-reporter-agent.md.
+- Всего: 145.
