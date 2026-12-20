@@ -136,3 +136,7 @@
 ## Рост 08:00 (20.12)
 - +Cost Watch (ops): ai/agents/ops/cost-watch-agent.md.
 - Всего: 146.
+
+## Рост 09:00 (20.12)
+- +Web Parity Live (qa): ai/agents/qa/web-parity-live-agent.md.
+- Всего: 147.
