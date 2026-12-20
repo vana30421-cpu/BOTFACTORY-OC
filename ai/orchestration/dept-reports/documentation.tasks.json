@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T18:33+03:00",
+ "at": "2026-12-20T18:45+03:00",
  "department": "documentation",
  "ok": false,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Markdown-файлов: 1231; README.md есть",
  "checked_files": 1231,
- "checked_lines": 29806,
+ "checked_lines": 29765,
  "found": 0,
  "files_changed": 0,
  "findings": [

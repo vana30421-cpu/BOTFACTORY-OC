@@ -1,15 +1,15 @@
 {
- "at": "2026-12-20T18:33+03:00",
+ "at": "2026-12-20T18:45+03:00",
  "department": "hr",
  "ok": false,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 150; Слабые роли (<80 строк): 150 — investor-relations/board-governance-agent, investor-relations/cap-table-agent, investor-relations/investor-reporting-agent, operations/ad-window-watchdog-agent, operations/batch-composer-agent, operations/knowledge-management-agent, operations/process-optimization-agent, operations/project-management-agent",
+ "finding": "модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 150; Слабые роли (<80 строк): 150 — marketing/brand-communications-agent, marketing/content-marketing-agent, marketing/growth-marketing-agent, marketing/seo-agent, security/compliance-privacy-agent, security/penetration-testing-agent, security/security-architect-agent, security/security-gate-agent",
  "checked_files": 150,
  "checked_lines": 7511,
  "found": 150,
  "files_changed": 0,
  "findings": [
   "Департаментов: 25, ролей всего: 150",
-  "Слабые роли (<80 строк): 150 — investor-relations/board-governance-agent, investor-relations/cap-table-agent, investor-relations/investor-reporting-agent, operations/ad-window-watchdog-agent, operations/batch-composer-agent, operations/knowledge-management-agent, operations/process-optimization-agent, operations/project-management-agent"
+  "Слабые роли (<80 строк): 150 — marketing/brand-communications-agent, marketing/content-marketing-agent, marketing/growth-marketing-agent, marketing/seo-agent, security/compliance-privacy-agent, security/penetration-testing-agent, security/security-architect-agent, security/security-gate-agent"
  ]
 }

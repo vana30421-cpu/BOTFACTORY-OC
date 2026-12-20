@@ -1,28 +1,23 @@
 # Отчёт департамента data
 
-- Время (МСК): 2026-12-20 18:33
+- Время (МСК): 2026-12-20 18:45
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Проверено файлов: 102
-- Проверено строк: 439465
-- Найдено: 7
+- Проверено файлов: 9
+- Проверено строк: 308
+- Найдено: 0
 - Изменено файлов: 0
 - Модель: no-model
 
 ## Итог цикла
-Data: 102 файлов, 439465 строк, находок 7.
+Data: 9 файлов, 308 строк, находок 0.
 
 ## Находки (файл:строка)
-- SQL/D1 упоминаний: 40
+- SQL/D1 упоминаний: 1
 - SQL-файлов: 0
-- test-base.js:720: возможная интерполяция в SQL — "SELECT " +
-- test-base.js:954: возможная интерполяция в SQL — "SELECT COUNT(*) AS users, " +
-- test-base.js:975: возможная интерполяция в SQL — "SELECT COALESCE(SUM(amount), 0) AS income_today " +
-- test-base.js:1283: возможная интерполяция в SQL — await _mig("UPDATE creators SET userId = ? WHERE userId = ?", `LOGS_${newId}`, `
-- test-base.js:1341: возможная интерполяция в SQL — const sql = "UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js
 
 ## Задачи в работу
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. SQL/D1 упоминаний: 40; SQL-файлов: 0; test-base.js:720: возможная интерполяция в SQL — "SELECT " +; test-base.js:954: возможная интерполяция в SQL — "SELECT COUNT(*) AS users, " +; test-base.js:975: возможная интерполяция в SQL — "SELECT COALESCE(SUM(amount), 0) AS income_today " +; test-base.js:1283: возможная интерполяция в SQL — await _mig("UPDATE creators SET userId = ? WHERE userId = ?", `LOGS_${newId}`, `; test-base.js:1341: возможная интерполяция в SQL — const sql = "UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js
+модель недоступна, реальных задач 0. SQL/D1 упоминаний: 1; SQL-файлов: 0
