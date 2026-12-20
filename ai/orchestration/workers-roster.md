@@ -144,3 +144,7 @@
 ## Рост 10:00 (20.12)
 - +Growth Analyst (ops): ai/agents/ops/growth-analyst-agent.md, tools/velocity.cjs.
 - Всего: 148.
+
+## Рост 14:00 (20.12)
+- +Earnings Report Worker (product): ai/agents/product/earnings-report-worker.md.
+- Всего: 149.
