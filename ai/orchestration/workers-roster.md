@@ -166,3 +166,7 @@
 ## Рост 20:00 (20.12)
 - +Next Fix Agent (engineering): tools/next-fixes.cjs выдаёт по одной находке на департамент для блока правок.
 - Всего: 154.
+
+## 2026-12-20 22:00 — Unsubscribe Scheduler
+- Роль: Unsubscribe Scheduler. Каждый цикл запускает `node tools/subs-due.cjs --root /mnt/archil/buffy/work`, находит каналы с истёкшим сроком в botfactory_subs.json и imperia_subs.json и отписывается по аккаунтам.
+- Зачем: раньше сроки сверялись вручную по двум JSON, на это уходило до 2 минут за цикл.
