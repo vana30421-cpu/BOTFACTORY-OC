@@ -255,7 +255,7 @@ def run_ceo():
         "",
         f"- Время (МСК): {now.strftime('%Y-%m-%d %H:%M')}",
         f"- Ролей всего: {total_roles}",
-        f"- Департаментов выполнили работу: {len(ok_depts)} из {len(DEPARTMENTS)}",
+        f"- работало деп: {len(ok_depts)}/20",
         f"- Брак (нет отчёта или ошибка модели): {', '.join(failed) if failed else 'нет'}",
         "",
         "## Департаменты",
@@ -268,6 +268,12 @@ def run_ceo():
         "",
     ]
     open(os.path.join(OUT, "CEO-SUMMARY.md"), "w", encoding="utf-8").write("\n".join(lines))
+    tasks_total = sum(len(json.load(open(os.path.join(OUT, d + ".tasks.json"), encoding="utf-8")).get("tasks") or []) for d in ok_depts)
+    proof = os.path.join(OUT, "PROOF.md")
+    if not os.path.exists(proof):
+        open(proof, "w", encoding="utf-8").write("# Доказательство циклов департаментов\n\n| Время МСК | Работало деп | Задач | Брак |\n|---|---|---|---|\n")
+    with open(proof, "a", encoding="utf-8") as pf:
+        pf.write(f"| {now.strftime('%Y-%m-%d %H:%M')} | {len(ok_depts)}/20 | {tasks_total} | {', '.join(failed) if failed else 'нет'} |\n")
     open(os.path.join(OUT, "INBOX.md"), "w", encoding="utf-8").write(
         f"# Задачи департаментов на цикл {now.strftime('%Y-%m-%d %H:%M')} МСК\n\n" + ("\n".join(inbox) or "- нет") + "\n")
     print(f"CEO: ok depts {len(ok_depts)}/{len(DEPARTMENTS)}, roles {total_roles}, failed {failed}")
