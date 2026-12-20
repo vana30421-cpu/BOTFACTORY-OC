@@ -1,3 +1,6 @@
+#!/usr/bin/env node
+// Проверяет ai/agents/<dept>/PROMPT.md у всех 20 департаментов: файл на месте и есть 7 пунктов.
+// Запуск: node tools/check-prompts.cjs (код выхода 1, если есть проблемы).
 const fs = require('fs');
 const path = require('path');
 
