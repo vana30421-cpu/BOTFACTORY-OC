@@ -148,3 +148,7 @@
 ## Рост 14:00 (20.12)
 - +Earnings Report Worker (product): ai/agents/product/earnings-report-worker.md.
 - Всего: 149.
+
+## Рост 15:00 (20.12)
+- +Screen Smoke Agent (qa): ai/agents/qa/screen-smoke-agent.md, tools/log-deploy.sh.
+- Всего: 150.
