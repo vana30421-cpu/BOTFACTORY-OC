@@ -120,3 +120,7 @@
 - +Selfcheck Watcher (qa): ai/agents/qa/selfcheck-watcher-agent.md.
 - +Автоматизация: .github/workflows/staging-selfcheck.yml каждые 30 минут.
 - Всего: 142.
+
+## Рост 06:00 (20.12)
+- +Backup Verifier (dev): ai/agents/dev/backup-verifier-agent.md.
+- Всего: 143.
