@@ -22,4 +22,4 @@ labels: ["enhancement"]
 
 ## Notes
 
-<!-- Any references, prior art, or scope thoughts. See docs/ROADMAP.md for what's already planned. -->
+<!-- Any references, prior art, or scope thoughts. See ../../ROADMAP.md for what's already planned. -->

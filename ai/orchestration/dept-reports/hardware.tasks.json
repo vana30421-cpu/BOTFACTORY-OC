@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T18:45+03:00",
+ "at": "2026-12-20T18:52+03:00",
  "department": "hardware",
  "ok": false,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Упоминаний hardware/устройств: 60",
- "checked_files": 9,
- "checked_lines": 308,
+ "checked_files": 102,
+ "checked_lines": 439465,
  "found": 0,
  "files_changed": 0,
  "findings": [

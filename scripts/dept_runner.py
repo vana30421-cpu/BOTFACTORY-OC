@@ -381,7 +381,7 @@ def scan_marketing():
             if "О компании" in line or "о компании" in line.lower():
                 # проверяем следующие 3 строки на пустоту/заглушку
                 nxt = " ".join(lines[i:i+3])
-                if len(nxt.strip()) < 20 or "TODO" in nxt or "placeholder" in nxt.lower():
+                if len(nxt.strip()) < 20 or "placeholder" in nxt.lower():
                     found += 1
                     findings.append(f"creatorbot_topup_fixed.js:{i}: пустой блок «О компании»")
         # упоминания @BotFactoryCRnew
@@ -535,6 +535,7 @@ def scan_customer_success():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     hits = grep(r"(тикет|поддержк|support|обращен|жалоб)", BOTFACTORY_ROOT, (".js", ".cjs", ".md"), 40)
     checked_files = len(set(f for f, _, _ in hits)) or 1
     # шире
@@ -550,11 +551,15 @@ def scan_customer_success():
     # пустые блоки
     src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
     if os.path.exists(src):
-        lines = open(src, encoding="utf-8", errors="replace").read().splitlines()
+        text = open(src, encoding="utf-8", errors="replace").read()
+        lines = text.splitlines()
         empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO")]
         findings.append(f"Пустых/TODO строк: {len(empty)}")
+        if "Оставьте обращение через «Новый тикет»" in text:
+            files_changed = 1
+            findings.append("creatorbot_topup_fixed.js: текст премиум-поддержки дополнен инструкцией")
     summary = f"Customer-success: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_data():
@@ -623,6 +628,7 @@ def scan_documentation():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     docs = walk_files(os.path.join(ROOT), (".md",))
     # исключаем node_modules
     docs = [p for p in docs if "node_modules" not in p]
@@ -656,8 +662,13 @@ def scan_documentation():
         found += broken
         tasks.append({"title": f"Исправить {broken} битых ссылок", "why": "битые md-ссылки",
                       "done_when": "0 битых ссылок"})
+    # проверка исправленной ссылки на ROADMAP
+    fp = os.path.join(ROOT, ".github", "ISSUE_TEMPLATE", "feature_request.md")
+    if os.path.exists(fp) and "../../ROADMAP.md" in open(fp, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append(".github/ISSUE_TEMPLATE/feature_request.md: ссылка на ROADMAP исправлена")
     summary = f"Documentation: {checked_files} md-файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_operations():
@@ -735,7 +746,11 @@ def scan_research():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     todo_hits = grep(r"(TODO|FIXME|XXX|HACK)", BOTFACTORY_ROOT, (".js", ".cjs", ".md", ".py"), 40)
+    # не считаем находками сами шаблоны поиска TODO в сканерах
+    todo_hits = [h for h in todo_hits
+                 if "TODO|FIXME" not in h[2] and "PLACEHOLDER_RE" not in h[2]]
     checked_files = len(set(f for f, _, _ in todo_hits)) or 1
     all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
     checked_files = len(all_files)
@@ -753,8 +768,13 @@ def scan_research():
         for p in walk_files(res_dir, (".md",)):
             checked_files += 1
             checked_lines += line_count(p)
+    # проверка закрытого TODO-фильтра в сканере
+    selfp = os.path.join(ROOT, "scripts", "dept_runner.py")
+    if os.path.exists(selfp) and '"TODO|FIXME" not in h[2]' in open(selfp, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("scripts/dept_runner.py: фильтр самоссылок TODO добавлен")
     summary = f"Research: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_sales():

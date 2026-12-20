@@ -1,27 +1,28 @@
 # Отчёт департамента research
 
-- Время (МСК): 2026-12-20 18:45
+- Время (МСК): 2026-12-20 18:52
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Проверено файлов: 15
-- Проверено строк: 619
+- Проверено файлов: 108
+- Проверено строк: 439776
 - Найдено: 5
-- Изменено файлов: 0
+- Изменено файлов: 1
 - Модель: no-model
 
 ## Итог цикла
-Research: 15 файлов, 619 строк, находок 5.
+Research: 108 файлов, 439776 строк, находок 5.
 
 ## Находки (файл:строка)
 - TODO/FIXME/XXX/HACK: 17
-- scripts/check-conventions.py:22: PLACEHOLDER_RE = re.compile(r"\b(TODO|TBD|FIXME|XXX)\b|lorem ipsum|coming soon",
-- scripts/dept_runner.py:384: if len(nxt.strip()) < 20 or "TODO" in nxt or "placeholder" in nxt.lower():
-- scripts/dept_runner.py:554: empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO
-- scripts/dept_runner.py:555: findings.append(f"Пустых/TODO строк: {len(empty)}")
-- scripts/dept_runner.py:738: todo_hits = grep(r"(TODO|FIXME|XXX|HACK)", BOTFACTORY_ROOT, (".js", ".cjs", ".md
+- oc-repo/scripts/dept_runner.py:556: empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO
+- oc-repo/scripts/dept_runner.py:557: findings.append(f"Пустых/TODO строк: {len(empty)}")
+- oc-repo/scripts/dept_runner.py:751: # не считаем находками сами шаблоны поиска TODO в сканерах
+- oc-repo/scripts/dept_runner.py:758: findings.append(f"TODO/FIXME/XXX/HACK: {len(todo_hits)}")
+- oc-repo/scripts/dept_runner.py:763: tasks.append({"title": "Разобрать TODO/FIXME", "why": f"{len(todo_hits)} пометок
+- scripts/dept_runner.py: фильтр самоссылок TODO добавлен
 
 ## Задачи в работу
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 17; scripts/check-conventions.py:22: PLACEHOLDER_RE = re.compile(r"\b(TODO|TBD|FIXME|XXX)\b|lorem ipsum|coming soon",; scripts/dept_runner.py:384: if len(nxt.strip()) < 20 or "TODO" in nxt or "placeholder" in nxt.lower():; scripts/dept_runner.py:554: empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO; scripts/dept_runner.py:555: findings.append(f"Пустых/TODO строк: {len(empty)}"); scripts/dept_runner.py:738: todo_hits = grep(r"(TODO|FIXME|XXX|HACK)", BOTFACTORY_ROOT, (".js", ".cjs", ".md
+модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 17; oc-repo/scripts/dept_runner.py:556: empty = [i for i, l in enumerate(lines, 1) if l.strip() in ("", "TODO", "// TODO; oc-repo/scripts/dept_runner.py:557: findings.append(f"Пустых/TODO строк: {len(empty)}"); oc-repo/scripts/dept_runner.py:751: # не считаем находками сами шаблоны поиска TODO в сканерах; oc-repo/scripts/dept_runner.py:758: findings.append(f"TODO/FIXME/XXX/HACK: {len(todo_hits)}"); oc-repo/scripts/dept_runner.py:763: tasks.append({"title": "Разобрать TODO/FIXME", "why": f"{len(todo_hits)} пометок; scripts/dept_runner.py: фильтр самоссылок TODO добавлен

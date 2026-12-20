@@ -1,15 +1,20 @@
 {
- "at": "2026-12-20T18:45+03:00",
+ "at": "2026-12-20T18:52+03:00",
  "department": "data",
  "ok": false,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. SQL/D1 упоминаний: 1; SQL-файлов: 0",
- "checked_files": 9,
- "checked_lines": 308,
- "found": 0,
+ "finding": "модель недоступна, реальных задач 0. SQL/D1 упоминаний: 40; SQL-файлов: 0; test-base.js:720: возможная интерполяция в SQL — \"SELECT \" +; test-base.js:954: возможная интерполяция в SQL — \"SELECT COUNT(*) AS users, \" +; test-base.js:975: возможная интерполяция в SQL — \"SELECT COALESCE(SUM(amount), 0) AS income_today \" +; test-base.js:1283: возможная интерполяция в SQL — await _mig(\"UPDATE creators SET userId = ? WHERE userId = ?\", `LOGS_${newId}`, `; test-base.js:1341: возможная интерполяция в SQL — const sql = \"UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js",
+ "checked_files": 102,
+ "checked_lines": 439465,
+ "found": 7,
  "files_changed": 0,
  "findings": [
-  "SQL/D1 упоминаний: 1",
-  "SQL-файлов: 0"
+  "SQL/D1 упоминаний: 40",
+  "SQL-файлов: 0",
+  "test-base.js:720: возможная интерполяция в SQL — \"SELECT \" +",
+  "test-base.js:954: возможная интерполяция в SQL — \"SELECT COUNT(*) AS users, \" +",
+  "test-base.js:975: возможная интерполяция в SQL — \"SELECT COALESCE(SUM(amount), 0) AS income_today \" +",
+  "test-base.js:1283: возможная интерполяция в SQL — await _mig(\"UPDATE creators SET userId = ? WHERE userId = ?\", `LOGS_${newId}`, `",
+  "test-base.js:1341: возможная интерполяция в SQL — const sql = \"UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js"
  ]
 }
