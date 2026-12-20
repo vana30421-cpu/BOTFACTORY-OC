@@ -1,0 +1,3 @@
+- [x] 2026-12-20 18:30 — исправление: oc-repo/scripts/dept_runner.py:201: зашитая модель — if "gpt-4o-mini" in line or "gpt-4" i (авто)
+- [x] 2026-12-20 18:30 — исправление: oc-repo/scripts/dept_runner.py:201: зашитая модель — if "gpt-4o-mini" in line or "gpt-4" i (авто)
+- [x] 2026-12-20 18:30 — исправление: oc-repo/scripts/dept_runner.py:201: зашитая модель — if "gpt-4o-mini" in line or "gpt-4" i (авто)

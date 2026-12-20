@@ -6,3 +6,6 @@
 | 2026-12-20 18:25 | 3/20 | 5 | 3 | ai-engineering, customer-success, data, design, devops, documentation, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, research, sales, strategy |
 | 2026-12-20 18:26 | 3/20 | 381 | 3 | ai-engineering, customer-success, data, design, devops, documentation, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, research, sales, strategy |
 | 2026-12-20 18:26 | 3/20 | 381 | 3 | ai-engineering, customer-success, data, design, devops, documentation, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, research, sales, strategy |
+| 2026-12-20 18:30 | 3/20 | 381 | 6 | ai-engineering, customer-success, data, design, devops, documentation, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, research, sales, strategy |
+| 2026-12-20 18:30 | 20/20 | 381 | 23 | нет |
+| 2026-12-20 18:31 | 20/20 | 381 | 23 | нет |

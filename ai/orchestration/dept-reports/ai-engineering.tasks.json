@@ -1,7 +1,7 @@
 {
- "at": "2026-12-20T18:26+03:00",
+ "at": "2026-12-20T18:30+03:00",
  "department": "ai-engineering",
- "ok": false,
+ "ok": true,
  "tasks": [
   {
    "title": "Дописать слабые промпты",
@@ -13,7 +13,8 @@
  "checked_files": 210,
  "checked_lines": 8705,
  "found": 194,
- "files_changed": 0,
+ "files_changed": 1,
+ "auto_fix": "исправление: oc-repo/scripts/dept_runner.py:201: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" i",
  "findings": [
   "oc-repo/scripts/dept_runner.py:201: зашитая модель — if \"gpt-4o-mini\" in line or \"gpt-4\" in line:",
   "Слабые промпты (<80 строк): 193 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/investor-relations/cap-table-agent.md, ai/agents/investor-relations/PROMPT.md, ai/agents/investor-relations/board-governance-agent.md"

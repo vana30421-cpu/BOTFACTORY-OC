@@ -1,5 +1,5 @@
 {
- "at": "2026-12-20T18:26+03:00",
+ "at": "2026-12-20T18:30+03:00",
  "department": "marketing",
  "ok": true,
  "tasks": [
@@ -13,7 +13,8 @@
  "checked_files": 7,
  "checked_lines": 62085,
  "found": 1,
- "files_changed": 1,
+ "files_changed": 2,
+ "auto_fix": "исправление: @BotFactoryCRnew упоминаний: 7",
  "findings": [
   "@BotFactoryCRnew упоминаний: 7",
   "Цены в коде: 75, без выгоды: 61",

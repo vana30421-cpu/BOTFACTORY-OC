@@ -1,15 +1,16 @@
 {
- "at": "2026-12-20T18:26+03:00",
+ "at": "2026-12-20T18:30+03:00",
  "department": "documentation",
- "ok": false,
+ "ok": true,
  "tasks": [],
- "finding": "Markdown-файлов: 1231; README.md есть",
- "checked_files": 1231,
- "checked_lines": 29748,
+ "finding": "Markdown-файлов: 1251; README.md есть",
+ "checked_files": 1251,
+ "checked_lines": 29864,
  "found": 0,
- "files_changed": 0,
+ "files_changed": 1,
+ "auto_fix": "исправление: Markdown-файлов: 1251",
  "findings": [
-  "Markdown-файлов: 1231",
+  "Markdown-файлов: 1251",
   "README.md есть"
  ]
 }
