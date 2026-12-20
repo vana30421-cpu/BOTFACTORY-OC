@@ -1,14 +1,17 @@
 {
- "at": "2026-12-20T20:45+03:00",
+ "at": "2026-12-20T20:46+03:00",
  "department": "marketing",
- "ok": false,
+ "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Маркетинг: данных не найдено",
- "checked_files": 6,
- "checked_lines": 317,
- "found": 0,
- "files_changed": 0,
+ "finding": "модель недоступна, реальных задач 0. @BotFactoryCRnew упоминаний: 7; Цены в коде: 75, без выгоды: 61; creatorbot_topup_fixed.js:3862: цена без описания выгоды; Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)",
+ "checked_files": 7,
+ "checked_lines": 62085,
+ "found": 1,
+ "files_changed": 1,
  "findings": [
-  "Маркетинг: данных не найдено"
+  "@BotFactoryCRnew упоминаний: 7",
+  "Цены в коде: 75, без выгоды: 61",
+  "creatorbot_topup_fixed.js:3862: цена без описания выгоды",
+  "Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)"
  ]
 }

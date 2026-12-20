@@ -1,20 +1,20 @@
 {
- "at": "2026-12-20T20:45+03:00",
+ "at": "2026-12-20T20:46+03:00",
  "department": "research",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 5069; ai/orchestration/dept-reports/customer-success.md:24: модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40; Пустых/TO; ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:17: - oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1); ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py:582: findings.append(f\"Пустых/TODO строк: {len(; scripts/dept_runner.py: фильтр самоссылок TODO добавлен",
- "checked_files": 17,
- "checked_lines": 660,
+ "finding": "модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 20; oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1) if l.strip() in (\"\", \"TODO\", \"// TODO; oc-repo/scripts/dept_runner.py:582: findings.append(f\"Пустых/TODO строк: {len(empty)}\"); oc-repo/scripts/dept_runner.py:801: # не считаем находками сами шаблоны поиска TODO в сканерах; oc-repo/scripts/dept_runner.py:808: findings.append(f\"TODO/FIXME/XXX/HACK: {len(todo_hits)}\"); oc-repo/scripts/dept_runner.py:813: tasks.append({\"title\": \"Разобрать TODO/FIXME\", \"why\": f\"{len(todo_hits)} пометок; scripts/dept_runner.py: фильтр самоссылок TODO добавлен",
+ "checked_files": 110,
+ "checked_lines": 439819,
  "found": 5,
  "files_changed": 1,
  "findings": [
   "TODO/FIXME/XXX/HACK: 20",
-  "ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 5069",
-  "ai/orchestration/dept-reports/customer-success.md:24: модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40; Пустых/TO",
-  "ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20",
-  "ai/orchestration/dept-reports/research.md:17: - oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1)",
-  "ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py:582: findings.append(f\"Пустых/TODO строк: {len(",
+  "oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1) if l.strip() in (\"\", \"TODO\", \"// TODO",
+  "oc-repo/scripts/dept_runner.py:582: findings.append(f\"Пустых/TODO строк: {len(empty)}\")",
+  "oc-repo/scripts/dept_runner.py:801: # не считаем находками сами шаблоны поиска TODO в сканерах",
+  "oc-repo/scripts/dept_runner.py:808: findings.append(f\"TODO/FIXME/XXX/HACK: {len(todo_hits)}\")",
+  "oc-repo/scripts/dept_runner.py:813: tasks.append({\"title\": \"Разобрать TODO/FIXME\", \"why\": f\"{len(todo_hits)} пометок",
   "scripts/dept_runner.py: фильтр самоссылок TODO добавлен"
  ]
 }

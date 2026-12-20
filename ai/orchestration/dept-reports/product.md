@@ -1,22 +1,24 @@
 # Отчёт департамента product
 
-- Время (МСК): 2026-12-20 20:45
+- Время (МСК): 2026-12-20 20:46
 - Ролей в департаменте: 10
 - Задач в очереди: 0
-- Проверено файлов: 0
-- Проверено строк: 0
+- Проверено файлов: 1
+- Проверено строк: 61768
 - Найдено: 0
 - Изменено файлов: 1
 - Модель: no-model
 
 ## Итог цикла
-Product: 0 файлов, 0 строк, находок 0.
+Product: 1 файлов, 61768 строк, находок 0.
 
 ## Находки (файл:строка)
+- Уникальных callback_data: 939
+- Вызовов sendMessage/editMessageText: 93
 - ai/agents/product/earnings-report-worker.md: покрытие callback_data
 
 ## Задачи в работу
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. ai/agents/product/earnings-report-worker.md: покрытие callback_data
+модель недоступна, реальных задач 0. Уникальных callback_data: 939; Вызовов sendMessage/editMessageText: 93; ai/agents/product/earnings-report-worker.md: покрытие callback_data

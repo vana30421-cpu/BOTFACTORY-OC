@@ -128,4 +128,4 @@
 {"at": "2026-12-20T19:00+03:00", "department": "legal", "roles": 4, "queued_tasks": 0, "ok": true, "checked_files": 1396, "checked_lines": 473624, "found": 0, "files_changed": 1, "new_tasks": 0}
 {"at": "2026-12-20T20:01+03:00", "department": "legal", "roles": 4, "queued_tasks": 0, "ok": true, "checked_files": 1396, "checked_lines": 473631, "found": 0, "files_changed": 1, "new_tasks": 0}
 {"at": "2026-12-20T20:16+03:00", "department": "legal", "roles": 4, "queued_tasks": 0, "ok": true, "checked_files": 1399, "checked_lines": 473703, "found": 0, "files_changed": 1, "new_tasks": 0}
-{"at": "2026-12-20T20:45+03:00", "department": "legal", "roles": 4, "queued_tasks": 0, "ok": true, "checked_files": 1243, "checked_lines": 30219, "found": 0, "files_changed": 1, "new_tasks": 0}
+{"at": "2026-12-20T20:46+03:00", "department": "legal", "roles": 4, "queued_tasks": 0, "ok": true, "checked_files": 1399, "checked_lines": 473723, "found": 0, "files_changed": 1, "new_tasks": 0}
