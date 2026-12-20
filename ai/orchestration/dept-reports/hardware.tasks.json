@@ -1,11 +1,11 @@
 {
- "at": "2026-12-20T20:46+03:00",
+ "at": "2026-12-20T20:49+03:00",
  "department": "hardware",
  "ok": true,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Упоминаний hardware/устройств: 60; ai/agents/hardware/mechanical-engineer-agent.md: описание hardware-участка",
  "checked_files": 104,
- "checked_lines": 439508,
+ "checked_lines": 439510,
  "found": 0,
  "files_changed": 1,
  "findings": [
