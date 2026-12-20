@@ -1,26 +1,19 @@
 {
- "at": "2026-12-20T18:30+03:00",
+ "at": "2026-12-20T18:33+03:00",
  "department": "research",
- "ok": true,
- "tasks": [
-  {
-   "title": "Разобрать TODO/FIXME",
-   "why": "24 пометок",
-   "done_when": "0 TODO/FIXME"
-  }
- ],
- "finding": "TODO/FIXME/XXX/HACK: 24; oc-repo/scripts/dept_runner.py:347: if len(nxt.strip()) < 20 or \"TODO\" in nxt or \"placeholder\" in nxt.lower():; oc-repo/scripts/dept_runner.py:517: empty = [i for i, l in enumerate(lines, 1) if l.strip() in (\"\", \"TODO\", \"// TODO; oc-repo/scripts/dept_runner.py:518: findings.append(f\"Пустых/TODO строк: {len(empty)}\"); oc-repo/scripts/dept_runner.py:701: todo_hits = grep(r\"(TODO|FIXME|XXX|HACK)\", BOTFACTORY_ROOT, (\".js\", \".cjs\", \".md; oc-repo/scripts/dept_runner.py:706: findings.append(f\"TODO/FIXME/XXX/HACK: {len(todo_hits)}\")",
+ "ok": false,
+ "tasks": [],
+ "finding": "модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 21; oc-repo/scripts/dept_runner.py:384: if len(nxt.strip()) < 20 or \"TODO\" in nxt or \"placeholder\" in nxt.lower():; oc-repo/scripts/dept_runner.py:554: empty = [i for i, l in enumerate(lines, 1) if l.strip() in (\"\", \"TODO\", \"// TODO; oc-repo/scripts/dept_runner.py:555: findings.append(f\"Пустых/TODO строк: {len(empty)}\"); oc-repo/scripts/dept_runner.py:738: todo_hits = grep(r\"(TODO|FIXME|XXX|HACK)\", BOTFACTORY_ROOT, (\".js\", \".cjs\", \".md; oc-repo/scripts/dept_runner.py:743: findings.append(f\"TODO/FIXME/XXX/HACK: {len(todo_hits)}\")",
  "checked_files": 108,
  "checked_lines": 439776,
  "found": 5,
- "files_changed": 1,
- "auto_fix": "исправление: TODO/FIXME/XXX/HACK: 24",
+ "files_changed": 0,
  "findings": [
-  "TODO/FIXME/XXX/HACK: 24",
-  "oc-repo/scripts/dept_runner.py:347: if len(nxt.strip()) < 20 or \"TODO\" in nxt or \"placeholder\" in nxt.lower():",
-  "oc-repo/scripts/dept_runner.py:517: empty = [i for i, l in enumerate(lines, 1) if l.strip() in (\"\", \"TODO\", \"// TODO",
-  "oc-repo/scripts/dept_runner.py:518: findings.append(f\"Пустых/TODO строк: {len(empty)}\")",
-  "oc-repo/scripts/dept_runner.py:701: todo_hits = grep(r\"(TODO|FIXME|XXX|HACK)\", BOTFACTORY_ROOT, (\".js\", \".cjs\", \".md",
-  "oc-repo/scripts/dept_runner.py:706: findings.append(f\"TODO/FIXME/XXX/HACK: {len(todo_hits)}\")"
+  "TODO/FIXME/XXX/HACK: 21",
+  "oc-repo/scripts/dept_runner.py:384: if len(nxt.strip()) < 20 or \"TODO\" in nxt or \"placeholder\" in nxt.lower():",
+  "oc-repo/scripts/dept_runner.py:554: empty = [i for i, l in enumerate(lines, 1) if l.strip() in (\"\", \"TODO\", \"// TODO",
+  "oc-repo/scripts/dept_runner.py:555: findings.append(f\"Пустых/TODO строк: {len(empty)}\")",
+  "oc-repo/scripts/dept_runner.py:738: todo_hits = grep(r\"(TODO|FIXME|XXX|HACK)\", BOTFACTORY_ROOT, (\".js\", \".cjs\", \".md",
+  "oc-repo/scripts/dept_runner.py:743: findings.append(f\"TODO/FIXME/XXX/HACK: {len(todo_hits)}\")"
  ]
 }

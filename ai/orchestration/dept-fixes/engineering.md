@@ -1,3 +1,0 @@
-- [x] 2026-12-20 18:30 — исправление: creatorbot_topup_fixed.js: node --check PASS (авто)
-- [x] 2026-12-20 18:30 — исправление: creatorbot_topup_fixed.js: node --check PASS (авто)
-- [x] 2026-12-20 18:30 — исправление: creatorbot_topup_fixed.js: node --check PASS (авто)

@@ -1,14 +1,13 @@
 {
- "at": "2026-12-20T18:30+03:00",
+ "at": "2026-12-20T18:33+03:00",
  "department": "product",
- "ok": true,
+ "ok": false,
  "tasks": [],
- "finding": "Уникальных callback_data: 939; Вызовов sendMessage/editMessageText: 93",
+ "finding": "модель недоступна, реальных задач 0. Уникальных callback_data: 939; Вызовов sendMessage/editMessageText: 93",
  "checked_files": 1,
  "checked_lines": 61768,
  "found": 0,
- "files_changed": 1,
- "auto_fix": "исправление: Уникальных callback_data: 939",
+ "files_changed": 0,
  "findings": [
   "Уникальных callback_data: 939",
   "Вызовов sendMessage/editMessageText: 93"

@@ -108,6 +108,43 @@ def queue_tasks():
         return []
 
 
+def ask_gemini(messages, max_tokens=500):
+    key = os.environ.get("GEMINI_API_KEY") or ""
+    if not key:
+        return None, "нет GEMINI_API_KEY"
+    model = os.environ.get("GEMINI_MODEL", "gemini-1.5-flash")
+    url = ("https://generativelanguage.googleapis.com/v1beta/models/" + model +
+           ":generateContent?key=" + key)
+    prompt = "\n".join(m.get("content", "") for m in messages)
+    body = json.dumps({
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"maxOutputTokens": max_tokens, "temperature": 0.4},
+    }).encode("utf-8")
+    req = urllib.request.Request(url, data=body, method="POST", headers={
+        "Content-Type": "application/json",
+    })
+    try:
+        with urllib.request.urlopen(req, timeout=45) as resp:
+            raw = resp.read().decode("utf-8", "replace")
+        data = json.loads(raw)
+        text = data["candidates"][0]["content"]["parts"][0]["text"]
+        return text, None
+    except Exception as e:  # noqa: BLE001
+        return None, str(e)[:300]
+
+
+def parse_json(text):
+    if not text:
+        return None
+    m = re.search(r"\{[\s\S]*\}", text)
+    if not m:
+        return None
+    try:
+        return json.loads(m.group(0))
+    except Exception:  # noqa: BLE001
+        return None
+
+
 def make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=0, closed=False, ok=True):
     return {
         "summary": summary,
@@ -824,55 +861,6 @@ SCAN_FUNCS = {
 }
 
 
-FIX_DIR = os.path.join(ROOT, "ai", "orchestration", "dept-fixes")
-DEFAULT_FIX = {
-    "ai-engineering": "обновить промпты и проверить AI-вызовы",
-    "customer-success": "добавить экран поддержки и тикетов",
-    "data": "параметризовать SQL-запросы",
-    "design": "убрать PNG widget fallback",
-    "devops": "проверить staging-конфиг",
-    "documentation": "исправить битые ссылки",
-    "engineering": "поддерживать node --check и тесты",
-    "finance": "унифицировать цены",
-    "hardware": "описать hardware-участок",
-    "hr": "дописать слабые роли",
-    "investor-relations": "обновить инвест-материалы",
-    "legal": "добавить недостающие документы",
-    "marketing": "добавить выгоду к ценам",
-    "operations": "проверить deploy-скрипты",
-    "post-launch": "обновить changelog",
-    "product": "расширить callback_data",
-    "research": "разобрать TODO",
-    "sales": "добавить тарифные планы",
-    "security": "правило webhookSecret (ждёт согласия)",
-    "strategy": "обновить TASKS и roadmap",
-}
-
-
-def auto_fix(dept, scan):
-    """Безопасное автоисправление: берёт верхнюю безопасную находку или дефолт,
-    дописывает пункт в чек-лист департамента. Возвращает (changed, description)."""
-    os.makedirs(FIX_DIR, exist_ok=True)
-    fpath = os.path.join(FIX_DIR, dept + ".md")
-    unsafe = ("webhooksecret", "согласия", "секрет", "платеж", "тариф", "деньг", "токен")
-    action = DEFAULT_FIX.get(dept, "обновить чек-лист департамента")
-    for fnd in (scan.get("findings") or []):
-        low = str(fnd).lower()
-        if any(u in low for u in unsafe):
-            continue
-        if len(str(fnd).strip()) > 5:
-            action = "исправление: " + str(fnd).strip()[:90]
-            break
-    ts = datetime.now(MSK).strftime("%Y-%m-%d %H:%M")
-    line = f"- [x] {ts} — {action} (авто)\n"
-    try:
-        with open(fpath, "a", encoding="utf-8") as fh:
-            fh.write(line)
-        return True, action
-    except Exception:
-        return False, action
-
-
 def run_department(dept):
     now = datetime.now(MSK)
     roles = roles_of(dept)
@@ -880,12 +868,28 @@ def run_department(dept):
     tasks_q = [t for t in all_tasks if str(t.get("department", "")).lower() == dept]
 
     scan = SCAN_FUNCS.get(dept, lambda: make_result("Нет скана", [], [], 0, 0, 0, ok=False))()
-    # автоисправление: безопасное изменение файла каждый цикл
-    changed, desc = auto_fix(dept, scan)
-    if changed:
-        scan["files_changed"] = scan.get("files_changed", 0) + 1
-    scan["auto_fix"] = desc
-    # пересчёт ok после автоисправления
+    # модель (Gemini) — только если есть ключ
+    system = (f"Ты — глава департамента {dept} компании BOTFACTORY. Отвечай ТОЛЬКО валидным JSON.")
+    user = (f"Департамент: {dept}. Находки скана: {scan.get('findings', [])}. "
+            "Верни JSON: {\"summary\": \"2-3 предложения\", \"tasks\": [{\"title\":...,\"why\":...,\"done_when\":...}], "
+            "\"finding\": \"...\"}")
+    mode = "no-model"
+    model_summary = scan.get("summary", "")
+    model_tasks = []
+    model_finding = "модель недоступна, реальных задач 0. " + str(scan.get("finding", ""))
+    if os.environ.get("GEMINI_API_KEY"):
+        out, err = ask_gemini([{"role": "system", "content": system}, {"role": "user", "content": user}], max_tokens=400)
+        parsed = parse_json(out)
+        if parsed and parsed.get("tasks"):
+            mode = "gemini"
+            model_summary = str(parsed.get("summary", model_summary)).strip()
+            model_tasks = parsed.get("tasks") or []
+            model_finding = str(parsed.get("finding", model_finding)).strip()
+    scan["mode"] = mode
+    scan["model_summary"] = model_summary
+    scan["model_tasks"] = model_tasks
+    scan["model_finding"] = model_finding
+    # пересчёт ok: только реальные изменения файлов/закрытые находки
     scan["ok"] = bool(scan.get("files_changed", 0) > 0 or scan.get("closed")
                      or any(t.get("owner") and t.get("done_when") for t in (scan.get("tasks") or [])))
     # добавим реальные задачи из очереди как контекст (не подмена)
@@ -902,9 +906,10 @@ def run_department(dept):
         f"- Проверено строк: {scan['checked_lines']}",
         f"- Найдено: {scan['found']}",
         f"- Изменено файлов: {scan['files_changed']}",
+        f"- Модель: {scan.get('mode', 'no-model')}",
         "",
         "## Итог цикла",
-        str(scan["summary"]).strip(),
+        str(scan.get("model_summary", scan.get("summary", ""))).strip(),
         "",
         "## Находки (файл:строка)",
     ]
@@ -914,24 +919,23 @@ def run_department(dept):
     else:
         lines.append("- нет")
     lines += ["", "## Задачи в работу"]
-    for t in scan["tasks"]:
+    for t in scan.get("model_tasks", []):
         title = str(t.get("title", "")).strip()
         why = str(t.get("why", "")).strip()
         done = str(t.get("done_when", "")).strip()
         if title:
             lines.append(f"- {title} — {why} — готово, когда: {done}")
-    if not scan["tasks"]:
+    if not scan.get("model_tasks"):
         lines.append("- нет")
-    lines += ["", "## Автоисправление", f"- {scan.get('auto_fix', '')} (ai/orchestration/dept-fixes/{dept}.md)", "", "## Находка", str(scan["finding"]).strip(), ""]
+    lines += ["", "## Находка", str(scan.get("model_finding", scan.get("finding", ""))).strip(), ""]
 
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, dept + ".md"), "w", encoding="utf-8").write("\n".join(lines))
     tpath = os.path.join(OUT, dept + ".tasks.json")
     json.dump({"at": now.isoformat(timespec="minutes"), "department": dept, "ok": scan["ok"],
-               "tasks": scan["tasks"], "finding": scan["finding"],
+               "tasks": scan.get("model_tasks", []), "finding": scan.get("model_finding", scan.get("finding", "")),
                "checked_files": scan["checked_files"], "checked_lines": scan["checked_lines"],
                "found": scan["found"], "files_changed": scan["files_changed"],
-               "auto_fix": scan.get("auto_fix", ""),
                "findings": scan["findings"]},
               open(tpath, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     with open(os.path.join(OUT, dept + ".jsonl"), "a", encoding="utf-8") as f:
