@@ -156,3 +156,5 @@
 ## Рост 16:00 (20.12)
 - +Earn Screens QA (qa): ai/agents/qa/earn-screens-qa-agent.md, tools/check-earn-screens.cjs.
 - Всего: 151.
+
+- 152 Cycle Proof Agent — читает PROOF.md, выдаёт «работало деп X/20» и скорость задач/час; автоматизация tools/cycle-proof.cjs в каждом цикле.
