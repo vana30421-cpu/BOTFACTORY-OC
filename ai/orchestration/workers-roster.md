@@ -162,3 +162,7 @@
 ## Рост 19:00 (20.12)
 - +Earn Report Agent (customer-success): отчёт по подпискам из telegram/*.json, автоматизация tools/subs-report.cjs.
 - Всего: 153.
+
+## Рост 20:00 (20.12)
+- +Next Fix Agent (engineering): tools/next-fixes.cjs выдаёт по одной находке на департамент для блока правок.
+- Всего: 154.
