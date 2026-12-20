@@ -132,3 +132,7 @@
 ## Рост 07:00 (20.12)
 - +Daily Metrics Reporter (product): ai/agents/product/daily-metrics-reporter-agent.md.
 - Всего: 145.
+
+## Рост 08:00 (20.12)
+- +Cost Watch (ops): ai/agents/ops/cost-watch-agent.md.
+- Всего: 146.
