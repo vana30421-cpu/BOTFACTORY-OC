@@ -1,16 +1,15 @@
 {
- "at": "2026-12-20T18:53+03:00",
+ "at": "2026-12-20T19:45+03:00",
  "department": "devops",
  "ok": false,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. GitHub workflows: 4; wrangler.toml: staging creatorbot-test описан; tools/*.sh: 2",
- "checked_files": 7,
- "checked_lines": 410,
+ "finding": "модель недоступна, реальных задач 0. GitHub workflows: 22; tools/*.sh: 2",
+ "checked_files": 24,
+ "checked_lines": 573,
  "found": 0,
  "files_changed": 0,
  "findings": [
-  "GitHub workflows: 4",
-  "wrangler.toml: staging creatorbot-test описан",
+  "GitHub workflows: 22",
   "tools/*.sh: 2"
  ]
 }

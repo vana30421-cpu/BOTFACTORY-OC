@@ -1,21 +1,20 @@
 {
- "at": "2026-12-20T18:53+03:00",
+ "at": "2026-12-20T19:45+03:00",
  "department": "design",
  "ok": false,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. PNG упоминаний: 21; creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath.match(/^\\/widget\\/(\\d+)\\.png$/);; tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);; oc-repo/ai/orchestration/workers-roster.md:54: PNG widget fallback — - +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /; oc-repo/ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging; oc-repo/ai/orchestration/dept-reports/design.md:17: PNG widget fallback — - creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath; ASCII/emoji таблиц: 20; Много ASCII-таблиц: 20",
- "checked_files": 102,
- "checked_lines": 439465,
- "found": 20,
+ "finding": "модель недоступна, реальных задач 0. PNG упоминаний: 17; ai/orchestration/workers-roster.md:54: PNG widget fallback — - +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /; ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging; ai/orchestration/dept-reports/design.md:17: PNG widget fallback — - creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath; ai/orchestration/dept-reports/design.md:18: PNG widget fallback — - tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BA; ai/orchestration/dept-reports/design.md:20: PNG widget fallback — - oc-repo/ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автома; ASCII/emoji таблиц: 0",
+ "checked_files": 10,
+ "checked_lines": 334,
+ "found": 17,
  "files_changed": 0,
  "findings": [
-  "PNG упоминаний: 21",
-  "creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath.match(/^\\/widget\\/(\\d+)\\.png$/);",
-  "tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);",
-  "oc-repo/ai/orchestration/workers-roster.md:54: PNG widget fallback — - +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /",
-  "oc-repo/ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging",
-  "oc-repo/ai/orchestration/dept-reports/design.md:17: PNG widget fallback — - creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath",
-  "ASCII/emoji таблиц: 20",
-  "Много ASCII-таблиц: 20"
+  "PNG упоминаний: 17",
+  "ai/orchestration/workers-roster.md:54: PNG widget fallback — - +автоматизация tools/cycle-fast-check.cjs — HTTP-проверка staging (/, /mini, /",
+  "ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автоматизация tools/widget-wm-check.cjs — скачивает /widget/28.png со staging",
+  "ai/orchestration/dept-reports/design.md:17: PNG widget fallback — - creatorbot_topup_fixed.js:6334: PNG widget fallback — const pngMatch = getPath",
+  "ai/orchestration/dept-reports/design.md:18: PNG widget fallback — - tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BA",
+  "ai/orchestration/dept-reports/design.md:20: PNG widget fallback — - oc-repo/ai/orchestration/workers-roster.md:64: PNG widget fallback — - +автома",
+  "ASCII/emoji таблиц: 0"
  ]
 }

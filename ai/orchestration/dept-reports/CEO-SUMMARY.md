@@ -1,35 +1,35 @@
 # Контроль CEO — сводка цикла
 
-- Время (МСК): 2026-12-20 18:53
+- Время (МСК): 2026-12-20 19:45
 - Ролей всего: 119
-- работало деп: 6/20
-- Находок всего: 381
-- Изменено файлов: 6
-- Брак (нет отчёта или нет реального результата): ai-engineering, data, design, devops, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, sales, strategy
+- работало деп: 4/20
+- Находок всего: 369
+- Изменено файлов: 4
+- Брак (нет отчёта или нет реального результата): ai-engineering, customer-success, data, design, devops, finance, hardware, hr, investor-relations, legal, marketing, operations, post-launch, product, sales, strategy
 
 ## Департаменты
-- ai-engineering: нет реального результата, брак (находок 194)
-- customer-success: OK, задач 0, находок 0, находка: Упоминаний поддержки/тикетов: 40
-- data: нет реального результата, брак (находок 7)
-- design: нет реального результата, брак (находок 20)
+- ai-engineering: нет реального результата, брак (находок 197)
+- customer-success: нет реального результата, брак (находок 0)
+- data: нет реального результата, брак (находок 0)
+- design: нет реального результата, брак (находок 17)
 - devops: нет реального результата, брак (находок 0)
-- documentation: OK, задач 0, находок 0, находка: Markdown-файлов: 1231
-- engineering: OK, задач 0, находок 0, находка: creatorbot_topup_fixed.js: node --check PASS
+- documentation: OK, задач 0, находок 0, находка: Markdown-файлов: 1232
+- engineering: OK, задач 0, находок 0, находка: модель недоступна, реальных задач 0. Engineering: проверено 0 файлов (0 строк), находок 0.
 - finance: нет реального результата, брак (находок 0)
 - hardware: нет реального результата, брак (находок 0)
 - hr: нет реального результата, брак (находок 150)
 - investor-relations: нет реального результата, брак (находок 0)
 - legal: нет реального результата, брак (находок 0)
-- marketing: OK, задач 0, находок 1, находка: @BotFactoryCRnew упоминаний: 7
+- marketing: нет реального результата, брак (находок 0)
 - operations: нет реального результата, брак (находок 0)
 - post-launch: нет реального результата, брак (находок 0)
 - product: нет реального результата, брак (находок 0)
-- research: OK, задач 0, находок 5, находка: TODO/FIXME/XXX/HACK: 19
+- research: OK, задач 0, находок 5, находка: TODO/FIXME/XXX/HACK: 20
 - sales: нет реального результата, брак (находок 0)
-- security: OK, задач 0, находок 4, находка: Секреты: 0 совпадений в 102 файлах
+- security: OK, задач 0, находок 0, находка: Секреты: 0 совпадений в 10 файлах
 - strategy: нет реального результата, брак (находок 0)
 
 ## Решение CEO
-- Качество: брак: ai-engineering, data, design, devops, finance, hardware, hr, investor-relations, legal, operations, post-launch, product, sales, strategy.
+- Качество: брак: ai-engineering, customer-success, data, design, devops, finance, hardware, hr, investor-relations, legal, marketing, operations, post-launch, product, sales, strategy.
 - Тесты и скорость product-кода идут в облачном чате по botfactory; здесь — работа департаментов и план на цикл.
 - Продолжать без остановки; департаменты с браком перезапустить в следующем цикле.
