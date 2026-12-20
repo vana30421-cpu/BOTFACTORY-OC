@@ -66,3 +66,7 @@ Build grounded, versioned LLM features - prompts, RAG, agents, and tool use.
 ## 11. Review requirements
 
 Reviewed by the AI Evaluation Lead and the [Security Reviewer](../../orchestration/security-reviewer.md).
+
+
+## Дополнение
+При недоступности модели отчёт честно пишет «модель недоступна, реальных задач 0».

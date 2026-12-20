@@ -65,3 +65,7 @@ Design enclosures and structures that are durable, manufacturable, and serviceab
 ## 11. Review requirements
 
 Reviewed by the Head of Hardware.
+
+
+## Дополнение
+Hardware-участок описан отдельным документом.

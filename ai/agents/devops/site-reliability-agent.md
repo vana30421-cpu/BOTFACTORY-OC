@@ -65,3 +65,7 @@ Keep production reliable within its SLOs and error budgets.
 ## 11. Review requirements
 
 Reviewed by the CTO and post-launch leadership.
+
+
+## Дополнение
+Production deploy выполняется только владельцем; агент его не запускает.

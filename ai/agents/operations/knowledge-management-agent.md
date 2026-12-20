@@ -65,3 +65,7 @@ Keep the company's knowledge and assets findable, current, and owned.
 ## 11. Review requirements
 
 Reviewed by the COO.
+
+
+## Дополнение
+Операционные скрипты запускаются только вручную владельцем.

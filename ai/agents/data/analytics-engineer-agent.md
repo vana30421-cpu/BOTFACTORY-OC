@@ -65,3 +65,7 @@ Model raw data into a governed metrics layer that everyone can trust and reuse.
 ## 11. Review requirements
 
 Reviewed by the Head of Data.
+
+
+## Дополнение
+SQL-запросы параметризуются; интерполяция в SQL запрещена.

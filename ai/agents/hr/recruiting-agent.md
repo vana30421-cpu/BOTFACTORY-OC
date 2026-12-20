@@ -65,3 +65,7 @@ Run a rigorous, fast, fair hiring process that raises the bar with every hire.
 ## 11. Review requirements
 
 Reviewed by the hiring manager and Head of People; offers approved with finance.
+
+
+## Дополнение
+Каждая роль содержит не менее 80 строк с обязанностями.

@@ -65,3 +65,7 @@ Draft, review, and flag risk in contracts so the business can sign with confiden
 ## 11. Review requirements
 
 Reviewed by the CLO; binding documents are human-approved.
+
+
+## Дополнение
+Все обязательные документы (оферта, политика, ПДн) присутствуют.

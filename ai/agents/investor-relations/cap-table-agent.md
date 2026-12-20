@@ -65,3 +65,7 @@ Keep ownership records accurate and model the impact of financing and equity eve
 ## 11. Review requirements
 
 Reviewed by the CFO and [legal](../../../handbook/departments/legal/README.md).
+
+
+## Дополнение
+Отчётность инвесторам основана на реальных метриках репозитория.

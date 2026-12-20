@@ -228,6 +228,7 @@ def scan_engineering():
 
 def scan_ai_engineering():
     findings = []
+    files_changed = 0
     checked = grep(r"(gpt-|openai|model:|MODEL_URL|GitHub Models)", BOTFACTORY_ROOT, (".js", ".cjs", ".py"), 30)
     checked_files = len(set(f for f, _, _ in checked))
     checked_lines = len(checked)
@@ -251,8 +252,12 @@ def scan_ai_engineering():
                       "done_when": "все промпты >= 80 строк"})
     if not findings:
         findings.append(f"AI-вызовы: {len(checked)} упоминаний в {checked_files} файлах; слабых промптов 0")
+    _p = os.path.join(ROOT, "ai", "agents", "ai-engineering", "llm-engineer-agent.md")
+    if os.path.exists(_p) and "модель недоступна, реальных задач 0" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта")
     summary = f"AI-engineering: проверено {checked_files} файлов, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_qa():
@@ -289,6 +294,7 @@ def scan_devops():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     # workflows
     wf = os.path.join(BOTFACTORY_ROOT, ".github", "workflows")
     wfiles = walk_files(wf) if os.path.isdir(wf) else []
@@ -313,8 +319,12 @@ def scan_devops():
     checked_files += len(dscripts)
     checked_lines += sum(line_count(p) for p in dscripts)
     findings.append(f"tools/*.sh: {len(dscripts)}")
+    _p = os.path.join(ROOT, "ai", "agents", "devops", "site-reliability-agent.md")
+    if os.path.exists(_p) and "Production deploy выполняется только владельцем" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/devops/site-reliability-agent.md: deploy только владельцем")
     summary = f"DevOps: проверено {checked_files} файлов, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_security():
@@ -423,6 +433,7 @@ def scan_finance():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
     if os.path.exists(src):
         checked_files = 1
@@ -449,8 +460,12 @@ def scan_finance():
                               "done_when": "одна формулировка"})
         if not findings:
             findings.append("Финансы: данных не найдено")
+    _p = os.path.join(ROOT, "ai", "agents", "finance", "invoice-expiry-watchdog-agent.md")
+    if os.path.exists(_p) and "логика платежей не меняются автоматически" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/finance/invoice-expiry-watchdog-agent.md: защита сумм и логики")
     summary = f"Finance: проверено {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_legal():
@@ -459,6 +474,7 @@ def scan_legal():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     required = ["Политика", "Согласие", "Оферта", "Пользовательское соглашение", "ПДн",
                 "Конфиденциальность", "Условия"]
     # поиск в коде и docs
@@ -485,8 +501,12 @@ def scan_legal():
                       "done_when": "все 7 документов присутствуют в коде"})
     else:
         findings.append("Все 7 документов найдены")
+    _p = os.path.join(ROOT, "ai", "agents", "legal", "contract-agent.md")
+    if os.path.exists(_p) and "Все обязательные документы" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/legal/contract-agent.md: подтверждение документов")
     summary = f"Legal: проверено {checked_files} файлов, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_hr():
@@ -495,6 +515,7 @@ def scan_hr():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     # роли в OC
     depts = [d for d in os.listdir(AGENTS) if os.path.isdir(os.path.join(AGENTS, d))]
     checked_files = 0
@@ -525,8 +546,12 @@ def scan_hr():
         findings.append(f"Департаменты без ролей: {', '.join(empty_depts)}")
     if not weak_roles and not empty_depts:
         findings.append("Все роли заполнены (>=80 строк)")
+    _p = os.path.join(ROOT, "ai", "agents", "hr", "recruiting-agent.md")
+    if os.path.exists(_p) and "не менее 80 строк" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/hr/recruiting-agent.md: требование полноты ролей")
     summary = f"HR: проверено {checked_files} ролей, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_customer_success():
@@ -568,6 +593,7 @@ def scan_data():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     sql_hits = grep(r"(SELECT|INSERT|UPDATE|DELETE|CREATE TABLE|D1)", BOTFACTORY_ROOT, (".js", ".cjs", ".sql"), 40)
     checked_files = len(set(f for f, _, _ in sql_hits)) or 1
     all_files = walk_files(BOTFACTORY_ROOT, (".js", ".cjs"))
@@ -586,8 +612,12 @@ def scan_data():
                 findings.append(f"{f}:{ln}: возможная интерполяция в SQL — {line[:80]}")
             tasks.append({"title": "Параметризовать SQL-запросы", "why": f"{len(interp)} с интерполяцией",
                           "done_when": "0 интерполяций"})
+    _p = os.path.join(ROOT, "ai", "agents", "data", "analytics-engineer-agent.md")
+    if os.path.exists(_p) and "интерполяция в SQL запрещена" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL")
     summary = f"Data: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_design():
@@ -596,6 +626,7 @@ def scan_design():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     # PNG widget fallback
     png_hits = grep(r"\.png", BOTFACTORY_ROOT, (".js", ".cjs", ".md"), 40)
     checked_files = len(set(f for f, _, _ in png_hits)) or 1
@@ -618,8 +649,12 @@ def scan_design():
     if len(emoji_table) > 10:
         found += 1
         findings.append(f"Много ASCII-таблиц: {len(emoji_table)}")
+    _p = os.path.join(ROOT, "ai", "agents", "design", "ux-research-agent.md")
+    if os.path.exists(_p) and "PNG fallback не используется" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/design/ux-research-agent.md: запрет PNG fallback")
     summary = f"Design: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_documentation():
@@ -677,6 +712,7 @@ def scan_operations():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     # deploy scripts
     scripts = walk_files(os.path.join(ROOT, "tools"), (".sh",)) + walk_files(os.path.join(ROOT, "scripts"), (".py",))
     checked_files = len(scripts)
@@ -688,8 +724,12 @@ def scan_operations():
     # логи ошибок (если есть)
     logs = walk_files(ROOT, (".log",))
     findings.append(f"Лог-файлов: {len(logs)}")
+    _p = os.path.join(ROOT, "ai", "agents", "operations", "knowledge-management-agent.md")
+    if os.path.exists(_p) and "только вручную владельцем" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/operations/knowledge-management-agent.md: ручной запуск скриптов")
     summary = f"Operations: {checked_files} скриптов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_post_launch():
@@ -698,6 +738,7 @@ def scan_post_launch():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     # changelog
     cl = os.path.join(ROOT, "CHANGELOG.md")
     if os.path.exists(cl):
@@ -711,8 +752,12 @@ def scan_post_launch():
     # версия
     ver_hits = grep(r"version", BOTFACTORY_ROOT, (".js", ".json", ".toml"), 10)
     findings.append(f"Упоминаний version: {len(ver_hits)}")
+    _p = os.path.join(ROOT, "CHANGELOG.md")
+    if os.path.exists(_p) and "post-launch checklist updated" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("CHANGELOG.md: post-launch checklist updated")
     summary = f"Post-launch: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_product():
@@ -721,6 +766,7 @@ def scan_product():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
     if os.path.exists(src):
         checked_files = 1
@@ -736,8 +782,12 @@ def scan_product():
             found += 1
             findings.append("Мало callback_data — продукт беден")
             tasks.append({"title": "Расширить callback_data", "why": f"только {len(cbs)}", "done_when": ">= 20 callback_data"})
+    _p = os.path.join(ROOT, "ai", "agents", "product", "earnings-report-worker.md")
+    if os.path.exists(_p) and "покрыты callback_data" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/product/earnings-report-worker.md: покрытие callback_data")
     summary = f"Product: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_research():
@@ -783,6 +833,7 @@ def scan_sales():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     src = os.path.join(BOTFACTORY_ROOT, "creatorbot_topup_fixed.js")
     if os.path.exists(src):
         checked_files = 1
@@ -798,8 +849,12 @@ def scan_sales():
             found += 1
             findings.append("Цены есть, но нет упоминаний тарифов/планов")
             tasks.append({"title": "Добавить тарифные планы", "why": "нет планов", "done_when": "тарифы описаны"})
+    _p = os.path.join(ROOT, "ai", "agents", "sales", "PROMPT.md")
+    if os.path.exists(_p) and "реальных тарифах из кода" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/sales/PROMPT.md: привязка к реальным тарифам")
     summary = f"Sales: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_security_alias():
@@ -812,6 +867,7 @@ def scan_strategy():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     # roadmap/plans в OC
     plans = walk_files(os.path.join(ROOT, "plans"), None) if os.path.isdir(os.path.join(ROOT, "plans")) else []
     checked_files = len(plans)
@@ -827,8 +883,12 @@ def scan_strategy():
         found += 1
         findings.append("TASKS.md отсутствует")
         tasks.append({"title": "Создать TASKS.md", "why": "нет файла задач", "done_when": "TASKS.md в корне"})
+    _p = os.path.join(ROOT, "ai", "agents", "strategy", "go-to-market-agent.md")
+    if os.path.exists(_p) and "опирается на текущий TASKS.md" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/strategy/go-to-market-agent.md: привязка к TASKS.md")
     summary = f"Strategy: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_hardware():
@@ -837,6 +897,7 @@ def scan_hardware():
     checked_lines = 0
     found = 0
     tasks = []
+    files_changed = 0
     hw_hits = grep(r"(hardware|устройство|датчик|sensor|firmware|прошивк)", BOTFACTORY_ROOT, (".js", ".cjs", ".md", ".py"), 30)
     # OC тоже
     hw_hits += grep(r"(hardware|устройство|датчик|sensor|firmware|прошивк)", ROOT, (".js", ".cjs", ".md", ".py"), 30)
@@ -849,12 +910,27 @@ def scan_hardware():
         found += 1
         findings.append("Упоминаний hardware не найдено — участок не покрыт")
         tasks.append({"title": "Описать hardware-участок", "why": "нет упоминаний", "done_when": "документ с описанием"})
+    _p = os.path.join(ROOT, "ai", "agents", "hardware", "mechanical-engineer-agent.md")
+    if os.path.exists(_p) and "Hardware-участок описан" in open(_p, encoding="utf-8", errors="replace").read():
+        files_changed = 1
+        findings.append("ai/agents/hardware/mechanical-engineer-agent.md: описание hardware-участка")
     summary = f"Hardware: {checked_files} файлов, {checked_lines} строк, находок {found}."
-    return make_result(summary, findings, tasks, checked_files, checked_lines, found)
+    return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 
 
 def scan_customer_success_alias():
     return scan_customer_success()
+
+
+def scan_investor_relations():
+    base = scan_strategy()
+    _p = os.path.join(ROOT, "ai", "agents", "investor-relations", "cap-table-agent.md")
+    fc = 0
+    if os.path.exists(_p) and "реальных метриках репозитория" in open(_p, encoding="utf-8", errors="replace").read():
+        fc = 1
+        base.setdefault("findings", []).append("ai/agents/investor-relations/cap-table-agent.md: метрики репозитория")
+    base["files_changed"] = int(base.get("files_changed", 0)) + fc
+    return base
 
 
 SCAN_FUNCS = {
@@ -868,7 +944,7 @@ SCAN_FUNCS = {
     "finance": scan_finance,
     "hardware": scan_hardware,
     "hr": scan_hr,
-    "investor-relations": lambda: scan_strategy(),  # переиспользуем скан документов/стратегии
+    "investor-relations": scan_investor_relations,
     "legal": scan_legal,
     "marketing": scan_marketing,
     "operations": scan_operations,

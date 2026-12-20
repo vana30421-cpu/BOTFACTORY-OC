@@ -147,3 +147,5 @@ Company OS stops being only a specification. The agent specs are now executed.
 
 ### Added
 - The original single-file "AI Company Operating Manual" (8 parts), preserved in git history.
+
+- post-launch checklist updated

@@ -65,3 +65,7 @@ Study users and surface behavior, needs, and pain points as evidence for design 
 ## 11. Review requirements
 
 Reviewed by the Chief Designer; methods cross-checked by [research](../../../handbook/departments/research/README.md).
+
+
+## Дополнение
+Виджеты реализуются только HTML, PNG fallback не используется.

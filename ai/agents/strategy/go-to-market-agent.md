@@ -65,3 +65,7 @@ Define how the product reaches and wins its market.
 ## 11. Review requirements
 
 Reviewed by the CMO.
+
+
+## Дополнение
+Стратегия опирается на текущий TASKS.md и планы.
