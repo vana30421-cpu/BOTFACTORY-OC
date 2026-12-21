@@ -1,9 +1,9 @@
 # Контроль CEO — сводка цикла
 
-- Время (МСК): 2026-12-21 00:08
+- Время (МСК): 2026-12-21 03:23
 - Ролей всего: 119
 - работало деп: 18/20
-- Находок всего: 369
+- Находок всего: 371
 - Изменено файлов: 19
 - Брак (нет отчёта или нет реального результата): customer-success, marketing
 
@@ -11,9 +11,9 @@
 - ai-engineering: OK, задач 0, находок 197, находка: scripts/dept_runner.py:239: зашитая модель — if "gpt-4o-mini" in line or "gpt-4" in line:
 - customer-success: нет реального результата, брак (находок 0)
 - data: OK, задач 0, находок 0, находка: SQL/D1 упоминаний: 7
-- design: OK, задач 0, находок 17, находка: PNG упоминаний: 17
+- design: OK, задач 0, находок 19, находка: PNG упоминаний: 19
 - devops: OK, задач 0, находок 0, находка: GitHub workflows: 22
-- documentation: OK, задач 0, находок 0, находка: Markdown-файлов: 1242
+- documentation: OK, задач 0, находок 0, находка: Markdown-файлов: 1250
 - engineering: OK, задач 0, находок 0, находка: модель недоступна, реальных задач 0. Engineering: проверено 0 файлов (0 строк), находок 0.
 - finance: OK, задач 0, находок 0, находка: ai/agents/finance/invoice-expiry-watchdog-agent.md: защита сумм и логики
 - hardware: OK, задач 0, находок 0, находка: Упоминаний hardware/устройств: 60
@@ -24,9 +24,9 @@
 - operations: OK, задач 0, находок 0, находка: Скриптов (sh+py): 18
 - post-launch: OK, задач 0, находок 0, находка: CHANGELOG.md: 151 строк
 - product: OK, задач 0, находок 0, находка: ai/agents/product/earnings-report-worker.md: покрытие callback_data
-- research: OK, задач 0, находок 5, находка: TODO/FIXME/XXX/HACK: 20
+- research: OK, задач 0, находок 5, находка: TODO/FIXME/XXX/HACK: 16
 - sales: OK, задач 0, находок 0, находка: ai/agents/sales/PROMPT.md: привязка к реальным тарифам
-- security: OK, задач 0, находок 0, находка: Секреты: 0 совпадений в 14 файлах
+- security: OK, задач 0, находок 0, находка: Секреты: 0 совпадений в 15 файлах
 - strategy: OK, задач 0, находок 0, находка: Файлов в plans/: 2
 
 ## Решение CEO

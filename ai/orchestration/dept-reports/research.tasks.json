@@ -1,20 +1,20 @@
 {
- "at": "2026-12-21T00:08+03:00",
+ "at": "2026-12-21T03:23+03:00",
  "department": "research",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 5069; ai/orchestration/dept-reports/customer-success.md:24: модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40; Пустых/TO; ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:17: - oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1); ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py:582: findings.append(f\"Пустых/TODO строк: {len(; scripts/dept_runner.py: фильтр самоссылок TODO добавлен",
- "checked_files": 20,
- "checked_lines": 826,
+ "finding": "модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 16; ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 506; ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:21: - ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py; ai/orchestration/dept-reports/research.md:22: - scripts/dept_runner.py: фильтр самоссылок TODO добавлен; scripts/dept_runner.py: фильтр самоссылок TODO добавлен",
+ "checked_files": 21,
+ "checked_lines": 839,
  "found": 5,
  "files_changed": 1,
  "findings": [
-  "TODO/FIXME/XXX/HACK: 20",
-  "ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 5069",
-  "ai/orchestration/dept-reports/customer-success.md:24: модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40; Пустых/TO",
+  "TODO/FIXME/XXX/HACK: 16",
   "ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20",
-  "ai/orchestration/dept-reports/research.md:17: - oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1)",
-  "ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py:582: findings.append(f\"Пустых/TODO строк: {len(",
+  "ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 506",
+  "ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20",
+  "ai/orchestration/dept-reports/research.md:21: - ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py",
+  "ai/orchestration/dept-reports/research.md:22: - scripts/dept_runner.py: фильтр самоссылок TODO добавлен",
   "scripts/dept_runner.py: фильтр самоссылок TODO добавлен"
  ]
 }

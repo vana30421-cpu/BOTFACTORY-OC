@@ -1,28 +1,28 @@
 # Отчёт департамента research
 
-- Время (МСК): 2026-12-21 00:08
+- Время (МСК): 2026-12-21 03:23
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Проверено файлов: 20
-- Проверено строк: 826
+- Проверено файлов: 21
+- Проверено строк: 839
 - Найдено: 5
 - Изменено файлов: 1
 - Модель: no-model
 
 ## Итог цикла
-Research: 20 файлов, 826 строк, находок 5.
+Research: 21 файлов, 839 строк, находок 5.
 
 ## Находки (файл:строка)
-- TODO/FIXME/XXX/HACK: 20
-- ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 5069
-- ai/orchestration/dept-reports/customer-success.md:24: модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40; Пустых/TO
+- TODO/FIXME/XXX/HACK: 16
 - ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20
-- ai/orchestration/dept-reports/research.md:17: - oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1)
-- ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py:582: findings.append(f"Пустых/TODO строк: {len(
+- ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 506
+- ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20
+- ai/orchestration/dept-reports/research.md:21: - ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py
+- ai/orchestration/dept-reports/research.md:22: - scripts/dept_runner.py: фильтр самоссылок TODO добавлен
 - scripts/dept_runner.py: фильтр самоссылок TODO добавлен
 
 ## Задачи в работу
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 5069; ai/orchestration/dept-reports/customer-success.md:24: модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40; Пустых/TO; ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:17: - oc-repo/scripts/dept_runner.py:581: empty = [i for i, l in enumerate(lines, 1); ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py:582: findings.append(f"Пустых/TODO строк: {len(; scripts/dept_runner.py: фильтр самоссылок TODO добавлен
+модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 16; ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/customer-success.md:17: - Пустых/TODO строк: 506; ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:21: - ai/orchestration/dept-reports/research.md:18: - oc-repo/scripts/dept_runner.py; ai/orchestration/dept-reports/research.md:22: - scripts/dept_runner.py: фильтр самоссылок TODO добавлен; scripts/dept_runner.py: фильтр самоссылок TODO добавлен
