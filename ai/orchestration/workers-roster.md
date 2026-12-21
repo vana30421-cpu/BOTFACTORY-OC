@@ -219,3 +219,4 @@
 - +Release Deploy Agent (engineering): ai/agents/engineering/release-deploy-agent.md — деплой staging одной командой.
 - Автоматизация скорости: `tools/deploy-staging.sh` — подтянуть main, тесты, деплой, health за один вызов.
 - Всего: 164.
+- Основные роли: 20 департаментов переведены в основные роли (CMO, CRO, CCO, CFO, CIRO, CLO, CSO, CDO, Chief Scientist, CPO, Chief Designer, CTO, CAIO, CTO DevOps, CTO Post-Launch, CTO Hardware, CPO Docs, COO, CPeO, CSO Strategy) — см. ai/agents/executive/MAIN-20.md.
