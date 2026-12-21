@@ -1,11 +1,11 @@
 {
- "at": "2026-12-21T15:42+03:00",
+ "at": "2026-12-21T15:45+03:00",
  "department": "product",
  "ok": true,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Уникальных callback_data: 1088; Вызовов sendMessage/editMessageText: 95; ai/agents/product/earnings-report-worker.md: покрытие callback_data",
  "checked_files": 1,
- "checked_lines": 64160,
+ "checked_lines": 64162,
  "found": 0,
  "files_changed": 1,
  "findings": [

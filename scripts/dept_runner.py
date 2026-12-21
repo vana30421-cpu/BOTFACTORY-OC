@@ -73,7 +73,15 @@ def line_count(path):
 
 
 def grep(pattern, root, exts=None, maxn=40):
-    """Возвращает список (relpath, lineno, line) по regex."""
+    """Возвращает список (relpath, lineno, line) по regex.
+
+    Глубина выборки умножается на SCAN_LIMIT_MULT (по умолчанию 4):
+    каждый департамент каждый цикл смотрит в 4 раза больше совпадений.
+    """
+    try:
+        maxn = maxn * int(os.environ.get("SCAN_LIMIT_MULT", "4"))
+    except Exception:
+        pass
     out = []
     rx = re.compile(pattern)
     for path in walk_files(root, exts):
@@ -355,6 +363,24 @@ def scan_security():
                       "done_when": "grep секретов = 0"})
     else:
         findings.append(f"Секреты: 0 совпадений в {checked_files} файлах")
+    # токены Telegram в коде
+    tg = grep(r"[0-9]{8,10}:[A-Za-z0-9_-]{30,}", BOTFACTORY_ROOT, (".js", ".cjs", ".json", ".yml"), 20)
+    if tg:
+        found += len(tg)
+        for f, ln, line in tg[:8]:
+            findings.append(f"{f}:{ln}: похоже на токен Telegram — {line[:60]}")
+        tasks.append({"title": "Убрать токены Telegram из кода", "why": f"{len(tg)} мест", "done_when": "токенов в коде 0"})
+    else:
+        findings.append("Токенов Telegram в коде: 0")
+    # утечки денег и балансов в логи
+    logs = grep(r"console\.(log|info|error)\([^)]*(balance|Balance|баланс|amount|Amount|сумм)", BOTFACTORY_ROOT, (".js", ".cjs"), 20)
+    if logs:
+        found += len(logs)
+        for f, ln, line in logs[:8]:
+            findings.append(f"{f}:{ln}: баланс или сумма в логе — {line[:90]}")
+        tasks.append({"title": "Убрать балансы и суммы из логов", "why": f"{len(logs)} мест", "done_when": "0 логов с суммами"})
+    else:
+        findings.append("Балансов и сумм в логах: 0")
     # webhookSecret off
     wh = grep(r"webhookSecret", BOTFACTORY_ROOT, (".js", ".cjs"), 40)
     off = [h for h in wh if "false" in h[2].lower() or "off" in h[2].lower() or "disabled" in h[2].lower()]
@@ -657,6 +683,35 @@ def scan_design():
     if os.path.exists(_p) and "PNG fallback не используется" in open(_p, encoding="utf-8", errors="replace").read():
         files_changed = 1
         findings.append("ai/agents/design/ux-research-agent.md: запрет PNG fallback")
+    # длинные подписи кнопок: не читаются на телефоне
+    long_labels = grep(r"text:\s*['\"]([^'\"]{33,})['\"]", BOTFACTORY_ROOT, (".js", ".cjs"), 20)
+    if long_labels:
+        found += len(long_labels)
+        for f, ln, line in long_labels[:8]:
+            findings.append(f"{f}:{ln}: длинная подпись кнопки — {line[:90]}")
+        tasks.append({"title": "Сократить длинные подписи кнопок", "why": f"{len(long_labels)} мест", "done_when": "подписи до 32 символов"})
+    else:
+        findings.append("Длинных подписей кнопок не найдено")
+    # пустые подписи и пустые тексты
+    empty_labels = grep(r"(text|answer)\s*:\s*['\"]\s*['\"]", BOTFACTORY_ROOT, (".js", ".cjs"), 20)
+    if empty_labels:
+        found += len(empty_labels)
+        for f, ln, line in empty_labels[:8]:
+            findings.append(f"{f}:{ln}: пустая подпись или пустой текст — {line[:90]}")
+        tasks.append({"title": "Убрать пустые кнопки и пустые тексты", "why": f"{len(empty_labels)} мест", "done_when": "0 пустых подписей"})
+    else:
+        findings.append("Пустых подписей и текстов не найдено")
+    # дубли подписей кнопок в одном файле
+    label_hits = grep(r"text:\s*['\"]([^'\"]{1,40})['\"]", BOTFACTORY_ROOT, (".js", ".cjs"), 200)
+    per_file = {}
+    for f, ln, line in label_hits:
+        per_file.setdefault(f, []).append(line)
+    dup_files = {f: v for f, v in per_file.items() if len(v) != len(set(v))}
+    if dup_files:
+        found += len(dup_files)
+        for f in list(dup_files)[:5]:
+            findings.append(f"{f}: повторы подписей кнопок ({len(dup_files[f])} шт.)")
+        tasks.append({"title": "Убрать повторы подписей кнопок", "why": f"{len(dup_files)} файлов", "done_when": "нет одинаковых подписей"})
     summary = f"Design: {checked_files} файлов, {checked_lines} строк, находок {found}."
     return make_result(summary, findings, tasks, checked_files, checked_lines, found, files_changed=files_changed)
 

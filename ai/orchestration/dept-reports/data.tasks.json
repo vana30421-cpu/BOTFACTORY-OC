@@ -1,20 +1,21 @@
 {
- "at": "2026-12-21T15:42+03:00",
+ "at": "2026-12-21T15:45+03:00",
  "department": "data",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. SQL/D1 упоминаний: 40; SQL-файлов: 1; creatorbot_topup_fixed.js:841: возможная интерполяция в SQL — \"SELECT \" +; creatorbot_topup_fixed.js:1199: возможная интерполяция в SQL — \"SELECT COUNT(*) AS users, \" +; creatorbot_topup_fixed.js:1220: возможная интерполяция в SQL — \"SELECT COALESCE(SUM(amount), 0) AS income_today \" +; creatorbot_topup_fixed.js:1784: возможная интерполяция в SQL — await _mig(\"UPDATE creators SET userId = ? WHERE userId = ?\", `LOGS_${newId}`, `; ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL",
- "checked_files": 107,
- "checked_lines": 72209,
- "found": 4,
+ "finding": "модель недоступна, реальных задач 0. SQL/D1 упоминаний: 160; SQL-файлов: 1; creatorbot_topup_fixed.js:841: возможная интерполяция в SQL — \"SELECT \" +; creatorbot_topup_fixed.js:1199: возможная интерполяция в SQL — \"SELECT COUNT(*) AS users, \" +; creatorbot_topup_fixed.js:1220: возможная интерполяция в SQL — \"SELECT COALESCE(SUM(amount), 0) AS income_today \" +; creatorbot_topup_fixed.js:1784: возможная интерполяция в SQL — await _mig(\"UPDATE creators SET userId = ? WHERE userId = ?\", `LOGS_${newId}`, `; creatorbot_topup_fixed.js:1844: возможная интерполяция в SQL — const sql = \"UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js; ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL",
+ "checked_files": 106,
+ "checked_lines": 72187,
+ "found": 8,
  "files_changed": 1,
  "findings": [
-  "SQL/D1 упоминаний: 40",
+  "SQL/D1 упоминаний: 160",
   "SQL-файлов: 1",
   "creatorbot_topup_fixed.js:841: возможная интерполяция в SQL — \"SELECT \" +",
   "creatorbot_topup_fixed.js:1199: возможная интерполяция в SQL — \"SELECT COUNT(*) AS users, \" +",
   "creatorbot_topup_fixed.js:1220: возможная интерполяция в SQL — \"SELECT COALESCE(SUM(amount), 0) AS income_today \" +",
   "creatorbot_topup_fixed.js:1784: возможная интерполяция в SQL — await _mig(\"UPDATE creators SET userId = ? WHERE userId = ?\", `LOGS_${newId}`, `",
+  "creatorbot_topup_fixed.js:1844: возможная интерполяция в SQL — const sql = \"UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js",
   "ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL"
  ]
 }
