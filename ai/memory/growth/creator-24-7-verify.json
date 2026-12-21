@@ -1,64 +1,64 @@
 {
-  "ts": "2026-12-21T13:46:15.871Z",
+  "ts": "2026-12-21T14:27:39.190Z",
   "status": "PASS",
-  "sha": "",
+  "sha": "4ab05e5",
   "total": 11,
   "failedBlocking": 0,
   "failedAll": 0,
   "checks": {
     "syntax": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "node --check PASS",
+      "blocking": true
     },
     "test:ui.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:empty-data.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:live-press.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:full-walk.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:block17-45.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "audit-callbacks": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "dead=0",
+      "blocking": true
     },
     "design-earn": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "earn screens clean",
+      "blocking": true
     },
     "security": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "security issues: 0",
+      "blocking": true
     },
     "docs-links": {
       "status": "pass",
-      "detail": "skipped (нет botfactory)",
+      "detail": "документов 7, внешних telegra.ph 0, резервная ссылка живая",
       "blocking": false
     },
     "live-button-smoke": {
       "status": "pass",
-      "detail": "skip",
+      "detail": "button-smoke PASS",
       "blocking": false
     }
   }

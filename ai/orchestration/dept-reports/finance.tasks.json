@@ -1,11 +1,11 @@
 {
- "at": "2026-12-21T15:45+03:00",
+ "at": "2026-12-21T17:27+03:00",
  "department": "finance",
  "ok": true,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Упоминаний цены: 83; Тарифов с /мес: 13; Упоминаний инвойсов/чеков: 80; ai/agents/finance/invoice-expiry-watchdog-agent.md: защита сумм и логики",
  "checked_files": 1,
- "checked_lines": 64162,
+ "checked_lines": 64233,
  "found": 0,
  "files_changed": 1,
  "findings": [
