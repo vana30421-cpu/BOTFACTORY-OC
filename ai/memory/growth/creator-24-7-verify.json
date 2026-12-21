@@ -1,55 +1,55 @@
 {
-  "ts": "2026-12-21T12:38:34.190Z",
+  "ts": "2026-12-21T12:43:28.159Z",
   "status": "PASS",
-  "sha": "",
+  "sha": "74cc0c8",
   "total": 11,
   "failedBlocking": 0,
-  "failedAll": 2,
+  "failedAll": 1,
   "checks": {
     "syntax": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "node --check PASS",
+      "blocking": true
     },
     "test:ui.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:empty-data.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:live-press.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:full-walk.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "test:block17-45.test.cjs": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
     },
     "audit-callbacks": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "dead=0",
+      "blocking": true
     },
     "design-earn": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "earn screens clean",
+      "blocking": true
     },
     "security": {
-      "status": "skip",
-      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
-      "blocking": false
+      "status": "pass",
+      "detail": "security issues: 0",
+      "blocking": true
     },
     "docs-links": {
       "status": "fail",
@@ -57,8 +57,8 @@
       "blocking": false
     },
     "live-button-smoke": {
-      "status": "fail",
-      "detail": "button-smoke missing",
+      "status": "pass",
+      "detail": "button-smoke PASS",
       "blocking": false
     }
   }

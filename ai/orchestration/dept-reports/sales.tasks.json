@@ -1,14 +1,16 @@
 {
- "at": "2026-12-21T09:02+03:00",
+ "at": "2026-12-21T15:42+03:00",
  "department": "sales",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. ai/agents/sales/PROMPT.md: привязка к реальным тарифам",
- "checked_files": 0,
- "checked_lines": 0,
+ "finding": "модель недоступна, реальных задач 0. Ценовых упоминаний: 83; Упоминаний тариф/план: 123; ai/agents/sales/PROMPT.md: привязка к реальным тарифам",
+ "checked_files": 1,
+ "checked_lines": 64160,
  "found": 0,
  "files_changed": 1,
  "findings": [
+  "Ценовых упоминаний: 83",
+  "Упоминаний тариф/план: 123",
   "ai/agents/sales/PROMPT.md: привязка к реальным тарифам"
  ]
 }
