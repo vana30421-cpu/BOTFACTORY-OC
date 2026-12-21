@@ -223,3 +223,4 @@
 - +Decision Office (основная роль #21): ai/agents/executive/decision-office.md, ai/memory/constraints.md — журнал решений, обещаний и запретов.
 - +Casino Live Check Agent (post-launch): ai/agents/post-launch/casino-live-check-agent.md — живые нажатия казино после деплоя, 27 игр.
 - Автоматизация скорости: tools/check-casino-games.cjs — 27 каталог / 0 без кода за 1 с.
+- +Casino Stub Remover (post-launch): ai/agents/post-launch/casino-stub-remover.md — закрывает 31 заглушку в casino-секции.
