@@ -210,3 +210,6 @@
 - +Miniapp Script Check Agent (devops): ai/agents/devops/miniapp-script-check-agent.md — перед деплоем гоняет `node tools/check-mini-script.cjs`, ловит мёртвый JS на живых по HTTP страницах.
 - Автоматизация скорости: `tools/check-mini-script.cjs` — проверка синтаксиса скрипта /mini одной командой (3 с вместо ручного разбора 82 КБ).
 - Всего: 161.
+- +Copy Final Check Agent (engineering): ai/agents/engineering/copy-final-check-agent.md — ищет заглушки и незаконченные тексты перед приёмкой экранов и шаблонов.
+- Автоматизация скорости: `tools/scan-placeholders.cjs` — один прогон, 1 с, показывает все заглушки в коде Creator.
+- Всего: 162.
