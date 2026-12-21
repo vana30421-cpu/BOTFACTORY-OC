@@ -2,7 +2,11 @@
 // Запись скорости блока в журнал роста. Использование: node tools/speed-log.cjs <функций> <минут>
 const fs = require('fs');
 const path = require('path');
-const features = Number(process.argv[2] || 0);
+if (!process.argv[2]) {
+  console.error('Укажи число функций блока: node tools/speed-log.cjs <функций> [минут]');
+  process.exit(2);
+}
+const features = Number(process.argv[2]);
 const minutes = Number(process.argv[3] || 15);
 const perHour = minutes > 0 ? Math.round((features * 60) / minutes) : 0;
 const now = new Date();
