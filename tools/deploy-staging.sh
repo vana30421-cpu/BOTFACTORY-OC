@@ -9,4 +9,5 @@ node --check creatorbot_topup_fixed.js
 node tests/creator2/ui.test.cjs
 set -a; . ../secrets/cloudflare.env; set +a
 npx --yes wrangler@3 deploy --config wrangler.staging.toml 2>&1 | tail -3
+sleep 10
 curl -s https://creatorbot-test.vana30421.workers.dev/health
