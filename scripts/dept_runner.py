@@ -24,10 +24,14 @@ MSK = timezone(timedelta(hours=3))
 
 # Корень botfactory (исходник Creator) — ищем рядом с OC-репо.
 BOTFACTORY_ROOT = None
-for cand in (os.path.dirname(ROOT), ROOT):
-    if os.path.exists(os.path.join(cand, "creatorbot_topup_fixed.js")):
-        BOTFACTORY_ROOT = cand
-        break
+_env_bf = os.environ.get("BOTFACTORY_ROOT") or os.environ.get("BOTFACTORY_DIR") or ""
+if _env_bf and os.path.exists(os.path.join(_env_bf, "creatorbot_topup_fixed.js")):
+    BOTFACTORY_ROOT = _env_bf
+if BOTFACTORY_ROOT is None:
+    for cand in (os.path.dirname(ROOT), ROOT):
+        if os.path.exists(os.path.join(cand, "creatorbot_topup_fixed.js")):
+            BOTFACTORY_ROOT = cand
+            break
 if BOTFACTORY_ROOT is None:
     BOTFACTORY_ROOT = ROOT
 

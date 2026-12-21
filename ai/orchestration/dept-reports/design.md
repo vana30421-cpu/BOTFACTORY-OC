@@ -1,24 +1,24 @@
 # Отчёт департамента design
 
-- Время (МСК): 2026-12-21 09:02
+- Время (МСК): 2026-12-21 15:42
 - Ролей в департаменте: 10
 - Задач в очереди: 0
-- Проверено файлов: 17
-- Проверено строк: 557
+- Проверено файлов: 20
+- Проверено строк: 798
 - Найдено: 19
 - Изменено файлов: 1
 - Модель: no-model
 
 ## Итог цикла
-Design: 17 файлов, 557 строк, находок 19.
+Design: 20 файлов, 798 строк, находок 19.
 
 ## Находки (файл:строка)
 - PNG упоминаний: 19
-- tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);
-- tools/cycle-fast-check.cjs:11: PNG widget fallback — ['GET /widget/28.png', ''],
-- ai/agents/qa/web-login-qa-agent.md:14: PNG widget fallback — 5. Виджет `/widget/<globalId>.png` по-прежнему 200.
 - ai/agents/design/widget-watermark-qa-agent.md:6: PNG widget fallback — 1. Скачать staging /widget/<id>.png и проверить, что PNG 840x520 и отдаёт 200.
-- ai/memory/cycles/2026-12-19-1500.md:10: PNG widget fallback — - `tools/cycle-fast-check.cjs`: GET / 200, /mini 200, /app 200, /widget/28.png 2
+- ai/agents/qa/web-login-qa-agent.md:14: PNG widget fallback — 5. Виджет `/widget/<globalId>.png` по-прежнему 200.
+- ai/memory/cycles/2026-12-19-1315.md:6: PNG widget fallback — - Виджет-эндпоинт живой: `/widget/{5,23,27,28}.png` → 200, 6.0–6.4 КБ.
+- ai/memory/cycles/2026-12-19-1315.md:7: PNG widget fallback — - Найдена настоящая причина отсутствия фото-карточки: в D1 `monitoring_errors` д
+- ai/memory/cycles/2026-12-19-1415.md:6: PNG widget fallback — - Деплой staging: версия `fda48439` из `50cde5a`; `GET /widget/28.png` → 200, 63
 - ASCII/emoji таблиц: 0
 - ai/agents/design/ux-research-agent.md: запрет PNG fallback
 
@@ -26,4 +26,4 @@ Design: 17 файлов, 557 строк, находок 19.
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. PNG упоминаний: 19; tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);; tools/cycle-fast-check.cjs:11: PNG widget fallback — ['GET /widget/28.png', ''],; ai/agents/qa/web-login-qa-agent.md:14: PNG widget fallback — 5. Виджет `/widget/<globalId>.png` по-прежнему 200.; ai/agents/design/widget-watermark-qa-agent.md:6: PNG widget fallback — 1. Скачать staging /widget/<id>.png и проверить, что PNG 840x520 и отдаёт 200.; ai/memory/cycles/2026-12-19-1500.md:10: PNG widget fallback — - `tools/cycle-fast-check.cjs`: GET / 200, /mini 200, /app 200, /widget/28.png 2; ASCII/emoji таблиц: 0; ai/agents/design/ux-research-agent.md: запрет PNG fallback
+модель недоступна, реальных задач 0. PNG упоминаний: 19; ai/agents/design/widget-watermark-qa-agent.md:6: PNG widget fallback — 1. Скачать staging /widget/<id>.png и проверить, что PNG 840x520 и отдаёт 200.; ai/agents/qa/web-login-qa-agent.md:14: PNG widget fallback — 5. Виджет `/widget/<globalId>.png` по-прежнему 200.; ai/memory/cycles/2026-12-19-1315.md:6: PNG widget fallback — - Виджет-эндпоинт живой: `/widget/{5,23,27,28}.png` → 200, 6.0–6.4 КБ.; ai/memory/cycles/2026-12-19-1315.md:7: PNG widget fallback — - Найдена настоящая причина отсутствия фото-карточки: в D1 `monitoring_errors` д; ai/memory/cycles/2026-12-19-1415.md:6: PNG widget fallback — - Деплой staging: версия `fda48439` из `50cde5a`; `GET /widget/28.png` → 200, 63; ASCII/emoji таблиц: 0; ai/agents/design/ux-research-agent.md: запрет PNG fallback

@@ -18,13 +18,27 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+      - name: Clone botfactory (исходник Creator для проверок)
+        env:
+          TOKEN: ${{ secrets.BOTFACTORY_TOKEN }}
+        run: |
+          git clone --depth 1 "https://x-access-token:${TOKEN}@github.com/vana30421-cpu/botfactory.git" "${{ github.workspace }}/../botfactory"
+          echo "BOTFACTORY_ROOT=${{ github.workspace }}/../botfactory" >> $GITHUB_ENV
       - name: Run all departments in parallel + CEO
+        env:
+          BOTFACTORY_ROOT: ${{ github.workspace }}/../botfactory
         run: python3 scripts/dept_parallel.py
+      - name: Creator 24/7 verification (в том же блоке)
+        env:
+          BOTFACTORY_DIR: ${{ github.workspace }}/../botfactory
+          LIVE_URL: https://creatorbot-test.vana30421.workers.dev/webhook
+          TELEGRAM_WEBHOOK_SECRET: ${{ secrets.TELEGRAM_WEBHOOK_SECRET }}
+        run: node tools/creator-24-7-verify.cjs --botfactory "${{ github.workspace }}/../botfactory"
       - name: Commit reports once
         run: |
           git config user.name "BOTFACTORY dept runner"
           git config user.email "botfactory-dept@users.noreply.github.com"
-          git add ai/orchestration/dept-reports || true
+          git add ai/orchestration/dept-reports ai/memory/deploys ai/memory/growth/creator-24-7-verify.json || true
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "dept cycle: 20 departments + CEO ($(date -u +%H:%MZ))"
           for i in 1 2 3 4 5 6 7 8; do
