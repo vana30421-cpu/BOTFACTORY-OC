@@ -13,16 +13,11 @@
 Research: 23 файлов, 868 строк, находок 5.
 
 ## Находки (файл:строка)
-- TODO/FIXME/XXX/HACK: 17
-- ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 16
-- ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20
-- ai/orchestration/dept-reports/research.md:18: - ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/
-- ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/
-- ai/orchestration/dept-reports/research.md:21: - ai/orchestration/dept-reports/research.md:22: - scripts/dept_runner.py: фильтр
-- scripts/dept_runner.py: фильтр самоссылок TODO добавлен
+- маркеров незавершённых правок в коде: 17
+- scripts/dept_runner.py: добавлен фильтр самоссылок в отчётах департаментов
 
 ## Задачи в работу
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 17; ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 16; ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/research.md:16: - TODO/FIXME/XXX/HACK: 20; ai/orchestration/dept-reports/research.md:18: - ai/orchestration/dept-reports/research.md:17: - ai/orchestration/dept-reports/; ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/research.md:19: - ai/orchestration/dept-reports/; ai/orchestration/dept-reports/research.md:21: - ai/orchestration/dept-reports/research.md:22: - scripts/dept_runner.py: фильтр; scripts/dept_runner.py: фильтр самоссылок TODO добавлен
+модель недоступна, реальных задач 0. маркеров незавершённых правок в коде: 17. Самоотчёт департамента больше не включает собственный файл.

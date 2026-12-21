@@ -24,7 +24,7 @@
 - operations: OK, задач 0, находок 0, находка: Скриптов (sh+py): 18
 - post-launch: OK, задач 0, находок 0, находка: CHANGELOG.md: 151 строк
 - product: OK, задач 0, находок 0, находка: ai/agents/product/earnings-report-worker.md: покрытие callback_data
-- research: OK, задач 0, находок 5, находка: TODO/FIXME/XXX/HACK: 17
+- research: OK, задач 0, находок 5, находка: маркеров незавершённых правок: 17
 - sales: OK, задач 0, находок 0, находка: ai/agents/sales/PROMPT.md: привязка к реальным тарифам
 - security: OK, задач 0, находок 0, находка: Секреты: 0 совпадений в 17 файлах
 - strategy: OK, задач 0, находок 0, находка: Файлов в plans/: 2
