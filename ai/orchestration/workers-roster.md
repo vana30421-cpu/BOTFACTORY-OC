@@ -185,3 +185,8 @@
 - Роль: Live-Write Proof (engineering). Один прогон `tools/live-write-check.cjs` вставляет по строке в bot_messages, ratings, sessions, creators, читает обратно и удаляет тестовые строки. Печатает PASS/FAIL по каждой таблице.
 - Зачем: до этого «живые данные» проверялись на глаз по отчёту чата. Теперь это машинная проверка за один запуск.
 - Всего: 156.
+
+## 12:00 (10:00 МСК) — CEO-Gate Runner
+- Роль: перед каждым отчётом прогоняет ceo-gate: свежий main + ui, empty-data, live-press, full-walk, wallet-edge + selfcheck staging.
+- Первая задача: прогнан 10:00, 7/7 PASS (ui 158/0, cohorts зелёные).
+- Инструмент: tools/ceo-gate.cjs.
