@@ -207,3 +207,6 @@
 - Всего: 160.
 - +Unsub-Batch Planner (telegram): ai/agents/telegram/unsub-batch-planner.md — распределяет 8 новых аккаунтов по 15-минутным окнам, следит за отпиской через 30 ч.
 - +tools/earnings-in-report.cjs: заработок за день в рублях в отчёте подписок (сделано, tools/subs-report.cjs).
+- +Miniapp Script Check Agent (devops): ai/agents/devops/miniapp-script-check-agent.md — перед деплоем гоняет `node tools/check-mini-script.cjs`, ловит мёртвый JS на живых по HTTP страницах.
+- Автоматизация скорости: `tools/check-mini-script.cjs` — проверка синтаксиса скрипта /mini одной командой (3 с вместо ручного разбора 82 КБ).
+- Всего: 161.
