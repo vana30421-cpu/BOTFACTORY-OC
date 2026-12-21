@@ -190,3 +190,10 @@
 - Роль: перед каждым отчётом прогоняет ceo-gate: свежий main + ui, empty-data, live-press, full-walk, wallet-edge + selfcheck staging.
 - Первая задача: прогнан 10:00, 7/7 PASS (ui 158/0, cohorts зелёные).
 - Инструмент: tools/ceo-gate.cjs.
+
+## 11:30 — Deploy-Log Keeper
+- Роль: каждый деплой staging пишет в `ai/memory/deploy-log.md` коммит main, версию воркера и результат selfcheck (ok/fail).
+- Зачем: закрывает требование «сверять живой деплой с коммитом» без ручной сверки, 1 минута × каждый блок.
+- Инструмент: `tools/deploy-staging.sh` (пишет сам при каждом запуске).
+- Первая задача: 11:30 — запись `ef86403 | 3b478f5b | 889/0`.
+- Всего: 159.
