@@ -1,11 +1,11 @@
 {
- "at": "2026-12-21T03:23+03:00",
+ "at": "2026-12-21T09:02+03:00",
  "department": "customer-success",
  "ok": false,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 40",
- "checked_files": 15,
- "checked_lines": 528,
+ "checked_files": 17,
+ "checked_lines": 557,
  "found": 0,
  "files_changed": 0,
  "findings": [
