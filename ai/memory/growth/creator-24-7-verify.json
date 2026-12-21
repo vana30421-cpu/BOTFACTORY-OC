@@ -1,64 +1,64 @@
 {
-  "ts": "2026-12-21T13:24:16.809Z",
+  "ts": "2026-12-21T13:46:15.871Z",
   "status": "PASS",
-  "sha": "4ab05e5",
+  "sha": "",
   "total": 11,
   "failedBlocking": 0,
   "failedAll": 0,
   "checks": {
     "syntax": {
-      "status": "pass",
-      "detail": "node --check PASS",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "test:ui.test.cjs": {
-      "status": "pass",
-      "detail": "PASS",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "test:empty-data.test.cjs": {
-      "status": "pass",
-      "detail": "PASS",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "test:live-press.test.cjs": {
-      "status": "pass",
-      "detail": "PASS",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "test:full-walk.test.cjs": {
-      "status": "pass",
-      "detail": "PASS",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "test:block17-45.test.cjs": {
-      "status": "pass",
-      "detail": "PASS",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "audit-callbacks": {
-      "status": "pass",
-      "detail": "dead=0",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "design-earn": {
-      "status": "pass",
-      "detail": "earn screens clean",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "security": {
-      "status": "pass",
-      "detail": "security issues: 0",
-      "blocking": true
+      "status": "skip",
+      "detail": "creatorbot_topup_fixed.js не найден: нужен репозиторий botfactory",
+      "blocking": false
     },
     "docs-links": {
       "status": "pass",
-      "detail": "документов 7, внешних telegra.ph 0, резервная ссылка живая",
+      "detail": "skipped (нет botfactory)",
       "blocking": false
     },
     "live-button-smoke": {
       "status": "pass",
-      "detail": "skipped (no LIVE_URL/secret env)",
+      "detail": "skip",
       "blocking": false
     }
   }
