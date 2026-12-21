@@ -216,3 +216,6 @@
 - +Casino Text Guard Agent (engineering): ai/agents/engineering/casino-text-guard-agent.md — держит тексты казино #28 без заглушек.
 - Автоматизация скорости: `tools/check-casino-texts.cjs` — 1 с, показывает число заглушек в casino-секции.
 - Всего: 163.
+- +Release Deploy Agent (engineering): ai/agents/engineering/release-deploy-agent.md — деплой staging одной командой.
+- Автоматизация скорости: `tools/deploy-staging.sh` — подтянуть main, тесты, деплой, health за один вызов.
+- Всего: 164.
