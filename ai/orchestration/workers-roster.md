@@ -213,3 +213,6 @@
 - +Copy Final Check Agent (engineering): ai/agents/engineering/copy-final-check-agent.md — ищет заглушки и незаконченные тексты перед приёмкой экранов и шаблонов.
 - Автоматизация скорости: `tools/scan-placeholders.cjs` — один прогон, 1 с, показывает все заглушки в коде Creator.
 - Всего: 162.
+- +Casino Text Guard Agent (engineering): ai/agents/engineering/casino-text-guard-agent.md — держит тексты казино #28 без заглушек.
+- Автоматизация скорости: `tools/check-casino-texts.cjs` — 1 с, показывает число заглушек в casino-секции.
+- Всего: 163.
