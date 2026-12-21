@@ -1,4 +1,10 @@
 
+## 2026-12-21 — Creator 24/7 verification (автоматическая проверка)
+- Создан скрипт `tools/creator-24-7-verify.cjs` и workflow `creator-24-7-verification-15min.yml` (каждые 15 минут).
+- Проверки: node --check PASS, тесты Creator 2.0 (ui 158/0, empty-data 6/0, live-press 17/0, full-walk 7/0, block17-45 12/0), audit-callbacks 0 dead, дизайн earn screens clean, security scan 0 issues, button-smoke пропущен (нет env в локальном прогоне).
+- Документы/легальность: ссылки-заглушки `https://telegra.ph/offer`, `/privacy`, `/user_agreement`, `/personal_data` возвращают 404. Это P1: заменить на реальные опубликованные тексты или убрать из бота. Также конфиги содержат `t.me/your_*` заглушки.
+- Строка отчёта: `ai/memory/deploys/2026-12-21.md`.
+
 ## 2026-12-21 08:40 — оценки (ratings) не подтверждены живьём
 - Симптом: /selfcheck/message-path отдаёт rating_path FAIL, count=0, хотя шаг «handleCreatorBot called» проходит без исключения.
 - Проверено мной: таблица ratings в staging создана правильно, прямой INSERT через /selfcheck/write даёт PASS. Значит база и права в порядке, дело в ветке обработчика.

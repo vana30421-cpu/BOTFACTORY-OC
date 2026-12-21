@@ -1,0 +1,65 @@
+{
+  "ts": "2026-12-21T12:31:33.439Z",
+  "status": "PASS",
+  "sha": "74cc0c8",
+  "total": 11,
+  "failedBlocking": 0,
+  "failedAll": 1,
+  "checks": {
+    "syntax": {
+      "status": "pass",
+      "detail": "node --check PASS",
+      "blocking": true
+    },
+    "test:ui.test.cjs": {
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
+    },
+    "test:empty-data.test.cjs": {
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
+    },
+    "test:live-press.test.cjs": {
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
+    },
+    "test:full-walk.test.cjs": {
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
+    },
+    "test:block17-45.test.cjs": {
+      "status": "pass",
+      "detail": "PASS",
+      "blocking": true
+    },
+    "audit-callbacks": {
+      "status": "pass",
+      "detail": "dead=0",
+      "blocking": true
+    },
+    "design-earn": {
+      "status": "pass",
+      "detail": "earn screens clean",
+      "blocking": true
+    },
+    "security": {
+      "status": "pass",
+      "detail": "security issues: 0",
+      "blocking": true
+    },
+    "docs-links": {
+      "status": "fail",
+      "detail": "dead legal links: https://telegra.ph/offer -> 404, https://telegra.ph/privacy -> 404, https://telegra.ph/user_agreement -> 404, https://telegra.ph/personal_data -> 404",
+      "blocking": false
+    },
+    "live-button-smoke": {
+      "status": "pass",
+      "detail": "skipped (no LIVE_URL/secret env)",
+      "blocking": false
+    }
+  }
+}
