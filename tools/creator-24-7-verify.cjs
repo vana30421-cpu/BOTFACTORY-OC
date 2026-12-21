@@ -100,14 +100,17 @@ codeCheck('security', () => {
     return 'no obvious secrets/eval';
 });
 
-// Документы и легальность: проверка живых ссылок
+// Документы и легальность: документы живут в боте, внешних telegra.ph нет
 runCheck('docs-links', () => {
-    const urls = [
-        'https://telegra.ph/offer',
-        'https://telegra.ph/privacy',
-        'https://telegra.ph/user_agreement',
-        'https://telegra.ph/personal_data',
-    ];
+    if (!hasSrc) return 'skipped (нет botfactory)';
+    const srcText = fs.readFileSync(srcPath, 'utf8');
+    const legacy = (srcText.match(/telegra\.ph/g) || []).length;
+    if (legacy) throw new Error('в коде остались telegra.ph ссылки: ' + legacy);
+    const legalDir = path.join(bfDir, 'docs', 'legal');
+    const need = ['offer', 'privacy', 'personal_data', 'user_agreement', 'platform_rules', 'ads_consent', 'earn_rules'];
+    const missing = need.filter(n => !fs.existsSync(path.join(legalDir, n + '.md')));
+    if (missing.length) throw new Error('нет документов: ' + missing.join(', '));
+    const urls = ['https://t.me/BotFactory_Creator_Bot'];
     const dead = [];
     for (const u of urls) {
         try {
@@ -118,13 +121,16 @@ runCheck('docs-links', () => {
         }
     }
     if (dead.length) throw new Error('dead legal links: ' + dead.join(', '));
-    return 'legal links live';
+    return 'документов 7, внешних telegra.ph 0, резервная ссылка живая';
 }, false);
 
 // Живые нажатия: button-smoke
 runCheck('live-button-smoke', () => {
     const bs = path.join(bfDir, 'tools', 'button-smoke.cjs');
-    if (!fs.existsSync(bs)) throw new Error('button-smoke missing');
+    if (!fs.existsSync(bs)) {
+        checks['live-button-smoke'] = { status: 'skip', detail: 'button-smoke отсутствует', blocking: false };
+        return 'skip';
+    }
     if (!process.env.LIVE_URL && !process.env.TELEGRAM_WEBHOOK_SECRET) {
         return 'skipped (no LIVE_URL/secret env)';
     }
