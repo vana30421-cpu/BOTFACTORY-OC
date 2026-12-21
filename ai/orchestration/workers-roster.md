@@ -221,3 +221,5 @@
 - Всего: 164.
 - Основные роли: 20 департаментов переведены в основные роли (CMO, CRO, CCO, CFO, CIRO, CLO, CSO, CDO, Chief Scientist, CPO, Chief Designer, CTO, CAIO, CTO DevOps, CTO Post-Launch, CTO Hardware, CPO Docs, COO, CPeO, CSO Strategy) — см. ai/agents/executive/MAIN-20.md.
 - +Decision Office (основная роль #21): ai/agents/executive/decision-office.md, ai/memory/constraints.md — журнал решений, обещаний и запретов.
+- +Casino Live Check Agent (post-launch): ai/agents/post-launch/casino-live-check-agent.md — живые нажатия казино после деплоя, 27 игр.
+- Автоматизация скорости: tools/check-casino-games.cjs — 27 каталог / 0 без кода за 1 с.
