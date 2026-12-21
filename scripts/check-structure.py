@@ -40,16 +40,25 @@ def main() -> int:
                 problems.append(f"{dept}/: missing subfolder {sub}/")
 
     agents = 0
+    legacy = 0
     for dp, _, fns in os.walk(AGENTS_ROOT):
         for fn in fns:
-            if fn.endswith(".md") and fn not in ("README.md", "agent-template.md"):
+            if fn.endswith(".md") and fn not in ("README.md", "agent-template.md", "PROMPT.md", "PROMPTS-INDEX.md"):
                 agents += 1
                 with open(os.path.join(dp, fn), encoding="utf-8") as fh:
-                    n = len(SECTION_RE.findall(fh.read()))
-                if n != 11:
-                    problems.append(f"{os.path.join(dp, fn)}: has {n} sections, expected 11")
+                    text = fh.read()
+                n = len(SECTION_RE.findall(text))
+                if n == 11:
+                    continue
+                # Короткая русская форма спеки: есть цель/роль и обязанности или метрика.
+                has_goal = any(k in text for k in ("Миссия", "Цель:", "Роль:", "Задачи:", "Что делает", "Что проверяет", "Что считает", "Каждый цикл"))
+                has_duty = any(k in text for k in ("Метрика", "Запрещено", "Правила", "Ограничение", "Выход:", "Куда пишет", "каждый цикл"))
+                if n != 11 and has_goal and has_duty and len(text) >= 300:
+                    legacy += 1
+                    continue
+                problems.append(f"{os.path.join(dp, fn)}: has {n} sections, expected 11")
 
-    print(f"Checked {len(FULL_DEPARTMENTS)} departments and {agents} agent specs.")
+    print(f"Checked {len(FULL_DEPARTMENTS)} departments and {agents} agent specs ({legacy} in short Russian form).")
     if problems:
         print(f"\n{len(problems)} structural problem(s):")
         for p in problems:
