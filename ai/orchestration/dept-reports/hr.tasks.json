@@ -1,16 +1,16 @@
 {
- "at": "2026-12-21T18:19+03:00",
+ "at": "2026-12-22T01:42+03:00",
  "department": "hr",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 150; Слабые роли (<80 строк): 150 — documentation/api-documentation-agent, documentation/knowledge-base-agent, documentation/technical-writer-agent, finance/accounting-agent, finance/cost-optimization-agent, finance/financial-planning-agent, finance/invoice-expiry-watchdog-agent, finance/payments-reconciliation-agent; ai/agents/hr/recruiting-agent.md: требование полноты ролей",
- "checked_files": 150,
- "checked_lines": 7615,
- "found": 150,
+ "finding": "модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 158; Слабые роли (<80 строк): 158 — marketing/brand-communications-agent, marketing/content-marketing-agent, marketing/growth-marketing-agent, marketing/seo-agent, security/compliance-privacy-agent, security/penetration-testing-agent, security/security-architect-agent, security/security-gate-agent; ai/agents/hr/recruiting-agent.md: требование полноты ролей",
+ "checked_files": 158,
+ "checked_lines": 7733,
+ "found": 158,
  "files_changed": 1,
  "findings": [
-  "Департаментов: 25, ролей всего: 150",
-  "Слабые роли (<80 строк): 150 — documentation/api-documentation-agent, documentation/knowledge-base-agent, documentation/technical-writer-agent, finance/accounting-agent, finance/cost-optimization-agent, finance/financial-planning-agent, finance/invoice-expiry-watchdog-agent, finance/payments-reconciliation-agent",
+  "Департаментов: 25, ролей всего: 158",
+  "Слабые роли (<80 строк): 158 — marketing/brand-communications-agent, marketing/content-marketing-agent, marketing/growth-marketing-agent, marketing/seo-agent, security/compliance-privacy-agent, security/penetration-testing-agent, security/security-architect-agent, security/security-gate-agent",
   "ai/agents/hr/recruiting-agent.md: требование полноты ролей"
  ]
 }
