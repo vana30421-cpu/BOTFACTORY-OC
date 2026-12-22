@@ -6,7 +6,7 @@ fs.mkdirSync(dir, { recursive: true });
 const text = process.argv.slice(2).join(" ").trim() || "(без описания)";
 const now = new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(0, 16).replace("T", " ");
 fs.appendFileSync(path.join(dir, "journal.md"), `\n- ${now} МСК · ${text}\n`);
-const sections = ["journal","facts","decisions","promises","mistakes","ideas"];
+const sections = ["journal","facts","decisions","promises","mistakes","ideas","retro"];
 const counts = {};
 for (const s of sections) {
   const f = path.join(dir, s + ".md");
