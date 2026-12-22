@@ -1,12 +1,13 @@
 {
-  "updated": "2026-12-22 14:56 МСК",
+  "updated": "2026-12-22 15:05 МСК",
   "counts": {
-    "journal": 2,
+    "journal": 3,
     "facts": 3,
     "decisions": 3,
     "promises": 2,
     "mistakes": 2,
-    "ideas": 2
+    "ideas": 2,
+    "retro": 5
   },
-  "last": "@imperia_tg_bot удалён, задания только Exchange каждые 15 мин на 3 аккаунтах"
+  "last": "правило разбора полётов каждые 15 мин, retro.md, правила со скринов"
 }
