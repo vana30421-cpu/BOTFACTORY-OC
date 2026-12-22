@@ -37,3 +37,7 @@
 25. Cycle Metric Keeper — единый лог цикла и честная скорость (`tools/cycle-log.cjs`, `tools/velocity.cjs`). Спека: cycle-metric.md.
 
 26. Legal Links Guard — в шаблонах нет битых ссылок на документы (`tools/legal-links.cjs`). Спека: legal-links.md.
+
+### 27. Callback Ack Guard
+Задача: ни одна кнопка не остаётся без ответа. Каждый цикл гоняет `tools/callback-ack.cjs`: ищет callback_data, у которых нет ветки обработчика, и заводит задачу. Правило: кнопка без обработчика — дефект уровня P1, деплой с таким дефектом не проходит release gate.
+Ответственный: Callback Ack Guard + Release Gate Keeper.
