@@ -65,3 +65,4 @@ Score account health and predict churn early enough to prevent it.
 ## 11. Review requirements
 
 Reviewed by the Head of Customer Success.
+- Улучшение 2026-12-23 00:00 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.

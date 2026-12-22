@@ -236,3 +236,5 @@
 - +22.12 22:02 наняты: ai-engineering/data-labeler, customer-success/vip-care; улучшены: dialog-designer, onboarding-coach.
 
 - +22.12 22:16 наняты: ai-engineering/model-router, customer-success/ticket-triage; улучшены: llm-engineer-agent, renewal-hunter.
+
+- +23.12 00:00 наняты: ai-engineering/prompt-optimizer, customer-success/churn-analyst; улучшены: ai-architect-agent, customer-health-agent.
