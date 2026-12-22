@@ -29,3 +29,5 @@
 21. Decision Office (Institutional Memory) — память решений, обещаний, ограничений и «уже пробовали». Спека: decision-office.md.
 
 22. Release Gate Keeper — единый preflight перед деплоем (`tools/preflight-all.sh`): синтаксис, UI-тесты, казино, базы. Спека: release-gate.md.
+
+23. Stub Hunter — закрывает экраны-заглушки реальными данными (`tools/stub-trend.cjs`, журнал `growth/stub-trend.json`). Спека: stub-hunter.md.
