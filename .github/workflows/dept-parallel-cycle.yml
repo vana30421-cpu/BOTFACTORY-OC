@@ -45,6 +45,8 @@ jobs:
         run: python3 scripts/role_cycle.py
       - name: Real department work (posts, tests, tasks)
         run: python3 scripts/dept_real_work.py
+      - name: Check real work per department
+        run: python3 scripts/check_real_work.py
       - name: Speed audit from cycle logs
         run: python3 scripts/speed_audit.py
       - name: Creator 24/7 verification (в том же блоке)
