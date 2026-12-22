@@ -1,24 +1,24 @@
 # Отчёт департамента hr
 
-- Время (МСК): 2026-12-22 01:42
+- Время (МСК): 2026-12-22 06:32
 - Ролей в департаменте: 4
 - Задач в очереди: 0
-- Проверено файлов: 158
-- Проверено строк: 7733
-- Найдено: 158
+- Проверено файлов: 163
+- Проверено строк: 7793
+- Найдено: 163
 - Изменено файлов: 1
 - Модель: no-model
 
 ## Итог цикла
-HR: проверено 158 ролей, находок 158.
+HR: проверено 163 ролей, находок 163.
 
 ## Находки (файл:строка)
-- Департаментов: 25, ролей всего: 158
-- Слабые роли (<80 строк): 158 — marketing/brand-communications-agent, marketing/content-marketing-agent, marketing/growth-marketing-agent, marketing/seo-agent, security/compliance-privacy-agent, security/penetration-testing-agent, security/security-architect-agent, security/security-gate-agent
+- Департаментов: 25, ролей всего: 163
+- Слабые роли (<80 строк): 163 — documentation/api-documentation-agent, documentation/knowledge-base-agent, documentation/technical-writer-agent, finance/accounting-agent, finance/cost-optimization-agent, finance/financial-planning-agent, finance/invoice-expiry-watchdog-agent, finance/payments-reconciliation-agent
 - ai/agents/hr/recruiting-agent.md: требование полноты ролей
 
 ## Задачи в работу
 - нет
 
 ## Находка
-модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 158; Слабые роли (<80 строк): 158 — marketing/brand-communications-agent, marketing/content-marketing-agent, marketing/growth-marketing-agent, marketing/seo-agent, security/compliance-privacy-agent, security/penetration-testing-agent, security/security-architect-agent, security/security-gate-agent; ai/agents/hr/recruiting-agent.md: требование полноты ролей
+модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 163; Слабые роли (<80 строк): 163 — documentation/api-documentation-agent, documentation/knowledge-base-agent, documentation/technical-writer-agent, finance/accounting-agent, finance/cost-optimization-agent, finance/financial-planning-agent, finance/invoice-expiry-watchdog-agent, finance/payments-reconciliation-agent; ai/agents/hr/recruiting-agent.md: требование полноты ролей

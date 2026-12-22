@@ -1,15 +1,15 @@
 {
- "at": "2026-12-22T01:42+03:00",
+ "at": "2026-12-22T06:32+03:00",
  "department": "ai-engineering",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Слабые промпты (<80 строк): 205 — ai/agents/PROMPTS-INDEX.md, ai/agents/agent-template.md, ai/agents/marketing/README.md, ai/agents/marketing/PROMPT.md, ai/agents/marketing/brand-communications-agent.md; ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта",
- "checked_files": 208,
- "checked_lines": 8925,
- "found": 205,
+ "finding": "модель недоступна, реальных задач 0. Слабые промпты (<80 строк): 210 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/documentation/README.md, ai/agents/documentation/technical-writer-agent.md, ai/agents/documentation/PROMPT.md; ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта",
+ "checked_files": 213,
+ "checked_lines": 8985,
+ "found": 210,
  "files_changed": 1,
  "findings": [
-  "Слабые промпты (<80 строк): 205 — ai/agents/PROMPTS-INDEX.md, ai/agents/agent-template.md, ai/agents/marketing/README.md, ai/agents/marketing/PROMPT.md, ai/agents/marketing/brand-communications-agent.md",
+  "Слабые промпты (<80 строк): 210 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/documentation/README.md, ai/agents/documentation/technical-writer-agent.md, ai/agents/documentation/PROMPT.md",
   "ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта"
  ]
 }

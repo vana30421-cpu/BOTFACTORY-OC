@@ -1,15 +1,15 @@
 {
- "at": "2026-12-22T01:42+03:00",
+ "at": "2026-12-22T06:32+03:00",
  "department": "documentation",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Markdown-файлов: 1333; README.md есть; .github/ISSUE_TEMPLATE/feature_request.md: ссылка на ROADMAP исправлена",
- "checked_files": 1333,
- "checked_lines": 31697,
+ "finding": "модель недоступна, реальных задач 0. Markdown-файлов: 1359; README.md есть; .github/ISSUE_TEMPLATE/feature_request.md: ссылка на ROADMAP исправлена",
+ "checked_files": 1359,
+ "checked_lines": 32099,
  "found": 0,
  "files_changed": 1,
  "findings": [
-  "Markdown-файлов: 1333",
+  "Markdown-файлов: 1359",
   "README.md есть",
   ".github/ISSUE_TEMPLATE/feature_request.md: ссылка на ROADMAP исправлена"
  ]
