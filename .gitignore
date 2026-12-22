@@ -35,3 +35,4 @@ venv/
 # Runtime traces and run records
 .companyos/
 companyos.json
+.cache/
