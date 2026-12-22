@@ -16,4 +16,5 @@ node tools/check-casino-games.cjs | tail -1 || fail=1
 node tools/leak-scan.cjs | tail -1 || fail=1
 node tools/callback-ack.cjs | tail -1 || fail=1
 node tools/db-integrity.cjs | tail -1 || fail=1
-[ "$fail" = 0 ] && echo "PREFLIGHT: OK" || { echo "PREFLIGHT: FAIL"; exit 1; }
+[ "$fail" = 0 ] && node tools/check-provider-sync.cjs
+echo "PREFLIGHT: OK" || { echo "PREFLIGHT: FAIL"; exit 1; }
