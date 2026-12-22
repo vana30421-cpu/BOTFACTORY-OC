@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 158
+- Проверено строк: 257
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/orchestration/memory-manager.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `handbook/templates/documents/rfc.md`
-- `tools/check-casino-games.cjs`
+- `ai/orchestration/mars-workbench.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `handbook/templates/documents/release-checklist.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

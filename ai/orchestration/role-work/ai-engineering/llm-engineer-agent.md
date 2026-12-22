@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 72
 - Проверено файлов: 6
-- Проверено строк: 533
+- Проверено строк: 222
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/config.yml`
 - `ai/agents/product/requests-screen-designer-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/departments/research/sops.md`
-- `runtime/companyos/orchestration/orchestrator.py`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/hr/mission.md`
+- `handbook/departments/research/review-process.md`
+- `runtime/companyos/orchestration/context.py`
 
 ## Замечания
 - нет

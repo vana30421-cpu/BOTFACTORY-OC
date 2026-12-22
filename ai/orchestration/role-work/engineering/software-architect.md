@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 192
+- Проверено строк: 208
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/interaction-designer-agent.md`
 - `ai/audits/README.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/marketing/playbooks.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `starter-kits/ai-startup/agents.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/marketing/mission.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `starter-kits/README.md`
 
 ## Замечания
 - нет

@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/sales/README.md`
 - Строк в роли: 16
 - Проверено файлов: 5
-- Проверено строк: 173
+- Проверено строк: 152
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/bug-triage-agent.md`
-- `handbook/README.md`
-- `handbook/departments/hardware/playbooks.md`
-- `handbook/departments/product/workflows.md`
-- `rules/BUFFY-EGOR.md`
+- `findings/README.md`
+- `handbook/departments/hardware/mission.md`
+- `handbook/departments/product/user-personas.md`
+- `plans/full-bot-audit.md`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/legal/contract-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 145
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-legal-officer-agent.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `starter-kits/iot/README.md`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/post-launch/metrics.md`
+- `handbook/templates/department-template/agents.md`
+- `starter-kits/healthtech/standards.md`
 
 ## Замечания
 - нет

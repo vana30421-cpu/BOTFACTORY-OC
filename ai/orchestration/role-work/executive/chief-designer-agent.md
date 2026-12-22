@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 94
+- Проверено строк: 91
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
 - `ai/memory/ai-task-queue.template.json`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/departments/strategy/quality-gates.md`
-- `starter-kits/climate-tech/workflows.md`
+- `handbook/departments/design/review-process.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/departments/strategy/playbooks.md`
+- `starter-kits/climate-tech/getting-started.md`
 
 ## Замечания
 - ai/memory/ai-task-queue.template.json: нет перевода строки в конце

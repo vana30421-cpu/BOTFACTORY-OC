@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/cpo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 150
+- Проверено строк: 124
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/data-restore-agent.md`
 - `ai/memory/brain/mistakes.md`
-- `handbook/departments/devops/README.md`
-- `handbook/departments/operations/dashboards.md`
-- `handbook/departments/strategy/unit-economics.md`
-- `starter-kits/developer-tools/getting-started.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/operations/automation.md`
+- `handbook/departments/strategy/templates/README.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

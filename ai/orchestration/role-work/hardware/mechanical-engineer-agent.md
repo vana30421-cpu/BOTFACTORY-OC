@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/hardware/mechanical-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 331
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/mobile-engineer.md`
-- `ai/memory/growth/2026-12-22.md`
-- `handbook/departments/documentation/automation.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `starter-kits/fintech/README.md`
+- `ai/memory/growth/2026-12-22-postmortem.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `handbook/playbooks/README.md`
+- `starter-kits/enterprise-b2b/standards.md`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hr/culture-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 161
+- Проверено строк: 117
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-engineer.md`
-- `ai/memory/growth/creator-24-7-verify.json`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `starter-kits/fintech/standards.md`
+- `ai/memory/growth/button-smoke.json`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/post-launch/continuous-improvement.md`
+- `handbook/playbooks/fundraising.md`
+- `starter-kits/fintech/agents.md`
 
 ## Замечания
-- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hr/culture-agent

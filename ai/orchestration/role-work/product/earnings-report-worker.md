@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
 - Проверено файлов: 6
-- Проверено строк: 209
+- Проверено строк: 1085
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/PROMPT.md`
-- `ai/orchestration/task-routing.md`
-- `handbook/departments/finance/dashboards.md`
-- `handbook/departments/product/agents.md`
-- `plans/from-buffy/casino-hub-spec.md`
-- `tools/db-backup.cjs`
+- `ai/orchestration/task-decomposer.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/post-launch/workflows.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

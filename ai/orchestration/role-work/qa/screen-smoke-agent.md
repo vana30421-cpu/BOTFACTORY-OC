@@ -9,11 +9,11 @@
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/speed-plus-10-percent-hourly.md`
-- `handbook/departments/finance/vision.md`
-- `handbook/departments/product/principles.md`
-- `plans/from-buffy/queue-1130.md`
-- `tools/speed-log.cjs`
+- `ai/rules/speed-3x-menus.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/product/organization.md`
+- `plans/from-buffy/pending-creator-tasks.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

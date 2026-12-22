@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/customer-success/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 318
+- Проверено строк: 259
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SECURITY.md`
 - `ai/agents/qa/README.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/hr/review-process.md`
-- `handbook/departments/research/templates/README.md`
-- `runtime/companyos/orchestration/reviewer.py`
+- `handbook/departments/ai-engineering/prompt-engineering.md`
+- `handbook/departments/hr/principles.md`
+- `handbook/departments/research/standards.md`
+- `runtime/companyos/orchestration/planner.py`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/chief-people-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 93
+- Проверено строк: 89
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/PROMPT.md`
 - `ai/memory/brain/decisions.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/marketing/workflows.md`
-- `handbook/departments/strategy/sops.md`
-- `starter-kits/consumer-app/getting-started.md`
+- `handbook/departments/design/standards.md`
+- `handbook/departments/marketing/tools.md`
+- `handbook/departments/strategy/review-process.md`
+- `starter-kits/consumer-app/README.md`
 
 ## Замечания
 - нет

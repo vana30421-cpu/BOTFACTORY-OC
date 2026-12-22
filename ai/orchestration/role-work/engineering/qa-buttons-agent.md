@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 6
-- Проверено строк: 169
+- Проверено строк: 213
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/README.md`
 - `ai/audits/2026-12-18-redesign-audit.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `scripts/speed_audit.py`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/marketing/dashboards.md`
+- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
+- `scripts/scaffold.py`
 
 ## Замечания
 - нет

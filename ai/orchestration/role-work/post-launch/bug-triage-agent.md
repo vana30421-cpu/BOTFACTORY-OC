@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/bug-triage-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 194
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/PROMPT.md`
-- `ai/orchestration/execution-engine.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/post-launch/sla.md`
-- `handbook/templates/documents/offer-letter.md`
-- `tasks/README.md`
+- `ai/orchestration/documentation-reviewer.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/post-launch/roles.md`
+- `handbook/templates/documents/incident-report.md`
+- `starter-kits/saas/standards.md`
 
 ## Замечания
 - нет

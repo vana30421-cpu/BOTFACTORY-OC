@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 230
+- Проверено строк: 241
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/payments-reconciliation-agent.md`
-- `ai/orchestration/continuous-improvement-engine.md`
-- `handbook/departments/engineering/organization.md`
-- `handbook/departments/post-launch/release-management.md`
-- `handbook/templates/documents/dpa.md`
-- `starter-kits/saas/agents.md`
+- `ai/orchestration/ceo-agent.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `handbook/templates/documents/adr.md`
+- `starter-kits/robotics/workflows.md`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 121
+- Проверено строк: 311
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
-- `ai/memory/growth/README.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/post-launch/continuous-improvement.md`
-- `handbook/playbooks/fundraising.md`
-- `starter-kits/fintech/agents.md`
+- `ai/memory/growth/2026-12-22.md`
+- `handbook/departments/documentation/agents.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `handbook/playbooks/brainstorming-ideas.md`
+- `starter-kits/enterprise-b2b/workflows.md`
 
 ## Замечания
 - нет

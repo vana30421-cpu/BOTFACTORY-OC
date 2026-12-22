@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/knowledge-management-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 102
+- Проверено строк: 108
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/legal-links.md`
-- `ai/memory/retention-and-versioning.md`
-- `handbook/departments/engineering/database-standards.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `handbook/templates/department-template/sops.md`
-- `starter-kits/research-lab/getting-started.md`
+- `ai/memory/research-memory.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `handbook/templates/department-template/review-process.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
 - нет

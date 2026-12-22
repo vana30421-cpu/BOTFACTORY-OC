@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 130
+- Проверено строк: 466
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/ml-engineer-agent.md`
 - `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/legal/roles.md`
-- `handbook/departments/security/roles.md`
-- `scripts/casino_smoke.py`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/departments/security/quality-gates.md`
+- `scripts/ai_mode_cycle.py`
 
 ## Замечания
 - нет

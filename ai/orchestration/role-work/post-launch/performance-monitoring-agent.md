@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 217
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
-- `ai/orchestration/metrics-report.md`
-- `handbook/departments/engineering/templates/README.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `handbook/templates/documents/sales-proposal.md`
-- `tools/check-casino-texts.cjs`
+- `ai/orchestration/memory-manager.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `handbook/templates/documents/research-report.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

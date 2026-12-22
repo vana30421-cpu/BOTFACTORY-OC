@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/marketing/content-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 177
+- Проверено строк: 169
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/coo-agent.md`
-- `ai/memory/project-memory-template.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `handbook/templates/department-template/organization.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/memory/project-context-cache.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `handbook/templates/department-template/metrics.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

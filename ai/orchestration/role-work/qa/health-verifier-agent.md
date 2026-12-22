@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 6
-- Проверено строк: 164
+- Проверено строк: 187
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/ad-window-watchdog-agent.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `handbook/departments/finance/standards.md`
-- `handbook/departments/product/mission.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `tools/preflight-all.sh`
+- `ai/rules/retro-every-15min.md`
+- `handbook/departments/finance/roles.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `tools/memory-update.cjs`
 
 ## Замечания
 - нет

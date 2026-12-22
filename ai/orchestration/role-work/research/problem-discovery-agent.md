@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/research/problem-discovery-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 5
-- Проверено строк: 139
+- Проверено строк: 88
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `findings/README.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/product/user-personas.md`
-- `plans/full-bot-audit.md`
+- `ai/rules/visible-product-only.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/product/templates/README.md`
+- `plans/from-buffy/sura-video-spec.md`
 
 ## Замечания
 - нет

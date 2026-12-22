@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
 - Проверено файлов: 6
-- Проверено строк: 185
-- Найдено замечаний: 0
+- Проверено строк: 157
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/MAIN-20.md`
-- `ai/memory/growth/speed-log-2026-12-19.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `handbook/playbooks/scaling-a-team.md`
-- `starter-kits/gaming/standards.md`
+- `ai/memory/growth/speed-history.json`
+- `handbook/departments/documentation/mission.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `starter-kits/gaming/agents.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/speed-history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: investor-relations/README

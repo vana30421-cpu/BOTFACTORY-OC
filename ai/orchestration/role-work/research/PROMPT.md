@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 266
+- Проверено строк: 113
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/speed-x3-cloud.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/product/roles.md`
-- `plans/from-buffy/sura-app.md`
-- `tools/web-login-check.cjs`
+- `ai/rules/speed-x1-5-cloud.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/product/review-process.md`
+- `plans/from-buffy/speed-brief.md`
+- `tools/subs-report.cjs`
 
 ## Замечания
 - нет

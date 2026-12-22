@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
 - Проверено файлов: 6
-- Проверено строк: 123
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-gate-agent.md`
 - `ai/memory/constraints.md`
-- `handbook/departments/devops/dashboards.md`
-- `handbook/departments/operations/mission.md`
-- `handbook/governance/autonomous-performance-standard.md`
-- `starter-kits/drone/agents.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/operations/examples/cadence-example.md`
+- `handbook/departments/strategy/workflows.md`
+- `starter-kits/developer-tools/workflows.md`
 
 ## Замечания
 - нет

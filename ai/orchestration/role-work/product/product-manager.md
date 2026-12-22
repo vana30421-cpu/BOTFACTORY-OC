@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 179
+- Проверено строк: 324
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/ip-patent-agent.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `tools/endpoint-check.cjs`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `handbook/departments/finance/examples/budget-variance-example.md`
+- `handbook/departments/product/automation.md`
+- `plans/from-buffy/creator-global-plan-20261218.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 6
-- Проверено строк: 298
+- Проверено строк: 407
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/runtime-tests.yml`
 - `ai/agents/research/opportunity-ranking-agent.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/departments/sales/playbooks.md`
-- `runtime/companyos/tools/__init__.py`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/investor-relations/metrics.md`
+- `handbook/departments/sales/mission.md`
+- `runtime/companyos/registry/registry.py`
 
 ## Замечания
 - нет

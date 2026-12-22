@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 162
+- Проверено строк: 169
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/project-management-agent.md`
-- `ai/rules/speed-plus10-every-15min.md`
-- `handbook/departments/finance/workflows.md`
-- `handbook/departments/product/quality-gates.md`
-- `plans/from-buffy/quiet-mode.md`
-- `tools/stub-trend.cjs`
+- `ai/rules/speed-50.md`
+- `handbook/departments/finance/tools.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/from-buffy/pending-testbot-version.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет

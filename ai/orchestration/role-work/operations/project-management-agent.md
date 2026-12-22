@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/project-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 81
+- Проверено строк: 96
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/security-text-guard.md`
-- `ai/memory/session-memory.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `handbook/templates/department-template/templates/README.md`
-- `starter-kits/research-lab/workflows.md`
+- `ai/memory/retrieval.md`
+- `handbook/departments/engineering/database-standards.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `handbook/templates/department-template/sops.md`
+- `starter-kits/research-lab/getting-started.md`
 
 ## Замечания
 - нет

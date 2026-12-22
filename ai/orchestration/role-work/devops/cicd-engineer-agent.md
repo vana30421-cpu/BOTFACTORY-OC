@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/cicd-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 321
+- Проверено строк: 271
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `GLOSSARY.md`
 - `ai/agents/security/security-architect-agent.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/legal/README.md`
-- `handbook/departments/security/README.md`
-- `runtime/tests/test_graph.py`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/departments/sales/vision.md`
+- `runtime/tests/test_context.py`
 
 ## Замечания
 - нет

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T20:45+03:00",
+ "at": "2026-12-22T20:51+03:00",
  "department": "qa",
  "ok": true,
  "roles": 14,
@@ -36,7 +36,7 @@
    "owner": "qa/casino-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/casino-smoke-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "qa/full-suite-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/full-suite-agent.md"
   },
   {

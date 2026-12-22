@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 144
+- Проверено строк: 100
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/README.md`
-- `ai/rules/subscriptions-every-cycle.md`
-- `handbook/departments/hardware/dashboards.md`
-- `handbook/departments/product/sops.md`
-- `plans/from-buffy/sura-offline-db.md`
-- `tools/webhook-delivery-check.cjs`
+- `ai/rules/speed-x2-and-understanding.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/product/roadmap.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
+- `tools/velocity.cjs`
 
 ## Замечания
 - нет
