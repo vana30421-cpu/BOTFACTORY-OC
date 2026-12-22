@@ -12,5 +12,7 @@ for (const pat of ['"0.00 ₽"', "'0.00 ₽'"]) {
   if (n > 3) bad.push(`нулей-заглушек «0.00 ₽» слишком много: ${n}`);
 }
 if (!src.includes('пока нет заданий')) bad.push('нет пустого состояния «пока нет заданий»');
+if (!src.includes('earn_cat_sub_" + _pn')) bad.push('меню подписок снова без кнопок провайдеров');
+if (!src.includes('if (_isCreatorAdmin && !_hasKey[p[0]])')) bad.push('кнопка ввода API-ключа снова видна всем');
 if (bad.length) { console.log('НАЙДЕНО:\n- ' + bad.join('\n- ')); process.exit(1); }
 console.log('OK: экраны Заработка чисты');
