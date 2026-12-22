@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 6
-- Проверено строк: 155
+- Проверено файлов: 7
+- Проверено строк: 227
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/inline-to-text-ui-agent.md`
-- `ai/memory/ai-task-leases.json`
-- `handbook/departments/design/roles.md`
-- `handbook/departments/operations/agents.md`
-- `handbook/governance/README.md`
-- `starter-kits/edtech/README.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `handbook/templates/documents/board-update.md`
+- `tasks/README.md`
 
 ## Замечания
 - нет

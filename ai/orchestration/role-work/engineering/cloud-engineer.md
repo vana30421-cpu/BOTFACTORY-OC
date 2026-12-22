@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/engineering/cloud-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 112
+- Проверено файлов: 7
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/README.md`
-- `ai/audits/2026-12-18-redesign-audit.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/departments/strategy/roles.md`
-- `starter-kits/developer-tools/agents.md`
+- `ai/audits/2026-12-18-redesign-ui-full.md`
+- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/post-launch/organization.md`
+- `handbook/templates/department-template/roles.md`
+- `starter-kits/robotics/agents.md`
 
 ## Замечания
 - нет

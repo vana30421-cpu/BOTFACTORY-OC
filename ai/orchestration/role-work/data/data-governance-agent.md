@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/data/data-governance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 290
+- Проверено файлов: 7
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/research/README.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/departments/sales/workflows.md`
-- `runtime/tests/test_registry.py`
+- `.github/workflows/rich-ui-audit-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
+- `handbook/governance/definition-of-done.md`
+- `starter-kits/edtech/workflows.md`
 
 ## Замечания
 - нет

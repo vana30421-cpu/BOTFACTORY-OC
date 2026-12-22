@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 5
-- Проверено строк: 167
+- Проверено файлов: 6
+- Проверено строк: 326
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/departments/research/dashboards.md`
-- `runtime/companyos/memory/ledger.py`
+- `ai/rules/subscriptions-every-cycle.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/investor-relations/templates/README.md`
+- `handbook/departments/security/dashboards.md`
+- `scripts/ai_hr_cycle.py`
 
 ## Замечания
 - нет

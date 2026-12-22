@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 6
-- Проверено строк: 146
+- Проверено файлов: 7
+- Проверено строк: 131
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/backend-engineer.md`
-- `ai/memory/growth/2026-12-22-postmortem.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `handbook/templates/department-template/automation.md`
-- `starter-kits/iot/workflows.md`
+- `ai/memory/growth/README.md`
+- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- `handbook/departments/finance/README.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `plans/from-buffy/night-20261219.md`
+- `tools/check-earn-screens.cjs`
 
 ## Замечания
 - нет

@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/legal/compliance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 117
+- Проверено файлов: 7
+- Проверено строк: 430
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
-- `ai/memory/metrics/README.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
-- `handbook/templates/documents/adr.md`
-- `starter-kits/saas/workflows.md`
+- `ai/memory/project-memory-template.md`
+- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/product/templates/README.md`
+- `runtime/companyos/cli.py`
+- `tools/next-fixes.cjs`
 
 ## Замечания
 - нет

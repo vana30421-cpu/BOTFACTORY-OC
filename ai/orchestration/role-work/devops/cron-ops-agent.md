@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
-- Проверено файлов: 6
-- Проверено строк: 328
+- Проверено файлов: 7
+- Проверено строк: 130
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `handbook/departments/data/organization.md`
-- `handbook/departments/legal/sops.md`
-- `handbook/departments/strategy/README.md`
-- `scripts/security_gate_scan.py`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
+- `handbook/departments/devops/review-process.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `starter-kits/healthtech/agents.md`
 
 ## Замечания
 - нет

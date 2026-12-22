@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
-- Проверено файлов: 6
-- Проверено строк: 257
+- Проверено файлов: 7
+- Проверено строк: 175
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/legal/examples/contract-risk-summary-example.md`
-- `handbook/departments/security/quality-gates.md`
-- `scripts/check-structure.py`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/operations/standards.md`
+- `handbook/guides/self-development.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
 - нет

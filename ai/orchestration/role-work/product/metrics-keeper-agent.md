@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/product/metrics-keeper-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 5
-- Проверено строк: 120
+- Проверено файлов: 6
+- Проверено строк: 313
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/compliance-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/product/principles.md`
-- `plans/from-buffy/sura-offline-db.md`
+- `ai/rules/claude-code-standard.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/investor-relations/README.md`
+- `handbook/departments/sales/organization.md`
+- `runtime/tests/test_agent_map.py`
 
 ## Замечания
 - нет

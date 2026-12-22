@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/customer-success/support-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 6
-- Проверено строк: 141
+- Проверено файлов: 7
+- Проверено строк: 113
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/investor-relations/playbooks.md`
-- `handbook/departments/sales/standards.md`
-- `runtime/tests/test_improvement_journal.py`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/marketing/vision.md`
+- `handbook/departments/strategy/workflows.md`
+- `starter-kits/drone/workflows.md`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/hardware/mechanical-engineer-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 6
-- Проверено строк: 124
+- Проверено файлов: 7
+- Проверено строк: 191
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/mobile-engineer.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/post-launch/mission.md`
-- `handbook/templates/department-template/mission.md`
-- `starter-kits/research-lab/README.md`
+- `ai/memory/growth/speed-history.json`
+- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- `handbook/departments/finance/examples/budget-variance-example.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `plans/from-buffy/rule-many-features.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/speed-history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hardware/mechanical-engineer-agent

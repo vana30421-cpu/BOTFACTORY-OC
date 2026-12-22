@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 307
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 198
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/research/PROMPT.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/departments/sales/vision.md`
-- `runtime/tests/test_providers.py`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `handbook/departments/design/review-process.md`
+- `handbook/departments/operations/automation.md`
+- `handbook/governance/decision-framework.md`
+- `starter-kits/edtech/standards.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: data/data-engineer-agent

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 170
+- Проверено строк: 534
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/README.md`
-- `ai/orchestration/fon-15min.md`
-- `handbook/departments/engineering/standards.md`
-- `handbook/departments/post-launch/tools.md`
-- `plans/from-buffy/cloud-cycle.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/orchestration/knowledge-manager.md`
+- `handbook/company/roles.md`
+- `handbook/departments/hr/agents.md`
+- `handbook/departments/research/review-process.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

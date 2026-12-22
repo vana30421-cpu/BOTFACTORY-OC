@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 5
-- Проверено строк: 355
+- Проверено файлов: 6
+- Проверено строк: 266
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/speed-3x-menus.md`
-- `handbook/departments/hardware/automation.md`
-- `handbook/departments/product/user-personas.md`
-- `runtime/companyos/cli.py`
+- `ai/rules/speed-50.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/investor-relations/playbooks.md`
+- `handbook/departments/sales/tools.md`
+- `runtime/tests/test_registry.py`
 
 ## Замечания
 - нет

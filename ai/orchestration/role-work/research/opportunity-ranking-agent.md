@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/research/opportunity-ranking-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 5
-- Проверено строк: 113
+- Проверено файлов: 6
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/PROMPT.md`
-- `findings/findings.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/departments/research/metrics.md`
-- `runtime/companyos/orchestration/__init__.py`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/legal/automation.md`
+- `handbook/departments/security/playbooks.md`
+- `scripts/check-structure.py`
 
 ## Замечания
 - нет

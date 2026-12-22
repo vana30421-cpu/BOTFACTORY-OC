@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/marketing/brand-communications-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 321
+- Проверено файлов: 7
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/memory/request-ledger.schema.json`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `handbook/templates/documents/offer-letter.md`
-- `tools/callback-ack.cjs`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/research/agents.md`
+- `runtime/companyos/memory/improvement.py`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

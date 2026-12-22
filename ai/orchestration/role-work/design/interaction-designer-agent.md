@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/design/interaction-designer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 361
+- Проверено файлов: 7
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `handbook/departments/customer-success/sops.md`
-- `handbook/departments/legal/README.md`
-- `handbook/departments/security/examples/threat-model-example.md`
-- `scripts/ai_hr_cycle.py`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/operations/playbooks.md`
+- `handbook/governance/universal-output-format.md`
+- `starter-kits/enterprise-b2b/agents.md`
 
 ## Замечания
 - нет

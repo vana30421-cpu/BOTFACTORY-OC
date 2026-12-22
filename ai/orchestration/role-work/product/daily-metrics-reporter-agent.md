@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
 - Проверено файлов: 6
-- Проверено строк: 156
+- Проверено строк: 376
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/cap-table-agent.md`
-- `ai/rules/README.md`
-- `handbook/departments/finance/organization.md`
-- `handbook/departments/product/metrics.md`
-- `plans/from-buffy/rule-many-features.md`
-- `tools/widget-wm-check.cjs`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/hr/templates/README.md`
+- `handbook/departments/sales/examples/objection-handling-example.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

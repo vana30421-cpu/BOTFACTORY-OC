@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 5
-- Проверено строк: 345
+- Проверено файлов: 6
+- Проверено строк: 124
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/security-patch-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/hr/examples/scorecard-example.md`
-- `handbook/departments/research/technology-readiness.md`
-- `runtime/companyos/providers/__init__.py`
+- `ai/work/2026-12-22/data/data-governance-agent.md`
+- `handbook/departments/data/metrics.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/departments/strategy/automation.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
 - нет

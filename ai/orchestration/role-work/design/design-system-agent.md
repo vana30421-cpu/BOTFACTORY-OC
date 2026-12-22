@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 281
+- Проверено файлов: 7
+- Проверено строк: 189
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/sales/PROMPT.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/investor-relations/vision.md`
-- `handbook/departments/security/dashboards.md`
-- `runtime/tests/test_spawner.py`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `handbook/departments/design/usability-testing.md`
+- `handbook/departments/operations/mission.md`
+- `handbook/governance/quality-gates.md`
+- `starter-kits/embedded/workflows.md`
 
 ## Замечания
 - нет

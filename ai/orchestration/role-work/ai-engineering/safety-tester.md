@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 7
-- Проверено файлов: 6
-- Проверено строк: 113
+- Проверено файлов: 7
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/SUPPORT.md`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/investor-relations/agents.md`
-- `handbook/departments/sales/mission.md`
-- `runtime/run_tests.py`
+- `.github/workflows/ai-mode-cycle.yml`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `handbook/departments/design/automation.md`
+- `handbook/departments/marketing/principles.md`
+- `handbook/departments/strategy/review-process.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

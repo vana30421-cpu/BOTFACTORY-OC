@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 203
-- Найдено замечаний: 0
+- Проверено файлов: 7
+- Проверено строк: 174
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/design-system-agent.md`
-- `ai/memory/README.md`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/operations/README.md`
-- `handbook/departments/strategy/workflows.md`
-- `starter-kits/drone/workflows.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `handbook/templates/documents/adr.md`
+- `starter-kits/saas/workflows.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/refactoring-agent

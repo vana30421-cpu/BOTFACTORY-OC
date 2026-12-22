@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/design/rich-ui-auditor-agent.md`
 - Строк в роли: 63
-- Проверено файлов: 6
-- Проверено строк: 165
+- Проверено файлов: 7
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/legal/checklists/contract-review-checklist.md`
-- `handbook/departments/security/organization.md`
-- `scripts/casino_smoke.py`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/operations/review-process.md`
+- `handbook/guides/example-company.md`
+- `starter-kits/enterprise-b2b/workflows.md`
 
 ## Замечания
 - нет

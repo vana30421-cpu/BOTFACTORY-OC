@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 330
+- Проверено файлов: 7
+- Проверено строк: 142
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/departments/sales/roles.md`
-- `runtime/tests/test_decomposer.py`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/departments/strategy/unit-economics.md`
+- `starter-kits/drone/getting-started.md`
 
 ## Замечания
 - нет

@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/documentation/api-documentation-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 141
+- Проверено файлов: 7
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/README.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/departments/strategy/metrics.md`
-- `starter-kits/climate-tech/standards.md`
+- `ai/agents/customer-success/customer-health-agent.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/work/2026-12-22/finance/accounting-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `handbook/templates/department-template/examples/README.md`
+- `starter-kits/marketplace/standards.md`
 
 ## Замечания
 - нет

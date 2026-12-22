@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester.md`
 - Строк в роли: 7
-- Проверено файлов: 6
-- Проверено строк: 266
+- Проверено файлов: 7
+- Проверено строк: 114
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-check.yml`
-- `ai/agents/qa/label-collision-checker-agent.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/investor-relations/examples/investor-update-example.md`
-- `handbook/departments/sales/quality-gates.md`
-- `runtime/tests/test_config.py`
+- `.github/workflows/creator2-hourly-summary.yml`
+- `ai/agents/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-22/devops/site-reliability-agent.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/departments/strategy/templates/README.md`
+- `starter-kits/drone/README.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-22T22:00+03:00",
+ "at": "2026-12-22T22:02+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 17,
  "roles_ok": 17,
- "found": 1,
+ "found": 2,
  "files_changed": 17,
  "tasks": [
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/refactoring-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/refactoring-agent.md"
   },
   {

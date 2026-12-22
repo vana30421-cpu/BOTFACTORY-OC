@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 5
-- Проверено строк: 342
-- Найдено замечаний: 0
+- Проверено файлов: 6
+- Проверено строк: 1253
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/hardware/vision.md`
-- `handbook/departments/research/playbooks.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/departments/security/roles.md`
+- `scripts/dept_runner.py`
 
 ## Замечания
-- нет
+- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: sales/account-executive-agent

@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/strategy/README.md`
 - Строк в роли: 16
-- Проверено файлов: 5
-- Проверено строк: 394
+- Проверено файлов: 6
+- Проверено строк: 92
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/README.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/hr/organization.md`
-- `handbook/departments/research/vision.md`
-- `runtime/companyos/providers/mock.py`
+- `ai/work/2026-12-22/design/design-system-agent.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/legal/tools.md`
+- `handbook/departments/strategy/dashboards.md`
+- `starter-kits/ai-startup/agents.md`
 
 ## Замечания
 - нет

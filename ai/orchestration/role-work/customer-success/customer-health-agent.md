@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 271
-- Найдено замечаний: 0
+- Проверено файлов: 7
+- Проверено строк: 111
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/casino-smoke-15min.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `handbook/departments/ai-engineering/vision.md`
-- `handbook/departments/investor-relations/dashboards.md`
-- `handbook/departments/sales/principles.md`
-- `runtime/tests/test_agent_map.py`
+- `.github/workflows/creator-24-7-verification-15min.yml`
+- `ai/agents/qa/health-verifier-agent.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `handbook/departments/design/decision-frameworks.md`
+- `handbook/departments/marketing/review-process.md`
+- `handbook/departments/strategy/standards.md`
+- `starter-kits/developer-tools/standards.md`
 
 ## Замечания
-- нет
+- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/customer-health-agent

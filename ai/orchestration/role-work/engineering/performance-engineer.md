@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 130
+- Проверено файлов: 7
+- Проверено строк: 94
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/marketing/2026-12-21.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/marketing/tools.md`
-- `handbook/departments/strategy/tools.md`
-- `starter-kits/drone/agents.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `handbook/templates/department-template/vision.md`
+- `starter-kits/saas/agents.md`
 
 ## Замечания
 - нет

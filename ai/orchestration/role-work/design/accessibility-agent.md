@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 248
+- Проверено файлов: 7
+- Проверено строк: 98
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/investor-relations/tools.md`
-- `handbook/departments/security/checklists/security-review-checklist.md`
-- `runtime/tests/test_selector.py`
+- `.github/workflows/speed-audit.yml`
+- `ai/agents/sales/README.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/governance/many-features-rule.md`
+- `starter-kits/embedded/standards.md`
 
 ## Замечания
 - нет

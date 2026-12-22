@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 5
-- Проверено строк: 443
+- Проверено файлов: 6
+- Проверено строк: 119
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/departments/research/sops.md`
-- `runtime/companyos/orchestration/spawner.py`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/departments/strategy/README.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
 - нет

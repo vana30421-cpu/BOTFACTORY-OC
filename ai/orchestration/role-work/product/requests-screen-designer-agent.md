@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
-- Проверено файлов: 5
-- Проверено строк: 133
+- Проверено файлов: 6
+- Проверено строк: 327
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/cofounder-standard.md`
-- `handbook/departments/finance/standards.md`
-- `handbook/departments/product/review-process.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
+- `ai/rules/prompt-framework.md`
+- `handbook/departments/ai-engineering/standards.md`
+- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
+- `handbook/departments/sales/psychology.md`
+- `runtime/tests/test_context.py`
 
 ## Замечания
 - нет

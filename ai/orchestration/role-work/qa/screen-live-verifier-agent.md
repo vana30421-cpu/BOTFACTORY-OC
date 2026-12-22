@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
-- Проверено файлов: 5
-- Проверено строк: 203
+- Проверено файлов: 6
+- Проверено строк: 366
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/speed-plus10-every-15min.md`
-- `handbook/departments/hardware/decision-frameworks.md`
-- `handbook/departments/research/README.md`
-- `runtime/companyos/ids.py`
+- `ai/rules/speed-self-acceleration-log.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/investor-relations/review-process.md`
+- `handbook/departments/security/README.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

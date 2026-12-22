@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/devops/release-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 151
+- Проверено файлов: 7
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-architect-agent.md`
-- `ai/audits/2026-12-18-day-hold-reminder.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/legal/vision.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `starter-kits/ai-startup/README.md`
+- `ai/agents/ai-engineering/cost-watcher.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/executive/cro-agent.md`
+- `handbook/departments/devops/templates/README.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `handbook/standards/README.md`
+- `starter-kits/iot/README.md`
 
 ## Замечания
 - нет

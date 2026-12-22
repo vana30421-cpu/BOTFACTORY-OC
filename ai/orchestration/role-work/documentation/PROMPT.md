@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 6
-- Проверено строк: 132
+- Проверено файлов: 7
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/marketing/dashboards.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `starter-kits/climate-tech/agents.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/audits/2026-12-18-night-batch3.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `handbook/templates/department-template/dashboards.md`
+- `starter-kits/marketplace/agents.md`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 214
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 177
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator-24-7-verification-15min.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/departments/sales/psychology.md`
-- `runtime/tests/test_ai_mode_state.py`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/marketing/roles.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `starter-kits/developer-tools/workflows.md`
 
 ## Замечания
-- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: customer-success/customer-onboarding-agent

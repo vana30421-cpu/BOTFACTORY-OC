@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 5
-- Проверено строк: 91
-- Найдено замечаний: 1
+- Проверено файлов: 6
+- Проверено строк: 183
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/README.md`
-- `ai/rules/prompt-framework.md`
-- `handbook/departments/finance/tools.md`
-- `handbook/departments/product/roles.md`
-- `plans/queue-1920.md`
+- `ai/rules/real-work-not-ok.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/departments/sales/review-process.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: qa/PROMPT

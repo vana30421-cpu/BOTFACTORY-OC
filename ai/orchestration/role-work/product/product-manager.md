@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
-- Проверено файлов: 5
-- Проверено строк: 152
+- Проверено файлов: 6
+- Проверено строк: 275
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/ip-patent-agent.md`
-- `ai/rules/claude-code-standard.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/product/requirements.md`
-- `plans/from-buffy/sura-video-spec.md`
+- `ai/rules/creator-24-7-verification.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/sales/principles.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

@@ -1,19 +1,20 @@
 # Роль: customer-success/onboarding-coach
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach.md`
-- Строк в роли: 7
-- Проверено файлов: 6
-- Проверено строк: 219
+- Строк в роли: 8
+- Проверено файлов: 7
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/investor-relations/metrics.md`
-- `handbook/departments/sales/review-process.md`
-- `runtime/tests/test_context.py`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-22/devops/speed-agent.md`
+- `handbook/departments/design/interaction-design.md`
+- `handbook/departments/marketing/standards.md`
+- `handbook/departments/strategy/tools.md`
+- `starter-kits/drone/agents.md`
 
 ## Замечания
 - нет

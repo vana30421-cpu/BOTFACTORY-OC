@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
 - Проверено файлов: 6
-- Проверено строк: 239
+- Проверено строк: 273
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/recruiting-agent.md`
-- `ai/orchestration/security-reviewer.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/product/discovery.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `tools/subs-report.cjs`
+- `ai/orchestration/task-routing.md`
+- `handbook/departments/ai-engineering/examples/model-card-example.md`
+- `handbook/departments/hr/review-process.md`
+- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
+- `runtime/companyos/status.py`
 
 ## Замечания
 - нет

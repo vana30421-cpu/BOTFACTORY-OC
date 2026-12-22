@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 5
-- Проверено строк: 195
+- Проверено файлов: 6
+- Проверено строк: 106
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/dependency-update-agent.md`
-- `handbook/company/vision.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/research/research-ethics.md`
-- `runtime/companyos/orchestration/prompts.py`
+- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/departments/security/templates/README.md`
+- `scripts/miniapp_smoke.py`
 
 ## Замечания
 - нет

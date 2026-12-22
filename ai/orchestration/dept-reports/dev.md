@@ -1,18 +1,18 @@
 # Отчёт департамента dev
 
-- Время (МСК): 2026-12-22 22:00
+- Время (МСК): 2026-12-22 22:02
 - Роль-файлов: 4
 - Ролей OK: 4/4
-- Проверено файлов: 24
-- Проверено строк: 2222
-- Замечаний: 1
+- Проверено файлов: 28
+- Проверено строк: 1150
+- Замечаний: 0
 - Артефактов ролей: 4
 
 ## Роли
-- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/dev/PROMPT.md`
-- README: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/dev/README.md`
-- backup-verifier-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/dev/backup-verifier-agent.md`
-- deploy-runner-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/dev/deploy-runner-agent.md`
+- PROMPT: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/dev/PROMPT.md`
+- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/dev/README.md`
+- backup-verifier-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/dev/backup-verifier-agent.md`
+- deploy-runner-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/dev/deploy-runner-agent.md`
 
 ## Итог цикла
-Департамент dev: отработало ролей 4/4, проверено файлов 24, замечаний 1.
+Департамент dev: отработало ролей 4/4, проверено файлов 28, замечаний 0.

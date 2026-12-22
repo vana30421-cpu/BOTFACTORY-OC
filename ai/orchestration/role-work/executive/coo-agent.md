@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/executive/coo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 163
+- Проверено файлов: 7
+- Проверено строк: 159
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cron-ops-agent.md`
-- `ai/memory/context-management.md`
-- `handbook/departments/devops/metrics.md`
-- `handbook/departments/operations/templates/README.md`
-- `handbook/guides/onboarding-paths.md`
-- `starter-kits/fintech/agents.md`
+- `ai/memory/decision-memory.md`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `handbook/departments/engineering/mission.md`
+- `handbook/departments/post-launch/support.md`
+- `handbook/workflows/README.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

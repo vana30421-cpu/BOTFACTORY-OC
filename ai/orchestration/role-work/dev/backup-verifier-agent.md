@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/dev/backup-verifier-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 6
-- Проверено строк: 466
+- Проверено файлов: 7
+- Проверено строк: 252
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `README.md`
-- `ai/agents/security/security-gate-agent.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/departments/security/sops.md`
-- `scripts/inline_text_audit.py`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
+- `handbook/departments/devops/metrics.md`
+- `handbook/departments/operations/vision.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `starter-kits/gaming/README.md`
 
 ## Замечания
 - нет

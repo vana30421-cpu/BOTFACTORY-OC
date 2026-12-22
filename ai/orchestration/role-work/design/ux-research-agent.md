@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 6
-- Проверено строк: 268
+- Проверено файлов: 7
+- Проверено строк: 263
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `handbook/departments/customer-success/workflows.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/departments/security/principles.md`
-- `scripts/check-links.py`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/operations/sops.md`
+- `handbook/guides/onboarding-paths.md`
+- `starter-kits/fintech/agents.md`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/hardware/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 6
-- Проверено строк: 326
-- Найдено замечаний: 0
+- Проверено файлов: 7
+- Проверено строк: 93
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/casino-text-guard-agent.md`
-- `ai/memory/growth/2026-12-22.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `starter-kits/marketplace/README.md`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `handbook/departments/finance/agents.md`
+- `handbook/departments/product/customer-journey.md`
+- `plans/from-buffy/pending-casino-template.md`
+- `tools/check-mini-script.cjs`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hardware/PROMPT

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
-- Проверено файлов: 6
-- Проверено строк: 1333
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 202
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/departments/security/roles.md`
-- `scripts/dept_runner.py`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/executive/cfo-agent.md`
+- `handbook/departments/devops/examples/pipeline-example.md`
+- `handbook/departments/operations/tools.md`
+- `handbook/playbooks/brainstorming-ideas.md`
+- `starter-kits/fintech/workflows.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: dev/README

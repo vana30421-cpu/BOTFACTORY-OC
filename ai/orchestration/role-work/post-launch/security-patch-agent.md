@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/security-patch-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 205
+- Проверено строк: 471
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/orchestration/runtime.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `tools/subs-due.cjs`
+- `ai/orchestration/task-decomposer.md`
+- `handbook/departments/ai-engineering/evaluation-and-testing.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/departments/sales/channels.md`
+- `runtime/companyos/registry/registry.py`
 
 ## Замечания
 - нет

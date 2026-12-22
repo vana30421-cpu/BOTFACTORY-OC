@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 158
+- Проверено файлов: 7
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/README.md`
-- `ai/audits/2026-12-18-day-adapters.md`
-- `handbook/departments/data/quality-gates.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/README.md`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `handbook/departments/devops/standards.md`
+- `handbook/departments/post-launch/continuous-improvement.md`
+- `handbook/playbooks/validating-an-idea.md`
+- `starter-kits/healthtech/workflows.md`
 
 ## Замечания
 - нет

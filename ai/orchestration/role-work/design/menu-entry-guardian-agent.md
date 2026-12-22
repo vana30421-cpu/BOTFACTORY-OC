@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/design/menu-entry-guardian-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 6
-- Проверено строк: 472
+- Проверено файлов: 7
+- Проверено строк: 171
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/departments/security/metrics.md`
-- `scripts/ai_mode_cycle.py`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/operations/principles.md`
+- `handbook/guides/README.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
 
 ## Замечания
 - нет

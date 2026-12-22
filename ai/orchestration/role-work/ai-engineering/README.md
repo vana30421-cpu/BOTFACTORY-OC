@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
-- Проверено файлов: 6
-- Проверено строк: 373
+- Проверено файлов: 7
+- Проверено строк: 144
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `handbook/departments/ai-engineering/playbooks.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `runtime/companyos/registry/parser.py`
+- `ai/work/2026-12-22/design/ui-designer-agent.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
+- `handbook/departments/strategy/market-analysis.md`
+- `starter-kits/climate-tech/getting-started.md`
 
 ## Замечания
 - нет

@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 5
-- Проверено строк: 386
+- Проверено файлов: 6
+- Проверено строк: 98
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/hr/automation.md`
-- `handbook/departments/research/research-framework.md`
-- `runtime/companyos/orchestration/reviewer.py`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/departments/security/tools.md`
+- `scripts/rich_ui_scan.py`
 
 ## Замечания
 - нет

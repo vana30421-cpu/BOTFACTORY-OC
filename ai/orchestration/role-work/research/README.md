@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
-- Проверено файлов: 5
-- Проверено строк: 510
+- Проверено файлов: 6
+- Проверено строк: 65
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/README.md`
-- `ai/rules/visible-product-only.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/research/first-principles.md`
-- `runtime/companyos/models.py`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `handbook/departments/customer-success/quality-gates.md`
+- `handbook/departments/investor-relations/workflows.md`
+- `handbook/departments/security/metrics.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - нет

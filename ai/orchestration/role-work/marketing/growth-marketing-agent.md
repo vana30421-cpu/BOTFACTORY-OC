@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 166
+- Проверено файлов: 7
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/memory/retention-and-versioning.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/post-launch/release-management.md`
-- `handbook/templates/documents/one-pager.md`
-- `tools/check-casino-games.cjs`
+- `ai/memory/session-memory.md`
+- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `runtime/companyos/memory/scratch.py`
+- `tools/velocity.cjs`
 
 ## Замечания
 - нет

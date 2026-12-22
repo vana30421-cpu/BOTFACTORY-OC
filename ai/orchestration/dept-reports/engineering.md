@@ -1,31 +1,31 @@
 # Отчёт департамента engineering
 
-- Время (МСК): 2026-12-22 22:00
+- Время (МСК): 2026-12-22 22:02
 - Роль-файлов: 17
 - Ролей OK: 17/17
-- Проверено файлов: 102
-- Проверено строк: 2647
-- Замечаний: 1
+- Проверено файлов: 119
+- Проверено строк: 2782
+- Замечаний: 2
 - Артефактов ролей: 17
 
 ## Роли
-- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/PROMPT.md`
-- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/README.md`
-- api-architect: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/api-architect.md`
-- backend-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/backend-engineer.md`
-- casino-text-guard-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/casino-text-guard-agent.md`
-- cloud-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/cloud-engineer.md`
-- copy-final-check-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/copy-final-check-agent.md`
-- database-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/database-engineer.md`
-- frontend-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/frontend-engineer.md`
-- mobile-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/mobile-engineer.md`
-- performance-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/performance-engineer.md`
-- qa-buttons-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/qa-buttons-agent.md`
-- qa-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/qa-engineer.md`
-- refactoring-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/refactoring-agent.md`
-- release-deploy-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/release-deploy-agent.md`
-- software-architect: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/engineering/software-architect.md`
-- webhook-integrations-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/webhook-integrations-agent.md`
+- PROMPT: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/PROMPT.md`
+- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/README.md`
+- api-architect: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/api-architect.md`
+- backend-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/backend-engineer.md`
+- casino-text-guard-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/casino-text-guard-agent.md`
+- cloud-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/cloud-engineer.md`
+- copy-final-check-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/copy-final-check-agent.md`
+- database-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/database-engineer.md`
+- frontend-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/frontend-engineer.md`
+- mobile-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/mobile-engineer.md`
+- performance-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/performance-engineer.md`
+- qa-buttons-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/qa-buttons-agent.md`
+- qa-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/qa-engineer.md`
+- refactoring-agent: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/engineering/refactoring-agent.md`
+- release-deploy-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/release-deploy-agent.md`
+- software-architect: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/engineering/software-architect.md`
+- webhook-integrations-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/webhook-integrations-agent.md`
 
 ## Итог цикла
-Департамент engineering: отработало ролей 17/17, проверено файлов 102, замечаний 1.
+Департамент engineering: отработало ролей 17/17, проверено файлов 119, замечаний 2.

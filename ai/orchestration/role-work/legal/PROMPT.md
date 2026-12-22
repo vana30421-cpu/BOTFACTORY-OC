@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 6
-- Проверено строк: 122
-- Найдено замечаний: 0
+- Проверено файлов: 7
+- Проверено строк: 226
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cfo-agent.md`
-- `ai/memory/metrics/2026-12-18.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
-- `handbook/templates/department-template/workflows.md`
-- `starter-kits/saas/getting-started.md`
+- `ai/memory/metrics/README.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/product/sops.md`
+- `runtime/companyos/__init__.py`
+- `tools/marketing-daily.cjs`
 
 ## Замечания
-- нет
+- tools/marketing-daily.cjs: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: legal/PROMPT

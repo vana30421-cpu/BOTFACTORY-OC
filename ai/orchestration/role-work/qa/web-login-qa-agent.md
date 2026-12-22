@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/qa/web-login-qa-agent.md`
 - Строк в роли: 24
-- Проверено файлов: 5
-- Проверено строк: 190
+- Проверено файлов: 6
+- Проверено строк: 287
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/self-improvement-agent.md`
-- `ai/rules/speed-x2-and-understanding.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `runtime/companyos/memory/improvement.py`
+- `ai/rules/speed-x3-cloud.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/investor-relations/standards.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет
