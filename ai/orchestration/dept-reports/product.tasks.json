@@ -1,16 +1,16 @@
 {
- "at": "2026-12-22T06:32+03:00",
+ "at": "2026-12-22T13:49+03:00",
  "department": "product",
  "ok": true,
  "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Уникальных callback_data: 1141; Вызовов sendMessage/editMessageText: 96; ai/agents/product/earnings-report-worker.md: покрытие callback_data",
+ "finding": "модель недоступна, реальных задач 0. Уникальных callback_data: 1146; Вызовов sendMessage/editMessageText: 97; ai/agents/product/earnings-report-worker.md: покрытие callback_data",
  "checked_files": 1,
- "checked_lines": 65345,
+ "checked_lines": 65700,
  "found": 0,
  "files_changed": 1,
  "findings": [
-  "Уникальных callback_data: 1141",
-  "Вызовов sendMessage/editMessageText: 96",
+  "Уникальных callback_data: 1146",
+  "Вызовов sendMessage/editMessageText: 97",
   "ai/agents/product/earnings-report-worker.md: покрытие callback_data"
  ]
 }

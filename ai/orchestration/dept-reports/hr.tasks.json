@@ -1,11 +1,11 @@
 {
- "at": "2026-12-22T06:32+03:00",
+ "at": "2026-12-22T13:49+03:00",
  "department": "hr",
  "ok": true,
  "tasks": [],
  "finding": "модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 163; Слабые роли (<80 строк): 163 — documentation/api-documentation-agent, documentation/knowledge-base-agent, documentation/technical-writer-agent, finance/accounting-agent, finance/cost-optimization-agent, finance/financial-planning-agent, finance/invoice-expiry-watchdog-agent, finance/payments-reconciliation-agent; ai/agents/hr/recruiting-agent.md: требование полноты ролей",
  "checked_files": 163,
- "checked_lines": 7793,
+ "checked_lines": 7812,
  "found": 163,
  "files_changed": 1,
  "findings": [
