@@ -224,3 +224,5 @@
 - +Casino Live Check Agent (post-launch): ai/agents/post-launch/casino-live-check-agent.md — живые нажатия казино после деплоя, 27 игр.
 - Автоматизация скорости: tools/check-casino-games.cjs — 27 каталог / 0 без кода за 1 с.
 - +Casino Stub Remover (post-launch): ai/agents/post-launch/casino-stub-remover.md — закрывает 31 заглушку в casino-секции.
+
+> **22.12.2026, Егор:** @imperia_tg_bot удалён. Все Telegram-задания и подписки — только @Exchange_BotFactoryBot, каждые 15 минут, на всех трёх аккаунтах, отписка через 48 ч.
