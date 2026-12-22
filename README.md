@@ -326,4 +326,4 @@ and fill it in. To add an agent, copy [ai/agents/agent-template.md](ai/agents/ag
 Company OS is released under the [MIT License](LICENSE) — free to clone, customize, and use commercially.
 
 
-> **ОБЯЗАТЕЛЬНО каждый 15-минутный цикл:** Telegram-подписки и задания — @Exchange_BotFactoryBot на всех трёх аккаунтах (отписка через 48 ч) и @imperia_tg_bot на третьем аккаунте (отписка через 24 ч). Подробно: `ai/rules/subscriptions-every-cycle.md`. Без напоминаний Егора.
+> **ОБЯЗАТЕЛЬНО каждый 15-минутный цикл:** Telegram-подписки и задания — @Exchange_BotFactoryBot на всех трёх аккаунтах (отписка через 48 ч) и. Подробно: `ai/rules/subscriptions-every-cycle.md`. Без напоминаний Егора.

@@ -64,4 +64,4 @@
 Ответственный: Gate Speed Runner + Release Gate Keeper.
 
 
-> **ОБЯЗАТЕЛЬНО каждый 15-минутный цикл:** Telegram-подписки и задания — @Exchange_BotFactoryBot на всех трёх аккаунтах (отписка через 48 ч) и @imperia_tg_bot на третьем аккаунте (отписка через 24 ч). Подробно: `ai/rules/subscriptions-every-cycle.md`. Без напоминаний Егора.
+> **ОБЯЗАТЕЛЬНО каждый 15-минутный цикл:** Telegram-подписки и задания — @Exchange_BotFactoryBot на всех трёх аккаунтах (отписка через 48 ч) и. Подробно: `ai/rules/subscriptions-every-cycle.md`. Без напоминаний Егора.

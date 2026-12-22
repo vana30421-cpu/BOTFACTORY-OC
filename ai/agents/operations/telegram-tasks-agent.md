@@ -5,16 +5,14 @@ Part of the operations ([operations/](../../../handbook/departments/operations/R
 
 ## 1. Mission
 
-задания @imperia_tg_bot (третий аккаунт) и @Exchange_BotFactoryBot (аккаунты 1–3).
+задания.
 
 ## 2. Responsibilities
 
 - Задача каждого цикла:
-- Сверить `telegram/imperia_subs.json`, `telegram/botfactory_subs.json` и логи: что подписано, что пора отписать (+24 ч imperia, +72 ч botfactory).
 - Проверить, доступен ли бот в Telegram Web; если бот просит рекламу или капчу, зафиксировать блокер в логе и отчёте, не тратить цикл на обход.
 - Отписать каналы с истёкшим сроком, отметить `done`, записать событие.
 - Отчёт в @helperkkk01bot только по фактам: активные подписки, отписки, ошибки.
-- Правило: никогда не трогать @BotFactoryCRnew; лишние аккаунты — только imperia.
 
 ## 3. Inputs
 
