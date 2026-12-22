@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 291
+- Проверено строк: 87
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-check.yml`
-- `ai/agents/qa/label-collision-checker-agent.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/hr/templates/README.md`
-- `handbook/departments/sales/README.md`
-- `runtime/companyos/orchestration/synthesizer.py`
+- `.github/workflows/full-suite-30min.yml`
+- `ai/agents/qa/web-login-qa-agent.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/investor-relations/examples/investor-update-example.md`
+- `handbook/departments/sales/principles.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

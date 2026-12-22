@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/qa/screen-smoke-agent.md`
 - Строк в роли: 20
-- Проверено файлов: 6
-- Проверено строк: 153
+- Проверено файлов: 5
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/speed-3x-menus.md`
-- `handbook/departments/finance/templates/README.md`
-- `handbook/departments/product/organization.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `tools/scan-placeholders.cjs`
+- `ai/rules/speed-plus-10-percent-hourly.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/product/templates/README.md`
+- `rules/BUFFY-EGOR.md`
 
 ## Замечания
 - нет

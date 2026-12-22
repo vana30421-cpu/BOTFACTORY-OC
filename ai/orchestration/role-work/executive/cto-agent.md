@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/cto-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 164
+- Проверено строк: 169
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/platform-engineer-agent.md`
-- `ai/memory/brain/retro.md`
-- `handbook/departments/devops/README.md`
-- `handbook/departments/operations/dashboards.md`
-- `handbook/departments/strategy/unit-economics.md`
-- `starter-kits/developer-tools/getting-started.md`
+- `ai/memory/customer-memory.md`
+- `handbook/departments/devops/examples/pipeline-example.md`
+- `handbook/departments/operations/roles.md`
+- `handbook/governance/universal-output-format.md`
+- `starter-kits/embedded/workflows.md`
 
 ## Замечания
 - нет

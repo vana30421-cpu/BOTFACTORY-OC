@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/engineering/database-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 242
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-engineer-agent.md`
-- `ai/audits/2026-12-18-night-batch7-tests.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/marketing/README.md`
-- `handbook/departments/strategy/README.md`
-- `scripts/main_syntax_check.py`
+- `ai/audits/2026-12-18-redesign-audit.md`
+- `handbook/departments/design/decision-frameworks.md`
+- `handbook/departments/marketing/playbooks.md`
+- `handbook/departments/strategy/organization.md`
+- `starter-kits/climate-tech/standards.md`
 
 ## Замечания
 - нет

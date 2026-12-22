@@ -1,19 +1,19 @@
 # Роль: customer-success/support-agent
 
 - Файл роли: `ai/agents/customer-success/support-agent.md`
-- Строк в роли: 67
+- Строк в роли: 69
 - Проверено файлов: 6
-- Проверено строк: 383
+- Проверено строк: 242
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/casino-smoke-15min.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/departments/research/vision.md`
-- `runtime/companyos/orchestration/selector.py`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/investor-relations/dashboards.md`
+- `handbook/departments/sales/organization.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

@@ -228,3 +228,5 @@
 > **22.12.2026, Егор:** @imperia_tg_bot удалён. Все Telegram-задания и подписки — только @Exchange_BotFactoryBot, каждые 15 минут, на всех трёх аккаунтах, отписка через 48 ч.
 
 - +22.12 21:50 наняты: ai-engineering/cost-watcher, customer-success/onboarding-coach; улучшены: ml-engineer-agent, support-agent.
+
+- +22.12 21:52 наняты: ai-engineering/safety-tester, customer-success/renewal-hunter; улучшены: ml-engineer-agent, support-agent.

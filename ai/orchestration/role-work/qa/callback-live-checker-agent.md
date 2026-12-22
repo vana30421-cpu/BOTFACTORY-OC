@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
-- Проверено файлов: 6
-- Проверено строк: 210
+- Проверено файлов: 5
+- Проверено строк: 288
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/content-marketing-agent.md`
-- `ai/rules/cofounder-standard.md`
-- `handbook/departments/finance/playbooks.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/from-buffy/full-bot-audit.md`
-- `tools/leak-scan.cjs`
+- `ai/rules/prompt-framework.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/from-buffy/sura-app.md`
 
 ## Замечания
 - нет

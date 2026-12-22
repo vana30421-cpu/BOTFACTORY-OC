@@ -66,3 +66,4 @@ Resolve customer issues quickly and accurately, and turn them into product signa
 
 Reviewed by the Head of Customer Success.
 - Улучшение 2026-12-22 21:50 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.
+- Улучшение 2026-12-22 21:52 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.

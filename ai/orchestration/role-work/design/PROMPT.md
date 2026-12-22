@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 441
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/investor-relations/README.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `runtime/companyos/providers/mock.py`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/research/README.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/investor-relations/playbooks.md`
+- `handbook/departments/sales/roles.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

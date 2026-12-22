@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
 - Проверено файлов: 6
-- Проверено строк: 270
+- Проверено строк: 323
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `handbook/departments/customer-success/principles.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/departments/sales/psychology.md`
-- `runtime/companyos/tools/policy.py`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/security/PROMPT.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/legal/README.md`
+- `handbook/departments/security/dashboards.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

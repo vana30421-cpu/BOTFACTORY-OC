@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 5
-- Проверено строк: 117
-- Найдено замечаний: 1
+- Проверено строк: 284
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `findings/findings.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/departments/product/vision.md`
-- `plans/queue-1920.md`
+- `handbook/company/README.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/research/ideation.md`
+- `runtime/companyos/memory/store.py`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: sales/account-executive-agent

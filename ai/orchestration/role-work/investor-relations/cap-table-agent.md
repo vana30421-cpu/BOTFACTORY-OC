@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 207
-- Найдено замечаний: 1
+- Проверено строк: 180
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/README.md`
-- `ai/memory/growth/stub-trend.json`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `handbook/playbooks/scaling-a-team.md`
-- `starter-kits/gaming/standards.md`
+- `ai/memory/meeting-memory.md`
+- `handbook/departments/documentation/standards.md`
+- `handbook/departments/post-launch/organization.md`
+- `handbook/templates/department-template/playbooks.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
-- ai/memory/growth/stub-trend.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: investor-relations/cap-table-agent

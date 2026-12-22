@@ -9,11 +9,11 @@
 
 ## Проверенные файлы
 - `ai/agents/finance/payments-reconciliation-agent.md`
-- `ai/orchestration/ceo-agent.md`
-- `handbook/departments/engineering/metrics.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `handbook/templates/documents/adr.md`
-- `starter-kits/robotics/workflows.md`
+- `ai/orchestration/data-digest.md`
+- `handbook/departments/engineering/quality-gates.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

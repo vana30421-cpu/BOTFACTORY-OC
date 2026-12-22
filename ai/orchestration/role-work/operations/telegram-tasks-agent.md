@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 6
-- Проверено строк: 87
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/README.md`
-- `ai/memory/user-memory.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `handbook/templates/department-template/templates/README.md`
-- `starter-kits/research-lab/workflows.md`
+- `ai/orchestration/approval-engine.md`
+- `handbook/departments/engineering/mission.md`
+- `handbook/departments/post-launch/rollback.md`
+- `handbook/templates/documents/prd.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

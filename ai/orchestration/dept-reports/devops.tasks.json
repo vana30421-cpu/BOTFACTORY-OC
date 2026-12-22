@@ -1,10 +1,10 @@
 {
- "at": "2026-12-22T21:51+03:00",
+ "at": "2026-12-22T21:52+03:00",
  "department": "devops",
  "ok": true,
  "roles": 14,
  "roles_ok": 14,
- "found": 0,
+ "found": 3,
  "files_changed": 14,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "devops/cicd-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/cicd-engineer-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "devops/platform-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/platform-engineer-agent.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "devops/telegram-callback-doctor-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md"
   },
   {

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/devops/cicd-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 271
-- Найдено замечаний: 0
+- Проверено строк: 282
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/investor-relations/vision.md`
-- `handbook/departments/sales/vision.md`
-- `runtime/tests/test_context.py`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/departments/security/quality-gates.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: devops/cicd-engineer-agent

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 117
-- Найдено замечаний: 1
+- Проверено строк: 85
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/ai-task-leases.template.json`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/departments/strategy/organization.md`
-- `starter-kits/climate-tech/README.md`
+- `ai/memory/brain/README.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/operations/automation.md`
+- `handbook/departments/strategy/workflows.md`
+- `starter-kits/drone/getting-started.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/cfo-agent

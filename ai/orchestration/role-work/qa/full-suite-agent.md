@@ -2,21 +2,20 @@
 
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 6
-- Проверено строк: 205
-- Найдено замечаний: 1
+- Проверено файлов: 5
+- Проверено строк: 104
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/quiet-mode.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `plans/from-buffy/night-2026-12-20.md`
-- `tools/marketing-daily.cjs`
+- `ai/rules/self-initiated-global-tasks.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/product/roadmap.md`
+- `plans/from-buffy/sura-video-spec.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: qa/full-suite-agent

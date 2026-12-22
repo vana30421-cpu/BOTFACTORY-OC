@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/speed-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 6
-- Проверено строк: 242
+- Проверено строк: 150
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/legal/examples/contract-risk-summary-example.md`
-- `handbook/departments/security/examples/threat-model-example.md`
-- `runtime/tests/test_request_ledger.py`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/legal/standards.md`
+- `handbook/departments/security/workflows.md`
+- `scripts/rich_ui_scan.py`
 
 ## Замечания
 - нет

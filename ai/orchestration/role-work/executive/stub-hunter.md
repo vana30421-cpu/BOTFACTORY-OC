@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/stub-hunter.md`
 - Строк в роли: 10
 - Проверено файлов: 6
-- Проверено строк: 161
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/webhook-delivery-auditor-agent.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `handbook/departments/devops/examples/pipeline-example.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/governance/decision-framework.md`
-- `starter-kits/drone/standards.md`
+- `ai/memory/deploys/2026-12-20.md`
+- `handbook/departments/devops/quality-gates.md`
+- `handbook/departments/operations/workflows.md`
+- `handbook/guides/self-development.md`
+- `starter-kits/fintech/README.md`
 
 ## Замечания
 - нет

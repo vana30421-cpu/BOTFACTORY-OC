@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 286
+- Проверено строк: 365
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/hr/roles.md`
-- `handbook/departments/research/tools.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/sales/metrics.md`
+- `runtime/companyos/tools/builtin.py`
 
 ## Замечания
 - нет

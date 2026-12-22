@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/dev/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 208
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/departments/sales/quality-gates.md`
-- `runtime/docs/architecture-assessment.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `runtime/tests/test_selector.py`
 
 ## Замечания
 - нет

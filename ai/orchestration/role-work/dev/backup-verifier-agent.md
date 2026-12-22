@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/dev/backup-verifier-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 141
+- Проверено строк: 399
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/departments/sales/roles.md`
-- `runtime/tests/__init__.py`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/departments/security/metrics.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет

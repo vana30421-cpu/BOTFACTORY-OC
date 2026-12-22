@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/site-reliability-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 452
+- Проверено строк: 141
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `runtime/tests/test_registry.py`
+- `ai/agents/ai-engineering/ai-architect-agent.md`
+- `ai/audits/2026-12-18-day-hold-reminder.md`
+- `handbook/departments/data/principles.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/departments/security/vision.md`
+- `scripts/miniapp_smoke.py`
 
 ## Замечания
 - нет

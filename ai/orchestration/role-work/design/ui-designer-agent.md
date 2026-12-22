@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/ui-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 241
+- Проверено строк: 178
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/sales/PROMPT.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/departments/sales/playbooks.md`
-- `runtime/companyos/tools/__init__.py`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/departments/security/automation.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
 - нет

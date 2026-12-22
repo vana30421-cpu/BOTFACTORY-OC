@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/qa/web-parity-live-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 6
-- Проверено строк: 184
+- Проверено файлов: 5
+- Проверено строк: 433
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/product/requirements.md`
-- `plans/from-buffy/rule-many-features.md`
-- `tools/subs-due.cjs`
+- `ai/rules/speed-x2-and-understanding.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/product/workflows.md`
+- `runtime/companyos/cli.py`
 
 ## Замечания
 - нет

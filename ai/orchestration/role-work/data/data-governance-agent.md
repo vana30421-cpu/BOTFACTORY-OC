@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/data/data-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 191
+- Проверено строк: 244
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `handbook/departments/ai-engineering/vision.md`
-- `handbook/departments/hr/vision.md`
-- `handbook/departments/sales/automation.md`
-- `runtime/companyos/providers/_http.py`
+- `.github/workflows/main-syntax-15min.yml`
+- `ai/agents/qa/web-parity-live-agent.md`
+- `handbook/departments/customer-success/dashboards.md`
+- `handbook/departments/investor-relations/mission.md`
+- `handbook/departments/sales/quality-gates.md`
+- `runtime/tests/test_agent_map.py`
 
 ## Замечания
 - нет

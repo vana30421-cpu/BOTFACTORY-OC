@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 91
-- Найдено замечаний: 1
+- Проверено строк: 70
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/ai-task-queue.template.json`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/departments/strategy/playbooks.md`
-- `starter-kits/climate-tech/getting-started.md`
+- `ai/memory/brain/facts.md`
+- `handbook/departments/design/usability-testing.md`
+- `handbook/departments/operations/dashboards.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `starter-kits/drone/workflows.md`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/chief-designer-agent

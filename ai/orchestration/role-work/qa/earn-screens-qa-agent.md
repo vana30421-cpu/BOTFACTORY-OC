@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
-- Проверено файлов: 6
-- Проверено строк: 133
+- Проверено файлов: 5
+- Проверено строк: 182
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
-- `ai/rules/prompt-framework.md`
-- `handbook/departments/finance/quality-gates.md`
-- `handbook/departments/product/examples/README.md`
-- `plans/from-buffy/morning-20261219.md`
-- `tools/log-deploy.sh`
+- `ai/rules/retro-every-15min.md`
+- `handbook/departments/finance/tools.md`
+- `handbook/departments/product/review-process.md`
+- `plans/from-buffy/sura-video-spec-2.md`
 
 ## Замечания
 - нет

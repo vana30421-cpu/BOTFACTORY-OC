@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/rich-ui-auditor-agent.md`
 - Строк в роли: 63
 - Проверено файлов: 6
-- Проверено строк: 274
+- Проверено строк: 319
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/departments/sales/organization.md`
-- `runtime/companyos/status.py`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `handbook/departments/customer-success/roles.md`
+- `handbook/departments/investor-relations/tools.md`
+- `handbook/departments/security/agents.md`
+- `runtime/tests/test_registry.py`
 
 ## Замечания
 - нет

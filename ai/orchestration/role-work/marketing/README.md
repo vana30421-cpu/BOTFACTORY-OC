@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/marketing/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 105
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-security-officer-agent.md`
-- `ai/memory/metrics/2026-12-22.md`
-- `handbook/departments/documentation/vision.md`
-- `handbook/departments/post-launch/on-call.md`
-- `handbook/templates/department-template/decision-frameworks.md`
-- `starter-kits/iot/getting-started.md`
+- `ai/memory/project-memory.md`
+- `handbook/departments/engineering/checklists/README.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `handbook/templates/department-template/vision.md`
+- `starter-kits/robotics/workflows.md`
 
 ## Замечания
 - нет

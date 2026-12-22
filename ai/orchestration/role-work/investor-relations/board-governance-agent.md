@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 101
+- Проверено строк: 134
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/PROMPT.md`
-- `ai/memory/growth/speed-log-2026-12-19.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `handbook/playbooks/running-a-sprint.md`
-- `starter-kits/gaming/getting-started.md`
+- `ai/memory/lessons-learned.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/post-launch/on-call.md`
+- `handbook/templates/department-template/organization.md`
+- `starter-kits/marketplace/workflows.md`
 
 ## Замечания
 - нет

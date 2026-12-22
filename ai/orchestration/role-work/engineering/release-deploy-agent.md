@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 6
-- Проверено строк: 181
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/inline-to-text-ui-agent.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/departments/strategy/examples/business-model-example.md`
-- `scripts/velocity_check.py`
+- `ai/marketing/README.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/marketing/standards.md`
+- `handbook/departments/strategy/sops.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

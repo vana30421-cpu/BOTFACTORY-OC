@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/investor-relations/investor-reporting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 116
-- Найдено замечаний: 1
+- Проверено строк: 124
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/memory/growth/velocity.json`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `starter-kits/gaming/workflows.md`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `handbook/templates/department-template/principles.md`
+- `starter-kits/research-lab/agents.md`
 
 ## Замечания
-- ai/memory/growth/velocity.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: investor-relations/investor-reporting-agent

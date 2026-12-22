@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 458
-- Найдено замечаний: 1
+- Проверено строк: 146
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator-24-7-verification-15min.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/departments/research/workflows.md`
-- `runtime/companyos/orchestration/spawner.py`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/departments/sales/playbooks.md`
+- `runtime/run_tests.py`
 
 ## Замечания
-- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: data/README

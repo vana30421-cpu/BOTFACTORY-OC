@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
 - Проверено файлов: 5
-- Проверено строк: 104
+- Проверено строк: 141
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/api-compatibility-agent.md`
-- `docs/INFRASTRUCTURE.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/departments/product/tools.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
+- `findings/findings.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `runtime/companyos/memory/ledger.py`
 
 ## Замечания
 - нет

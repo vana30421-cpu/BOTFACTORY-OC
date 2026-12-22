@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 6
-- Проверено строк: 147
+- Проверено строк: 374
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/departments/sales/review-process.md`
-- `runtime/run_tests.py`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/legal/automation.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

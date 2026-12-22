@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/legal-links.md`
 - Строк в роли: 10
 - Проверено файлов: 6
-- Проверено строк: 176
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/site-reliability-agent.md`
-- `ai/memory/context-management.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/operations/metrics.md`
-- `handbook/governance/README.md`
-- `starter-kits/drone/README.md`
+- `ai/memory/decisions/README.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/operations/templates/README.md`
+- `handbook/guides/example-company.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
 
 ## Замечания
 - нет

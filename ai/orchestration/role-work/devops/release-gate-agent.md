@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/release-gate-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 6
-- Проверено строк: 344
+- Проверено строк: 114
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/departments/security/dashboards.md`
-- `runtime/tests/test_providers.py`
+- `ai/agents/ai-engineering/README.md`
+- `ai/audits/2026-12-18-day-adapters.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/departments/security/tools.md`
+- `scripts/main_syntax_check.py`
 
 ## Замечания
 - нет

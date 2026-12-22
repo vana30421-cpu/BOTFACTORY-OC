@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 175
+- Проверено строк: 131
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cro-agent.md`
-- `ai/memory/project-memory.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `handbook/templates/department-template/organization.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/memory/research-memory.md`
+- `handbook/departments/engineering/database-standards.md`
+- `handbook/departments/post-launch/playbooks/security-breach.md`
+- `handbook/templates/documents/board-update.md`
+- `starter-kits/saas/standards.md`
 
 ## Замечания
 - нет

@@ -1,15 +1,15 @@
 # Отчёт департамента product
 
-- Время (МСК): 2026-12-22 21:51
+- Время (МСК): 2026-12-22 21:52
 - Роль-файлов: 12
 - Ролей OK: 12/12
 - Проверено файлов: 72
-- Проверено строк: 3855
-- Замечаний: 0
+- Проверено строк: 2416
+- Замечаний: 1
 - Артефактов ролей: 12
 
 ## Роли
-- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/PROMPT.md`
+- PROMPT: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/product/PROMPT.md`
 - README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/README.md`
 - customer-journey-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/customer-journey-agent.md`
 - daily-metrics-reporter-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/daily-metrics-reporter-agent.md`
@@ -23,4 +23,4 @@
 - user-story-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/user-story-agent.md`
 
 ## Итог цикла
-Департамент product: отработало ролей 12/12, проверено файлов 72, замечаний 0.
+Департамент product: отработало ролей 12/12, проверено файлов 72, замечаний 1.

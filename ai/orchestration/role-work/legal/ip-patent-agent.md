@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 139
+- Проверено строк: 114
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/post-launch/mission.md`
-- `handbook/templates/department-template/automation.md`
-- `starter-kits/healthtech/workflows.md`
+- `ai/memory/metrics/README.md`
+- `handbook/departments/engineering/agents.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `handbook/templates/department-template/standards.md`
+- `starter-kits/robotics/agents.md`
 
 ## Замечания
 - нет

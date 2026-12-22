@@ -9,14 +9,14 @@
 
 ## Проверенные файлы
 - `ai/agents/engineering/software-architect.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `handbook/playbooks/international-expansion.md`
-- `starter-kits/fintech/workflows.md`
+- `ai/memory/growth/stub-trend.json`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/post-launch/mission.md`
+- `handbook/templates/department-template/examples/README.md`
+- `starter-kits/marketplace/agents.md`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/stub-trend.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hr/recruiting-agent

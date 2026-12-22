@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/finance/invoice-expiry-watchdog-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 6
-- Проверено строк: 134
+- Проверено строк: 478
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/technical-writer-agent.md`
-- `ai/memory/deploys/2026-12-21.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/governance/many-features-rule.md`
-- `starter-kits/edtech/standards.md`
+- `ai/memory/growth/2026-12-18.md`
+- `handbook/departments/devops/templates/README.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `starter-kits/gaming/README.md`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/hardware/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 466
+- Проверено строк: 409
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/casino-text-guard-agent.md`
-- `ai/memory/growth/2026-12-19.md`
-- `handbook/departments/devops/standards.md`
-- `handbook/departments/operations/workflows.md`
-- `handbook/guides/company-building-guide.md`
-- `starter-kits/embedded/standards.md`
+- `ai/memory/growth/2026-12-21.md`
+- `handbook/departments/documentation/agents.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `starter-kits/healthtech/README.md`
 
 ## Замечания
 - нет

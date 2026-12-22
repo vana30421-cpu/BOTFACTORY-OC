@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/research/opportunity-ranking-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 139
+- Проверено файлов: 5
+- Проверено строк: 295
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/PROMPT.md`
-- `ai/rules/telegram-exchange-otpiska.md`
-- `handbook/departments/hardware/decision-frameworks.md`
-- `handbook/departments/product/standards.md`
-- `plans/from-buffy/sura-video-spec-2.md`
-- `tools/widget-wm-check.cjs`
+- `docs/INFRASTRUCTURE.md`
+- `handbook/departments/hardware/principles.md`
+- `handbook/departments/research/dashboards.md`
+- `runtime/companyos/memory/filestore.py`
 
 ## Замечания
 - нет

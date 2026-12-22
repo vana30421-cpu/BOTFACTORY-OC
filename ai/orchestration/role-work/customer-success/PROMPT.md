@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 555
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/qa/PROMPT.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/departments/research/sops.md`
-- `runtime/companyos/orchestration/orchestrator.py`
+- `.github/SUPPORT.md`
+- `ai/agents/qa/callback-live-checker-agent.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/departments/sales/dashboards.md`
+- `runtime/companyos/registry/definition.py`
 
 ## Замечания
 - нет

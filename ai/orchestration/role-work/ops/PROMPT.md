@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 185
-- Найдено замечаний: 1
+- Проверено строк: 195
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/cost-optimization-agent.md`
-- `ai/orchestration/ai-modes.config.json`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `handbook/templates/department-template/vision.md`
-- `starter-kits/robotics/agents.md`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/post-launch/sops.md`
+- `handbook/templates/documents/release-checklist.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ops/PROMPT
