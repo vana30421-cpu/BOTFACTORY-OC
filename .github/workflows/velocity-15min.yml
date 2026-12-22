@@ -11,8 +11,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Measure real commit velocity
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/velocity_check.py
       - name: Commit velocity snapshot
         run: |

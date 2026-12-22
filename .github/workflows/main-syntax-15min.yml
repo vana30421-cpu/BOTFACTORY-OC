@@ -15,7 +15,7 @@ jobs:
           node-version: '20'
       - name: Check syntax of main bot code
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.BOTFACTORY_TOKEN }}
         run: python3 scripts/main_syntax_check.py
       - name: Commit check result
         if: always()

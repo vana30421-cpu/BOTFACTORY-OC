@@ -1,31 +1,35 @@
 #!/usr/bin/env python3
-"""Автоматизация скорости: реальные коммиты за 60 минут против планки 36/час."""
-import json, os, urllib.request, datetime
+"""Автоматизация скорости: выполненные задачи по логам циклов за 60 минут.
 
-REPOS = ["vana30421-cpu/BOTFACTORY-OC", "vana30421-cpu/botfactory"]
-GOAL = 54
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+Цель Егора: 30–50 задач в час. Источник: ai/orchestration/dept-reports/cycles.jsonl.
+"""
+import json
+import os
+from datetime import datetime, timezone
 
-since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(minutes=60)).isoformat()
-total = 0
-rows = []
-for repo in REPOS:
-    req = urllib.request.Request(
-        f"https://api.github.com/repos/{repo}/commits?since={since}&per_page=100",
-        headers={"Authorization": f"Bearer {TOKEN}", "User-Agent": "velocity-check"},
-    )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        n = len(json.load(r))
-    total += n
-    rows.append({"repo": repo, "commits": n})
-out = {
-    "checked_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-    "goal": GOAL,
-    "commits_last_hour": total,
-    "repos": rows,
-    "status": "OK" if total >= GOAL else "BELOW_GOAL",
-}
-os.makedirs("ai/memory/growth", exist_ok=True)
-with open("ai/memory/growth/velocity.json", "w", encoding="utf-8") as f:
-    json.dump(out, f, ensure_ascii=False, indent=2)
-print(json.dumps(out, ensure_ascii=False))
+from speed_audit import GOAL_MAX, GOAL_MIN, GROWTH, main as speed_main
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def main():
+    speed_main()
+    out = json.load(open(os.path.join(GROWTH, "speed-audit.json"), encoding="utf-8"))
+    vel = {
+        "checked_at": datetime.now(timezone.utc).isoformat(),
+        "goal": GOAL_MIN,
+        "goal_max": GOAL_MAX,
+        "tasks_last_hour": out["tasks_done_last_hour"],
+        "cycles_last_hour": out["cycles_last_hour"],
+        "status": out["status"],
+        "source": out["source"],
+    }
+    os.makedirs(GROWTH, exist_ok=True)
+    with open(os.path.join(GROWTH, "velocity.json"), "w", encoding="utf-8") as fh:
+        json.dump(vel, fh, ensure_ascii=False, indent=2)
+    print(json.dumps(vel, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

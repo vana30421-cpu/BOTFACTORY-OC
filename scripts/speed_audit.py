@@ -1,44 +1,70 @@
 #!/usr/bin/env python3
-"""Контроль реальной скорости: считает задачи по коммитам за последние 60 минут."""
-import json, os, urllib.request, datetime
+"""Контроль скорости по логам облачных циклов.
 
-REPOS = ["vana30421-cpu/BOTFACTORY-OC", "vana30421-cpu/botfactory"]
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
-GOAL = 88  # планка 19.12.2026: ×2 к 44 задачам/час (22 задачи за 15 минут)
+Считает выполненные задачи (роль-шаги) из ai/orchestration/dept-reports/cycles.jsonl
+за последние 60 минут. Цель Егора: 30–50 задач в час. Файлы ролей и коммиты
+не используются как подмена: только записи логов циклов.
+"""
+import json
+import os
+from datetime import datetime, timezone, timedelta
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CYCLES = os.path.join(ROOT, "ai", "orchestration", "dept-reports", "cycles.jsonl")
+GROWTH = os.path.join(ROOT, "ai", "memory", "growth")
+GOAL_MIN = 30
+GOAL_MAX = 50
+MSK = timezone(timedelta(hours=3))
 
 
-def get(url):
-    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {TOKEN}", "Accept": "application/vnd.github+json", "User-Agent": "speed-audit"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)
+def main():
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(minutes=60)
+    total = 0
+    cycles = 0
+    findings = 0
+    roles = 0
+    if os.path.exists(CYCLES):
+        with open(CYCLES, encoding="utf-8") as fh:
+            for line in fh:
+                try:
+                    rec = json.loads(line)
+                    ts = datetime.fromisoformat(rec["at"])
+                except Exception:
+                    continue
+                if ts.tzinfo is None:
+                    ts = ts.replace(tzinfo=MSK)
+                if ts >= cutoff:
+                    cycles += 1
+                    total += int(rec.get("tasks_done", 0))
+                    findings += int(rec.get("findings", 0))
+                    roles += int(rec.get("roles_ok", 0))
+    status = "OK" if total >= GOAL_MIN else "BELOW_GOAL"
+    out = {
+        "checked_at": now.isoformat(),
+        "source": "ai/orchestration/dept-reports/cycles.jsonl",
+        "goal_min": GOAL_MIN,
+        "goal_max": GOAL_MAX,
+        "cycles_last_hour": cycles,
+        "roles_done_last_hour": roles,
+        "tasks_done_last_hour": total,
+        "findings_last_hour": findings,
+        "status": status,
+    }
+    os.makedirs(GROWTH, exist_ok=True)
+    with open(os.path.join(GROWTH, "speed-audit.json"), "w", encoding="utf-8") as fh:
+        json.dump(out, fh, ensure_ascii=False, indent=2)
+    hist_path = os.path.join(GROWTH, "speed-history.json")
+    try:
+        hist = json.load(open(hist_path, encoding="utf-8"))
+    except Exception:
+        hist = {}
+    hist[now.strftime("%Y-%m-%dT%H")] = total
+    with open(hist_path, "w", encoding="utf-8") as fh:
+        json.dump(dict(sorted(hist.items())), fh, ensure_ascii=False, indent=2)
+    print(json.dumps(out, ensure_ascii=False))
+    return 0
 
 
-since = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(minutes=60)).isoformat()
-rows = []
-total = 0
-for repo in REPOS:
-    data = get(f"https://api.github.com/repos/{repo}/commits?since={since}&per_page=100")
-    n = len(data) if isinstance(data, list) else 0
-    total += n
-    rows.append((repo, n))
-
-# Цель Егора 19.12.2026: каждый час реальная скорость +10% к прошлому часу.
-now = datetime.datetime.now(datetime.timezone.utc)
-hour_key = now.strftime("%Y-%m-%dT%H")
-hist_path = "ai/memory/growth/speed-history.json"
-try:
-    hist = json.load(open(hist_path)) if os.path.exists(hist_path) else {}
-except Exception:
-    hist = {}
-prev_vals = [v for k, v in hist.items() if k < hour_key and v > 0]
-prev_hour = prev_vals[-1] if prev_vals else 10
-target_10pct = -(-prev_hour * 11 // 10)  # ceil(+10%)
-status = "OK" if total >= target_10pct else "BELOW_GOAL"
-out = {"checked_at": now.isoformat(), "goal_10pct_next_hour": target_10pct, "prev_hour": prev_hour, "long_goal": GOAL,
-       "real_commits_last_hour": total, "repos": rows, "status": status}
-print(json.dumps(out, ensure_ascii=False))
-with open("ai/memory/growth/speed-audit.json", "w") as f:
-    json.dump(out, f, ensure_ascii=False, indent=2)
-hist[hour_key] = max(total, hist.get(hour_key, 0))
-with open(hist_path, "w") as f:
-    json.dump(dict(sorted(hist.items())), f, ensure_ascii=False, indent=2)
+if __name__ == "__main__":
+    raise SystemExit(main())

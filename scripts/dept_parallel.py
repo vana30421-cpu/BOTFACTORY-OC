@@ -1,16 +1,12 @@
 #!/usr/bin/env python3
-"""Параллельный прогон всех 20 департаментов + CEO за один запуск."""
+"""Параллельный прогон всех департаментов и всех роль-файлов за один запуск.
+
+Совместимая точка входа: делегирует в role_cycle.py, где каждая роль
+(`ai/agents/<dept>/**/*.md`) получает отдельный шаг и артефакт.
+"""
 import sys
-from concurrent.futures import ThreadPoolExecutor
 
-from dept_runner import DEPARTMENTS, run_ceo, run_department
-
-
-def main():
-    with ThreadPoolExecutor(max_workers=20) as pool:
-        list(pool.map(run_department, DEPARTMENTS))
-    run_ceo()
-    print("all departments done")
+from role_cycle import main
 
 
 if __name__ == "__main__":

@@ -12,6 +12,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run speed audit every 15 minutes
-        env:
-          GITHUB_TOKEN: ${{ secrets.BOTFACTORY_TOKEN }}
         run: python3 scripts/speed_audit.py

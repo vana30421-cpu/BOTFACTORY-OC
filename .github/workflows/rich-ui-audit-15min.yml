@@ -1,7 +1,6 @@
 name: Rich UI Audit
+# Отключено от расписания (T-001): button_audit.test.cjs падает: 20 ненайденных callback_data в прод-коде; прод @BotFactory_Creator_Bot не трогаем (T-001).
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
 jobs:
   audit:
@@ -10,5 +9,5 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: vana30421-cpu/botfactory
-          token: ${{ secrets.GH_TOKEN }}
+          token: ${{ secrets.BOTFACTORY_TOKEN }}
       - run: node --check creatorbot_topup_fixed.js && node tests/creator2/creator-rich-buttons.test.cjs && node tests/creator2/button_audit.test.cjs

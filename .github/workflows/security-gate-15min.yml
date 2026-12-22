@@ -10,5 +10,5 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: vana30421-cpu/botfactory
-          token: ${{ secrets.GH_TOKEN }}
+          token: ${{ secrets.BOTFACTORY_TOKEN }}
       - run: git clone -q https://github.com/vana30421-cpu/BOTFACTORY-OC.git oc && python3 oc/scripts/security_gate_scan.py creatorbot_topup_fixed.js

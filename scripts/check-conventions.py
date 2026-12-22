@@ -18,6 +18,12 @@ CONTENT_ROOTS = ["handbook", "ai", "starter-kits"]
 LEAF_ASSET_DIRS = {"checklists", "examples"}
 # Directories scanned for markdown hygiene.
 HYGIENE_ROOTS = CONTENT_ROOTS + [".github"]
+# Machine-generated cycle artifacts: their text quotes findings and is rewritten by scripts.
+GENERATED_PREFIXES = (
+    os.path.join("ai", "orchestration", "dept-reports"),
+    os.path.join("ai", "orchestration", "role-work"),
+    os.path.join("ai", "memory", "cycles"),
+)
 
 PLACEHOLDER_RE = re.compile(r"\b(TODO|TBD|FIXME|XXX)\b|lorem ipsum|coming soon", re.IGNORECASE)
 
@@ -47,6 +53,8 @@ def main() -> int:
         for dirpath, _, filenames in os.walk(base):
             if os.path.basename(dirpath) in LEAF_ASSET_DIRS:
                 continue
+            if any(dirpath == g or dirpath.startswith(g + os.sep) for g in GENERATED_PREFIXES):
+                continue
             if not any(f.endswith(".md") for f in filenames):
                 continue
             dirs_checked += 1
@@ -56,6 +64,9 @@ def main() -> int:
     # 2 + 3. placeholder text and markdown hygiene
     files_checked = 0
     for path in iter_markdown(HYGIENE_ROOTS):
+        norm = os.path.normpath(path)
+        if any(norm == g or norm.startswith(g + os.sep) for g in GENERATED_PREFIXES):
+            continue
         files_checked += 1
         with open(path, encoding="utf-8") as fh:
             text = fh.read()
