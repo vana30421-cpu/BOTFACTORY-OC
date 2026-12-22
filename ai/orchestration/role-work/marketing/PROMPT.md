@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 6
-- Проверено строк: 152
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/memory/project-context-cache.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `handbook/templates/department-template/mission.md`
-- `starter-kits/marketplace/README.md`
+- `ai/memory/metrics/README.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `handbook/templates/department-template/metrics.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

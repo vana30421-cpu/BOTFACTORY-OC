@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/vendor-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 205
+- Проверено строк: 298
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/accounting-agent.md`
-- `ai/orchestration/approval-engine.md`
-- `handbook/departments/engineering/metrics.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `handbook/templates/documents/adr.md`
-- `starter-kits/robotics/workflows.md`
+- `ai/orchestration/ai-operating-modes.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/post-launch/principles.md`
+- `handbook/templates/documents/README.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
 - нет

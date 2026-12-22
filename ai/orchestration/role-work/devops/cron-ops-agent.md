@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 6
-- Проверено строк: 767
+- Проверено строк: 601
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `README.md`
 - `ai/agents/security/security-gate-agent.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/legal/checklists/contract-review-checklist.md`
-- `handbook/departments/security/checklists/security-review-checklist.md`
-- `runtime/tests/test_orchestrator.py`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/legal/automation.md`
+- `handbook/departments/security/automation.md`
+- `runtime/tests/test_memory.py`
 
 ## Замечания
 - нет

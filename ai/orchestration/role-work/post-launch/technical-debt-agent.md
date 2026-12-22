@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
 - Проверено файлов: 6
-- Проверено строк: 267
+- Проверено строк: 277
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/recruiting-agent.md`
-- `ai/orchestration/reviewer.md`
-- `handbook/departments/finance/README.md`
-- `handbook/departments/post-launch/versioning.md`
-- `plans/creator-improvements.md`
-- `tools/cycle-log.cjs`
+- `ai/orchestration/qa-reviewer.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/post-launch/tools.md`
+- `handbook/workflows/sdlc.md`
+- `tools/cycle-fast-check.cjs`
 
 ## Замечания
 - нет

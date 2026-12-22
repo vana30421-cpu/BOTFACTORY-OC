@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/README.md`
 - Строк в роли: 5
 - Проверено файлов: 6
-- Проверено строк: 191
+- Проверено строк: 152
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/brand-communications-agent.md`
-- `ai/rules/prompt-framework.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `plans/from-buffy/night-2026-12-20.md`
-- `tools/next-fixes.cjs`
+- `ai/rules/creator-24-7-verification.md`
+- `handbook/departments/finance/quality-gates.md`
+- `handbook/departments/product/examples/README.md`
+- `plans/from-buffy/morning-20261219.md`
+- `tools/memory-update.cjs`
 
 ## Замечания
 - нет

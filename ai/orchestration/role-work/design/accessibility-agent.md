@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 338
+- Проверено строк: 279
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/main-syntax-15min.yml`
 - `ai/agents/qa/web-parity-live-agent.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/investor-relations/examples/investor-update-example.md`
-- `handbook/departments/sales/metrics.md`
-- `runtime/companyos/registry/parser.py`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/departments/sales/methodology.md`
+- `runtime/companyos/registry/definition.py`
 
 ## Замечания
 - нет

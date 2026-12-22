@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/strategy/README.md`
 - Строк в роли: 16
 - Проверено файлов: 5
-- Проверено строк: 69
+- Проверено строк: 524
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/README.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/hr/dashboards.md`
-- `handbook/departments/research/playbooks.md`
-- `runtime/companyos/observability/__init__.py`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/departments/research/organization.md`
+- `runtime/companyos/models.py`
 
 ## Замечания
 - нет

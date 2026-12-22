@@ -1,10 +1,10 @@
 # Отчёт департамента research
 
-- Время (МСК): 2026-12-22 15:34
+- Время (МСК): 2026-12-22 15:46
 - Роль-файлов: 6
 - Ролей OK: 6/6
 - Проверено файлов: 30
-- Проверено строк: 680
+- Проверено строк: 595
 - Замечаний: 1
 - Артефактов ролей: 6
 
@@ -13,8 +13,8 @@
 - README: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/README.md`
 - competitor-analysis-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/competitor-analysis-agent.md`
 - market-research-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/market-research-agent.md`
-- opportunity-ranking-agent: OK, файлов 5, замечаний 1 — `ai/orchestration/role-work/research/opportunity-ranking-agent.md`
-- problem-discovery-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/problem-discovery-agent.md`
+- opportunity-ranking-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/opportunity-ranking-agent.md`
+- problem-discovery-agent: OK, файлов 5, замечаний 1 — `ai/orchestration/role-work/research/problem-discovery-agent.md`
 
 ## Итог цикла
 Департамент research: отработало ролей 6/6, проверено файлов 30, замечаний 1.

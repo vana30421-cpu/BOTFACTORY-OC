@@ -10,10 +10,10 @@
 ## Проверенные файлы
 - `ai/agents/executive/cfo-agent.md`
 - `ai/memory/meeting-memory.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/post-launch/mission.md`
-- `handbook/templates/department-template/automation.md`
-- `starter-kits/healthtech/workflows.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/post-launch/metrics.md`
+- `handbook/templates/department-template/agents.md`
+- `starter-kits/healthtech/standards.md`
 
 ## Замечания
 - нет

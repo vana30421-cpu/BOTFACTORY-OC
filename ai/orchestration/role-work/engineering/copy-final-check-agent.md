@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/engineering/copy-final-check-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 6
-- Проверено строк: 602
-- Найдено замечаний: 1
+- Проверено строк: 153
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/analytics-engineer-agent.md`
 - `ai/audits/2026-12-18-night-batch6-ui.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `handbook/departments/strategy/business-model.md`
-- `scripts/role_cycle.py`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/marketing/automation.md`
+- `handbook/departments/strategy/automation.md`
+- `scripts/rich_ui_scan.py`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: engineering/copy-final-check-agent

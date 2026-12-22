@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 5
-- Проверено строк: 193
+- Проверено строк: 344
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/dependency-update-agent.md`
-- `handbook/company/vision.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `runtime/companyos/errors.py`
+- `handbook/company/structure.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/research/dashboards.md`
+- `runtime/companyos/config.py`
 
 ## Замечания
 - нет

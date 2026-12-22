@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 6
-- Проверено строк: 191
+- Проверено строк: 181
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `handbook/departments/finance/standards.md`
-- `handbook/departments/product/mission.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/rules/retro-every-15min.md`
+- `handbook/departments/finance/sops.md`
+- `handbook/departments/product/metrics.md`
+- `plans/from-buffy/night-20261219.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

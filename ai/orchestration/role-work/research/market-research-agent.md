@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/research/market-research-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 5
-- Проверено строк: 128
+- Проверено строк: 80
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/growth-analyst-agent.md`
-- `findings/README.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/product/user-personas.md`
-- `plans/full-bot-audit.md`
+- `docs/INFRASTRUCTURE.md`
+- `handbook/departments/hardware/metrics.md`
+- `handbook/departments/product/tools.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

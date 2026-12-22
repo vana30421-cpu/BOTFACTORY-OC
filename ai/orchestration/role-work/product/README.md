@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
 - Проверено файлов: 6
-- Проверено строк: 1090
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/README.md`
-- `ai/orchestration/security-reviewer.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/post-launch/workflows.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/db-backup.cjs`
+- `ai/orchestration/runtime.md`
+- `handbook/departments/finance/agents.md`
+- `handbook/departments/post-launch/vision.md`
+- `plans/from-buffy/autonomous-queue.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 6
-- Проверено строк: 269
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/product/roles.md`
-- `plans/from-buffy/sura-app.md`
-- `tools/widget-wm-check.cjs`
+- `ai/rules/speed-x2-and-understanding.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/product/roadmap.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 176
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/README.md`
-- `ai/orchestration/execution-engine.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/post-launch/sla.md`
-- `handbook/templates/documents/offer-letter.md`
-- `tasks/README.md`
+- `ai/orchestration/documentation-reviewer.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/post-launch/rollback.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `starter-kits/saas/workflows.md`
 
 ## Замечания
 - нет

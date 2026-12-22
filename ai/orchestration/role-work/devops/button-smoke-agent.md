@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 6
-- Проверено строк: 278
+- Проверено строк: 399
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `CUSTOMIZE.md`
 - `ai/agents/security/penetration-testing-agent.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/departments/security/agents.md`
-- `runtime/tests/test_improvement_journal.py`
+- `handbook/departments/data/README.md`
+- `handbook/departments/legal/README.md`
+- `handbook/departments/security/README.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет

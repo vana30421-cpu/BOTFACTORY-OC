@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/casino-stub-remover.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 247
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/electrical-engineer-agent.md`
-- `ai/orchestration/knowledge-manager.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/post-launch/technical-debt/README.md`
-- `handbook/templates/documents/qbr.md`
-- `tools/ceo-gate.cjs`
+- `ai/orchestration/goal-keeper.md`
+- `handbook/departments/engineering/roles.md`
+- `handbook/departments/post-launch/support.md`
+- `handbook/templates/documents/prd.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

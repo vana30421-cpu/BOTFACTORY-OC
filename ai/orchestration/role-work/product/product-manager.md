@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 180
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/ip-patent-agent.md`
-- `ai/rules/claude-code-mode.md`
-- `handbook/departments/finance/organization.md`
-- `handbook/departments/product/dashboards.md`
-- `plans/from-buffy/creator-test-analysis.md`
-- `tools/legal-links.cjs`
+- `ai/rules/autonomy-find-tasks.md`
+- `handbook/departments/finance/mission.md`
+- `handbook/departments/product/customer-journey.md`
+- `plans/from-buffy/creator-new-base.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

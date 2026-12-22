@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 121
+- Проверено строк: 128
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/docs-check.yml`
 - `ai/agents/qa/selfcheck-watcher-agent.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `runtime/companyos/registry/__init__.py`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/sales/decision-frameworks.md`
+- `runtime/companyos/purposes.py`
 
 ## Замечания
 - нет

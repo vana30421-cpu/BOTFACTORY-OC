@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 6
-- Проверено строк: 188
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/claude-code-standard.md`
-- `handbook/departments/finance/playbooks.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/from-buffy/full-bot-audit.md`
-- `tools/log-deploy.sh`
+- `ai/rules/claude-code-mode.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/product/dashboards.md`
+- `plans/from-buffy/creator-test-analysis.md`
+- `tools/legal-links.cjs`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 362
+- Проверено строк: 267
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `handbook/departments/ai-engineering/playbooks.md`
-- `handbook/departments/hr/organization.md`
-- `handbook/departments/research/roles.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/hr/mission.md`
+- `handbook/departments/research/review-process.md`
+- `runtime/companyos/orchestration/context.py`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 6
-- Проверено строк: 92
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/speed-3x-menus.md`
-- `handbook/departments/finance/templates/README.md`
-- `handbook/departments/product/organization.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `tools/speed-log.cjs`
+- `ai/rules/self-initiated-global-tasks.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/product/mission.md`
+- `plans/from-buffy/pending-casino-template.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет

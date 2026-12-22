@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 6
-- Проверено строк: 247
-- Найдено замечаний: 0
+- Проверено строк: 154
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/README.md`
-- `ai/orchestration/ai-operating-modes.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/post-launch/principles.md`
-- `handbook/templates/documents/README.md`
-- `starter-kits/robotics/standards.md`
+- `ai/orchestration/ai-modes.config.json`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `handbook/templates/department-template/workflows.md`
+- `starter-kits/robotics/getting-started.md`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: operations/telegram-tasks-agent

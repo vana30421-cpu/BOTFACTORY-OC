@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/legal/privacy-terms-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 149
+- Проверено строк: 100
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-people-officer-agent.md`
-- `ai/memory/metrics/README.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `handbook/templates/department-template/metrics.md`
-- `starter-kits/iot/workflows.md`
+- `ai/memory/metrics/2026-12-22.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/post-launch/organization.md`
+- `handbook/templates/department-template/examples/README.md`
+- `starter-kits/iot/standards.md`
 
 ## Замечания
 - нет

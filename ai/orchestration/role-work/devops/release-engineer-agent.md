@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/release-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 360
+- Проверено строк: 215
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/README.md`
 - `ai/agents/strategy/business-model-pricing-agent.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/legal/metrics.md`
-- `handbook/departments/security/metrics.md`
-- `runtime/tests/test_reviewer.py`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
 - нет

@@ -1,11 +1,11 @@
 # Отчёт департамента product
 
-- Время (МСК): 2026-12-22 15:34
+- Время (МСК): 2026-12-22 15:46
 - Роль-файлов: 12
 - Ролей OK: 12/12
 - Проверено файлов: 72
-- Проверено строк: 3523
-- Замечаний: 1
+- Проверено строк: 3468
+- Замечаний: 0
 - Артефактов ролей: 12
 
 ## Роли
@@ -20,7 +20,7 @@
 - mvp-planning-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/mvp-planning-agent.md`
 - product-manager: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/product-manager.md`
 - requests-screen-designer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/requests-screen-designer-agent.md`
-- user-story-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/product/user-story-agent.md`
+- user-story-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/user-story-agent.md`
 
 ## Итог цикла
-Департамент product: отработало ролей 12/12, проверено файлов 72, замечаний 1.
+Департамент product: отработало ролей 12/12, проверено файлов 72, замечаний 0.

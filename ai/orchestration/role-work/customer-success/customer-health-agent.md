@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 434
+- Проверено строк: 344
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
 - `ai/agents/qa/callback-live-checker-agent.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/departments/research/workflows.md`
-- `runtime/companyos/orchestration/spawner.py`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/departments/research/vision.md`
+- `runtime/companyos/orchestration/selector.py`
 
 ## Замечания
 - нет

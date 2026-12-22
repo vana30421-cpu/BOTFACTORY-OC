@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/qa/web-parity-live-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 5
-- Проверено строк: 114
+- Проверено файлов: 6
+- Проверено строк: 272
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/subscriptions-every-cycle.md`
-- `handbook/departments/hardware/dashboards.md`
-- `handbook/departments/product/sops.md`
-- `plans/from-buffy/sura-offline-db.md`
+- `ai/rules/speed-x3-cloud.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/departments/product/roles.md`
+- `plans/from-buffy/sura-app.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

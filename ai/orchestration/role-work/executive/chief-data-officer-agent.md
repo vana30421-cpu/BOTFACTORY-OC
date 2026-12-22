@@ -10,10 +10,10 @@
 ## Проверенные файлы
 - `ai/agents/dev/PROMPT.md`
 - `ai/memory/ai-task-queue.template.json`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/marketing/tools.md`
-- `handbook/departments/strategy/review-process.md`
-- `starter-kits/consumer-app/README.md`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `starter-kits/climate-tech/workflows.md`
 
 ## Замечания
 - ai/memory/ai-task-queue.template.json: нет перевода строки в конце

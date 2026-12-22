@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 354
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/orchestration/planner.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `handbook/workflows/README.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/orchestration/owner-requirements.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `handbook/templates/documents/status-report.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет
