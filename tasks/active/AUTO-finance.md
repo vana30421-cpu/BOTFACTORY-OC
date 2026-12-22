@@ -1,0 +1,23 @@
+# AUTO finance — задачи на 22.12.2026 21:59 МСК
+
+- [ ] README: Расчёт (22.12, 21:59): доход 0 ₽ при отсутствии сессий; точка окупаемости: 1 активный бот = N заданий в день. Проверка: числа сверены с earnings_ledger.json.
+  - срок: следующий цикл (finance)
+  - файл: `ai/work/2026-12-22/finance/README.md`
+- [ ] accounting-agent: Расчёт (22.12, 21:59): доход 0 ₽ при отсутствии сессий; точка окупаемости: 1 активный бот = N заданий в день. Проверка: числа сверены с earnings_ledger.json.
+  - срок: следующий цикл (finance)
+  - файл: `ai/work/2026-12-22/finance/accounting-agent.md`
+- [ ] cost-optimization-agent: Расчёт (22.12, 21:59): доход 0 ₽ при отсутствии сессий; точка окупаемости: 1 активный бот = N заданий в день. Проверка: числа сверены с earnings_ledger.json.
+  - срок: следующий цикл (finance)
+  - файл: `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- [ ] financial-planning-agent: Расчёт (22.12, 21:59): доход 0 ₽ при отсутствии сессий; точка окупаемости: 1 активный бот = N заданий в день. Проверка: числа сверены с earnings_ledger.json.
+  - срок: следующий цикл (finance)
+  - файл: `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- [ ] invoice-expiry-watchdog-agent: Расчёт (22.12, 21:59): доход 0 ₽ при отсутствии сессий; точка окупаемости: 1 активный бот = N заданий в день. Проверка: числа сверены с earnings_ledger.json.
+  - срок: следующий цикл (finance)
+  - файл: `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- [ ] payments-reconciliation-agent: Расчёт (22.12, 21:59): доход 0 ₽ при отсутствии сессий; точка окупаемости: 1 активный бот = N заданий в день. Проверка: числа сверены с earnings_ledger.json.
+  - срок: следующий цикл (finance)
+  - файл: `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
+- [ ] revenue-billing-agent: Расчёт (22.12, 21:59): доход 0 ₽ при отсутствии сессий; точка окупаемости: 1 активный бот = N заданий в день. Проверка: числа сверены с earnings_ledger.json.
+  - срок: следующий цикл (finance)
+  - файл: `ai/work/2026-12-22/finance/revenue-billing-agent.md`

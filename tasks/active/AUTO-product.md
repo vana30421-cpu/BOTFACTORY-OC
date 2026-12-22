@@ -1,0 +1,38 @@
+# AUTO product — задачи на 22.12.2026 21:59 МСК
+
+- [ ] PROMPT: Действие (22.12, 21:59): PROMPT — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/PROMPT.md`
+- [ ] README: Действие (22.12, 21:59): README — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/README.md`
+- [ ] customer-journey-agent: Действие (22.12, 21:59): customer-journey-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/customer-journey-agent.md`
+- [ ] daily-metrics-reporter-agent: Действие (22.12, 21:59): daily-metrics-reporter-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
+- [ ] earn-antifraud-agent: Действие (22.12, 21:59): earn-antifraud-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- [ ] earnings-report-worker: Действие (22.12, 21:59): earnings-report-worker — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/earnings-report-worker.md`
+- [ ] feature-prioritization-agent: Действие (22.12, 21:59): feature-prioritization-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/feature-prioritization-agent.md`
+- [ ] metrics-keeper-agent: Действие (22.12, 21:59): metrics-keeper-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- [ ] mvp-planning-agent: Действие (22.12, 21:59): mvp-planning-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/mvp-planning-agent.md`
+- [ ] product-manager: Действие (22.12, 21:59): product-manager — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/product-manager.md`
+- [ ] requests-screen-designer-agent: Действие (22.12, 21:59): requests-screen-designer-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- [ ] user-story-agent: Действие (22.12, 21:59): user-story-agent — функции Creator. Результат: новая функция или улучшение UX. Проверка: владелец: product; срок: следующий цикл; проверка: задача с ТЗ и критерием.
+  - срок: следующий цикл (product)
+  - файл: `ai/work/2026-12-22/product/user-story-agent.md`
