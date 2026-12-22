@@ -3,7 +3,8 @@
 // Служебные placeholder-ы (SQL-параметры, атрибуты input) не считаются.
 // Использование: node tools/scan-placeholders.cjs [путь к creatorbot_topup_fixed.js]
 const fs = require('fs');
-const file = process.argv[2] || '/mnt/archil/buffy/work/bf-deploy/creatorbot_topup_fixed.js';
+const argFile = process.argv[2] && !String(process.argv[2]).startsWith('-') ? process.argv[2] : null;
+const file = argFile || '/mnt/archil/buffy/work/bf-deploy/creatorbot_topup_fixed.js';
 const lines = fs.readFileSync(file, 'utf8').split('\n');
 
 const uiPatterns = [
