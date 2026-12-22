@@ -121,3 +121,6 @@
 - Scope: ai/orchestration/ai-operating-modes.md, ai/orchestration/ai-modes.config.json, ai/memory/ai-task-queue*.json, ai/memory/ai-task-leases*.json, ai/memory/ai-run-journal.jsonl, scripts/ai_mode_cycle.py, scripts/install-ai-mode-scheduler.ps1, .github/workflows/ai-mode-cycle.yml, runtime/tests/test_ai_mode_state.py.
 - Verification: python scripts/ai_mode_cycle.py --check PASS; runtime tests pending.
 - Safety: no production, secrets, payments or irreversible actions changed.
+
+
+> **ОБЯЗАТЕЛЬНО каждый 15-минутный цикл:** Telegram-подписки и задания — @Exchange_BotFactoryBot на всех трёх аккаунтах (отписка через 48 ч) и @imperia_tg_bot на третьем аккаунте (отписка через 24 ч). Подробно: `ai/rules/subscriptions-every-cycle.md`. Без напоминаний Егора.
