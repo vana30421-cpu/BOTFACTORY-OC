@@ -1,21 +1,31 @@
 #!/usr/bin/env node
-// Ищет заглушки и незаконченные тексты в BotFACTORY Creator.
+// Ищет ТОЛЬКО пользовательские заглушки в интерфейсе бота.
+// Служебные placeholder-ы (SQL-параметры, атрибуты input) не считаются.
 // Использование: node tools/scan-placeholders.cjs [путь к creatorbot_topup_fixed.js]
 const fs = require('fs');
 const file = process.argv[2] || '/mnt/archil/buffy/work/bf-deploy/creatorbot_topup_fixed.js';
-const src = fs.readFileSync(file, 'utf8');
-const patterns = [
-  /в разработке/gi,
-  /скоро будем/gi,
-  /TODO/gi,
-  /будет добавлено/gi,
-  /временно недоступно/gi,
-  /placeholder/gi,
+const lines = fs.readFileSync(file, 'utf8').split('\n');
+
+const uiPatterns = [
+  /в разработке/i,
+  /скоро будем/i,
+  /будет добавлено/i,
+  /скоро будет доступ/i,
+  /временно недоступно/i,
 ];
-let total = 0;
-for (const re of patterns) {
-  const m = src.match(re) || [];
-  if (m.length) console.log(re.source + ': ' + m.length);
-  total += m.length;
-}
-console.log('итого заглушек: ' + total);
+const noise = [
+  /placeholder=/,          // HTML-атрибут
+  /const placeholders/,    // SQL IN (?)
+  /map\(\(\) => ["']\?["']\)/,
+  /placeholder\.workers\.dev/,
+  /"Таблица" placeholder/,
+];
+
+const hits = [];
+lines.forEach((line, i) => {
+  if (noise.some((re) => re.test(line))) return;
+  if (uiPatterns.some((re) => re.test(line))) hits.push({ n: i + 1, text: line.trim().slice(0, 120) });
+});
+
+console.log('заглушек в интерфейсе: ' + hits.length);
+if (process.argv.includes('--list')) hits.forEach((h) => console.log('  строка ' + h.n + ': ' + h.text));
