@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 358
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/PROMPT.md`
-- `ai/orchestration/reviewer.md`
-- `handbook/departments/finance/README.md`
-- `handbook/departments/post-launch/versioning.md`
-- `plans/creator-improvements.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/orchestration/qa-reviewer.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/post-launch/tools.md`
+- `handbook/workflows/sdlc.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет

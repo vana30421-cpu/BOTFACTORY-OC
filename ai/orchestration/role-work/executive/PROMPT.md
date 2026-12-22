@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 205
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/rich-ui-auditor-agent.md`
-- `ai/memory/README.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/departments/strategy/organization.md`
-- `starter-kits/climate-tech/README.md`
+- `ai/marketing/README.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/departments/strategy/mission.md`
+- `starter-kits/ai-startup/workflows.md`
 
 ## Замечания
 - нет

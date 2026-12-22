@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/documentation-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 361
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/mechanical-engineer-agent.md`
-- `ai/orchestration/mars-workbench.md`
-- `handbook/departments/engineering/standards.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `handbook/templates/documents/research-report.md`
-- `tools/ceo-gate.cjs`
+- `ai/orchestration/live-check-playbook.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `handbook/templates/documents/release-checklist.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

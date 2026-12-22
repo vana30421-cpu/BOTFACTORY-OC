@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 5
-- Проверено строк: 150
+- Проверено строк: 188
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/security-patch-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/research/metrics.md`
-- `runtime/companyos/memory/ledger.py`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/hardware/workflows.md`
+- `handbook/departments/research/innovation-framework.md`
+- `runtime/companyos/memory/improvement.py`
 
 ## Замечания
 - нет

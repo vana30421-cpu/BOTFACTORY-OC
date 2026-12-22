@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 102
+- Проверено строк: 106
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/PROMPT.md`
-- `ai/memory/department-memory.md`
-- `handbook/departments/devops/playbooks.md`
-- `handbook/departments/operations/roles.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/edtech/getting-started.md`
+- `ai/memory/decisions/README.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/operations/review-process.md`
+- `handbook/governance/failure-handling.md`
+- `starter-kits/edtech/agents.md`
 
 ## Замечания
 - нет

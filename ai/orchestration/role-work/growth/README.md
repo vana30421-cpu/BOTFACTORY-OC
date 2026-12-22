@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/growth/README.md`
 - Строк в роли: 5
 - Проверено файлов: 6
-- Проверено строк: 483
+- Проверено строк: 321
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/api-architect.md`
-- `ai/memory/growth/2026-12-18.md`
-- `handbook/departments/devops/templates/README.md`
-- `handbook/departments/post-launch/README.md`
-- `handbook/guides/example-company.md`
-- `starter-kits/embedded/workflows.md`
+- `ai/memory/documentation-memory.md`
+- `handbook/departments/devops/standards.md`
+- `handbook/departments/operations/workflows.md`
+- `handbook/guides/company-building-guide.md`
+- `starter-kits/embedded/standards.md`
 
 ## Замечания
 - нет

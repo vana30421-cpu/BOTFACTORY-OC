@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 106
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/speed-audit.yml`
 - `ai/agents/sales/README.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/departments/sales/review-process.md`
-- `runtime/run_tests.py`
+- `handbook/departments/customer-success/quality-gates.md`
+- `handbook/departments/investor-relations/quality-gates.md`
+- `handbook/departments/sales/quality-gates.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

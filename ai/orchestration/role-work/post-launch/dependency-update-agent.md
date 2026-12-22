@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 199
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/hardware-test-agent.md`
-- `ai/orchestration/live-check-playbook.md`
-- `handbook/departments/engineering/sops.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `handbook/templates/documents/release-checklist.md`
-- `tools/callback-ack.cjs`
+- `ai/orchestration/knowledge-manager.md`
+- `handbook/departments/engineering/security-standards.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `handbook/templates/documents/qbr.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

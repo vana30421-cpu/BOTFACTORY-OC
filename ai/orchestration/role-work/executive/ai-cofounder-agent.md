@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/ai-cofounder-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 150
-- Найдено замечаний: 1
+- Проверено строк: 195
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ux-research-agent.md`
-- `ai/memory/ai-task-leases.template.json`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/departments/strategy/playbooks.md`
-- `starter-kits/climate-tech/getting-started.md`
+- `ai/memory/ai-task-leases.json`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/marketing/roles.md`
+- `handbook/departments/strategy/pitching.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/ai-cofounder-agent

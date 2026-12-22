@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/research/opportunity-ranking-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 5
-- Проверено строк: 139
+- Проверено строк: 91
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/PROMPT.md`
-- `findings/README.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/product/user-personas.md`
-- `plans/full-bot-audit.md`
+- `docs/INFRASTRUCTURE.md`
+- `handbook/departments/hardware/metrics.md`
+- `handbook/departments/product/tools.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

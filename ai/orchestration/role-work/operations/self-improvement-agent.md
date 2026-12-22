@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/self-improvement-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 6
-- Проверено строк: 144
+- Проверено строк: 100
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/stub-hunter.md`
-- `ai/orchestration/README.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `handbook/templates/department-template/vision.md`
-- `starter-kits/robotics/agents.md`
+- `ai/memory/user-memory.md`
+- `handbook/departments/engineering/documentation-requirements.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `handbook/templates/department-template/tools.md`
+- `starter-kits/robotics/README.md`
 
 ## Замечания
 - нет

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T16:30+03:00",
+ "at": "2026-12-22T17:00+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
@@ -36,7 +36,7 @@
    "owner": "executive/ai-cofounder-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/ai-cofounder-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "executive/cfo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cfo-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "executive/chief-data-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-data-officer-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "executive/chief-designer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-designer-agent.md"
   },
   {

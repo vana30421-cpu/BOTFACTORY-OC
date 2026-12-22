@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/legal/compliance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 145
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `starter-kits/iot/README.md`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `handbook/departments/documentation/standards.md`
+- `handbook/departments/post-launch/mission.md`
+- `handbook/templates/department-template/automation.md`
+- `starter-kits/healthtech/workflows.md`
 
 ## Замечания
 - нет

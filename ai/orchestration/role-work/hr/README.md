@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hr/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 190
+- Проверено строк: 133
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-buttons-agent.md`
-- `ai/memory/growth/creator-24-7-verify.json`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `starter-kits/fintech/standards.md`
+- `ai/memory/growth/button-smoke.json`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
-- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hr/README

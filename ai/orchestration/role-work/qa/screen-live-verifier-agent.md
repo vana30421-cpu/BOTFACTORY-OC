@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 157
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/speed-plus-10-percent-hourly.md`
-- `handbook/departments/finance/vision.md`
-- `handbook/departments/product/principles.md`
-- `plans/from-buffy/queue-1130.md`
-- `tools/speed-log.cjs`
+- `ai/rules/speed-50.md`
+- `handbook/departments/finance/tools.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/from-buffy/pending-testbot-version.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет

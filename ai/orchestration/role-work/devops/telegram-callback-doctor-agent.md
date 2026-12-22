@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
 - Проверено файлов: 6
-- Проверено строк: 325
+- Проверено строк: 269
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/PROMPT.md`
 - `ai/audits/2026-12-18-casino-template.md`
-- `handbook/departments/data/playbooks.md`
-- `handbook/departments/legal/playbooks.md`
-- `handbook/departments/security/playbooks.md`
-- `runtime/tests/test_spawner.py`
+- `handbook/departments/data/organization.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/departments/security/organization.md`
+- `runtime/tests/test_selector.py`
 
 ## Замечания
 - нет

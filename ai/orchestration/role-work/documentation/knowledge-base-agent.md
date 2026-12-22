@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 241
-- Найдено замечаний: 1
+- Проверено строк: 130
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/ml-engineer-agent.md`
 - `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/legal/sops.md`
-- `handbook/departments/security/sops.md`
-- `scripts/check-conventions.py`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/departments/security/roles.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: documentation/knowledge-base-agent

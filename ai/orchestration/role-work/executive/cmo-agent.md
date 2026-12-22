@@ -9,11 +9,11 @@
 
 ## Проверенные файлы
 - `ai/agents/devops/cicd-engineer-agent.md`
-- `ai/memory/brain/journal.md`
-- `handbook/departments/design/workflows.md`
-- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
-- `handbook/departments/strategy/tools.md`
-- `starter-kits/developer-tools/agents.md`
+- `ai/memory/brain/index.json`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/operations/automation.md`
+- `handbook/departments/strategy/templates/README.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

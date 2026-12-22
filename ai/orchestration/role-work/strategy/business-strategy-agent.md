@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/strategy/business-strategy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 5
-- Проверено строк: 222
+- Проверено строк: 69
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/departments/research/principles.md`
-- `runtime/companyos/observability/trace.py`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/departments/research/playbooks.md`
+- `runtime/companyos/observability/__init__.py`
 
 ## Замечания
 - нет

@@ -2,17 +2,18 @@
 
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 5
-- Проверено строк: 77
+- Проверено файлов: 6
+- Проверено строк: 128
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/cost-watch-agent.md`
-- `ai/rules/visible-product-only.md`
-- `handbook/departments/hardware/examples/test-plan-example.md`
-- `handbook/departments/product/templates/README.md`
-- `plans/from-buffy/sura-video-spec.md`
+- `ai/rules/telegram-exchange-otpiska.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/product/standards.md`
+- `plans/from-buffy/sura-video-spec-2.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

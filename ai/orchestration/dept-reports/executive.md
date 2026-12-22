@@ -1,10 +1,10 @@
 # Отчёт департамента executive
 
-- Время (МСК): 2026-12-22 16:30
+- Время (МСК): 2026-12-22 17:00
 - Роль-файлов: 23
 - Ролей OK: 23/23
 - Проверено файлов: 138
-- Проверено строк: 3052
+- Проверено строк: 3153
 - Замечаний: 2
 - Артефактов ролей: 23
 
@@ -12,10 +12,10 @@
 - MAIN-20: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/MAIN-20.md`
 - PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/PROMPT.md`
 - README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/README.md`
-- ai-cofounder-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/executive/ai-cofounder-agent.md`
-- cfo-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/cfo-agent.md`
-- chief-data-officer-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/executive/chief-data-officer-agent.md`
-- chief-designer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/chief-designer-agent.md`
+- ai-cofounder-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/ai-cofounder-agent.md`
+- cfo-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/executive/cfo-agent.md`
+- chief-data-officer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/chief-data-officer-agent.md`
+- chief-designer-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/executive/chief-designer-agent.md`
 - chief-legal-officer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/chief-legal-officer-agent.md`
 - chief-of-staff-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/chief-of-staff-agent.md`
 - chief-people-officer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/chief-people-officer-agent.md`

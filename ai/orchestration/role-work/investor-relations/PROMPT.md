@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/investor-relations/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 176
-- Найдено замечаний: 0
+- Проверено строк: 132
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/memory/growth/speed-log-2026-12-19.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `handbook/playbooks/scaling-a-team.md`
-- `starter-kits/gaming/standards.md`
+- `ai/memory/growth/speed-history.json`
+- `handbook/departments/documentation/organization.md`
+- `handbook/departments/post-launch/examples/README.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `starter-kits/gaming/getting-started.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/speed-history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: investor-relations/PROMPT

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 373
+- Проверено строк: 398
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `TASKS.md`
 - `ai/agents/strategy/README.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `runtime/tests/test_registry.py`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/legal/dashboards.md`
+- `handbook/departments/security/dashboards.md`
+- `runtime/tests/test_providers.py`
 
 ## Замечания
 - нет

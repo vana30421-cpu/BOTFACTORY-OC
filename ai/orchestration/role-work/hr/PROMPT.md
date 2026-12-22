@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 104
-- Найдено замечаний: 1
+- Проверено строк: 121
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
-- `ai/memory/growth/button-smoke.json`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `starter-kits/fintech/getting-started.md`
+- `ai/memory/growth/README.md`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/post-launch/continuous-improvement.md`
+- `handbook/playbooks/fundraising.md`
+- `starter-kits/fintech/agents.md`
 
 ## Замечания
-- ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hr/PROMPT

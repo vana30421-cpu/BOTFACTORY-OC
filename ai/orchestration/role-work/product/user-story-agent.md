@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 165
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/claude-code-standard.md`
-- `handbook/departments/finance/playbooks.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/from-buffy/full-bot-audit.md`
-- `tools/leak-scan.cjs`
+- `ai/rules/claude-code-mode.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/product/dashboards.md`
+- `plans/from-buffy/creator-test-analysis.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

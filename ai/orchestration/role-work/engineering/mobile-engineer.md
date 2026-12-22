@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/engineering/mobile-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 141
+- Проверено строк: 248
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-scientist-agent.md`
 - `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/marketing/decision-frameworks.md`
-- `handbook/departments/strategy/dashboards.md`
-- `scripts/security_gate_scan.py`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/marketing/dashboards.md`
+- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
+- `scripts/scaffold.py`
 
 ## Замечания
 - нет

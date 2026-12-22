@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 138
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/memory/project-registry.json`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/post-launch/playbooks/critical-outage.md`
-- `handbook/templates/department-template/principles.md`
-- `starter-kits/marketplace/standards.md`
+- `ai/memory/project-memory.md`
+- `handbook/departments/engineering/automation.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `handbook/templates/department-template/playbooks.md`
+- `starter-kits/marketplace/getting-started.md`
 
 ## Замечания
 - нет

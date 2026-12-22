@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 137
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/button-smoke-agent.md`
-- `ai/memory/brain/index.json`
-- `handbook/departments/design/vision.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/departments/strategy/templates/README.md`
-- `starter-kits/developer-tools/README.md`
+- `ai/memory/brain/ideas.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/operations/agents.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
 - нет

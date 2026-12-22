@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hr/onboarding-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 123
-- Найдено замечаний: 1
+- Проверено строк: 118
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/refactoring-agent.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/post-launch/deprecation-policy.md`
-- `handbook/playbooks/launching-a-product.md`
-- `starter-kits/gaming/README.md`
+- `ai/memory/growth/creator2-check.json`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `handbook/playbooks/international-expansion.md`
+- `starter-kits/fintech/workflows.md`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hr/onboarding-agent
