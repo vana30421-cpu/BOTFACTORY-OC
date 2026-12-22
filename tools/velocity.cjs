@@ -16,4 +16,10 @@ for (const f of files) {
 }
 const hours = Math.max(1, files.length / 4);
 console.log(rows.join("\n"));
-console.log(`\nблоков: ${files.length}, изменений: ${sum}, в час: ${(sum / hours).toFixed(1)}`);
+const { execSync } = require("child_process");
+let commits = 0;
+for (const r of ["../bf-deploy", "../botfactory-oc", "../sura"]) {
+  try { commits += Number(execSync(`git -C ${r} log --since=${day}T00:00:00 --oneline | wc -l`).toString().trim()); } catch (e) {}
+}
+console.log(`\nблоков: ${files.length}, строка «В продукте»: ${sum}, коммитов за день: ${commits}`);
+console.log(`честная скорость: ${(commits / hours).toFixed(1)} коммитов / час, ${(sum / hours).toFixed(1)} отмеченных изменений / час`);
