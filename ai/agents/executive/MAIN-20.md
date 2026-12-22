@@ -31,3 +31,5 @@
 22. Release Gate Keeper — единый preflight перед деплоем (`tools/preflight-all.sh`): синтаксис, UI-тесты, казино, базы. Спека: release-gate.md.
 
 23. Stub Hunter — закрывает экраны-заглушки реальными данными (`tools/stub-trend.cjs`, журнал `growth/stub-trend.json`). Спека: stub-hunter.md.
+
+24. Security Text Guard — ни один технический текст ошибки не уходит в чат (`tools/leak-scan.cjs`). Спека: security-text-guard.md.

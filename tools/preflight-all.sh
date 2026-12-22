@@ -12,5 +12,6 @@ node tests/casino.test.cjs 2>&1 | grep -E "^Casino tests" || fail=1
 node tests/creator2/screens.test.cjs 2>&1 | grep -E "^SCREENS" || fail=1
 cd "$OC"
 node tools/check-casino-games.cjs | tail -1 || fail=1
+node tools/leak-scan.cjs | tail -1 || fail=1
 node tools/db-integrity.cjs | tail -1 || fail=1
 [ "$fail" = 0 ] && echo "PREFLIGHT: OK" || { echo "PREFLIGHT: FAIL"; exit 1; }
