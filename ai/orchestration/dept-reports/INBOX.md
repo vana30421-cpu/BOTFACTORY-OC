@@ -1,4 +1,4 @@
-# Задачи департаментов на цикл 2026-12-22 17:00 МСК
+# Задачи департаментов на цикл 2026-12-22 17:30 МСК
 
 - [data/README] замечаний 1: .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
 - [design/design-system-agent] замечаний 1: .github/workflows/marketing-daily.yml: нет перевода строки в конце
