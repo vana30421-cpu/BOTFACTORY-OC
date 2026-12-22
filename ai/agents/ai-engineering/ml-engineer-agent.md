@@ -66,3 +66,4 @@ Train, evaluate, and deploy task-specific models.
 ## 11. Review requirements
 
 Reviewed by the AI Evaluation Lead.
+- Улучшение 2026-12-22 21:50 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.
