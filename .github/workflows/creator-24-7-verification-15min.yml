@@ -41,4 +41,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add ai/memory/deploys ai/memory/growth/creator-24-7-verify.json
-          if git diff --cached --quiet; then echo "no changes"; else git commit -m "chore: creator 24/7 verify $(date -u +%Y-%m-%dT%H:%M:%SZ)" && git push; fi
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "chore: creator 24/7 verify $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 3
+          done
+          exit 1
