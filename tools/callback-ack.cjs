@@ -14,6 +14,16 @@ const re2 = /cbData(?:\s*\.\s*(?:startsWith|indexOf)\(\s*|===?\s*|==')([`'"])([A
 while ((m = re2.exec(src))) handled.push(m[2]);
 const re3 = /cbData\s*===\s*"([A-Za-z0-9_]+)"/g;
 while ((m = re3.exec(src))) handled.push(m[1]);
+
+// дополнительные шаблоны обработки: update.callback_query.data.startsWith, одинарные кавычки, regex .match
+const raw = src;
+const re4 = /callback_query\.data\.(?:startsWith|indexOf)\(\s*["'`]([A-Za-z0-9_]+)/g;
+while ((m = re4.exec(raw))) handled.push(m[1]);
+const re5 = /cbData\s*===\s*'([A-Za-z0-9_]+)'/g;
+while ((m = re5.exec(raw))) handled.push(m[1]);
+const re6 = /cbData\.match\(\/\^([A-Za-z0-9_]+)/g;
+while ((m = re6.exec(raw))) handled.push(m[1]);
+
 function isHandled(cb) {
   const base = cb.replace(/_?\d+$/, '');
   return handled.some(h => h === cb || cb.startsWith(h) || h.startsWith(base) || base === h.replace(/_\d+$/, ''));
