@@ -1,7 +1,14 @@
 #!/usr/bin/env node
 // Проверка экранов «Заработок» по creatorbot_topup_fixed.js: дубли и нули-заглушки.
 const fs = require('fs');
-const path = process.argv[2] || 'creatorbot_topup_fixed.js';
+const _fsp = require('node:fs');
+const _p = require('node:path');
+const _cand = [
+  _p.join(__dirname, '..', '..', 'bf-deploy', 'creatorbot_topup_fixed.js'),
+  _p.join(__dirname, '..', 'creatorbot_topup_fixed.js'),
+  'creatorbot_topup_fixed.js',
+];
+const path = process.argv[2] || _cand.find(f => _fsp.existsSync(f)) || 'creatorbot_topup_fixed.js';
 const src = fs.readFileSync(path, 'utf8');
 const bad = [];
 const earnStart = src.indexOf("Заработок");
