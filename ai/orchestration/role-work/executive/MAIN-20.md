@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 70
 - Проверено файлов: 7
-- Проверено строк: 178
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/legal/ip-patent-agent.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/post-launch/playbooks/rollback.md`
-- `handbook/templates/documents/incident-report.md`
-- `tasks/active/AUTO-data.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
+- `handbook/departments/engineering/dashboards.md`
+- `handbook/departments/post-launch/release-management.md`
+- `handbook/templates/documents/research-report.md`
+- `tasks/active/AUTO-hr.md`
 
 ## Замечания
 - нет

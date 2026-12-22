@@ -3,21 +3,22 @@
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 7
-- Проверено строк: 151
-- Найдено замечаний: 0
+- Проверено строк: 133
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
-- `ai/memory/growth/speed-log-2026-12-19.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/product/examples/user-story-example.md`
-- `plans/from-buffy/speed-brief.md`
-- `tools/cycle-proof.cjs`
+- `ai/memory/growth/velocity.json`
+- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
+- `handbook/departments/finance/playbooks.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/queue-1920.md`
+- `tools/log-deploy.sh`
 
 ## Замечания
-- нет
+- ai/memory/growth/velocity.json: нет перевода строки в конце
+- plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: hr/PROMPT

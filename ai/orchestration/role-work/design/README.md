@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
 - Проверено файлов: 7
-- Проверено строк: 103
+- Проверено строк: 176
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/sales/PROMPT.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/embedded/getting-started.md`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/guides/okrs.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 7
-- Проверено строк: 148
+- Проверено строк: 152
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `handbook/departments/design/checklists/design-review-checklist.md`
-- `handbook/departments/marketing/psychology.md`
-- `handbook/departments/strategy/roles.md`
-- `starter-kits/developer-tools/agents.md`
+- `.github/workflows/casino-smoke-15min.yml`
+- `ai/agents/qa/full-suite-agent.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/marketing/standards.md`
+- `handbook/departments/strategy/vision.md`
+- `starter-kits/edtech/README.md`
 
 ## Замечания
 - нет

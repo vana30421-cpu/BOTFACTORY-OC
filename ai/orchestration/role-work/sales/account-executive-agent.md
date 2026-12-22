@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 6
-- Проверено строк: 1253
-- Найдено замечаний: 1
+- Проверено строк: 167
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/legal/examples/contract-risk-summary-example.md`
-- `handbook/departments/security/roles.md`
-- `scripts/dept_runner.py`
+- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/data/README.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/departments/security/workflows.md`
+- `scripts/speed_audit.py`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: sales/account-executive-agent

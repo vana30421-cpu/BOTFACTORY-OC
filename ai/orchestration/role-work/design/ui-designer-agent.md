@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/ui-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 226
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `handbook/departments/devops/automation.md`
-- `handbook/departments/operations/roles.md`
-- `handbook/guides/okrs.md`
-- `starter-kits/fintech/README.md`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `handbook/departments/devops/examples/pipeline-example.md`
+- `handbook/departments/operations/workflows.md`
+- `handbook/playbooks/hiring-an-engineer.md`
+- `starter-kits/healthtech/README.md`
 
 ## Замечания
 - нет

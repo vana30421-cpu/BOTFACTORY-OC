@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/webhook-delivery-auditor-agent.md`
 - Строк в роли: 27
 - Проверено файлов: 7
-- Проверено строк: 107
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/audits/2026-12-18-night-batch2.md`
-- `ai/work/2026-12-22/executive/release-gate.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `starter-kits/marketplace/README.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/audits/2026-12-18-night-batch4.md`
+- `ai/work/2026-12-22/executive/stub-hunter.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/post-launch/metrics.md`
+- `handbook/templates/department-template/principles.md`
+- `starter-kits/robotics/README.md`
 
 ## Замечания
 - нет

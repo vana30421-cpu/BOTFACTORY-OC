@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 189
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/operations/mission.md`
-- `handbook/governance/quality-gates.md`
-- `starter-kits/embedded/workflows.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
+- `handbook/departments/devops/README.md`
+- `handbook/departments/operations/roles.md`
+- `handbook/guides/self-development.md`
+- `starter-kits/fintech/workflows.md`
 
 ## Замечания
 - нет

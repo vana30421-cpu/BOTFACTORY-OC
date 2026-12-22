@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/knowledge-management-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 157
+- Проверено строк: 355
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/legal-links.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/departments/research/ideation.md`
-- `runtime/companyos/orchestration/__init__.py`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `ai/work/2026-12-22/strategy/fundraising-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/research/playbooks.md`
+- `runtime/companyos/orchestration/reviewer.py`
 
 ## Замечания
 - нет

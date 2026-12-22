@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/chief-people-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 131
+- Проверено строк: 1065
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/PROMPT.md`
-- `ai/memory/company-memory.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/post-launch/rollback.md`
-- `handbook/templates/documents/rfc.md`
-- `tasks/active/AUTO-hardware.md`
+- `ai/memory/context-management.md`
+- `ai/work/2026-12-22/operations/self-improvement-agent.md`
+- `handbook/departments/engineering/mission.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
+- `tasks/active/AUTO-research.md`
 
 ## Замечания
 - нет

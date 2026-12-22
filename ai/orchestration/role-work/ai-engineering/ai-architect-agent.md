@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/ai-architect-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 7
-- Проверено строк: 97
+- Проверено строк: 104
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,10 +11,10 @@
 - `.github/FUNDING.yml`
 - `ai/agents/product/mvp-planning-agent.md`
 - `ai/work/2026-12-22/design/ux-research-agent.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/marketing/dashboards.md`
-- `handbook/departments/strategy/metrics.md`
-- `starter-kits/climate-tech/standards.md`
+- `handbook/departments/data/vision.md`
+- `handbook/departments/marketing/mission.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `starter-kits/developer-tools/agents.md`
 
 ## Замечания
 - нет

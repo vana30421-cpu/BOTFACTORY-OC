@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/metrics-keeper-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 6
-- Проверено строк: 313
+- Проверено строк: 476
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/compliance-agent.md`
-- `ai/rules/claude-code-standard.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/investor-relations/README.md`
-- `handbook/departments/sales/organization.md`
-- `runtime/tests/test_agent_map.py`
+- `ai/rules/creator-24-7-verification.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/investor-relations/dashboards.md`
+- `handbook/departments/sales/roles.md`
+- `runtime/tests/test_orchestrator.py`
 
 ## Замечания
 - нет

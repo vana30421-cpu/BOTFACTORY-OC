@@ -1,12 +1,12 @@
 # Отчёт департамента ai-engineering
 
-- Время (МСК): 2026-12-22 22:02
-- Роль-файлов: 10
-- Ролей OK: 10/10
-- Проверено файлов: 70
-- Проверено строк: 1416
+- Время (МСК): 2026-12-22 22:16
+- Роль-файлов: 11
+- Ролей OK: 11/11
+- Проверено файлов: 77
+- Проверено строк: 1466
 - Замечаний: 0
-- Артефактов ролей: 10
+- Артефактов ролей: 11
 
 ## Роли
 - PROMPT: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/ai-engineering/PROMPT.md`
@@ -18,7 +18,8 @@
 - dialog-designer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/ai-engineering/dialog-designer.md`
 - llm-engineer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/ai-engineering/llm-engineer-agent.md`
 - ml-engineer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ml-engineer-agent.md`
+- model-router: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router.md`
 - safety-tester: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester.md`
 
 ## Итог цикла
-Департамент ai-engineering: отработало ролей 10/10, проверено файлов 70, замечаний 0.
+Департамент ai-engineering: отработало ролей 11/11, проверено файлов 77, замечаний 0.

@@ -2,19 +2,18 @@
 
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
-- Проверено файлов: 7
-- Проверено строк: 291
+- Проверено файлов: 6
+- Проверено строк: 264
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/sales/account-executive-agent.md`
-- `handbook/departments/hardware/automation.md`
-- `handbook/departments/product/workflows.md`
-- `runtime/companyos/memory/__init__.py`
-- `tools/speed-log.cjs`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `runtime/companyos/observability/trace.py`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
 - Проверено файлов: 6
-- Проверено строк: 79
+- Проверено строк: 124
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/PROMPT.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/hr/vision.md`
-- `handbook/departments/sales/metrics.md`
-- `runtime/tests/__init__.py`
+- `ai/rules/claude-code-standard.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/sales/quality-gates.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

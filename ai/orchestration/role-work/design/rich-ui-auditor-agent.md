@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/rich-ui-auditor-agent.md`
 - Строк в роли: 63
 - Проверено файлов: 7
-- Проверено строк: 249
+- Проверено строк: 242
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
-- `handbook/departments/devops/agents.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/guides/example-company.md`
-- `starter-kits/enterprise-b2b/workflows.md`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/operations/vision.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `starter-kits/gaming/workflows.md`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 494
+- Проверено строк: 192
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/orchestration/goal-keeper.md`
-- `handbook/company/principles.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/research/research-framework.md`
-- `runtime/companyos/orchestration/selector.py`
+- `ai/orchestration/live-check-playbook.md`
+- `handbook/company/structure.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/departments/research/templates/README.md`
+- `runtime/companyos/purposes.py`
 
 ## Замечания
 - нет

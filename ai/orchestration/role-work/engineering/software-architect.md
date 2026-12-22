@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 218
-- Найдено замечаний: 1
+- Проверено строк: 202
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/ai-task-queue.template.json`
-- `ai/work/2026-12-22/legal/compliance-agent.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
-- `handbook/templates/documents/dpa.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/memory/brain/README.md`
+- `ai/work/2026-12-22/legal/ip-patent-agent.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `handbook/templates/documents/qbr.md`
+- `tasks/active/AUTO-growth.md`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/software-architect

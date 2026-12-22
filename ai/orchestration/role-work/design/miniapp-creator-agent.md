@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 7
-- Проверено строк: 338
+- Проверено строк: 181
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `handbook/departments/devops/README.md`
-- `handbook/departments/operations/quality-gates.md`
-- `handbook/guides/company-building-guide.md`
-- `starter-kits/enterprise-b2b/standards.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/engineering/software-architect.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/operations/tools.md`
+- `handbook/playbooks/fundraising.md`
+- `starter-kits/gaming/standards.md`
 
 ## Замечания
 - нет

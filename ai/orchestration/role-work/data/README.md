@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
 - Проверено файлов: 7
-- Проверено строк: 141
-- Найдено замечаний: 1
+- Проверено строк: 174
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/research/PROMPT.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/operations/README.md`
-- `handbook/governance/autonomous-performance-standard.md`
-- `starter-kits/edtech/agents.md`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/operations/examples/cadence-example.md`
+- `handbook/governance/quality-gates.md`
+- `starter-kits/enterprise-b2b/agents.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: data/README

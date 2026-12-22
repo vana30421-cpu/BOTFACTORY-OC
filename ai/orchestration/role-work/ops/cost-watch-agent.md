@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/ops/cost-watch-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 367
+- Проверено строк: 465
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/invoice-expiry-watchdog-agent.md`
-- `ai/orchestration/execution-lifecycle.md`
-- `handbook/company/README.md`
-- `handbook/departments/hardware/vision.md`
-- `handbook/departments/research/quality-gates.md`
-- `runtime/companyos/orchestration/reviewer.py`
+- `ai/orchestration/goal-keeper.md`
+- `handbook/company/principles.md`
+- `handbook/departments/hr/automation.md`
+- `handbook/departments/research/standards.md`
+- `runtime/companyos/providers/mock.py`
 
 ## Замечания
 - нет

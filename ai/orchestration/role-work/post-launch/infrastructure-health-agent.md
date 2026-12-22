@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/infrastructure-health-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 126
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/PROMPT.md`
-- `ai/orchestration/qa-reviewer.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/hr/mission.md`
-- `handbook/departments/research/workflows.md`
-- `runtime/companyos/registry/__init__.py`
+- `ai/orchestration/runtime.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/departments/sales/dashboards.md`
+- `runtime/companyos/tools/policy.py`
 
 ## Замечания
 - нет

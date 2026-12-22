@@ -4,20 +4,20 @@
 - Строк в роли: 67
 - Проверено файлов: 7
 - Проверено строк: 121
-- Найдено замечаний: 1
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/frontend-engineer.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/product/examples/README.md`
-- `plans/from-buffy/quiet-mode.md`
-- `tools/cycle-fast-check.cjs`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/product/user-story-agent.md`
+- `handbook/departments/finance/mission.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hardware/hardware-test-agent

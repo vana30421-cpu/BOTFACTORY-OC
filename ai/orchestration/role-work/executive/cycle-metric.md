@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/cycle-metric.md`
 - Строк в роли: 10
 - Проверено файлов: 7
-- Проверено строк: 1137
+- Проверено строк: 212
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-engineer-agent.md`
-- `ai/memory/deploy-log.md`
-- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
-- `handbook/departments/engineering/principles.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `tasks/active/AUTO-product.md`
+- `ai/memory/deploys/2026-12-21.md`
+- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
+- `handbook/departments/engineering/roles.md`
+- `handbook/departments/post-launch/versioning.md`
+- `plans/from-buffy/creator-test-analysis.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

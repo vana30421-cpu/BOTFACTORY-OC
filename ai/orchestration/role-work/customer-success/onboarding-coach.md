@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach.md`
 - Строк в роли: 8
 - Проверено файлов: 7
-- Проверено строк: 157
+- Проверено строк: 239
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/marketing/standards.md`
-- `handbook/departments/strategy/tools.md`
-- `starter-kits/drone/agents.md`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/operations/README.md`
+- `handbook/governance/decision-framework.md`
+- `starter-kits/embedded/README.md`
 
 ## Замечания
 - нет

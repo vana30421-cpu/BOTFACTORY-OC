@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 65
+- Проверено строк: 51
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/README.md`
-- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/investor-relations/workflows.md`
-- `handbook/departments/security/metrics.md`
-- `scripts/casino_smoke.py`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `handbook/departments/customer-success/roles.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/departments/security/review-process.md`
+- `scripts/inline_text_audit.py`
 
 ## Замечания
 - нет

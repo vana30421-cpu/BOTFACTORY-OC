@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/coo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 159
+- Проверено строк: 202
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cron-ops-agent.md`
-- `ai/memory/decision-memory.md`
-- `ai/work/2026-12-22/operations/vendor-management-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/post-launch/support.md`
-- `handbook/workflows/README.md`
-- `tasks/active/AUTO-marketing.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `plans/from-buffy/creator-global-plan-20261218.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

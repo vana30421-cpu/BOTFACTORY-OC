@@ -1,9 +1,9 @@
 # Роль: ai-engineering/llm-engineer-agent
 
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
-- Строк в роли: 72
+- Строк в роли: 73
 - Проверено файлов: 7
-- Проверено строк: 116
+- Проверено строк: 132
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,10 +11,10 @@
 - `.github/SECURITY.md`
 - `ai/agents/qa/README.md`
 - `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/marketing/organization.md`
-- `handbook/departments/strategy/principles.md`
-- `starter-kits/consumer-app/standards.md`
+- `handbook/departments/design/automation.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `starter-kits/drone/agents.md`
 
 ## Замечания
 - нет

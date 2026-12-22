@@ -9,11 +9,11 @@
 
 ## Проверенные файлы
 - `ai/agents/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/departments/security/templates/README.md`
-- `scripts/miniapp_smoke.py`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/departments/strategy/automation.md`
+- `starter-kits/ai-startup/README.md`
 
 ## Замечания
 - нет

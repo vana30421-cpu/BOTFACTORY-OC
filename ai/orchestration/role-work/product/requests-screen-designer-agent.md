@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 6
-- Проверено строк: 327
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/prompt-framework.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/departments/sales/psychology.md`
-- `runtime/tests/test_context.py`
+- `ai/rules/real-work-not-ok.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/investor-relations/metrics.md`
+- `handbook/departments/sales/templates/README.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
 - нет

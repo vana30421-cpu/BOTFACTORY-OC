@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
 - Проверено файлов: 7
-- Проверено строк: 233
+- Проверено строк: 243
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/MAIN-20.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/product/requirements.md`
-- `plans/full-bot-audit.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/memory/metrics/2026-12-18.md`
+- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/product/templates/README.md`
+- `runtime/companyos/errors.py`
+- `tools/speed-log.cjs`
 
 ## Замечания
 - нет

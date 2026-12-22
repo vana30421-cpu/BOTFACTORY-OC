@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 7
-- Проверено строк: 242
+- Проверено строк: 309
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `handbook/departments/devops/organization.md`
-- `handbook/departments/post-launch/README.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `starter-kits/gaming/getting-started.md`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `handbook/departments/devops/review-process.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `handbook/standards/README.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
 - нет

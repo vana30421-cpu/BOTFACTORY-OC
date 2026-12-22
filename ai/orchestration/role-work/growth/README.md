@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/growth/README.md`
 - Строк в роли: 5
 - Проверено файлов: 7
-- Проверено строк: 390
-- Найдено замечаний: 0
+- Проверено строк: 166
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/api-architect.md`
-- `ai/memory/growth/2026-12-22.md`
-- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
-- `handbook/departments/engineering/workflows.md`
-- `handbook/departments/product/checklists/README.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `tools/check-casino-texts.cjs`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `handbook/departments/finance/checklists/monthly-close-checklist.md`
+- `handbook/departments/product/examples/README.md`
+- `plans/from-buffy/speed-brief.md`
+- `tools/db-integrity.cjs`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: growth/README

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/ops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 330
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/cost-optimization-agent.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `findings/findings.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/departments/research/playbooks.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/orchestration/execution-lifecycle.md`
+- `handbook/company/README.md`
+- `handbook/departments/hr/README.md`
+- `handbook/departments/research/roles.md`
+- `runtime/companyos/providers/_http.py`
 
 ## Замечания
 - нет

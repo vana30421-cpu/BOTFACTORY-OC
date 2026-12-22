@@ -1,10 +1,10 @@
 {
- "at": "2026-12-22T22:02+03:00",
+ "at": "2026-12-22T22:16+03:00",
  "department": "research",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 1,
+ "found": 2,
  "files_changed": 6,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "research/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/research/PROMPT.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "research/competitor-analysis-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/research/competitor-analysis-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "research/problem-discovery-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/research/problem-discovery-agent.md"
   }
  ]

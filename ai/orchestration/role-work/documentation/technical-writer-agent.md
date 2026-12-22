@@ -8,13 +8,13 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester.md`
-- `ai/audits/2026-12-18-night-batch7-tests.md`
-- `ai/work/2026-12-22/finance/financial-planning-agent.md`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `handbook/templates/department-template/mission.md`
-- `starter-kits/research-lab/README.md`
+- `ai/agents/customer-success/onboarding-coach.md`
+- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
+- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/post-launch/organization.md`
+- `handbook/templates/department-template/standards.md`
+- `starter-kits/saas/README.md`
 
 ## Замечания
 - нет

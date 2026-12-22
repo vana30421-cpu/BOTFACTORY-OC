@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 158
+- Проверено строк: 117
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/regression-agent.md`
 - `ai/work/2026-12-22/data/data-engineer-agent.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/legal/roles.md`
-- `handbook/departments/strategy/agents.md`
-- `scripts/speed_audit.py`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/legal/tools.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `starter-kits/climate-tech/README.md`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 7
 - Проверено файлов: 7
-- Проверено строк: 150
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/marketing/workflows.md`
-- `handbook/governance/README.md`
-- `starter-kits/edtech/README.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/operations/decision-frameworks.md`
+- `handbook/governance/many-features-rule.md`
+- `starter-kits/enterprise-b2b/README.md`
 
 ## Замечания
 - нет

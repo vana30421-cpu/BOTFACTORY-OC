@@ -1,19 +1,19 @@
 # Отчёт департамента data
 
-- Время (МСК): 2026-12-22 22:02
+- Время (МСК): 2026-12-22 22:16
 - Роль-файлов: 5
 - Ролей OK: 5/5
 - Проверено файлов: 35
-- Проверено строк: 875
-- Замечаний: 1
+- Проверено строк: 1154
+- Замечаний: 0
 - Артефактов ролей: 5
 
 ## Роли
-- README: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/data/README.md`
+- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/data/README.md`
 - analytics-engineer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/data/analytics-engineer-agent.md`
 - data-engineer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/data/data-engineer-agent.md`
 - data-governance-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/data/data-governance-agent.md`
 - data-scientist-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/data/data-scientist-agent.md`
 
 ## Итог цикла
-Департамент data: отработало ролей 5/5, проверено файлов 35, замечаний 1.
+Департамент data: отработало ролей 5/5, проверено файлов 35, замечаний 0.

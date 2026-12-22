@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer.md`
 - Строк в роли: 8
 - Проверено файлов: 7
-- Проверено строк: 147
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,10 +11,10 @@
 - `.github/PULL_REQUEST_TEMPLATE.md`
 - `ai/agents/qa/PROMPT.md`
 - `ai/work/2026-12-22/devops/button-smoke-agent.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/marketing/mission.md`
-- `handbook/departments/strategy/playbooks.md`
-- `starter-kits/consumer-app/getting-started.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/marketing/psychology.md`
+- `handbook/departments/strategy/standards.md`
+- `starter-kits/drone/README.md`
 
 ## Замечания
 - нет

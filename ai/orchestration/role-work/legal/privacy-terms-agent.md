@@ -2,19 +2,18 @@
 
 - Файл роли: `ai/agents/legal/privacy-terms-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 211
+- Проверено файлов: 6
+- Проверено строк: 87
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-people-officer-agent.md`
-- `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/product/vision.md`
-- `runtime/companyos/ids.py`
-- `tools/seed-earn-tasks.cjs`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/research/dashboards.md`
+- `runtime/companyos/observability/__init__.py`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 396
+- Проверено строк: 193
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/orchestration/security-reviewer.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/hr/principles.md`
-- `handbook/departments/sales/automation.md`
-- `runtime/companyos/registry/parser.py`
+- `ai/orchestration/task-routing.md`
+- `handbook/departments/ai-engineering/examples/model-card-example.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/departments/sales/examples/objection-handling-example.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

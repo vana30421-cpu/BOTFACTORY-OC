@@ -1,11 +1,11 @@
 {
- "at": "2026-12-22T22:02+03:00",
+ "at": "2026-12-22T22:16+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 10,
- "roles_ok": 10,
- "found": 1,
- "files_changed": 10,
+ "roles": 11,
+ "roles_ok": 11,
+ "found": 2,
+ "files_changed": 11,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -20,7 +20,7 @@
    "owner": "customer-success/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "customer-success/customer-health-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/customer-health-agent.md"
   },
   {
@@ -78,6 +78,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/support-agent.md"
+  },
+  {
+   "title": "Роль customer-success/ticket-triage: цикл выполнен",
+   "owner": "customer-success/ticket-triage",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/customer-success/ticket-triage.md"
   },
   {
    "title": "Роль customer-success/vip-care: цикл выполнен",

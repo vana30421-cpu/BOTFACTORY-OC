@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 366
-- Найдено замечаний: 0
+- Проверено строк: 237
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/departments/security/README.md`
-- `runtime/tests/test_scheduler.py`
+- `ai/rules/speed-x2-and-understanding.md`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/investor-relations/templates/README.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: qa/screen-live-verifier-agent

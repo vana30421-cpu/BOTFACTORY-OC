@@ -1,16 +1,16 @@
 # Отчёт департамента operations
 
-- Время (МСК): 2026-12-22 22:02
+- Время (МСК): 2026-12-22 22:16
 - Роль-файлов: 9
 - Ролей OK: 9/9
-- Проверено файлов: 56
-- Проверено строк: 3106
-- Замечаний: 1
+- Проверено файлов: 54
+- Проверено строк: 3182
+- Замечаний: 0
 - Артефактов ролей: 9
 
 ## Роли
-- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/operations/README.md`
-- ad-window-watchdog-agent: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/operations/ad-window-watchdog-agent.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/README.md`
+- ad-window-watchdog-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/ad-window-watchdog-agent.md`
 - batch-composer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/batch-composer-agent.md`
 - knowledge-management-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/knowledge-management-agent.md`
 - process-optimization-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/process-optimization-agent.md`
@@ -20,4 +20,4 @@
 - vendor-management-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/vendor-management-agent.md`
 
 ## Итог цикла
-Департамент operations: отработало ролей 9/9, проверено файлов 56, замечаний 1.
+Департамент operations: отработало ролей 9/9, проверено файлов 54, замечаний 0.

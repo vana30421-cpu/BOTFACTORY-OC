@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/copy-final-check-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 7
-- Проверено строк: 165
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/analytics-engineer-agent.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `handbook/templates/department-template/sops.md`
-- `starter-kits/robotics/getting-started.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/hr/culture-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `handbook/templates/documents/board-update.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет
