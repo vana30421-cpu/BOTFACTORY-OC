@@ -1,17 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "marketing",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. @BotFactoryCRnew упоминаний: 7; Цены в коде: 83, без выгоды: 69; creatorbot_topup_fixed.js:3519: цена без описания выгоды; Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)",
- "checked_files": 7,
- "checked_lines": 66017,
- "found": 1,
- "files_changed": 1,
- "findings": [
-  "@BotFactoryCRnew упоминаний: 7",
-  "Цены в коде: 83, без выгоды: 69",
-  "creatorbot_topup_fixed.js:3519: цена без описания выгоды",
-  "Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)"
+ "roles": 6,
+ "roles_ok": 6,
+ "found": 0,
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль marketing/PROMPT: цикл выполнен",
+   "owner": "marketing/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/marketing/PROMPT.md"
+  },
+  {
+   "title": "Роль marketing/README: цикл выполнен",
+   "owner": "marketing/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/marketing/README.md"
+  },
+  {
+   "title": "Роль marketing/brand-communications-agent: цикл выполнен",
+   "owner": "marketing/brand-communications-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/marketing/brand-communications-agent.md"
+  },
+  {
+   "title": "Роль marketing/content-marketing-agent: цикл выполнен",
+   "owner": "marketing/content-marketing-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/marketing/content-marketing-agent.md"
+  },
+  {
+   "title": "Роль marketing/growth-marketing-agent: цикл выполнен",
+   "owner": "marketing/growth-marketing-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/marketing/growth-marketing-agent.md"
+  },
+  {
+   "title": "Роль marketing/seo-agent: цикл выполнен",
+   "owner": "marketing/seo-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/marketing/seo-agent.md"
+  }
  ]
 }

@@ -1,0 +1,195 @@
+{
+ "at": "2026-12-22T15:34+03:00",
+ "department": "executive",
+ "ok": true,
+ "roles": 23,
+ "roles_ok": 23,
+ "found": 2,
+ "files_changed": 23,
+ "tasks": [
+  {
+   "title": "Роль executive/MAIN-20: цикл выполнен",
+   "owner": "executive/MAIN-20",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/MAIN-20.md"
+  },
+  {
+   "title": "Роль executive/PROMPT: цикл выполнен",
+   "owner": "executive/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/PROMPT.md"
+  },
+  {
+   "title": "Роль executive/README: цикл выполнен",
+   "owner": "executive/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/README.md"
+  },
+  {
+   "title": "Роль executive/ai-cofounder-agent: цикл выполнен",
+   "owner": "executive/ai-cofounder-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/executive/ai-cofounder-agent.md"
+  },
+  {
+   "title": "Роль executive/cfo-agent: цикл выполнен",
+   "owner": "executive/cfo-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/cfo-agent.md"
+  },
+  {
+   "title": "Роль executive/chief-data-officer-agent: цикл выполнен",
+   "owner": "executive/chief-data-officer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/executive/chief-data-officer-agent.md"
+  },
+  {
+   "title": "Роль executive/chief-designer-agent: цикл выполнен",
+   "owner": "executive/chief-designer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/chief-designer-agent.md"
+  },
+  {
+   "title": "Роль executive/chief-legal-officer-agent: цикл выполнен",
+   "owner": "executive/chief-legal-officer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/chief-legal-officer-agent.md"
+  },
+  {
+   "title": "Роль executive/chief-of-staff-agent: цикл выполнен",
+   "owner": "executive/chief-of-staff-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/chief-of-staff-agent.md"
+  },
+  {
+   "title": "Роль executive/chief-people-officer-agent: цикл выполнен",
+   "owner": "executive/chief-people-officer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/chief-people-officer-agent.md"
+  },
+  {
+   "title": "Роль executive/chief-scientist-agent: цикл выполнен",
+   "owner": "executive/chief-scientist-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/chief-scientist-agent.md"
+  },
+  {
+   "title": "Роль executive/chief-security-officer-agent: цикл выполнен",
+   "owner": "executive/chief-security-officer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/chief-security-officer-agent.md"
+  },
+  {
+   "title": "Роль executive/cmo-agent: цикл выполнен",
+   "owner": "executive/cmo-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/cmo-agent.md"
+  },
+  {
+   "title": "Роль executive/coo-agent: цикл выполнен",
+   "owner": "executive/coo-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/coo-agent.md"
+  },
+  {
+   "title": "Роль executive/cpo-agent: цикл выполнен",
+   "owner": "executive/cpo-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/cpo-agent.md"
+  },
+  {
+   "title": "Роль executive/cro-agent: цикл выполнен",
+   "owner": "executive/cro-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/cro-agent.md"
+  },
+  {
+   "title": "Роль executive/cto-agent: цикл выполнен",
+   "owner": "executive/cto-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/cto-agent.md"
+  },
+  {
+   "title": "Роль executive/cycle-metric: цикл выполнен",
+   "owner": "executive/cycle-metric",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/cycle-metric.md"
+  },
+  {
+   "title": "Роль executive/decision-office: цикл выполнен",
+   "owner": "executive/decision-office",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/decision-office.md"
+  },
+  {
+   "title": "Роль executive/legal-links: цикл выполнен",
+   "owner": "executive/legal-links",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/legal-links.md"
+  },
+  {
+   "title": "Роль executive/release-gate: цикл выполнен",
+   "owner": "executive/release-gate",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/release-gate.md"
+  },
+  {
+   "title": "Роль executive/security-text-guard: цикл выполнен",
+   "owner": "executive/security-text-guard",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/security-text-guard.md"
+  },
+  {
+   "title": "Роль executive/stub-hunter: цикл выполнен",
+   "owner": "executive/stub-hunter",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/executive/stub-hunter.md"
+  }
+ ]
+}

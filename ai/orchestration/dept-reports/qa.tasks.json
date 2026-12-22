@@ -1,0 +1,123 @@
+{
+ "at": "2026-12-22T15:34+03:00",
+ "department": "qa",
+ "ok": true,
+ "roles": 14,
+ "roles_ok": 14,
+ "found": 0,
+ "files_changed": 14,
+ "tasks": [
+  {
+   "title": "Роль qa/PROMPT: цикл выполнен",
+   "owner": "qa/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/PROMPT.md"
+  },
+  {
+   "title": "Роль qa/README: цикл выполнен",
+   "owner": "qa/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/README.md"
+  },
+  {
+   "title": "Роль qa/callback-live-checker-agent: цикл выполнен",
+   "owner": "qa/callback-live-checker-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/callback-live-checker-agent.md"
+  },
+  {
+   "title": "Роль qa/casino-smoke-agent: цикл выполнен",
+   "owner": "qa/casino-smoke-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/casino-smoke-agent.md"
+  },
+  {
+   "title": "Роль qa/earn-screens-qa-agent: цикл выполнен",
+   "owner": "qa/earn-screens-qa-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/earn-screens-qa-agent.md"
+  },
+  {
+   "title": "Роль qa/full-suite-agent: цикл выполнен",
+   "owner": "qa/full-suite-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/full-suite-agent.md"
+  },
+  {
+   "title": "Роль qa/health-verifier-agent: цикл выполнен",
+   "owner": "qa/health-verifier-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/health-verifier-agent.md"
+  },
+  {
+   "title": "Роль qa/label-collision-checker-agent: цикл выполнен",
+   "owner": "qa/label-collision-checker-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/label-collision-checker-agent.md"
+  },
+  {
+   "title": "Роль qa/screen-live-verifier-agent: цикл выполнен",
+   "owner": "qa/screen-live-verifier-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/screen-live-verifier-agent.md"
+  },
+  {
+   "title": "Роль qa/screen-smoke-agent: цикл выполнен",
+   "owner": "qa/screen-smoke-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/screen-smoke-agent.md"
+  },
+  {
+   "title": "Роль qa/selfcheck-watcher-agent: цикл выполнен",
+   "owner": "qa/selfcheck-watcher-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/selfcheck-watcher-agent.md"
+  },
+  {
+   "title": "Роль qa/web-login-qa-agent: цикл выполнен",
+   "owner": "qa/web-login-qa-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/web-login-qa-agent.md"
+  },
+  {
+   "title": "Роль qa/web-parity-auditor-agent: цикл выполнен",
+   "owner": "qa/web-parity-auditor-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/web-parity-auditor-agent.md"
+  },
+  {
+   "title": "Роль qa/web-parity-live-agent: цикл выполнен",
+   "owner": "qa/web-parity-live-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/web-parity-live-agent.md"
+  }
+ ]
+}

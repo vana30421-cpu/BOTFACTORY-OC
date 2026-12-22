@@ -1,24 +1,31 @@
 # Отчёт департамента engineering
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 15
-- Задач в очереди: 0
-- Проверено файлов: 3
-- Проверено строк: 66014
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 17
+- Ролей OK: 17/17
+- Проверено файлов: 102
+- Проверено строк: 4736
+- Замечаний: 2
+- Артефактов ролей: 17
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/PROMPT.md`
+- README: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/engineering/README.md`
+- api-architect: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/api-architect.md`
+- backend-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/backend-engineer.md`
+- casino-text-guard-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/casino-text-guard-agent.md`
+- cloud-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/cloud-engineer.md`
+- copy-final-check-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/engineering/copy-final-check-agent.md`
+- database-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/database-engineer.md`
+- frontend-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/frontend-engineer.md`
+- mobile-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/mobile-engineer.md`
+- performance-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/performance-engineer.md`
+- qa-buttons-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/qa-buttons-agent.md`
+- qa-engineer: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/qa-engineer.md`
+- refactoring-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/refactoring-agent.md`
+- release-deploy-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/release-deploy-agent.md`
+- software-architect: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/software-architect.md`
+- webhook-integrations-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/engineering/webhook-integrations-agent.md`
 
 ## Итог цикла
-Engineering: проверено 3 файлов (66014 строк), находок 0.
-
-## Находки (файл:строка)
-- creatorbot_topup_fixed.js: node --check PASS
-- tests/creator2/ui.test.cjs: 181 passing, 0 failing (rc=0)
-- tools/audit-callbacks.cjs: dead callbacks = 0
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. creatorbot_topup_fixed.js: node --check PASS; tests/creator2/ui.test.cjs: 181 passing, 0 failing (rc=0); tools/audit-callbacks.cjs: dead callbacks = 0
+Департамент engineering: отработало ролей 17/17, проверено файлов 102, замечаний 2.

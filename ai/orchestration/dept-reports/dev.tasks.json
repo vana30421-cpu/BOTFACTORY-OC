@@ -1,0 +1,43 @@
+{
+ "at": "2026-12-22T15:34+03:00",
+ "department": "dev",
+ "ok": true,
+ "roles": 4,
+ "roles_ok": 4,
+ "found": 0,
+ "files_changed": 4,
+ "tasks": [
+  {
+   "title": "Роль dev/PROMPT: цикл выполнен",
+   "owner": "dev/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/dev/PROMPT.md"
+  },
+  {
+   "title": "Роль dev/README: цикл выполнен",
+   "owner": "dev/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/dev/README.md"
+  },
+  {
+   "title": "Роль dev/backup-verifier-agent: цикл выполнен",
+   "owner": "dev/backup-verifier-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/dev/backup-verifier-agent.md"
+  },
+  {
+   "title": "Роль dev/deploy-runner-agent: цикл выполнен",
+   "owner": "dev/deploy-runner-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/dev/deploy-runner-agent.md"
+  }
+ ]
+}

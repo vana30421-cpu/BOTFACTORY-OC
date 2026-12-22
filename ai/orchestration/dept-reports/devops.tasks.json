@@ -1,16 +1,123 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "devops",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. GitHub workflows: 3; tools/*.sh: 3; ai/agents/devops/site-reliability-agent.md: deploy только владельцем",
- "checked_files": 6,
- "checked_lines": 382,
+ "roles": 14,
+ "roles_ok": 14,
  "found": 0,
- "files_changed": 1,
- "findings": [
-  "GitHub workflows: 3",
-  "tools/*.sh: 3",
-  "ai/agents/devops/site-reliability-agent.md: deploy только владельцем"
+ "files_changed": 14,
+ "tasks": [
+  {
+   "title": "Роль devops/PROMPT: цикл выполнен",
+   "owner": "devops/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/PROMPT.md"
+  },
+  {
+   "title": "Роль devops/README: цикл выполнен",
+   "owner": "devops/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/README.md"
+  },
+  {
+   "title": "Роль devops/button-smoke-agent: цикл выполнен",
+   "owner": "devops/button-smoke-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/button-smoke-agent.md"
+  },
+  {
+   "title": "Роль devops/cicd-engineer-agent: цикл выполнен",
+   "owner": "devops/cicd-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/cicd-engineer-agent.md"
+  },
+  {
+   "title": "Роль devops/cron-ops-agent: цикл выполнен",
+   "owner": "devops/cron-ops-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/cron-ops-agent.md"
+  },
+  {
+   "title": "Роль devops/data-restore-agent: цикл выполнен",
+   "owner": "devops/data-restore-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/data-restore-agent.md"
+  },
+  {
+   "title": "Роль devops/miniapp-script-check-agent: цикл выполнен",
+   "owner": "devops/miniapp-script-check-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/miniapp-script-check-agent.md"
+  },
+  {
+   "title": "Роль devops/platform-engineer-agent: цикл выполнен",
+   "owner": "devops/platform-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/platform-engineer-agent.md"
+  },
+  {
+   "title": "Роль devops/release-engineer-agent: цикл выполнен",
+   "owner": "devops/release-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/release-engineer-agent.md"
+  },
+  {
+   "title": "Роль devops/release-gate-agent: цикл выполнен",
+   "owner": "devops/release-gate-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/release-gate-agent.md"
+  },
+  {
+   "title": "Роль devops/site-reliability-agent: цикл выполнен",
+   "owner": "devops/site-reliability-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/site-reliability-agent.md"
+  },
+  {
+   "title": "Роль devops/speed-agent: цикл выполнен",
+   "owner": "devops/speed-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/speed-agent.md"
+  },
+  {
+   "title": "Роль devops/telegram-callback-doctor-agent: цикл выполнен",
+   "owner": "devops/telegram-callback-doctor-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md"
+  },
+  {
+   "title": "Роль devops/webhook-delivery-auditor-agent: цикл выполнен",
+   "owner": "devops/webhook-delivery-auditor-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md"
+  }
  ]
 }

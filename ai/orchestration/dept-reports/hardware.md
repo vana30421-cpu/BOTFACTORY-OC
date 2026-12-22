@@ -1,23 +1,20 @@
 # Отчёт департамента hardware
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 109
-- Проверено строк: 73861
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 6
+- Ролей OK: 6/6
+- Проверено файлов: 36
+- Проверено строк: 1260
+- Замечаний: 0
+- Артефактов ролей: 6
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/README.md`
+- electrical-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/electrical-engineer-agent.md`
+- firmware-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/firmware-engineer-agent.md`
+- hardware-test-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/hardware-test-agent.md`
+- mechanical-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/mechanical-engineer-agent.md`
 
 ## Итог цикла
-Hardware: 109 файлов, 73861 строк, находок 0.
-
-## Находки (файл:строка)
-- Упоминаний hardware/устройств: 126
-- ai/agents/hardware/mechanical-engineer-agent.md: описание hardware-участка
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Упоминаний hardware/устройств: 126; ai/agents/hardware/mechanical-engineer-agent.md: описание hardware-участка
+Департамент hardware: отработало ролей 6/6, проверено файлов 36, замечаний 0.

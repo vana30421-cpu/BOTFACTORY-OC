@@ -1,15 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "research",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 0; scripts/dept_runner.py: фильтр самоссылок TODO добавлен",
- "checked_files": 115,
- "checked_lines": 74172,
- "found": 0,
- "files_changed": 1,
- "findings": [
-  "TODO/FIXME/XXX/HACK: 0",
-  "scripts/dept_runner.py: фильтр самоссылок TODO добавлен"
+ "roles": 6,
+ "roles_ok": 6,
+ "found": 1,
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль research/PROMPT: цикл выполнен",
+   "owner": "research/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/research/PROMPT.md"
+  },
+  {
+   "title": "Роль research/README: цикл выполнен",
+   "owner": "research/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/research/README.md"
+  },
+  {
+   "title": "Роль research/competitor-analysis-agent: цикл выполнен",
+   "owner": "research/competitor-analysis-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/research/competitor-analysis-agent.md"
+  },
+  {
+   "title": "Роль research/market-research-agent: цикл выполнен",
+   "owner": "research/market-research-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/research/market-research-agent.md"
+  },
+  {
+   "title": "Роль research/opportunity-ranking-agent: цикл выполнен",
+   "owner": "research/opportunity-ranking-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/research/opportunity-ranking-agent.md"
+  },
+  {
+   "title": "Роль research/problem-discovery-agent: цикл выполнен",
+   "owner": "research/problem-discovery-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/research/problem-discovery-agent.md"
+  }
  ]
 }

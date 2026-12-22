@@ -1,15 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "hardware",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Упоминаний hardware/устройств: 126; ai/agents/hardware/mechanical-engineer-agent.md: описание hardware-участка",
- "checked_files": 109,
- "checked_lines": 73861,
+ "roles": 6,
+ "roles_ok": 6,
  "found": 0,
- "files_changed": 1,
- "findings": [
-  "Упоминаний hardware/устройств: 126",
-  "ai/agents/hardware/mechanical-engineer-agent.md: описание hardware-участка"
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль hardware/PROMPT: цикл выполнен",
+   "owner": "hardware/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/hardware/PROMPT.md"
+  },
+  {
+   "title": "Роль hardware/README: цикл выполнен",
+   "owner": "hardware/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/hardware/README.md"
+  },
+  {
+   "title": "Роль hardware/electrical-engineer-agent: цикл выполнен",
+   "owner": "hardware/electrical-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/hardware/electrical-engineer-agent.md"
+  },
+  {
+   "title": "Роль hardware/firmware-engineer-agent: цикл выполнен",
+   "owner": "hardware/firmware-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/hardware/firmware-engineer-agent.md"
+  },
+  {
+   "title": "Роль hardware/hardware-test-agent: цикл выполнен",
+   "owner": "hardware/hardware-test-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/hardware/hardware-test-agent.md"
+  },
+  {
+   "title": "Роль hardware/mechanical-engineer-agent: цикл выполнен",
+   "owner": "hardware/mechanical-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/hardware/mechanical-engineer-agent.md"
+  }
  ]
 }

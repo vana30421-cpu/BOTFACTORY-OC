@@ -1,24 +1,67 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "security",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Секреты: 0 совпадений в 109 файлах; Токенов Telegram в коде: 0; tests/vip-hosting-admin.test.cjs:595: баланс или сумма в логе — console.log(\"PASS: hosting purchase atomic debit, duplicate, insufficient balance and owne; tests/cryptobot-manual-check.test.cjs:55: баланс или сумма в логе — console.log(\"CryptoBot manual invoice-check scenarios:\", cases.length + \"/15 passed; owner; tests/payment-method-emojis.test.cjs:51: баланс или сумма в логе — console.log(\"Payment method emoji and provider invoice amount display contracts passed.\");; creatorbot_topup_fixed.js:6716: webhookSecret off — return new Response(JSON.stringify({ ok: _dbOk, worker: \"creatorbot-test\", webho; creatorbot_topup_fixed.js:8060: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo; tests/webhook-secret.test.cjs:61: webhookSecret off — // /health exposes webhookSecret as on/off.; tests/webhook-secret.test.cjs:62: webhookSecret off — assert.match(source, /webhookSecret: \\(env\\.WEBHOOK_SECRET \\|\\| env\\.TELEGRAM_WE; Решение: webhookSecret включается только с согласия Егора (ai/rules/visible-product-only.md п.10); HTTP-эндпоинты: 0",
- "checked_files": 109,
- "checked_lines": 73861,
- "found": 7,
- "files_changed": 1,
- "findings": [
-  "Секреты: 0 совпадений в 109 файлах",
-  "Токенов Telegram в коде: 0",
-  "tests/vip-hosting-admin.test.cjs:595: баланс или сумма в логе — console.log(\"PASS: hosting purchase atomic debit, duplicate, insufficient balance and owne",
-  "tests/cryptobot-manual-check.test.cjs:55: баланс или сумма в логе — console.log(\"CryptoBot manual invoice-check scenarios:\", cases.length + \"/15 passed; owner",
-  "tests/payment-method-emojis.test.cjs:51: баланс или сумма в логе — console.log(\"Payment method emoji and provider invoice amount display contracts passed.\");",
-  "creatorbot_topup_fixed.js:6716: webhookSecret off — return new Response(JSON.stringify({ ok: _dbOk, worker: \"creatorbot-test\", webho",
-  "creatorbot_topup_fixed.js:8060: webhookSecret off — return new Response(JSON.stringify({ ok: true, worker: \"creatorbot-test\", webhoo",
-  "tests/webhook-secret.test.cjs:61: webhookSecret off — // /health exposes webhookSecret as on/off.",
-  "tests/webhook-secret.test.cjs:62: webhookSecret off — assert.match(source, /webhookSecret: \\(env\\.WEBHOOK_SECRET \\|\\| env\\.TELEGRAM_WE",
-  "Решение: webhookSecret включается только с согласия Егора (ai/rules/visible-product-only.md п.10)",
-  "HTTP-эндпоинты: 0"
+ "roles": 7,
+ "roles_ok": 7,
+ "found": 0,
+ "files_changed": 7,
+ "tasks": [
+  {
+   "title": "Роль security/PROMPT: цикл выполнен",
+   "owner": "security/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/security/PROMPT.md"
+  },
+  {
+   "title": "Роль security/README: цикл выполнен",
+   "owner": "security/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/security/README.md"
+  },
+  {
+   "title": "Роль security/compliance-privacy-agent: цикл выполнен",
+   "owner": "security/compliance-privacy-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/security/compliance-privacy-agent.md"
+  },
+  {
+   "title": "Роль security/penetration-testing-agent: цикл выполнен",
+   "owner": "security/penetration-testing-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/security/penetration-testing-agent.md"
+  },
+  {
+   "title": "Роль security/security-architect-agent: цикл выполнен",
+   "owner": "security/security-architect-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/security/security-architect-agent.md"
+  },
+  {
+   "title": "Роль security/security-gate-agent: цикл выполнен",
+   "owner": "security/security-gate-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/security/security-gate-agent.md"
+  },
+  {
+   "title": "Роль security/vulnerability-management-agent: цикл выполнен",
+   "owner": "security/vulnerability-management-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/security/vulnerability-management-agent.md"
+  }
  ]
 }

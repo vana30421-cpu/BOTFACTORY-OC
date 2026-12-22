@@ -1,37 +1,107 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "design",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. PNG упоминаний: 5; creatorbot_topup_fixed.js:6497: PNG widget fallback — const pngMatch = getPath.match(/^\\/widget\\/(\\d+)\\.png$/);; creatorbot_topup_fixed.js:12217: PNG widget fallback — __photoForm.append(\"photo\", new Blob([__photoBytes], { type: \"image/png\" }), \"wi; tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);; ASCII/emoji таблиц: 80; Много ASCII-таблиц: 80; ai/agents/design/ux-research-agent.md: запрет PNG fallback; creatorbot_topup_fixed.js:535: длинная подпись кнопки — { type: \"paragraph\", text: \"Основной — оплата ботов и хостинга. Партнёрский — рефералы + з; creatorbot_topup_fixed.js:590: длинная подпись кнопки — { type: \"paragraph\", text: \"VIP действует на выбранного бота. Продление добавляет срок к т; creatorbot_topup_fixed.js:3750: длинная подпись кнопки — { type: \"heading\", size: 1, text: \"🎄 Запустите собственного Telegram-бота\" },; creatorbot_topup_fixed.js:3751: длинная подпись кнопки — { type: \"paragraph\", text: \"Не нужно разрабатывать всё с нуля. Выберите готовую основу, из; creatorbot_topup_fixed.js:3782: длинная подпись кнопки — { type: \"paragraph\", text: \"2. Изучите описание, пример и стоимость.\" },; creatorbot_topup_fixed.js:3783: длинная подпись кнопки — { type: \"paragraph\", text: \"3. Нажмите «Купить», только если решение вам подходит.\" },; creatorbot_topup_fixed.js:3784: длинная подпись кнопки — { type: \"paragraph\", text: \"4. Подключите своего бота через BotFather.\" }; creatorbot_topup_fixed.js:3802: длинная подпись кнопки — { type: \"paragraph\", text: \"Выберите формат проекта. Следующим шагом вы опишете задачу.\" }; creatorbot_topup_fixed.js:396: пустая подпись или пустой текст — } catch (e) { return { text: \"\", vip: !!vipActive, limits: {}, freeLimits: {}, vipLimits: ; creatorbot_topup_fixed.js:626: пустая подпись или пустой текст — if (![\"creator\", \"bots\", \"all\", \"specific\"].includes(mode)) return { active: false, text: ; creatorbot_topup_fixed.js:630: пустая подпись или пустой текст — if ((hasStart && (!Number.isFinite(start) || now < start)) || (hasEnd && (!Number.isFinite; creatorbot_topup_fixed.js:633: пустая подпись или пустой текст — if (!Number.isInteger(from) || !Number.isInteger(to) || from < 0 || from > 1439 || to < 0 ; creatorbot_topup_fixed.js:635: пустая подпись или пустой текст — if (!(from <= to ? mins >= from && mins <= to : mins >= from || mins <= to)) return { acti; creatorbot_topup_fixed.js:639: пустая подпись или пустой текст — if (!applies) return { active: false, text: \"\" };; creatorbot_topup_fixed.js:650: пустая подпись или пустой текст — } catch (e) { return { active: false, text: \"\" }; }; creatorbot_topup_fixed.js:3690: пустая подпись или пустой текст — feedback: { text: \"\" },; creatorbot_topup_fixed.js: повторы подписей кнопок (800 шт.)",
- "checked_files": 109,
- "checked_lines": 73861,
- "found": 97,
- "files_changed": 1,
- "findings": [
-  "PNG упоминаний: 5",
-  "creatorbot_topup_fixed.js:6497: PNG widget fallback — const pngMatch = getPath.match(/^\\/widget\\/(\\d+)\\.png$/);",
-  "creatorbot_topup_fixed.js:12217: PNG widget fallback — __photoForm.append(\"photo\", new Blob([__photoBytes], { type: \"image/png\" }), \"wi",
-  "tools/widget-wm-check.cjs:5: PNG widget fallback — const r = await fetch(`${BASE}/widget/28.png`);",
-  "ASCII/emoji таблиц: 80",
-  "Много ASCII-таблиц: 80",
-  "ai/agents/design/ux-research-agent.md: запрет PNG fallback",
-  "creatorbot_topup_fixed.js:535: длинная подпись кнопки — { type: \"paragraph\", text: \"Основной — оплата ботов и хостинга. Партнёрский — рефералы + з",
-  "creatorbot_topup_fixed.js:590: длинная подпись кнопки — { type: \"paragraph\", text: \"VIP действует на выбранного бота. Продление добавляет срок к т",
-  "creatorbot_topup_fixed.js:3750: длинная подпись кнопки — { type: \"heading\", size: 1, text: \"🎄 Запустите собственного Telegram-бота\" },",
-  "creatorbot_topup_fixed.js:3751: длинная подпись кнопки — { type: \"paragraph\", text: \"Не нужно разрабатывать всё с нуля. Выберите готовую основу, из",
-  "creatorbot_topup_fixed.js:3782: длинная подпись кнопки — { type: \"paragraph\", text: \"2. Изучите описание, пример и стоимость.\" },",
-  "creatorbot_topup_fixed.js:3783: длинная подпись кнопки — { type: \"paragraph\", text: \"3. Нажмите «Купить», только если решение вам подходит.\" },",
-  "creatorbot_topup_fixed.js:3784: длинная подпись кнопки — { type: \"paragraph\", text: \"4. Подключите своего бота через BotFather.\" }",
-  "creatorbot_topup_fixed.js:3802: длинная подпись кнопки — { type: \"paragraph\", text: \"Выберите формат проекта. Следующим шагом вы опишете задачу.\" }",
-  "creatorbot_topup_fixed.js:396: пустая подпись или пустой текст — } catch (e) { return { text: \"\", vip: !!vipActive, limits: {}, freeLimits: {}, vipLimits: ",
-  "creatorbot_topup_fixed.js:626: пустая подпись или пустой текст — if (![\"creator\", \"bots\", \"all\", \"specific\"].includes(mode)) return { active: false, text: ",
-  "creatorbot_topup_fixed.js:630: пустая подпись или пустой текст — if ((hasStart && (!Number.isFinite(start) || now < start)) || (hasEnd && (!Number.isFinite",
-  "creatorbot_topup_fixed.js:633: пустая подпись или пустой текст — if (!Number.isInteger(from) || !Number.isInteger(to) || from < 0 || from > 1439 || to < 0 ",
-  "creatorbot_topup_fixed.js:635: пустая подпись или пустой текст — if (!(from <= to ? mins >= from && mins <= to : mins >= from || mins <= to)) return { acti",
-  "creatorbot_topup_fixed.js:639: пустая подпись или пустой текст — if (!applies) return { active: false, text: \"\" };",
-  "creatorbot_topup_fixed.js:650: пустая подпись или пустой текст — } catch (e) { return { active: false, text: \"\" }; }",
-  "creatorbot_topup_fixed.js:3690: пустая подпись или пустой текст — feedback: { text: \"\" },",
-  "creatorbot_topup_fixed.js: повторы подписей кнопок (800 шт.)"
+ "roles": 12,
+ "roles_ok": 12,
+ "found": 1,
+ "files_changed": 12,
+ "tasks": [
+  {
+   "title": "Роль design/PROMPT: цикл выполнен",
+   "owner": "design/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/PROMPT.md"
+  },
+  {
+   "title": "Роль design/README: цикл выполнен",
+   "owner": "design/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/README.md"
+  },
+  {
+   "title": "Роль design/accessibility-agent: цикл выполнен",
+   "owner": "design/accessibility-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/accessibility-agent.md"
+  },
+  {
+   "title": "Роль design/design-system-agent: цикл выполнен",
+   "owner": "design/design-system-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/design/design-system-agent.md"
+  },
+  {
+   "title": "Роль design/inline-to-text-ui-agent: цикл выполнен",
+   "owner": "design/inline-to-text-ui-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/inline-to-text-ui-agent.md"
+  },
+  {
+   "title": "Роль design/interaction-designer-agent: цикл выполнен",
+   "owner": "design/interaction-designer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/interaction-designer-agent.md"
+  },
+  {
+   "title": "Роль design/menu-entry-guardian-agent: цикл выполнен",
+   "owner": "design/menu-entry-guardian-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/menu-entry-guardian-agent.md"
+  },
+  {
+   "title": "Роль design/miniapp-creator-agent: цикл выполнен",
+   "owner": "design/miniapp-creator-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/miniapp-creator-agent.md"
+  },
+  {
+   "title": "Роль design/rich-ui-auditor-agent: цикл выполнен",
+   "owner": "design/rich-ui-auditor-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/rich-ui-auditor-agent.md"
+  },
+  {
+   "title": "Роль design/ui-designer-agent: цикл выполнен",
+   "owner": "design/ui-designer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/ui-designer-agent.md"
+  },
+  {
+   "title": "Роль design/ux-research-agent: цикл выполнен",
+   "owner": "design/ux-research-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/ux-research-agent.md"
+  },
+  {
+   "title": "Роль design/widget-watermark-qa-agent: цикл выполнен",
+   "owner": "design/widget-watermark-qa-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/design/widget-watermark-qa-agent.md"
+  }
  ]
 }

@@ -1,16 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "strategy",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Файлов в plans/: 3; TASKS.md: 123 строк; ai/agents/strategy/go-to-market-agent.md: привязка к TASKS.md",
- "checked_files": 4,
- "checked_lines": 256,
+ "roles": 6,
+ "roles_ok": 6,
  "found": 0,
- "files_changed": 1,
- "findings": [
-  "Файлов в plans/: 3",
-  "TASKS.md: 123 строк",
-  "ai/agents/strategy/go-to-market-agent.md: привязка к TASKS.md"
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль strategy/PROMPT: цикл выполнен",
+   "owner": "strategy/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/strategy/PROMPT.md"
+  },
+  {
+   "title": "Роль strategy/README: цикл выполнен",
+   "owner": "strategy/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/strategy/README.md"
+  },
+  {
+   "title": "Роль strategy/business-model-pricing-agent: цикл выполнен",
+   "owner": "strategy/business-model-pricing-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/strategy/business-model-pricing-agent.md"
+  },
+  {
+   "title": "Роль strategy/business-strategy-agent: цикл выполнен",
+   "owner": "strategy/business-strategy-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/strategy/business-strategy-agent.md"
+  },
+  {
+   "title": "Роль strategy/fundraising-agent: цикл выполнен",
+   "owner": "strategy/fundraising-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/strategy/fundraising-agent.md"
+  },
+  {
+   "title": "Роль strategy/go-to-market-agent: цикл выполнен",
+   "owner": "strategy/go-to-market-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/strategy/go-to-market-agent.md"
+  }
  ]
 }

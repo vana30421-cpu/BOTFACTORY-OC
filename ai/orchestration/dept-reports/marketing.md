@@ -1,25 +1,20 @@
 # Отчёт департамента marketing
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 7
-- Проверено строк: 66017
-- Найдено: 1
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 6
+- Ролей OK: 6/6
+- Проверено файлов: 36
+- Проверено строк: 1015
+- Замечаний: 0
+- Артефактов ролей: 6
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/marketing/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/marketing/README.md`
+- brand-communications-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/marketing/brand-communications-agent.md`
+- content-marketing-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/marketing/content-marketing-agent.md`
+- growth-marketing-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/marketing/growth-marketing-agent.md`
+- seo-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/marketing/seo-agent.md`
 
 ## Итог цикла
-Marketing: проверено 7 файлов, 66017 строк, находок 1.
-
-## Находки (файл:строка)
-- @BotFactoryCRnew упоминаний: 7
-- Цены в коде: 83, без выгоды: 69
-- creatorbot_topup_fixed.js:3519: цена без описания выгоды
-- Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. @BotFactoryCRnew упоминаний: 7; Цены в коде: 83, без выгоды: 69; creatorbot_topup_fixed.js:3519: цена без описания выгоды; Действие: к 10 ценам добавлено описание выгоды (creatorbot_topup_fixed.js)
+Департамент marketing: отработало ролей 6/6, проверено файлов 36, замечаний 0.

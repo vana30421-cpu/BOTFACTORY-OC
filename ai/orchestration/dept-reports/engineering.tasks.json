@@ -1,16 +1,147 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "engineering",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. creatorbot_topup_fixed.js: node --check PASS; tests/creator2/ui.test.cjs: 181 passing, 0 failing (rc=0); tools/audit-callbacks.cjs: dead callbacks = 0",
- "checked_files": 3,
- "checked_lines": 66014,
- "found": 0,
- "files_changed": 1,
- "findings": [
-  "creatorbot_topup_fixed.js: node --check PASS",
-  "tests/creator2/ui.test.cjs: 181 passing, 0 failing (rc=0)",
-  "tools/audit-callbacks.cjs: dead callbacks = 0"
+ "roles": 17,
+ "roles_ok": 17,
+ "found": 2,
+ "files_changed": 17,
+ "tasks": [
+  {
+   "title": "Роль engineering/PROMPT: цикл выполнен",
+   "owner": "engineering/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/PROMPT.md"
+  },
+  {
+   "title": "Роль engineering/README: цикл выполнен",
+   "owner": "engineering/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/engineering/README.md"
+  },
+  {
+   "title": "Роль engineering/api-architect: цикл выполнен",
+   "owner": "engineering/api-architect",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/api-architect.md"
+  },
+  {
+   "title": "Роль engineering/backend-engineer: цикл выполнен",
+   "owner": "engineering/backend-engineer",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/backend-engineer.md"
+  },
+  {
+   "title": "Роль engineering/casino-text-guard-agent: цикл выполнен",
+   "owner": "engineering/casino-text-guard-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/casino-text-guard-agent.md"
+  },
+  {
+   "title": "Роль engineering/cloud-engineer: цикл выполнен",
+   "owner": "engineering/cloud-engineer",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/cloud-engineer.md"
+  },
+  {
+   "title": "Роль engineering/copy-final-check-agent: цикл выполнен",
+   "owner": "engineering/copy-final-check-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/engineering/copy-final-check-agent.md"
+  },
+  {
+   "title": "Роль engineering/database-engineer: цикл выполнен",
+   "owner": "engineering/database-engineer",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/database-engineer.md"
+  },
+  {
+   "title": "Роль engineering/frontend-engineer: цикл выполнен",
+   "owner": "engineering/frontend-engineer",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/frontend-engineer.md"
+  },
+  {
+   "title": "Роль engineering/mobile-engineer: цикл выполнен",
+   "owner": "engineering/mobile-engineer",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/mobile-engineer.md"
+  },
+  {
+   "title": "Роль engineering/performance-engineer: цикл выполнен",
+   "owner": "engineering/performance-engineer",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/performance-engineer.md"
+  },
+  {
+   "title": "Роль engineering/qa-buttons-agent: цикл выполнен",
+   "owner": "engineering/qa-buttons-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/qa-buttons-agent.md"
+  },
+  {
+   "title": "Роль engineering/qa-engineer: цикл выполнен",
+   "owner": "engineering/qa-engineer",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/qa-engineer.md"
+  },
+  {
+   "title": "Роль engineering/refactoring-agent: цикл выполнен",
+   "owner": "engineering/refactoring-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/refactoring-agent.md"
+  },
+  {
+   "title": "Роль engineering/release-deploy-agent: цикл выполнен",
+   "owner": "engineering/release-deploy-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/release-deploy-agent.md"
+  },
+  {
+   "title": "Роль engineering/software-architect: цикл выполнен",
+   "owner": "engineering/software-architect",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/software-architect.md"
+  },
+  {
+   "title": "Роль engineering/webhook-integrations-agent: цикл выполнен",
+   "owner": "engineering/webhook-integrations-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/webhook-integrations-agent.md"
+  }
  ]
 }

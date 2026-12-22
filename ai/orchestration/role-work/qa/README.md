@@ -1,0 +1,23 @@
+# Роль: qa/README
+
+- Файл роли: `ai/agents/qa/README.md`
+- Строк в роли: 5
+- Проверено файлов: 6
+- Проверено строк: 191
+- Найдено замечаний: 0
+- Статус: OK
+
+## Проверенные файлы
+- `ai/agents/marketing/brand-communications-agent.md`
+- `ai/rules/prompt-framework.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `plans/from-buffy/night-2026-12-20.md`
+- `tools/next-fixes.cjs`
+
+## Замечания
+- нет
+
+## Задача роли
+- Владелец: qa/README
+- Готово, когда: замечания роли разобраны, файл роли валиден

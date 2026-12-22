@@ -1,16 +1,131 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "post-launch",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. CHANGELOG.md: 151 строк; Упоминаний version: 40; CHANGELOG.md: post-launch checklist updated",
- "checked_files": 1,
- "checked_lines": 151,
+ "roles": 15,
+ "roles_ok": 15,
  "found": 0,
- "files_changed": 1,
- "findings": [
-  "CHANGELOG.md: 151 строк",
-  "Упоминаний version: 40",
-  "CHANGELOG.md: post-launch checklist updated"
+ "files_changed": 15,
+ "tasks": [
+  {
+   "title": "Роль post-launch/PROMPT: цикл выполнен",
+   "owner": "post-launch/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/PROMPT.md"
+  },
+  {
+   "title": "Роль post-launch/README: цикл выполнен",
+   "owner": "post-launch/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/README.md"
+  },
+  {
+   "title": "Роль post-launch/api-compatibility-agent: цикл выполнен",
+   "owner": "post-launch/api-compatibility-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/api-compatibility-agent.md"
+  },
+  {
+   "title": "Роль post-launch/bug-triage-agent: цикл выполнен",
+   "owner": "post-launch/bug-triage-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/bug-triage-agent.md"
+  },
+  {
+   "title": "Роль post-launch/casino-live-check-agent: цикл выполнен",
+   "owner": "post-launch/casino-live-check-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/casino-live-check-agent.md"
+  },
+  {
+   "title": "Роль post-launch/casino-stub-remover: цикл выполнен",
+   "owner": "post-launch/casino-stub-remover",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/casino-stub-remover.md"
+  },
+  {
+   "title": "Роль post-launch/database-maintenance-agent: цикл выполнен",
+   "owner": "post-launch/database-maintenance-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/database-maintenance-agent.md"
+  },
+  {
+   "title": "Роль post-launch/dependency-update-agent: цикл выполнен",
+   "owner": "post-launch/dependency-update-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/dependency-update-agent.md"
+  },
+  {
+   "title": "Роль post-launch/documentation-maintenance-agent: цикл выполнен",
+   "owner": "post-launch/documentation-maintenance-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md"
+  },
+  {
+   "title": "Роль post-launch/infrastructure-health-agent: цикл выполнен",
+   "owner": "post-launch/infrastructure-health-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/infrastructure-health-agent.md"
+  },
+  {
+   "title": "Роль post-launch/maintenance-manager: цикл выполнен",
+   "owner": "post-launch/maintenance-manager",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/maintenance-manager.md"
+  },
+  {
+   "title": "Роль post-launch/performance-monitoring-agent: цикл выполнен",
+   "owner": "post-launch/performance-monitoring-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/performance-monitoring-agent.md"
+  },
+  {
+   "title": "Роль post-launch/regression-agent: цикл выполнен",
+   "owner": "post-launch/regression-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/regression-agent.md"
+  },
+  {
+   "title": "Роль post-launch/security-patch-agent: цикл выполнен",
+   "owner": "post-launch/security-patch-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/security-patch-agent.md"
+  },
+  {
+   "title": "Роль post-launch/technical-debt-agent: цикл выполнен",
+   "owner": "post-launch/technical-debt-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/post-launch/technical-debt-agent.md"
+  }
  ]
 }

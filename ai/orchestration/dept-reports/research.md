@@ -1,23 +1,20 @@
 # Отчёт департамента research
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 115
-- Проверено строк: 74172
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 6
+- Ролей OK: 6/6
+- Проверено файлов: 30
+- Проверено строк: 680
+- Замечаний: 1
+- Артефактов ролей: 6
+
+## Роли
+- PROMPT: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/PROMPT.md`
+- README: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/README.md`
+- competitor-analysis-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/competitor-analysis-agent.md`
+- market-research-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/market-research-agent.md`
+- opportunity-ranking-agent: OK, файлов 5, замечаний 1 — `ai/orchestration/role-work/research/opportunity-ranking-agent.md`
+- problem-discovery-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/research/problem-discovery-agent.md`
 
 ## Итог цикла
-Research: 115 файлов, 74172 строк, находок 0.
-
-## Находки (файл:строка)
-- TODO/FIXME/XXX/HACK: 0
-- scripts/dept_runner.py: фильтр самоссылок TODO добавлен
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. TODO/FIXME/XXX/HACK: 0; scripts/dept_runner.py: фильтр самоссылок TODO добавлен
+Департамент research: отработало ролей 6/6, проверено файлов 30, замечаний 1.

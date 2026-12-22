@@ -1,17 +1,67 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "finance",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Упоминаний цены: 83; Тарифов с /мес: 13; Упоминаний инвойсов/чеков: 80; ai/agents/finance/invoice-expiry-watchdog-agent.md: защита сумм и логики",
- "checked_files": 1,
- "checked_lines": 65700,
+ "roles": 7,
+ "roles_ok": 7,
  "found": 0,
- "files_changed": 1,
- "findings": [
-  "Упоминаний цены: 83",
-  "Тарифов с /мес: 13",
-  "Упоминаний инвойсов/чеков: 80",
-  "ai/agents/finance/invoice-expiry-watchdog-agent.md: защита сумм и логики"
+ "files_changed": 7,
+ "tasks": [
+  {
+   "title": "Роль finance/README: цикл выполнен",
+   "owner": "finance/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/finance/README.md"
+  },
+  {
+   "title": "Роль finance/accounting-agent: цикл выполнен",
+   "owner": "finance/accounting-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/finance/accounting-agent.md"
+  },
+  {
+   "title": "Роль finance/cost-optimization-agent: цикл выполнен",
+   "owner": "finance/cost-optimization-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/finance/cost-optimization-agent.md"
+  },
+  {
+   "title": "Роль finance/financial-planning-agent: цикл выполнен",
+   "owner": "finance/financial-planning-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/finance/financial-planning-agent.md"
+  },
+  {
+   "title": "Роль finance/invoice-expiry-watchdog-agent: цикл выполнен",
+   "owner": "finance/invoice-expiry-watchdog-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/finance/invoice-expiry-watchdog-agent.md"
+  },
+  {
+   "title": "Роль finance/payments-reconciliation-agent: цикл выполнен",
+   "owner": "finance/payments-reconciliation-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/finance/payments-reconciliation-agent.md"
+  },
+  {
+   "title": "Роль finance/revenue-billing-agent: цикл выполнен",
+   "owner": "finance/revenue-billing-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/finance/revenue-billing-agent.md"
+  }
  ]
 }

@@ -1,16 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "hr",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Департаментов: 25, ролей всего: 163; Слабые роли (<80 строк): 163 — documentation/api-documentation-agent, documentation/knowledge-base-agent, documentation/technical-writer-agent, finance/accounting-agent, finance/cost-optimization-agent, finance/financial-planning-agent, finance/invoice-expiry-watchdog-agent, finance/payments-reconciliation-agent; ai/agents/hr/recruiting-agent.md: требование полноты ролей",
- "checked_files": 163,
- "checked_lines": 7812,
- "found": 163,
- "files_changed": 1,
- "findings": [
-  "Департаментов: 25, ролей всего: 163",
-  "Слабые роли (<80 строк): 163 — documentation/api-documentation-agent, documentation/knowledge-base-agent, documentation/technical-writer-agent, finance/accounting-agent, finance/cost-optimization-agent, finance/financial-planning-agent, finance/invoice-expiry-watchdog-agent, finance/payments-reconciliation-agent",
-  "ai/agents/hr/recruiting-agent.md: требование полноты ролей"
+ "roles": 6,
+ "roles_ok": 6,
+ "found": 5,
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль hr/PROMPT: цикл выполнен",
+   "owner": "hr/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/hr/PROMPT.md"
+  },
+  {
+   "title": "Роль hr/README: цикл выполнен",
+   "owner": "hr/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/hr/README.md"
+  },
+  {
+   "title": "Роль hr/culture-agent: цикл выполнен",
+   "owner": "hr/culture-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/hr/culture-agent.md"
+  },
+  {
+   "title": "Роль hr/onboarding-agent: цикл выполнен",
+   "owner": "hr/onboarding-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/hr/onboarding-agent.md"
+  },
+  {
+   "title": "Роль hr/performance-growth-agent: цикл выполнен",
+   "owner": "hr/performance-growth-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/hr/performance-growth-agent.md"
+  },
+  {
+   "title": "Роль hr/recruiting-agent: цикл выполнен",
+   "owner": "hr/recruiting-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/hr/recruiting-agent.md"
+  }
  ]
 }

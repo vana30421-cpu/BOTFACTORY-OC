@@ -1,25 +1,23 @@
 # Отчёт департамента operations
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 8
-- Задач в очереди: 0
-- Проверено файлов: 19
-- Проверено строк: 2097
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 9
+- Ролей OK: 9/9
+- Проверено файлов: 54
+- Проверено строк: 1249
+- Замечаний: 1
+- Артефактов ролей: 9
+
+## Роли
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/README.md`
+- ad-window-watchdog-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/ad-window-watchdog-agent.md`
+- batch-composer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/batch-composer-agent.md`
+- knowledge-management-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/knowledge-management-agent.md`
+- process-optimization-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/process-optimization-agent.md`
+- project-management-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/project-management-agent.md`
+- self-improvement-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/operations/self-improvement-agent.md`
+- telegram-tasks-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/telegram-tasks-agent.md`
+- vendor-management-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/operations/vendor-management-agent.md`
 
 ## Итог цикла
-Operations: 19 скриптов, 2097 строк, находок 0.
-
-## Находки (файл:строка)
-- Скриптов (sh+py): 19
-- Упоминаний cron/таймеров: 80
-- Лог-файлов: 0
-- ai/agents/operations/knowledge-management-agent.md: ручной запуск скриптов
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Скриптов (sh+py): 19; Упоминаний cron/таймеров: 80; Лог-файлов: 0; ai/agents/operations/knowledge-management-agent.md: ручной запуск скриптов
+Департамент operations: отработало ролей 9/9, проверено файлов 54, замечаний 1.

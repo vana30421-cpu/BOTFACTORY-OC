@@ -1,24 +1,19 @@
 # Отчёт департамента documentation
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 3
-- Задач в очереди: 0
-- Проверено файлов: 1388
-- Проверено строк: 32497
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 5
+- Ролей OK: 5/5
+- Проверено файлов: 30
+- Проверено строк: 873
+- Замечаний: 1
+- Артефактов ролей: 5
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/documentation/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/documentation/README.md`
+- api-documentation-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/documentation/api-documentation-agent.md`
+- knowledge-base-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/documentation/knowledge-base-agent.md`
+- technical-writer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/documentation/technical-writer-agent.md`
 
 ## Итог цикла
-Documentation: 1388 md-файлов, 32497 строк, находок 0.
-
-## Находки (файл:строка)
-- Markdown-файлов: 1388
-- README.md есть
-- .github/ISSUE_TEMPLATE/feature_request.md: ссылка на ROADMAP исправлена
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Markdown-файлов: 1388; README.md есть; .github/ISSUE_TEMPLATE/feature_request.md: ссылка на ROADMAP исправлена
+Департамент documentation: отработало ролей 5/5, проверено файлов 30, замечаний 1.

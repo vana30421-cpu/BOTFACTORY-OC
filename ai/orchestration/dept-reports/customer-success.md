@@ -1,24 +1,20 @@
 # Отчёт департамента customer-success
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 109
-- Проверено строк: 73861
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 6
+- Ролей OK: 6/6
+- Проверено файлов: 36
+- Проверено строк: 1845
+- Замечаний: 0
+- Артефактов ролей: 6
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/customer-success/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/customer-success/README.md`
+- customer-health-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-health-agent.md`
+- customer-onboarding-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-onboarding-agent.md`
+- renewal-expansion-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-expansion-agent.md`
+- support-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/customer-success/support-agent.md`
 
 ## Итог цикла
-Customer-success: 109 файлов, 73861 строк, находок 0.
-
-## Находки (файл:строка)
-- Упоминаний поддержки/тикетов: 160
-- Пустых/TODO строк: 5125
-- creatorbot_topup_fixed.js: текст премиум-поддержки дополнен инструкцией
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 160; Пустых/TODO строк: 5125; creatorbot_topup_fixed.js: текст премиум-поддержки дополнен инструкцией
+Департамент customer-success: отработало ролей 6/6, проверено файлов 36, замечаний 0.

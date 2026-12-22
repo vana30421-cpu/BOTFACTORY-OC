@@ -1,24 +1,20 @@
 # Отчёт департамента strategy
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 4
-- Проверено строк: 256
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 6
+- Ролей OK: 6/6
+- Проверено файлов: 30
+- Проверено строк: 1481
+- Замечаний: 0
+- Артефактов ролей: 6
+
+## Роли
+- PROMPT: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/strategy/PROMPT.md`
+- README: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/strategy/README.md`
+- business-model-pricing-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/strategy/business-model-pricing-agent.md`
+- business-strategy-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/strategy/business-strategy-agent.md`
+- fundraising-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/strategy/fundraising-agent.md`
+- go-to-market-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/strategy/go-to-market-agent.md`
 
 ## Итог цикла
-Strategy: 4 файлов, 256 строк, находок 0.
-
-## Находки (файл:строка)
-- Файлов в plans/: 3
-- TASKS.md: 123 строк
-- ai/agents/strategy/go-to-market-agent.md: привязка к TASKS.md
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Файлов в plans/: 3; TASKS.md: 123 строк; ai/agents/strategy/go-to-market-agent.md: привязка к TASKS.md
+Департамент strategy: отработало ролей 6/6, проверено файлов 30, замечаний 0.

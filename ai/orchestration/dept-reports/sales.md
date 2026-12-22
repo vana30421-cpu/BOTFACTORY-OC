@@ -1,24 +1,20 @@
 # Отчёт департамента sales
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 1
-- Проверено строк: 65700
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 6
+- Ролей OK: 6/6
+- Проверено файлов: 30
+- Проверено строк: 1735
+- Замечаний: 0
+- Артефактов ролей: 6
+
+## Роли
+- PROMPT: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/sales/PROMPT.md`
+- README: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/sales/README.md`
+- account-executive-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/sales/account-executive-agent.md`
+- deal-desk-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/sales/deal-desk-agent.md`
+- prospecting-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/sales/prospecting-agent.md`
+- sales-engineer-agent: OK, файлов 5, замечаний 0 — `ai/orchestration/role-work/sales/sales-engineer-agent.md`
 
 ## Итог цикла
-Sales: 1 файлов, 65700 строк, находок 0.
-
-## Находки (файл:строка)
-- Ценовых упоминаний: 83
-- Упоминаний тариф/план: 125
-- ai/agents/sales/PROMPT.md: привязка к реальным тарифам
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Ценовых упоминаний: 83; Упоминаний тариф/план: 125; ai/agents/sales/PROMPT.md: привязка к реальным тарифам
+Департамент sales: отработало ролей 6/6, проверено файлов 30, замечаний 0.

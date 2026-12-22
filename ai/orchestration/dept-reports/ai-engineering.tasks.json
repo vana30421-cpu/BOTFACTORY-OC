@@ -1,15 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "ai-engineering",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Слабые промпты (<80 строк): 210 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/documentation/README.md, ai/agents/documentation/technical-writer-agent.md, ai/agents/documentation/PROMPT.md; ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта",
- "checked_files": 213,
- "checked_lines": 9004,
- "found": 210,
- "files_changed": 1,
- "findings": [
-  "Слабые промпты (<80 строк): 210 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/documentation/README.md, ai/agents/documentation/technical-writer-agent.md, ai/agents/documentation/PROMPT.md",
-  "ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта"
+ "roles": 6,
+ "roles_ok": 6,
+ "found": 0,
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль ai-engineering/PROMPT: цикл выполнен",
+   "owner": "ai-engineering/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/PROMPT.md"
+  },
+  {
+   "title": "Роль ai-engineering/README: цикл выполнен",
+   "owner": "ai-engineering/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/README.md"
+  },
+  {
+   "title": "Роль ai-engineering/ai-architect-agent: цикл выполнен",
+   "owner": "ai-engineering/ai-architect-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/ai-architect-agent.md"
+  },
+  {
+   "title": "Роль ai-engineering/ai-evaluation-agent: цикл выполнен",
+   "owner": "ai-engineering/ai-evaluation-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/ai-evaluation-agent.md"
+  },
+  {
+   "title": "Роль ai-engineering/llm-engineer-agent: цикл выполнен",
+   "owner": "ai-engineering/llm-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/llm-engineer-agent.md"
+  },
+  {
+   "title": "Роль ai-engineering/ml-engineer-agent: цикл выполнен",
+   "owner": "ai-engineering/ml-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/ml-engineer-agent.md"
+  }
  ]
 }

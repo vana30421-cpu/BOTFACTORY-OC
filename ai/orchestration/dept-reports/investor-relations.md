@@ -1,25 +1,19 @@
 # Отчёт департамента investor-relations
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 3
-- Задач в очереди: 0
-- Проверено файлов: 4
-- Проверено строк: 256
-- Найдено: 0
-- Изменено файлов: 2
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 5
+- Ролей OK: 5/5
+- Проверено файлов: 30
+- Проверено строк: 778
+- Замечаний: 2
+- Артефактов ролей: 5
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/PROMPT.md`
+- README: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/investor-relations/README.md`
+- board-governance-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/investor-relations/board-governance-agent.md`
+- cap-table-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/cap-table-agent.md`
+- investor-reporting-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/investor-reporting-agent.md`
 
 ## Итог цикла
-Strategy: 4 файлов, 256 строк, находок 0.
-
-## Находки (файл:строка)
-- Файлов в plans/: 3
-- TASKS.md: 123 строк
-- ai/agents/strategy/go-to-market-agent.md: привязка к TASKS.md
-- ai/agents/investor-relations/cap-table-agent.md: метрики репозитория
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Файлов в plans/: 3; TASKS.md: 123 строк; ai/agents/strategy/go-to-market-agent.md: привязка к TASKS.md
+Департамент investor-relations: отработало ролей 5/5, проверено файлов 30, замечаний 2.

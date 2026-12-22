@@ -1,24 +1,26 @@
 # Отчёт департамента product
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 10
-- Задач в очереди: 0
-- Проверено файлов: 1
-- Проверено строк: 65700
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 12
+- Ролей OK: 12/12
+- Проверено файлов: 72
+- Проверено строк: 3523
+- Замечаний: 1
+- Артефактов ролей: 12
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/README.md`
+- customer-journey-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/customer-journey-agent.md`
+- daily-metrics-reporter-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/daily-metrics-reporter-agent.md`
+- earn-antifraud-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/earn-antifraud-agent.md`
+- earnings-report-worker: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/earnings-report-worker.md`
+- feature-prioritization-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/feature-prioritization-agent.md`
+- metrics-keeper-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/metrics-keeper-agent.md`
+- mvp-planning-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/mvp-planning-agent.md`
+- product-manager: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/product-manager.md`
+- requests-screen-designer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/product/requests-screen-designer-agent.md`
+- user-story-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/product/user-story-agent.md`
 
 ## Итог цикла
-Product: 1 файлов, 65700 строк, находок 0.
-
-## Находки (файл:строка)
-- Уникальных callback_data: 1146
-- Вызовов sendMessage/editMessageText: 97
-- ai/agents/product/earnings-report-worker.md: покрытие callback_data
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Уникальных callback_data: 1146; Вызовов sendMessage/editMessageText: 97; ai/agents/product/earnings-report-worker.md: покрытие callback_data
+Департамент product: отработало ролей 12/12, проверено файлов 72, замечаний 1.

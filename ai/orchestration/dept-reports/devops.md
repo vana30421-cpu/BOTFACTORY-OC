@@ -1,24 +1,28 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 12
-- Задач в очереди: 0
-- Проверено файлов: 6
-- Проверено строк: 382
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 14
+- Ролей OK: 14/14
+- Проверено файлов: 84
+- Проверено строк: 5407
+- Замечаний: 0
+- Артефактов ролей: 14
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/README.md`
+- button-smoke-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
+- cicd-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/cicd-engineer-agent.md`
+- cron-ops-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
+- data-restore-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/data-restore-agent.md`
+- miniapp-script-check-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
+- platform-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/platform-engineer-agent.md`
+- release-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/release-engineer-agent.md`
+- release-gate-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/release-gate-agent.md`
+- site-reliability-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/site-reliability-agent.md`
+- speed-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/speed-agent.md`
+- telegram-callback-doctor-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md`
+- webhook-delivery-auditor-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
 
 ## Итог цикла
-DevOps: проверено 6 файлов, находок 0.
-
-## Находки (файл:строка)
-- GitHub workflows: 3
-- tools/*.sh: 3
-- ai/agents/devops/site-reliability-agent.md: deploy только владельцем
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. GitHub workflows: 3; tools/*.sh: 3; ai/agents/devops/site-reliability-agent.md: deploy только владельцем
+Департамент devops: отработало ролей 14/14, проверено файлов 84, замечаний 0.

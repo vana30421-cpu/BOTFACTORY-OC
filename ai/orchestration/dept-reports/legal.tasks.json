@@ -1,16 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "legal",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Найдено документов: 6/7 — Оферта, ПДн, Политика, Пользовательское соглашение, Согласие, Условия; Отсутствуют: Конфиденциальность; ai/agents/legal/contract-agent.md: подтверждение документов",
- "checked_files": 161,
- "checked_lines": 77794,
- "found": 1,
- "files_changed": 1,
- "findings": [
-  "Найдено документов: 6/7 — Оферта, ПДн, Политика, Пользовательское соглашение, Согласие, Условия",
-  "Отсутствуют: Конфиденциальность",
-  "ai/agents/legal/contract-agent.md: подтверждение документов"
+ "roles": 6,
+ "roles_ok": 6,
+ "found": 0,
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль legal/PROMPT: цикл выполнен",
+   "owner": "legal/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/legal/PROMPT.md"
+  },
+  {
+   "title": "Роль legal/README: цикл выполнен",
+   "owner": "legal/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/legal/README.md"
+  },
+  {
+   "title": "Роль legal/compliance-agent: цикл выполнен",
+   "owner": "legal/compliance-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/legal/compliance-agent.md"
+  },
+  {
+   "title": "Роль legal/contract-agent: цикл выполнен",
+   "owner": "legal/contract-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/legal/contract-agent.md"
+  },
+  {
+   "title": "Роль legal/ip-patent-agent: цикл выполнен",
+   "owner": "legal/ip-patent-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/legal/ip-patent-agent.md"
+  },
+  {
+   "title": "Роль legal/privacy-terms-agent: цикл выполнен",
+   "owner": "legal/privacy-terms-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/legal/privacy-terms-agent.md"
+  }
  ]
 }

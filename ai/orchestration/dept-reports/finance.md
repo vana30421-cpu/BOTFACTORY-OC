@@ -1,25 +1,21 @@
 # Отчёт департамента finance
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 6
-- Задач в очереди: 0
-- Проверено файлов: 1
-- Проверено строк: 65700
-- Найдено: 0
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 7
+- Ролей OK: 7/7
+- Проверено файлов: 42
+- Проверено строк: 1260
+- Замечаний: 0
+- Артефактов ролей: 7
+
+## Роли
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/finance/README.md`
+- accounting-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/finance/accounting-agent.md`
+- cost-optimization-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/finance/cost-optimization-agent.md`
+- financial-planning-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/finance/financial-planning-agent.md`
+- invoice-expiry-watchdog-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/finance/invoice-expiry-watchdog-agent.md`
+- payments-reconciliation-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/finance/payments-reconciliation-agent.md`
+- revenue-billing-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/finance/revenue-billing-agent.md`
 
 ## Итог цикла
-Finance: проверено 1 файлов, 65700 строк, находок 0.
-
-## Находки (файл:строка)
-- Упоминаний цены: 83
-- Тарифов с /мес: 13
-- Упоминаний инвойсов/чеков: 80
-- ai/agents/finance/invoice-expiry-watchdog-agent.md: защита сумм и логики
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Упоминаний цены: 83; Тарифов с /мес: 13; Упоминаний инвойсов/чеков: 80; ai/agents/finance/invoice-expiry-watchdog-agent.md: защита сумм и логики
+Департамент finance: отработало ролей 7/7, проверено файлов 42, замечаний 0.

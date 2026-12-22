@@ -1,16 +1,59 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "customer-success",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. Упоминаний поддержки/тикетов: 160; Пустых/TODO строк: 5125; creatorbot_topup_fixed.js: текст премиум-поддержки дополнен инструкцией",
- "checked_files": 109,
- "checked_lines": 73861,
+ "roles": 6,
+ "roles_ok": 6,
  "found": 0,
- "files_changed": 1,
- "findings": [
-  "Упоминаний поддержки/тикетов: 160",
-  "Пустых/TODO строк: 5125",
-  "creatorbot_topup_fixed.js: текст премиум-поддержки дополнен инструкцией"
+ "files_changed": 6,
+ "tasks": [
+  {
+   "title": "Роль customer-success/PROMPT: цикл выполнен",
+   "owner": "customer-success/PROMPT",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/PROMPT.md"
+  },
+  {
+   "title": "Роль customer-success/README: цикл выполнен",
+   "owner": "customer-success/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/README.md"
+  },
+  {
+   "title": "Роль customer-success/customer-health-agent: цикл выполнен",
+   "owner": "customer-success/customer-health-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/customer-health-agent.md"
+  },
+  {
+   "title": "Роль customer-success/customer-onboarding-agent: цикл выполнен",
+   "owner": "customer-success/customer-onboarding-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/customer-onboarding-agent.md"
+  },
+  {
+   "title": "Роль customer-success/renewal-expansion-agent: цикл выполнен",
+   "owner": "customer-success/renewal-expansion-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/renewal-expansion-agent.md"
+  },
+  {
+   "title": "Роль customer-success/support-agent: цикл выполнен",
+   "owner": "customer-success/support-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/support-agent.md"
+  }
  ]
 }

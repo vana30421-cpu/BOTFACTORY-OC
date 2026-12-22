@@ -1,23 +1,20 @@
 # Отчёт департамента ai-engineering
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 213
-- Проверено строк: 9004
-- Найдено: 210
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 6
+- Ролей OK: 6/6
+- Проверено файлов: 36
+- Проверено строк: 2041
+- Замечаний: 0
+- Артефактов ролей: 6
+
+## Роли
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/ai-engineering/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/ai-engineering/README.md`
+- ai-architect-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ai-architect-agent.md`
+- ai-evaluation-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ai-evaluation-agent.md`
+- llm-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/ai-engineering/llm-engineer-agent.md`
+- ml-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ml-engineer-agent.md`
 
 ## Итог цикла
-AI-engineering: проверено 213 файлов, находок 210.
-
-## Находки (файл:строка)
-- Слабые промпты (<80 строк): 210 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/documentation/README.md, ai/agents/documentation/technical-writer-agent.md, ai/agents/documentation/PROMPT.md
-- ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. Слабые промпты (<80 строк): 210 — ai/agents/agent-template.md, ai/agents/PROMPTS-INDEX.md, ai/agents/documentation/README.md, ai/agents/documentation/technical-writer-agent.md, ai/agents/documentation/PROMPT.md; ai/agents/ai-engineering/llm-engineer-agent.md: добавлено правило честного отчёта
+Департамент ai-engineering: отработало ролей 6/6, проверено файлов 36, замечаний 0.

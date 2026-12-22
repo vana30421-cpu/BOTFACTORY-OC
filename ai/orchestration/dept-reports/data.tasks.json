@@ -1,21 +1,51 @@
 {
- "at": "2026-12-22T13:49+03:00",
+ "at": "2026-12-22T15:34+03:00",
  "department": "data",
  "ok": true,
- "tasks": [],
- "finding": "модель недоступна, реальных задач 0. SQL/D1 упоминаний: 160; SQL-файлов: 2; creatorbot_topup_fixed.js:832: возможная интерполяция в SQL — \"SELECT \" +; creatorbot_topup_fixed.js:1190: возможная интерполяция в SQL — \"SELECT COUNT(*) AS users, \" +; creatorbot_topup_fixed.js:1211: возможная интерполяция в SQL — \"SELECT COALESCE(SUM(amount), 0) AS income_today \" +; creatorbot_topup_fixed.js:1775: возможная интерполяция в SQL — await _mig(\"UPDATE creators SET userId = ? WHERE userId = ?\", `LOGS_${newId}`, `; creatorbot_topup_fixed.js:1835: возможная интерполяция в SQL — const sql = \"UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js; ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL",
- "checked_files": 109,
- "checked_lines": 73861,
- "found": 8,
- "files_changed": 1,
- "findings": [
-  "SQL/D1 упоминаний: 160",
-  "SQL-файлов: 2",
-  "creatorbot_topup_fixed.js:832: возможная интерполяция в SQL — \"SELECT \" +",
-  "creatorbot_topup_fixed.js:1190: возможная интерполяция в SQL — \"SELECT COUNT(*) AS users, \" +",
-  "creatorbot_topup_fixed.js:1211: возможная интерполяция в SQL — \"SELECT COALESCE(SUM(amount), 0) AS income_today \" +",
-  "creatorbot_topup_fixed.js:1775: возможная интерполяция в SQL — await _mig(\"UPDATE creators SET userId = ? WHERE userId = ?\", `LOGS_${newId}`, `",
-  "creatorbot_topup_fixed.js:1835: возможная интерполяция в SQL — const sql = \"UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js",
-  "ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL"
+ "roles": 5,
+ "roles_ok": 5,
+ "found": 1,
+ "files_changed": 5,
+ "tasks": [
+  {
+   "title": "Роль data/README: цикл выполнен",
+   "owner": "data/README",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/data/README.md"
+  },
+  {
+   "title": "Роль data/analytics-engineer-agent: цикл выполнен",
+   "owner": "data/analytics-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/data/analytics-engineer-agent.md"
+  },
+  {
+   "title": "Роль data/data-engineer-agent: цикл выполнен",
+   "owner": "data/data-engineer-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/data/data-engineer-agent.md"
+  },
+  {
+   "title": "Роль data/data-governance-agent: цикл выполнен",
+   "owner": "data/data-governance-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/data/data-governance-agent.md"
+  },
+  {
+   "title": "Роль data/data-scientist-agent: цикл выполнен",
+   "owner": "data/data-scientist-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/data/data-scientist-agent.md"
+  }
  ]
 }

@@ -1,18 +1,11 @@
 {
-  "checked_at": "2026-12-19T18:15:39.632919+00:00",
-  "goal_10pct_next_hour": 14,
-  "prev_hour": 12,
-  "long_goal": 88,
-  "real_commits_last_hour": 8,
-  "repos": [
-    [
-      "vana30421-cpu/BOTFACTORY-OC",
-      7
-    ],
-    [
-      "vana30421-cpu/botfactory",
-      1
-    ]
-  ],
-  "status": "BELOW_GOAL"
+  "checked_at": "2026-12-22T12:34:19.782299+00:00",
+  "source": "ai/orchestration/dept-reports/cycles.jsonl",
+  "goal_min": 30,
+  "goal_max": 50,
+  "cycles_last_hour": 1,
+  "roles_done_last_hour": 209,
+  "tasks_done_last_hour": 209,
+  "findings_last_hour": 17,
+  "status": "OK"
 }

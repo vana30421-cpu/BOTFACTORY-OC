@@ -1,29 +1,19 @@
 # Отчёт департамента data
 
-- Время (МСК): 2026-12-22 13:49
-- Ролей в департаменте: 4
-- Задач в очереди: 0
-- Проверено файлов: 109
-- Проверено строк: 73861
-- Найдено: 8
-- Изменено файлов: 1
-- Модель: no-model
+- Время (МСК): 2026-12-22 15:34
+- Роль-файлов: 5
+- Ролей OK: 5/5
+- Проверено файлов: 30
+- Проверено строк: 1205
+- Замечаний: 1
+- Артефактов ролей: 5
+
+## Роли
+- README: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/data/README.md`
+- analytics-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/data/analytics-engineer-agent.md`
+- data-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/data/data-engineer-agent.md`
+- data-governance-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/data/data-governance-agent.md`
+- data-scientist-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/data/data-scientist-agent.md`
 
 ## Итог цикла
-Data: 109 файлов, 73861 строк, находок 8.
-
-## Находки (файл:строка)
-- SQL/D1 упоминаний: 160
-- SQL-файлов: 2
-- creatorbot_topup_fixed.js:832: возможная интерполяция в SQL — "SELECT " +
-- creatorbot_topup_fixed.js:1190: возможная интерполяция в SQL — "SELECT COUNT(*) AS users, " +
-- creatorbot_topup_fixed.js:1211: возможная интерполяция в SQL — "SELECT COALESCE(SUM(amount), 0) AS income_today " +
-- creatorbot_topup_fixed.js:1775: возможная интерполяция в SQL — await _mig("UPDATE creators SET userId = ? WHERE userId = ?", `LOGS_${newId}`, `
-- creatorbot_topup_fixed.js:1835: возможная интерполяция в SQL — const sql = "UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js
-- ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL
-
-## Задачи в работу
-- нет
-
-## Находка
-модель недоступна, реальных задач 0. SQL/D1 упоминаний: 160; SQL-файлов: 2; creatorbot_topup_fixed.js:832: возможная интерполяция в SQL — "SELECT " +; creatorbot_topup_fixed.js:1190: возможная интерполяция в SQL — "SELECT COUNT(*) AS users, " +; creatorbot_topup_fixed.js:1211: возможная интерполяция в SQL — "SELECT COALESCE(SUM(amount), 0) AS income_today " +; creatorbot_topup_fixed.js:1775: возможная интерполяция в SQL — await _mig("UPDATE creators SET userId = ? WHERE userId = ?", `LOGS_${newId}`, `; creatorbot_topup_fixed.js:1835: возможная интерполяция в SQL — const sql = "UPDATE creators SET data = json_set(data, '$.bots', json((SELECT js; ai/agents/data/analytics-engineer-agent.md: правило параметризации SQL
+Департамент data: отработало ролей 5/5, проверено файлов 30, замечаний 1.
