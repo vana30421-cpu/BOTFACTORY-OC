@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 157
+- Проверено строк: 175
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cicd-engineer-agent.md`
-- `ai/memory/brain/retro.md`
-- `handbook/departments/devops/automation.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/embedded/README.md`
+- `ai/memory/constraints.md`
+- `handbook/departments/devops/examples/pipeline-example.md`
+- `handbook/departments/operations/standards.md`
+- `handbook/guides/okrs.md`
+- `starter-kits/fintech/README.md`
 
 ## Замечания
 - нет

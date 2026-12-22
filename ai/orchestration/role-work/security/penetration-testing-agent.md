@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 5
-- Проверено строк: 241
+- Проверено строк: 443
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/research/principles.md`
-- `runtime/companyos/orchestration/context.py`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/hr/decision-frameworks.md`
+- `handbook/departments/research/sops.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

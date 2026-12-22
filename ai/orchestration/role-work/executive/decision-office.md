@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
 - Проверено файлов: 6
-- Проверено строк: 337
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-gate-agent.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/operations/standards.md`
-- `handbook/guides/company-building-guide.md`
-- `starter-kits/enterprise-b2b/agents.md`
+- `ai/memory/department-memory.md`
+- `handbook/departments/devops/quality-gates.md`
+- `handbook/departments/post-launch/agents.md`
+- `handbook/playbooks/fundraising.md`
+- `starter-kits/gaming/agents.md`
 
 ## Замечания
 - нет

@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 5
-- Проверено строк: 120
+- Проверено строк: 329
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/ad-window-watchdog-agent.md`
-- `ai/rules/self-learning-loop.md`
-- `handbook/departments/finance/workflows.md`
-- `handbook/departments/product/roles.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
+- `ai/rules/speed-50.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/departments/product/vision.md`
+- `runtime/companyos/config.py`
 
 ## Замечания
 - нет

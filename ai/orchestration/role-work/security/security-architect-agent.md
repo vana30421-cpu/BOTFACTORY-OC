@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 5
-- Проверено строк: 302
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/regression-agent.md`
-- `handbook/departments/ai-engineering/agents.md`
-- `handbook/departments/hr/automation.md`
-- `handbook/departments/research/quality-gates.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `handbook/departments/ai-engineering/automation.md`
+- `handbook/departments/hr/examples/interview-debrief-example.md`
+- `handbook/departments/research/standards.md`
+- `runtime/companyos/orchestration/synthesizer.py`
 
 ## Замечания
 - нет

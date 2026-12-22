@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 85
+- Проверено строк: 71
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/brain/README.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/departments/strategy/workflows.md`
-- `starter-kits/drone/getting-started.md`
+- `ai/memory/brain/facts.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/operations/mission.md`
+- `handbook/governance/founder-report-template.md`
+- `starter-kits/embedded/getting-started.md`
 
 ## Замечания
 - нет

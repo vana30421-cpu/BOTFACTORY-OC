@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/inline-to-text-ui-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 6
-- Проверено строк: 184
+- Проверено строк: 267
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/departments/sales/tools.md`
-- `runtime/tests/test_improvement_journal.py`
+- `.github/workflows/speed-audit.yml`
+- `ai/agents/sales/README.md`
+- `handbook/departments/customer-success/roles.md`
+- `handbook/departments/investor-relations/workflows.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет

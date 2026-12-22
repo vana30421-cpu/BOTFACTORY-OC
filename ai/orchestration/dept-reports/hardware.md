@@ -1,20 +1,20 @@
 # Отчёт департамента hardware
 
-- Время (МСК): 2026-12-22 21:52
+- Время (МСК): 2026-12-22 22:00
 - Роль-файлов: 6
 - Ролей OK: 6/6
 - Проверено файлов: 36
-- Проверено строк: 1311
-- Замечаний: 2
+- Проверено строк: 952
+- Замечаний: 3
 - Артефактов ролей: 6
 
 ## Роли
 - PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/PROMPT.md`
 - README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/README.md`
-- electrical-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/electrical-engineer-agent.md`
-- firmware-engineer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/firmware-engineer-agent.md`
-- hardware-test-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/hardware/hardware-test-agent.md`
+- electrical-engineer-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/hardware/electrical-engineer-agent.md`
+- firmware-engineer-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/hardware/firmware-engineer-agent.md`
+- hardware-test-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/hardware/hardware-test-agent.md`
 - mechanical-engineer-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/hardware/mechanical-engineer-agent.md`
 
 ## Итог цикла
-Департамент hardware: отработало ролей 6/6, проверено файлов 36, замечаний 2.
+Департамент hardware: отработало ролей 6/6, проверено файлов 36, замечаний 3.

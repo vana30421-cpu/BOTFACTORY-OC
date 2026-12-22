@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 338
+- Проверено строк: 317
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/product/feature-prioritization-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/departments/research/tools.md`
-- `runtime/companyos/providers/__init__.py`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/hr/roles.md`
+- `handbook/departments/sales/channels.md`
+- `runtime/companyos/registry/definition.py`
 
 ## Замечания
 - нет

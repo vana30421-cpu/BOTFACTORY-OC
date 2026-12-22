@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 70
 - Проверено файлов: 6
-- Проверено строк: 118
+- Проверено строк: 198
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/ai-task-leases.template.json`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/marketing/vision.md`
-- `handbook/departments/strategy/templates/README.md`
-- `starter-kits/developer-tools/standards.md`
+- `ai/memory/ai-task-queue.template.json`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/operations/dashboards.md`
+- `handbook/governance/decision-framework.md`
+- `starter-kits/edtech/standards.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/MAIN-20

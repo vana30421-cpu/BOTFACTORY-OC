@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 275
+- Проверено строк: 281
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/departments/sales/templates/README.md`
-- `runtime/tests/test_graph.py`
+- `.github/workflows/speed-audit-15min.yml`
+- `ai/agents/sales/PROMPT.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/departments/security/dashboards.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

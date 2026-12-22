@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/documentation/api-documentation-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 143
+- Проверено строк: 141
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/PROMPT.md`
-- `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/marketing/README.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `scripts/velocity_check.py`
+- `ai/agents/customer-success/README.md`
+- `ai/audits/2026-12-18-night-batch3.md`
+- `handbook/departments/design/README.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `handbook/departments/strategy/metrics.md`
+- `starter-kits/climate-tech/standards.md`
 
 ## Замечания
 - нет

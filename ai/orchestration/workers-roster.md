@@ -230,3 +230,5 @@
 - +22.12 21:50 наняты: ai-engineering/cost-watcher, customer-success/onboarding-coach; улучшены: ml-engineer-agent, support-agent.
 
 - +22.12 21:52 наняты: ai-engineering/safety-tester, customer-success/renewal-hunter; улучшены: ml-engineer-agent, support-agent.
+
+- +22.12 22:00 наняты: ai-engineering/dialog-designer, customer-success/feedback-digester; улучшены: ml-engineer-agent, renewal-hunter.

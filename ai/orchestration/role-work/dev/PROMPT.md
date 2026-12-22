@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/dev/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 336
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `runtime/tests/test_selector.py`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/legal/metrics.md`
+- `handbook/departments/security/review-process.md`
+- `scripts/dept_parallel.py`
 
 ## Замечания
 - нет

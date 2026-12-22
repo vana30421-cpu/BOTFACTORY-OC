@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/interaction-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 241
+- Проверено строк: 361
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/sales/PROMPT.md`
-- `handbook/departments/customer-success/principles.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/departments/sales/vision.md`
-- `runtime/tests/test_memory.py`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/legal/README.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `scripts/ai_hr_cycle.py`
 
 ## Замечания
 - нет

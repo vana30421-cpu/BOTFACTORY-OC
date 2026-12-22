@@ -1,11 +1,11 @@
 # Отчёт департамента design
 
-- Время (МСК): 2026-12-22 21:52
+- Время (МСК): 2026-12-22 22:00
 - Роль-файлов: 12
 - Ролей OK: 12/12
 - Проверено файлов: 72
-- Проверено строк: 3479
-- Замечаний: 0
+- Проверено строк: 3349
+- Замечаний: 1
 - Артефактов ролей: 12
 
 ## Роли
@@ -18,9 +18,9 @@
 - menu-entry-guardian-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/design/menu-entry-guardian-agent.md`
 - miniapp-creator-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/design/miniapp-creator-agent.md`
 - rich-ui-auditor-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/design/rich-ui-auditor-agent.md`
-- ui-designer-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/design/ui-designer-agent.md`
+- ui-designer-agent: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/design/ui-designer-agent.md`
 - ux-research-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/design/ux-research-agent.md`
 - widget-watermark-qa-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/design/widget-watermark-qa-agent.md`
 
 ## Итог цикла
-Департамент design: отработало ролей 12/12, проверено файлов 72, замечаний 0.
+Департамент design: отработало ролей 12/12, проверено файлов 72, замечаний 1.

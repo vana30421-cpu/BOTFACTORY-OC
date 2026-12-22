@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 154
-- Найдено замечаний: 1
+- Проверено строк: 209
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/research/PROMPT.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/departments/sales/review-process.md`
-- `runtime/tests/test_ai_mode_state.py`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/investor-relations/sops.md`
+- `handbook/departments/security/README.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: data/data-scientist-agent

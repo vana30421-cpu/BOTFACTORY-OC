@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/chief-scientist-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 101
+- Проверено строк: 284
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/brain/mistakes.md`
-- `handbook/departments/devops/README.md`
-- `handbook/departments/operations/mission.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `starter-kits/edtech/standards.md`
+- `ai/memory/brain/retro.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/operations/roles.md`
+- `handbook/guides/company-building-guide.md`
+- `starter-kits/enterprise-b2b/standards.md`
 
 ## Замечания
 - нет

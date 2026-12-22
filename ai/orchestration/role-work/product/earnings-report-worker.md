@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
-- Проверено файлов: 6
-- Проверено строк: 144
+- Проверено файлов: 5
+- Проверено строк: 197
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/PROMPT.md`
-- `ai/rules/README.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/product/discovery.md`
-- `plans/from-buffy/night-20261219.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `handbook/departments/finance/principles.md`
+- `handbook/departments/product/organization.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
 
 ## Замечания
 - нет

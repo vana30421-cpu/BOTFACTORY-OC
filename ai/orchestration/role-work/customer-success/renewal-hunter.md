@@ -1,19 +1,19 @@
 # Роль: customer-success/renewal-hunter
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
-- Строк в роли: 7
+- Строк в роли: 8
 - Проверено файлов: 6
-- Проверено строк: 168
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/departments/sales/mission.md`
-- `runtime/companyos/tools/policy.py`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/investor-relations/organization.md`
+- `handbook/departments/sales/sops.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет

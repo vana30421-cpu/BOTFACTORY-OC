@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 153
+- Проверено строк: 242
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/decision-office.md`
-- `ai/memory/session-memory.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `handbook/templates/documents/incident-report.md`
-- `tasks/active/T-001-all-departments-180-roles-cloud.md`
+- `ai/orchestration/README.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/post-launch/sla.md`
+- `handbook/templates/documents/research-report.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/menu-entry-guardian-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 6
-- Проверено строк: 425
+- Проверено строк: 472
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit.yml`
-- `ai/agents/sales/README.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/investor-relations/standards.md`
-- `handbook/departments/sales/workflows.md`
-- `runtime/tests/test_orchestrator.py`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/departments/security/metrics.md`
+- `scripts/ai_mode_cycle.py`
 
 ## Замечания
 - нет

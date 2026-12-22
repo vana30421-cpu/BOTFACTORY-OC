@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 181
-- Найдено замечаний: 0
+- Проверено строк: 150
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/README.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/departments/strategy/standards.md`
-- `starter-kits/developer-tools/agents.md`
+- `ai/memory/ai-task-leases.template.json`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/operations/automation.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `starter-kits/edtech/agents.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/software-architect

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
 - Проверено файлов: 6
-- Проверено строк: 524
-- Найдено замечаний: 1
+- Проверено строк: 219
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher.md`
-- `ai/audits/2026-12-18-day-submit-check.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/legal/templates/README.md`
-- `handbook/departments/strategy/README.md`
-- `scripts/role_cycle.py`
+- `ai/agents/ai-engineering/llm-engineer-agent.md`
+- `ai/audits/2026-12-18-day-weekly-report.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/marketing/automation.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `starter-kits/ai-startup/workflows.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: devops/telegram-callback-doctor-agent

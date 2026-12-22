@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 6
-- Проверено строк: 402
+- Проверено файлов: 5
+- Проверено строк: 119
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/investor-reporting-agent.md`
-- `ai/orchestration/workers-roster.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `tools/scan-placeholders.cjs`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `handbook/departments/finance/playbooks.md`
+- `handbook/departments/product/mission.md`
+- `plans/from-buffy/speed-brief.md`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
 - Проверено файлов: 6
-- Проверено строк: 269
+- Проверено строк: 356
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/departments/sales/sops.md`
-- `runtime/tests/test_context.py`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/investor-relations/templates/README.md`
+- `handbook/departments/security/automation.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

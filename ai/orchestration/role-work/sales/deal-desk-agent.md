@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 5
-- Проверено строк: 537
+- Проверено строк: 618
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-stub-remover.md`
-- `handbook/company/mission.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/departments/research/innovation-framework.md`
-- `runtime/companyos/models.py`
+- `handbook/company/roles.md`
+- `handbook/departments/hardware/workflows.md`
+- `handbook/departments/research/principles.md`
+- `runtime/companyos/orchestration/orchestrator.py`
 
 ## Замечания
 - нет

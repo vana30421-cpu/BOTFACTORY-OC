@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/customer-journey-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 171
+- Проверено строк: 460
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/board-governance-agent.md`
-- `ai/orchestration/task-decomposer.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/from-buffy/morning-20261219.md`
-- `tools/next-fixes.cjs`
+- `ai/orchestration/workers-roster.md`
+- `handbook/departments/finance/mission.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `plans/from-buffy/quiet-mode.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

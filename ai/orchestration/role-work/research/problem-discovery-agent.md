@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/research/problem-discovery-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 5
-- Проверено строк: 134
+- Проверено строк: 333
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `findings/README.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `runtime/companyos/memory/improvement.py`
+- `handbook/README.md`
+- `handbook/departments/hardware/standards.md`
+- `handbook/departments/research/mission.md`
+- `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания
 - нет

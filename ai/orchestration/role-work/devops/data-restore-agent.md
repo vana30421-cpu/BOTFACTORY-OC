@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/data-restore-agent.md`
 - Строк в роли: 58
 - Проверено файлов: 6
-- Проверено строк: 215
+- Проверено строк: 263
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/legal/playbooks.md`
-- `handbook/departments/security/roles.md`
-- `scripts/check-structure.py`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/legal/standards.md`
+- `handbook/departments/strategy/agents.md`
+- `scripts/speed_audit.py`
 
 ## Замечания
 - нет

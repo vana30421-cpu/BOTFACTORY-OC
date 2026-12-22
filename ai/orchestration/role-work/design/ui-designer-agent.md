@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/design/ui-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 178
-- Найдено замечаний: 0
+- Проверено строк: 189
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `handbook/departments/customer-success/sops.md`
-- `handbook/departments/investor-relations/vision.md`
-- `handbook/departments/security/automation.md`
-- `runtime/tests/test_request_ledger.py`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/security/PROMPT.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/legal/dashboards.md`
+- `handbook/departments/security/playbooks.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: design/ui-designer-agent

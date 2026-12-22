@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 108
+- Проверено строк: 130
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `handbook/departments/strategy/principles.md`
-- `starter-kits/consumer-app/agents.md`
+- `ai/marketing/2026-12-21.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/marketing/tools.md`
+- `handbook/departments/strategy/tools.md`
+- `starter-kits/drone/agents.md`
 
 ## Замечания
 - нет

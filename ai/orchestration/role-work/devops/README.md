@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 204
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/legal/examples/contract-risk-summary-example.md`
-- `handbook/departments/security/playbooks.md`
-- `scripts/button_smoke.py`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/departments/security/tools.md`
+- `scripts/rich_ui_scan.py`
 
 ## Замечания
 - нет

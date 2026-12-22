@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 6
-- Проверено строк: 282
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/legal/principles.md`
-- `handbook/departments/security/sops.md`
-- `scripts/dept_parallel.py`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `handbook/departments/data/principles.md`
+- `handbook/departments/legal/templates/README.md`
+- `handbook/departments/strategy/automation.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
 - нет

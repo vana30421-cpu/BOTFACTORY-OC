@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/dev/deploy-runner-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 356
+- Проверено строк: 194
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/departments/security/mission.md`
-- `scripts/ai_hr_cycle.py`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/departments/security/standards.md`
+- `scripts/main_syntax_check.py`
 
 ## Замечания
 - нет

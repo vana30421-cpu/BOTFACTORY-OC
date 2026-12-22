@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/qa/web-parity-live-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 5
-- Проверено строк: 433
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/speed-x2-and-understanding.md`
-- `handbook/departments/hardware/examples/test-plan-example.md`
-- `handbook/departments/product/workflows.md`
-- `runtime/companyos/cli.py`
+- `ai/rules/subscriptions-every-cycle.md`
+- `handbook/departments/hardware/playbooks.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `runtime/companyos/memory/scratch.py`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 155
+- Проверено строк: 132
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ml-engineer-agent.md`
-- `ai/audits/2026-12-18-day-weekly-report.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/legal/vision.md`
-- `handbook/departments/strategy/automation.md`
-- `scripts/security_gate_scan.py`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `handbook/departments/data/vision.md`
+- `handbook/departments/marketing/dashboards.md`
+- `handbook/departments/strategy/idea-validation.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
 - нет

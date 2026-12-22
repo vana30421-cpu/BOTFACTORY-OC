@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hr/recruiting-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 114
-- Найдено замечаний: 1
+- Проверено строк: 113
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/software-architect.md`
-- `ai/memory/growth/stub-trend.json`
-- `handbook/departments/documentation/quality-gates.md`
-- `handbook/departments/post-launch/mission.md`
-- `handbook/templates/department-template/examples/README.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/memory/knowledge-base.md`
+- `handbook/departments/documentation/standards.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `handbook/templates/department-template/roles.md`
+- `starter-kits/robotics/agents.md`
 
 ## Замечания
-- ai/memory/growth/stub-trend.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hr/recruiting-agent

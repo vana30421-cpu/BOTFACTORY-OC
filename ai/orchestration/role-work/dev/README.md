@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 6
-- Проверено строк: 374
-- Найдено замечаний: 0
+- Проверено строк: 1333
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/legal/automation.md`
-- `handbook/departments/security/examples/threat-model-example.md`
-- `runtime/tests/test_spawner.py`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/departments/security/roles.md`
+- `scripts/dept_runner.py`
 
 ## Замечания
-- нет
+- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: dev/README

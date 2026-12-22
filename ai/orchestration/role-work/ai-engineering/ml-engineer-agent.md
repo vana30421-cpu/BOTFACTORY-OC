@@ -1,19 +1,19 @@
 # Роль: ai-engineering/ml-engineer-agent
 
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
-- Строк в роли: 70
+- Строк в роли: 71
 - Проверено файлов: 6
-- Проверено строк: 157
+- Проверено строк: 188
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/qa/PROMPT.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/departments/sales/channels.md`
-- `runtime/companyos/registry/__init__.py`
+- `.github/SECURITY.md`
+- `ai/agents/qa/README.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/investor-relations/README.md`
+- `handbook/departments/sales/metrics.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

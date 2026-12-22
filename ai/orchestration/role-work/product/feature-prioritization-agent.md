@@ -2,18 +2,17 @@
 
 - Файл роли: `ai/agents/product/feature-prioritization-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 69
+- Проверено файлов: 5
+- Проверено строк: 246
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/ai-hiring-every-cycle.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/product/examples/README.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `tools/speed-log.cjs`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `handbook/departments/finance/quality-gates.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/from-buffy/sura-app.md`
 
 ## Замечания
 - нет

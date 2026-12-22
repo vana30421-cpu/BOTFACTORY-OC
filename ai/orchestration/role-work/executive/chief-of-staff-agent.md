@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 145
+- Проверено строк: 95
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/deploy-runner-agent.md`
-- `ai/memory/brain/index.json`
-- `handbook/departments/design/vision.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `handbook/governance/decision-framework.md`
-- `starter-kits/edtech/agents.md`
+- `ai/memory/brain/mistakes.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/governance/universal-output-format.md`
+- `starter-kits/enterprise-b2b/agents.md`
 
 ## Замечания
 - нет

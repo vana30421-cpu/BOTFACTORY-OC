@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 142
+- Проверено строк: 454
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/api-documentation-agent.md`
-- `ai/memory/deploys/README.md`
-- `handbook/departments/devops/sops.md`
-- `handbook/departments/post-launch/analytics.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `starter-kits/fintech/standards.md`
+- `ai/memory/growth/2026-12-18.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `starter-kits/healthtech/standards.md`
 
 ## Замечания
 - нет

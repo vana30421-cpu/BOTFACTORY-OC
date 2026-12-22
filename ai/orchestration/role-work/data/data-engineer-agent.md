@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 328
-- Найдено замечаний: 0
+- Проверено строк: 307
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/investor-relations/metrics.md`
-- `handbook/departments/sales/psychology.md`
-- `runtime/tests/support.py`
+- `.github/workflows/marketing-daily.yml`
+- `ai/agents/research/PROMPT.md`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/investor-relations/review-process.md`
+- `handbook/departments/sales/vision.md`
+- `runtime/tests/test_providers.py`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: data/data-engineer-agent

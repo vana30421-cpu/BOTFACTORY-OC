@@ -3,16 +3,16 @@
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 5
-- Проверено строк: 296
+- Проверено строк: 213
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/customer-journey-agent.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/hr/examples/scorecard-example.md`
-- `handbook/departments/research/sops.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `handbook/departments/ai-engineering/evaluation-and-testing.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/departments/research/workflows.md`
+- `runtime/companyos/providers/openai.py`
 
 ## Замечания
 - нет

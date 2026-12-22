@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 804
+- Проверено строк: 218
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `README.md`
-- `ai/agents/security/security-gate-agent.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/departments/security/organization.md`
-- `scripts/ai_mode_cycle.py`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/legal/principles.md`
+- `handbook/departments/security/templates/README.md`
+- `scripts/miniapp_smoke.py`
 
 ## Замечания
 - нет
