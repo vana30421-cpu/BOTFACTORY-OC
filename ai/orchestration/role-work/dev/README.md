@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 7
-- Проверено строк: 228
+- Проверено строк: 121
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/executive/chief-designer-agent.md`
-- `handbook/departments/devops/playbooks.md`
-- `handbook/departments/post-launch/automation.md`
-- `handbook/playbooks/running-a-sprint.md`
-- `starter-kits/healthtech/workflows.md`
+- `ai/agents/ai-engineering/README.md`
+- `ai/audits/2026-12-18-day-adapters.md`
+- `ai/work/2026-12-22/executive/cro-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/post-launch/organization.md`
+- `handbook/templates/documents/adr.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
 - нет

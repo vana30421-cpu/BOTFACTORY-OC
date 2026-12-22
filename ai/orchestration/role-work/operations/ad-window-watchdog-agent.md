@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/ad-window-watchdog-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 6
-- Проверено строк: 258
+- Проверено строк: 122
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cycle-metric.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
-- `handbook/departments/hardware/review-process.md`
-- `handbook/departments/research/opportunity-scoring.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/orchestration/data-digest.md`
+- `handbook/company/mission.md`
+- `handbook/departments/hr/examples/scorecard-example.md`
+- `handbook/departments/sales/dashboards.md`
+- `runtime/tests/test_ai_mode_state.py`
 
 ## Замечания
 - нет

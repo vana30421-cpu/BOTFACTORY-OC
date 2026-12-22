@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
 - Проверено файлов: 7
-- Проверено строк: 237
+- Проверено строк: 319
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-gate-agent.md`
-- `ai/memory/deploys/2026-12-22.md`
-- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/post-launch/vision.md`
-- `plans/from-buffy/full-bot-audit.md`
-- `tools/ceo-gate.cjs`
+- `ai/memory/growth/2026-12-20-2255.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `handbook/departments/finance/examples/budget-variance-example.md`
+- `handbook/departments/product/requirements.md`
+- `runtime/companyos/errors.py`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

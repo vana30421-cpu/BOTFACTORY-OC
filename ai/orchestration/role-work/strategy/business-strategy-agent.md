@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/strategy/business-strategy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 76
+- Проверено строк: 86
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/design/interaction-designer-agent.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `handbook/departments/strategy/mission.md`
-- `starter-kits/consumer-app/agents.md`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/governance/earn-sprint-2026-12-18.md`
+- `starter-kits/enterprise-b2b/standards.md`
 
 ## Замечания
 - нет

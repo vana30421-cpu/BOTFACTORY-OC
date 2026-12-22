@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 166
+- Проверено строк: 272
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `handbook/templates/documents/meeting-notes.md`
-- `tasks/active/AUTO-devops.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `plans/from-buffy/morning-20261219.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

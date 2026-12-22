@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
 - Строк в роли: 9
 - Проверено файлов: 7
-- Проверено строк: 104
+- Проверено строк: 201
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `starter-kits/embedded/getting-started.md`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/post-launch/analytics.md`
+- `handbook/templates/department-template/README.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
 - нет

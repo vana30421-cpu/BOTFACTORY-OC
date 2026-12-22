@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/speed-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 7
-- Проверено строк: 133
+- Проверено строк: 195
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router.md`
-- `ai/audits/2026-12-18-night-batch2.md`
-- `ai/work/2026-12-22/executive/release-gate.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/post-launch/incident-response.md`
-- `handbook/templates/department-template/organization.md`
-- `starter-kits/research-lab/standards.md`
+- `ai/agents/customer-success/README.md`
+- `ai/audits/2026-12-18-night-batch8.md`
+- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
+- `handbook/departments/documentation/tools.md`
+- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

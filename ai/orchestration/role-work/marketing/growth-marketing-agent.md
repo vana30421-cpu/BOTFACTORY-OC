@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 317
+- Проверено строк: 131
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/orchestration/README.md`
-- `ai/work/2026-12-22/security/security-architect-agent.md`
-- `handbook/departments/hardware/playbooks.md`
-- `handbook/departments/research/innovation-framework.md`
-- `runtime/companyos/orchestration/context.py`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `findings/findings.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/departments/sales/automation.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

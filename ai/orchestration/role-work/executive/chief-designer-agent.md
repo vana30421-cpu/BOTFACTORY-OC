@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 152
+- Проверено строк: 73
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/brain/retro.md`
-- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/post-launch/standards.md`
-- `handbook/workflows/sdlc.md`
-- `tasks/active/AUTO-post-launch.md`
+- `ai/memory/decisions/2026-12-21.md`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `handbook/departments/engineering/technical-debt-policy.md`
+- `handbook/departments/product/dashboards.md`
+- `plans/from-buffy/sura-offline-db.md`
+- `tools/log-deploy.sh`
 
 ## Замечания
 - нет

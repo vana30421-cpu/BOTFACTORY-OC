@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 6
-- Проверено строк: 417
+- Проверено строк: 108
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/speed-plus10-every-15min.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/departments/security/checklists/security-review-checklist.md`
-- `scripts/ai_mode_cycle.py`
+- `ai/rules/subscriptions-every-cycle.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/departments/strategy/business-model.md`
+- `starter-kits/climate-tech/getting-started.md`
 
 ## Замечания
 - нет

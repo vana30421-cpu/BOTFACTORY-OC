@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/chief-legal-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 195
-- Найдено замечаний: 0
+- Проверено строк: 231
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/company-memory.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/post-launch/support.md`
-- `plans/creator-improvements.md`
-- `tasks/active/AUTO-product.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
+- `handbook/departments/engineering/templates/README.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `plans/from-buffy/sura-video-spec-2.md`
+- `tools/marketing-daily.cjs`
 
 ## Замечания
-- нет
+- tools/marketing-daily.cjs: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/chief-legal-officer-agent

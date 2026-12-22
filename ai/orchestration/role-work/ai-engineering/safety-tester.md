@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 7
 - Проверено файлов: 7
-- Проверено строк: 129
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/departments/strategy/unit-economics.md`
-- `starter-kits/drone/workflows.md`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/playbooks/fundraising.md`
+- `starter-kits/healthtech/workflows.md`
 
 ## Замечания
 - нет

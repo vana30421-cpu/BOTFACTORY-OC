@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 345
+- Проверено строк: 113
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/sales/PROMPT.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/guides/company-building-guide.md`
-- `starter-kits/fintech/README.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
+- `handbook/departments/devops/principles.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `handbook/templates/department-template/mission.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
 - нет

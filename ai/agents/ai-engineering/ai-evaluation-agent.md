@@ -66,3 +66,4 @@ Prove AI quality, safety, and cost before anything ships, and gate releases.
 ## 11. Review requirements
 
 Reports to the CTO; blocks cannot be silently overridden ([security-reviewer](../../orchestration/security-reviewer.md) model applies).
+- Улучшение 2026-12-23 01:46 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.

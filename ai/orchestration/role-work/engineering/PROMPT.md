@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 7
-- Проверено строк: 156
+- Проверено строк: 218
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-expansion-agent.md`
-- `ai/audits/2026-12-18-night-summary.md`
-- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `handbook/templates/department-template/templates/README.md`
-- `starter-kits/saas/agents.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/hr/recruiting-agent.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

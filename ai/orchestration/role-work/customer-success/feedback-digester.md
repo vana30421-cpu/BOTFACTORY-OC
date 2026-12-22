@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester.md`
 - Строк в роли: 7
 - Проверено файлов: 7
-- Проверено строк: 254
-- Найдено замечаний: 0
+- Проверено строк: 123
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `handbook/departments/design/mission.md`
-- `handbook/departments/marketing/workflows.md`
-- `handbook/governance/communication-rules.md`
-- `starter-kits/edtech/workflows.md`
+- `.github/workflows/marketing-daily.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/operations/vision.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `starter-kits/marketplace/agents.md`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/feedback-digester

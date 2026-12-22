@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/hardware/electrical-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 134
-- Найдено замечаний: 1
+- Проверено файлов: 6
+- Проверено строк: 531
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/copy-final-check-agent.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/product/mission.md`
-- `plans/from-buffy/sura-video-spec-2.md`
-- `tools/feature-log.cjs`
+- `ai/memory/knowledge-base.md`
+- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `runtime/companyos/orchestration/orchestrator.py`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hardware/electrical-engineer-agent

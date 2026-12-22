@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 137
+- Проверено строк: 85
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/legal/roles.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/ai-startup/agents.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/marketing/mission.md`
+- `handbook/departments/strategy/templates/README.md`
+- `starter-kits/edtech/standards.md`
 
 ## Замечания
 - нет

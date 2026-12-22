@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/project-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 341
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/security-text-guard.md`
-- `ai/orchestration/creator2-base.md`
-- `docs/INFRASTRUCTURE.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/departments/research/quality-gates.md`
-- `runtime/companyos/orchestration/selector.py`
+- `ai/orchestration/fon-15min.md`
+- `handbook/company/vision.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/departments/sales/methodology.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет

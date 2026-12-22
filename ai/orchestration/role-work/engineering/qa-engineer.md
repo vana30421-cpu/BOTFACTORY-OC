@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 197
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/accessibility-agent.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `handbook/templates/documents/okr.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/memory/brain/ideas.md`
+- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
+- `handbook/departments/engineering/organization.md`
+- `handbook/departments/post-launch/tools.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/ops/README.md`
 - Строк в роли: 5
 - Проверено файлов: 6
-- Проверено строк: 298
+- Проверено строк: 351
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
-- `ai/orchestration/fon-15min.md`
-- `handbook/company/mission.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/research/sops.md`
-- `runtime/companyos/providers/anthropic.py`
+- `ai/orchestration/memory-manager.md`
+- `handbook/departments/ai-engineering/automation.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/departments/sales/principles.md`
+- `runtime/tests/test_registry.py`
 
 ## Замечания
 - нет

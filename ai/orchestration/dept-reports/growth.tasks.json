@@ -1,10 +1,10 @@
 {
- "at": "2026-12-22T22:16+03:00",
+ "at": "2026-12-23T01:46+03:00",
  "department": "growth",
  "ok": true,
  "roles": 2,
  "roles_ok": 2,
- "found": 2,
+ "found": 1,
  "files_changed": 2,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "growth/retention-analyst-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/growth/retention-analyst-agent.md"
   }
  ]

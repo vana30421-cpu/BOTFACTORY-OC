@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/api-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 141
+- Проверено строк: 150
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/support-agent.md`
-- `ai/audits/2026-12-18-redesign-security.md`
-- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `handbook/templates/department-template/vision.md`
-- `starter-kits/saas/standards.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `handbook/departments/engineering/dashboards.md`
+- `handbook/departments/post-launch/standards.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

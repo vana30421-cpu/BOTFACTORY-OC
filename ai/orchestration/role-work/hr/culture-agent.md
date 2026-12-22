@@ -2,19 +2,18 @@
 
 - Файл роли: `ai/agents/hr/culture-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 500
+- Проверено файлов: 6
+- Проверено строк: 437
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-engineer.md`
-- `ai/memory/lessons-learned.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `handbook/departments/finance/quality-gates.md`
-- `handbook/departments/product/review-process.md`
-- `runtime/README.md`
-- `tools/memory-update.cjs`
+- `ai/memory/metrics/2026-12-18.md`
+- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/research/mission.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

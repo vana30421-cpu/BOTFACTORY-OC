@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 7
-- Проверено строк: 140
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/ai-mode-cycle.yml`
-- `ai/agents/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/marketing/roles.md`
-- `handbook/departments/strategy/tools.md`
-- `starter-kits/drone/standards.md`
+- `.github/workflows/button-smoke-15min.yml`
+- `ai/agents/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/operations/organization.md`
+- `handbook/playbooks/README.md`
+- `starter-kits/healthtech/agents.md`
 
 ## Замечания
 - нет

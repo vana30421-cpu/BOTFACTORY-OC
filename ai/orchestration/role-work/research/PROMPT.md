@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 1257
-- Найдено замечаний: 1
+- Проверено строк: 85
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/legal/automation.md`
-- `handbook/departments/security/quality-gates.md`
-- `scripts/dept_runner.py`
+- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/legal/templates/README.md`
+- `handbook/departments/strategy/metrics.md`
+- `starter-kits/developer-tools/agents.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: research/PROMPT

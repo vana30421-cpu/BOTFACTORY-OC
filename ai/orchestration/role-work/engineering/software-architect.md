@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 202
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/legal/ip-patent-agent.md`
-- `handbook/departments/engineering/checklists/code-review-checklist.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `handbook/templates/documents/qbr.md`
-- `tasks/active/AUTO-growth.md`
+- `ai/memory/brain/mistakes.md`
+- `ai/work/2026-12-22/operations/process-optimization-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/post-launch/workflows.md`
+- `plans/from-buffy/pending-creator-tasks.md`
+- `tools/db-integrity.cjs`
 
 ## Замечания
 - нет

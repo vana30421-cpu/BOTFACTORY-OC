@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/post-launch/api-compatibility-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 477
+- Проверено строк: 374
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/retention-analyst-agent.md`
-- `ai/orchestration/memory-manager.md`
-- `handbook/departments/README.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/departments/research/vision.md`
-- `runtime/companyos/registry/capabilities.py`
+- `ai/orchestration/qa-reviewer.md`
+- `handbook/departments/ai-engineering/evaluation-and-testing.md`
+- `handbook/departments/hr/workflows.md`
+- `handbook/departments/sales/sops.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

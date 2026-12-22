@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/marketing/brand-communications-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 349
+- Проверено строк: 234
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/memory/session-memory.md`
-- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/research/first-principles.md`
-- `runtime/companyos/orchestration/agent_map.py`
+- `ai/orchestration/approval-engine.md`
+- `docs/INFRASTRUCTURE.md`
+- `handbook/departments/hr/automation.md`
+- `handbook/departments/sales/README.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

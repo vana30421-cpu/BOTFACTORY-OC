@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/README.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 645
+- Проверено строк: 293
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cto-agent.md`
-- `ai/orchestration/ai-operating-modes.md`
-- `ai/work/2026-12-22/security/vulnerability-management-agent.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/research/mission.md`
-- `runtime/companyos/orchestration/orchestrator.py`
+- `ai/orchestration/creator2-base.md`
+- `handbook/company/README.md`
+- `handbook/departments/hr/examples/interview-debrief-example.md`
+- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
+- `runtime/tests/test_agent_map.py`
 
 ## Замечания
 - нет

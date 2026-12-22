@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 332
+- Проверено строк: 105
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/README.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/departments/sales/vision.md`
-- `runtime/tests/test_scheduler.py`
+- `ai/rules/speed-plus10-every-15min.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/departments/security/vision.md`
+- `starter-kits/ai-startup/getting-started.md`
 
 ## Замечания
 - нет

@@ -1,41 +1,41 @@
-# AUTO post-launch — задачи на 22.12.2026 22:16 МСК
+# AUTO post-launch — задачи на 23.12.2026 01:46 МСК
 
-- [ ] api-compatibility-agent: Действие (22.12, 22:16) api-compatibility-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+- [ ] api-compatibility-agent: Действие (23.12, 01:46) api-compatibility-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- [ ] bug-triage-agent: Действие (22.12, 22:16) bug-triage-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
+- [ ] bug-triage-agent: Действие (23.12, 01:46) bug-triage-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
-- [ ] casino-live-check-agent: Действие (22.12, 22:16) casino-live-check-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- [ ] casino-live-check-agent: Действие (23.12, 01:46) casino-live-check-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- [ ] casino-stub-remover: Действие (22.12, 22:16) casino-stub-remover: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- [ ] casino-stub-remover: Действие (23.12, 01:46) casino-stub-remover: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
-- [ ] database-maintenance-agent: Действие (22.12, 22:16) database-maintenance-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
+- [ ] database-maintenance-agent: Действие (23.12, 01:46) database-maintenance-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
-- [ ] dependency-update-agent: Действие (22.12, 22:16) dependency-update-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
+- [ ] dependency-update-agent: Действие (23.12, 01:46) dependency-update-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
-- [ ] documentation-maintenance-agent: Действие (22.12, 22:16) documentation-maintenance-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
+- [ ] documentation-maintenance-agent: Действие (23.12, 01:46) documentation-maintenance-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/documentation-maintenance-agent.md`
-- [ ] infrastructure-health-agent: Действие (22.12, 22:16) infrastructure-health-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- [ ] infrastructure-health-agent: Действие (23.12, 01:46) infrastructure-health-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
-- [ ] maintenance-manager: Действие (22.12, 22:16) maintenance-manager: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- [ ] maintenance-manager: Действие (23.12, 01:46) maintenance-manager: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- [ ] performance-monitoring-agent: Действие (22.12, 22:16) performance-monitoring-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- [ ] performance-monitoring-agent: Действие (23.12, 01:46) performance-monitoring-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
-- [ ] regression-agent: Действие (22.12, 22:16) regression-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- [ ] regression-agent: Действие (23.12, 01:46) regression-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/regression-agent.md`
-- [ ] security-patch-agent: Действие (22.12, 22:16) security-patch-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/regression-agent.md`
+- [ ] security-patch-agent: Действие (23.12, 01:46) security-patch-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/security-patch-agent.md`
-- [ ] technical-debt-agent: Действие (22.12, 22:16) technical-debt-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
+  - файл: `ai/work/2026-12-23/post-launch/security-patch-agent.md`
+- [ ] technical-debt-agent: Действие (23.12, 01:46) technical-debt-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.
   - срок: следующий цикл (post-launch)
-  - файл: `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+  - файл: `ai/work/2026-12-23/post-launch/technical-debt-agent.md`

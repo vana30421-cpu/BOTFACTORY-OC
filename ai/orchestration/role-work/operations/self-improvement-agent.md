@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/self-improvement-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 6
-- Проверено строк: 421
+- Проверено строк: 171
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/stub-hunter.md`
-- `ai/orchestration/data-digest.md`
-- `findings/README.md`
-- `handbook/departments/hardware/tools.md`
-- `handbook/departments/research/research-ethics.md`
-- `runtime/companyos/orchestration/spawner.py`
+- `ai/orchestration/goal-keeper.md`
+- `handbook/departments/README.md`
+- `handbook/departments/hr/principles.md`
+- `handbook/departments/sales/metrics.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

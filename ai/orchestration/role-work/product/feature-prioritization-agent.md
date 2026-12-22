@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/product/feature-prioritization-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 231
+- Проверено строк: 91
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/cofounder-standard.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/departments/sales/review-process.md`
-- `runtime/tests/test_memory.py`
+- `ai/rules/retro-every-15min.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/investor-relations/tools.md`
+- `handbook/departments/security/review-process.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
 - нет

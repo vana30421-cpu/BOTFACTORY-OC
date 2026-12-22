@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 6
-- Проверено строк: 86
+- Проверено строк: 76
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/cost-watch-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `handbook/departments/customer-success/sops.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/departments/security/roles.md`
-- `scripts/main_syntax_check.py`
+- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/legal/vision.md`
+- `handbook/departments/strategy/organization.md`
+- `starter-kits/developer-tools/standards.md`
 
 ## Замечания
 - нет

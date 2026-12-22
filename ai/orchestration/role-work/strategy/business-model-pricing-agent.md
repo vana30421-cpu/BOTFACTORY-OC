@@ -9,11 +9,11 @@
 
 ## Проверенные файлы
 - `ai/agents/product/customer-journey-agent.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/marketing/automation.md`
-- `handbook/departments/strategy/metrics.md`
-- `starter-kits/consumer-app/README.md`
+- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/marketing/standards.md`
+- `handbook/governance/definition-of-done.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
 
 ## Замечания
 - нет

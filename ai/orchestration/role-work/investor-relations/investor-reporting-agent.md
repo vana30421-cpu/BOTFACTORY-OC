@@ -2,19 +2,18 @@
 
 - Файл роли: `ai/agents/investor-relations/investor-reporting-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 379
+- Проверено файлов: 6
+- Проверено строк: 243
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/memory/project-context-cache.md`
-- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
-- `handbook/departments/finance/workflows.md`
-- `handbook/departments/product/vision.md`
-- `runtime/companyos/memory/filestore.py`
-- `tools/subs-report.cjs`
+- `ai/memory/request-ledger.schema.json`
+- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
+- `handbook/departments/hardware/roles.md`
+- `handbook/departments/research/review-process.md`
+- `runtime/companyos/registry/__init__.py`
 
 ## Замечания
 - нет

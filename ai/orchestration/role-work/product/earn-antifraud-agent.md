@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 6
-- Проверено строк: 298
-- Найдено замечаний: 0
+- Проверено строк: 556
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/investor-reporting-agent.md`
-- `ai/rules/claude-code-mode.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/investor-relations/agents.md`
-- `handbook/departments/sales/psychology.md`
-- `runtime/tests/test_graph.py`
+- `ai/rules/quiet-mode.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/investor-relations/standards.md`
+- `handbook/departments/security/principles.md`
+- `scripts/role_cycle.py`
 
 ## Замечания
-- нет
+- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: product/earn-antifraud-agent

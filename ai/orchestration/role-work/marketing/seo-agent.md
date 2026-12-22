@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 357
-- Найдено замечаний: 1
+- Проверено строк: 389
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cro-agent.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/security/security-gate-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/departments/research/metrics.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `ai/orchestration/coordinator.md`
+- `handbook/README.md`
+- `handbook/departments/hr/decision-frameworks.md`
+- `handbook/departments/sales/channels.md`
+- `runtime/tests/support.py`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: marketing/seo-agent

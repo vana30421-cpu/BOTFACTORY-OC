@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 73
 - Проверено файлов: 7
-- Проверено строк: 132
+- Проверено строк: 133
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/SECURITY.md`
-- `ai/agents/qa/README.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `handbook/departments/strategy/startup-lifecycle.md`
-- `starter-kits/drone/agents.md`
+- `.github/SUPPORT.md`
+- `ai/agents/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/guides/onboarding-paths.md`
+- `starter-kits/gaming/workflows.md`
 
 ## Замечания
 - нет

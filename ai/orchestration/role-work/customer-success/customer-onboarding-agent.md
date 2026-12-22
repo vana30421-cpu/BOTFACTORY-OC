@@ -1,20 +1,20 @@
 # Роль: customer-success/customer-onboarding-agent
 
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
-- Строк в роли: 67
+- Строк в роли: 68
 - Проверено файлов: 7
-- Проверено строк: 90
+- Проверено строк: 97
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/marketing/vision.md`
-- `handbook/governance/autonomous-performance-standard.md`
-- `starter-kits/edtech/standards.md`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/operations/templates/README.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/hardware/mechanical-engineer-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 7
-- Проверено строк: 205
-- Найдено замечаний: 1
+- Проверено файлов: 6
+- Проверено строк: 388
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/mobile-engineer.md`
-- `ai/memory/growth/stub-trend.json`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `handbook/departments/finance/organization.md`
-- `handbook/departments/product/principles.md`
-- `plans/full-bot-audit.md`
-- `tools/legal-links.cjs`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/departments/research/ideation.md`
+- `runtime/companyos/orchestration/reviewer.py`
 
 ## Замечания
-- ai/memory/growth/stub-trend.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hardware/mechanical-engineer-agent

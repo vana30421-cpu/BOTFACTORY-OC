@@ -1,11 +1,11 @@
 # Отчёт департамента executive
 
-- Время (МСК): 2026-12-22 22:16
+- Время (МСК): 2026-12-23 01:46
 - Роль-файлов: 23
 - Ролей OK: 23/23
-- Проверено файлов: 161
-- Проверено строк: 5443
-- Замечаний: 0
+- Проверено файлов: 159
+- Проверено строк: 6280
+- Замечаний: 2
 - Артефактов ролей: 23
 
 ## Роли
@@ -16,11 +16,11 @@
 - cfo-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/cfo-agent.md`
 - chief-data-officer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/chief-data-officer-agent.md`
 - chief-designer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/chief-designer-agent.md`
-- chief-legal-officer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/chief-legal-officer-agent.md`
+- chief-legal-officer-agent: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/executive/chief-legal-officer-agent.md`
 - chief-of-staff-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/chief-of-staff-agent.md`
 - chief-people-officer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/chief-people-officer-agent.md`
 - chief-scientist-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/chief-scientist-agent.md`
-- chief-security-officer-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/chief-security-officer-agent.md`
+- chief-security-officer-agent: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/executive/chief-security-officer-agent.md`
 - cmo-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/cmo-agent.md`
 - coo-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/coo-agent.md`
 - cpo-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/cpo-agent.md`
@@ -30,8 +30,8 @@
 - decision-office: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/decision-office.md`
 - legal-links: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/legal-links.md`
 - release-gate: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/release-gate.md`
-- security-text-guard: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/security-text-guard.md`
-- stub-hunter: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/executive/stub-hunter.md`
+- security-text-guard: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/security-text-guard.md`
+- stub-hunter: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/executive/stub-hunter.md`
 
 ## Итог цикла
-Департамент executive: отработало ролей 23/23, проверено файлов 161, замечаний 0.
+Департамент executive: отработало ролей 23/23, проверено файлов 159, замечаний 2.

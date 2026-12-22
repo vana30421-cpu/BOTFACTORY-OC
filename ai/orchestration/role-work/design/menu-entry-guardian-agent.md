@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/menu-entry-guardian-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 7
-- Проверено строк: 225
+- Проверено строк: 297
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/operations/templates/README.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `starter-kits/gaming/getting-started.md`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
+- `handbook/departments/devops/tools.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `handbook/templates/department-template/sops.md`
+- `tasks/README.md`
 
 ## Замечания
 - нет

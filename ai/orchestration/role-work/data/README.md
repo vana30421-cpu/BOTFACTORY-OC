@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
 - Проверено файлов: 7
-- Проверено строк: 174
+- Проверено строк: 162
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `handbook/governance/quality-gates.md`
-- `starter-kits/enterprise-b2b/agents.md`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `handbook/departments/devops/metrics.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `handbook/templates/department-template/dashboards.md`
+- `starter-kits/research-lab/workflows.md`
 
 ## Замечания
 - нет

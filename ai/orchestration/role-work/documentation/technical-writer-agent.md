@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/documentation/technical-writer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 134
+- Проверено строк: 1052
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach.md`
-- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/post-launch/organization.md`
-- `handbook/templates/department-template/standards.md`
-- `starter-kits/saas/README.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `handbook/departments/engineering/checklists/README.md`
+- `handbook/departments/post-launch/rollback.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

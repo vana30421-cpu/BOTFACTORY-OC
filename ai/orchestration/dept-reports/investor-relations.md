@@ -1,19 +1,19 @@
 # Отчёт департамента investor-relations
 
-- Время (МСК): 2026-12-22 22:16
+- Время (МСК): 2026-12-23 01:46
 - Роль-файлов: 5
 - Ролей OK: 5/5
-- Проверено файлов: 35
-- Проверено строк: 1312
+- Проверено файлов: 30
+- Проверено строк: 1398
 - Замечаний: 0
 - Артефактов ролей: 5
 
 ## Роли
-- PROMPT: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/investor-relations/PROMPT.md`
-- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/investor-relations/README.md`
-- board-governance-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/investor-relations/board-governance-agent.md`
-- cap-table-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/investor-relations/cap-table-agent.md`
-- investor-reporting-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/investor-relations/investor-reporting-agent.md`
+- PROMPT: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/PROMPT.md`
+- README: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/README.md`
+- board-governance-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/board-governance-agent.md`
+- cap-table-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/cap-table-agent.md`
+- investor-reporting-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/investor-relations/investor-reporting-agent.md`
 
 ## Итог цикла
-Департамент investor-relations: отработало ролей 5/5, проверено файлов 35, замечаний 0.
+Департамент investor-relations: отработало ролей 5/5, проверено файлов 30, замечаний 0.

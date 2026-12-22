@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 203
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/project-management-agent.md`
-- `ai/rules/subscriptions-every-cycle.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/investor-relations/vision.md`
-- `handbook/departments/security/mission.md`
-- `scripts/check-structure.py`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `starter-kits/consumer-app/getting-started.md`
 
 ## Замечания
 - нет

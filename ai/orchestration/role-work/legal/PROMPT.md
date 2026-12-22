@@ -2,19 +2,18 @@
 
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 7
-- Проверено строк: 267
+- Проверено файлов: 6
+- Проверено строк: 354
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cfo-agent.md`
-- `ai/memory/project-memory-template.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/product/workflows.md`
-- `runtime/companyos/memory/improvement.py`
-- `tools/velocity.cjs`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/security/penetration-testing-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/research/roles.md`
+- `runtime/companyos/registry/capabilities.py`
 
 ## Замечания
 - нет

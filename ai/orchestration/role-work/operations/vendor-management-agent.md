@@ -3,17 +3,17 @@
 - Файл роли: `ai/agents/operations/vendor-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 351
+- Проверено строк: 472
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/accounting-agent.md`
-- `ai/orchestration/execution-engine.md`
-- `handbook/README.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/departments/research/review-process.md`
-- `runtime/companyos/providers/__init__.py`
+- `ai/orchestration/live-check-playbook.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/hr/review-process.md`
+- `handbook/departments/sales/organization.md`
+- `runtime/tests/test_orchestrator.py`
 
 ## Замечания
 - нет

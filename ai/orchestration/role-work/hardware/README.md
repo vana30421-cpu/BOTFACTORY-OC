@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
-- Проверено файлов: 7
-- Проверено строк: 165
+- Проверено файлов: 6
+- Проверено строк: 307
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/cloud-engineer.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `ai/work/2026-12-22/product/mvp-planning-agent.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/product/metrics.md`
-- `plans/from-buffy/sura-offline-db.md`
-- `tools/endpoint-check.cjs`
+- `ai/memory/growth/velocity.json`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/departments/research/dashboards.md`
+- `runtime/companyos/orchestration/decomposer.py`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/velocity.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hardware/README

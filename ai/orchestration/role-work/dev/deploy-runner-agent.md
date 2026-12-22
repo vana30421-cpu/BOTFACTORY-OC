@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/dev/deploy-runner-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 7
-- Проверено строк: 148
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `handbook/departments/devops/quality-gates.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `starter-kits/iot/agents.md`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/work/2026-12-22/executive/cycle-metric.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `handbook/templates/documents/dpa.md`
+- `tasks/active/AUTO-executive.md`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 150
+- Проверено строк: 294
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cicd-engineer-agent.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/ops/cost-watch-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `plans/from-buffy/cloud-cycle.md`
-- `tasks/active/AUTO-strategy.md`
+- `ai/memory/deploys/2026-12-22.md`
+- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
+- `handbook/departments/finance/README.md`
+- `handbook/departments/product/metrics.md`
+- `rules/BUFFY-EGOR.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет
