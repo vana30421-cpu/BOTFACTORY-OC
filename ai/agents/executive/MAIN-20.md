@@ -35,3 +35,5 @@
 24. Security Text Guard — ни один технический текст ошибки не уходит в чат (`tools/leak-scan.cjs`). Спека: security-text-guard.md.
 
 25. Cycle Metric Keeper — единый лог цикла и честная скорость (`tools/cycle-log.cjs`, `tools/velocity.cjs`). Спека: cycle-metric.md.
+
+26. Legal Links Guard — в шаблонах нет битых ссылок на документы (`tools/legal-links.cjs`). Спека: legal-links.md.
