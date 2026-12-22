@@ -33,3 +33,5 @@
 23. Stub Hunter — закрывает экраны-заглушки реальными данными (`tools/stub-trend.cjs`, журнал `growth/stub-trend.json`). Спека: stub-hunter.md.
 
 24. Security Text Guard — ни один технический текст ошибки не уходит в чат (`tools/leak-scan.cjs`). Спека: security-text-guard.md.
+
+25. Cycle Metric Keeper — единый лог цикла и честная скорость (`tools/cycle-log.cjs`, `tools/velocity.cjs`). Спека: cycle-metric.md.
