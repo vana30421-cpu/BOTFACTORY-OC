@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 167
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/metrics.md`
 - `handbook/departments/product/checklists/launch-checklist.md`
 - `plans/from-buffy/creator-miniapp-test.md`
-- `tools/invoice-flows-check.cjs`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

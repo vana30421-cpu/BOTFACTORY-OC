@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 6
-- Проверено строк: 225
+- Проверено строк: 159
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/hardware/automation.md`
 - `handbook/departments/product/roadmap.md`
 - `plans/from-buffy/sura-ai-coach-transfer.md`
-- `tools/webhook-delivery-check.cjs`
+- `tools/velocity.cjs`
 
 ## Замечания
 - нет

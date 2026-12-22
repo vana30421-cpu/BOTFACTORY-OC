@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/post-launch/database-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 247
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/engineering/security-standards.md`
 - `handbook/departments/post-launch/technical-debt/README.md`
 - `handbook/templates/documents/qbr.md`
-- `tools/ceo-gate.cjs`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

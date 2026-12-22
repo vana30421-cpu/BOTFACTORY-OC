@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 154
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/playbooks.md`
 - `handbook/departments/product/decision-frameworks.md`
 - `plans/from-buffy/full-bot-audit.md`
-- `tools/log-deploy.sh`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 181
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/hardware/README.md`
 - `handbook/departments/product/requirements.md`
 - `plans/from-buffy/rule-many-features.md`
-- `tools/velocity.cjs`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

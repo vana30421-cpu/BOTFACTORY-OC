@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/web-login-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 6
-- Проверено строк: 171
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/hardware/agents.md`
 - `handbook/departments/product/review-process.md`
 - `plans/from-buffy/speed-brief.md`
-- `tools/web-login-check.cjs`
+- `tools/subs-report.cjs`
 
 ## Замечания
 - нет

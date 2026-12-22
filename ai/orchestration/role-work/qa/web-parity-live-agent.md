@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/web-parity-live-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 6
-- Проверено строк: 272
+- Проверено строк: 310
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/hardware/checklists/hardware-release-checklist.md`
 - `handbook/departments/product/roles.md`
 - `plans/from-buffy/sura-app.md`
-- `tools/widget-wm-check.cjs`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

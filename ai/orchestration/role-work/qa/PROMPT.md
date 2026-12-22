@@ -3,8 +3,8 @@
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 267
-- Найдено замечаний: 1
+- Проверено строк: 183
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
@@ -13,10 +13,10 @@
 - `handbook/departments/finance/principles.md`
 - `handbook/departments/product/discovery.md`
 - `plans/from-buffy/global-redesign.md`
-- `tools/marketing-daily.cjs`
+- `tools/legal-links.cjs`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: qa/PROMPT

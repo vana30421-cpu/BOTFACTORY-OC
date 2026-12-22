@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 178
+- Проверено строк: 166
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/engineering/templates/README.md`
 - `handbook/departments/post-launch/technical-debt/repayment-plan.md`
 - `handbook/templates/documents/sales-proposal.md`
-- `tools/check-mini-script.cjs`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
 - нет

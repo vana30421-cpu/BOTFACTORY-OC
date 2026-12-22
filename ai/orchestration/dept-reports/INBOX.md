@@ -1,4 +1,4 @@
-# Задачи департаментов на цикл 2026-12-22 16:00 МСК
+# Задачи департаментов на цикл 2026-12-22 16:30 МСК
 
 - [data/README] замечаний 1: .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
 - [design/design-system-agent] замечаний 1: .github/workflows/marketing-daily.yml: нет перевода строки в конце
@@ -15,5 +15,5 @@
 - [investor-relations/README] замечаний 1: ai/memory/growth/stub-trend.json: нет перевода строки в конце
 - [investor-relations/board-governance-agent] замечаний 1: ai/memory/growth/velocity.json: нет перевода строки в конце
 - [operations/telegram-tasks-agent] замечаний 1: ai/orchestration/ai-modes.config.json: нет перевода строки в конце
-- [qa/PROMPT] замечаний 1: tools/marketing-daily.cjs: нет перевода строки в конце
+- [qa/callback-live-checker-agent] замечаний 1: tools/marketing-daily.cjs: нет перевода строки в конце
 - [research/problem-discovery-agent] замечаний 1: plans/queue-1920.md: строка 12: пометка-заглушка TODO

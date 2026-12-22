@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 6
-- Проверено строк: 140
+- Проверено строк: 150
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/templates/README.md`
 - `handbook/departments/product/organization.md`
 - `plans/from-buffy/pending-creator-tasks.md`
-- `tools/speed-log.cjs`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

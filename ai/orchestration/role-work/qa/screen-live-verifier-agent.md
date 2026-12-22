@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 6
-- Проверено строк: 163
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/vision.md`
 - `handbook/departments/product/principles.md`
 - `plans/from-buffy/queue-1130.md`
-- `tools/subs-due.cjs`
+- `tools/speed-log.cjs`
 
 ## Замечания
 - нет

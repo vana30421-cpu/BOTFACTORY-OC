@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/README.md`
 - Строк в роли: 5
 - Проверено файлов: 6
-- Проверено строк: 152
+- Проверено строк: 144
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/quality-gates.md`
 - `handbook/departments/product/examples/README.md`
 - `plans/from-buffy/morning-20261219.md`
-- `tools/memory-update.cjs`
+- `tools/log-deploy.sh`
 
 ## Замечания
 - нет

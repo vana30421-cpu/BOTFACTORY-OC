@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/post-launch/casino-stub-remover.md`
 - Строк в роли: 16
 - Проверено файлов: 6
-- Проверено строк: 229
+- Проверено строк: 237
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/engineering/roles.md`
 - `handbook/departments/post-launch/support.md`
 - `handbook/templates/documents/prd.md`
-- `tools/callback-ack.cjs`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

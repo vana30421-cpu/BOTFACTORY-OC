@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 6
-- Проверено строк: 181
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/sops.md`
 - `handbook/departments/product/metrics.md`
 - `plans/from-buffy/night-20261219.md`
-- `tools/scan-placeholders.cjs`
+- `tools/next-fixes.cjs`
 
 ## Замечания
 - нет

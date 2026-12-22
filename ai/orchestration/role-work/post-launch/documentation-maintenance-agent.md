@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/post-launch/documentation-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 346
+- Проверено строк: 361
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/engineering/standards.md`
 - `handbook/departments/post-launch/technical-debt/policy.md`
 - `handbook/templates/documents/research-report.md`
-- `tools/check-casino-texts.cjs`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

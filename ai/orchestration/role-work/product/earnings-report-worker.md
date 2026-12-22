@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
 - Проверено файлов: 6
-- Проверено строк: 316
+- Проверено строк: 387
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/decision-frameworks.md`
 - `handbook/departments/product/analytics.md`
 - `plans/from-buffy/cloud-cycle.md`
-- `tools/dora.cjs`
+- `tools/db-integrity.cjs`
 
 ## Замечания
 - нет

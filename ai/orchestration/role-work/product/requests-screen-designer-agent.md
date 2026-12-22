@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 6
-- Проверено строк: 180
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/organization.md`
 - `handbook/departments/product/dashboards.md`
 - `plans/from-buffy/creator-test-analysis.md`
-- `tools/legal-links.cjs`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

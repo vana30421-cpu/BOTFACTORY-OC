@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/customer-journey-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 1142
+- Проверено строк: 1127
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/automation.md`
 - `handbook/departments/post-launch/workflows.md`
 - `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/db-backup.cjs`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

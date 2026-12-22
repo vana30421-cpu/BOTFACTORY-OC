@@ -3,8 +3,8 @@
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 6
-- Проверено строк: 191
-- Найдено замечаний: 0
+- Проверено строк: 277
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
@@ -13,10 +13,10 @@
 - `handbook/departments/finance/review-process.md`
 - `handbook/departments/product/examples/prd-example.md`
 - `plans/from-buffy/night-2026-12-20.md`
-- `tools/next-fixes.cjs`
+- `tools/marketing-daily.cjs`
 
 ## Замечания
-- нет
+- tools/marketing-daily.cjs: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: qa/callback-live-checker-agent

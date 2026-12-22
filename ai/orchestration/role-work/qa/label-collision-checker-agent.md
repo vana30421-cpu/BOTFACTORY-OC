@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/label-collision-checker-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 6
-- Проверено строк: 87
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/tools.md`
 - `handbook/departments/product/playbooks.md`
 - `plans/from-buffy/pending-testbot-version.md`
-- `tools/stub-trend.cjs`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет

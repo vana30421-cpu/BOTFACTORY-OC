@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
 - Проверено файлов: 6
-- Проверено строк: 138
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/agents.md`
 - `handbook/departments/post-launch/vision.md`
 - `plans/from-buffy/autonomous-queue.md`
-- `tools/cycle-proof.cjs`
+- `tools/cycle-fast-check.cjs`
 
 ## Замечания
 - нет

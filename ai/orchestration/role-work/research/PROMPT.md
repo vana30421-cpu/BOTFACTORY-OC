@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 5
-- Проверено строк: 70
+- Проверено файлов: 6
+- Проверено строк: 162
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,6 +13,7 @@
 - `handbook/departments/hardware/dashboards.md`
 - `handbook/departments/product/sops.md`
 - `plans/from-buffy/sura-offline-db.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 6
-- Проверено строк: 183
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/roles.md`
 - `handbook/departments/product/examples/user-story-example.md`
 - `plans/from-buffy/night-2026-12-21.md`
-- `tools/preflight-all.sh`
+- `tools/memory-update.cjs`
 
 ## Замечания
 - нет

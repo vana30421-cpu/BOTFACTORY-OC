@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/metrics-keeper-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 6
-- Проверено строк: 318
+- Проверено строк: 326
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/examples/runway-model-example.md`
 - `handbook/departments/product/checklists/README.md`
 - `plans/from-buffy/creator-improvements.md`
-- `tools/feature-log.cjs`
+- `tools/dora.cjs`
 
 ## Замечания
 - нет

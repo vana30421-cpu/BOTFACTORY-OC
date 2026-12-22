@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 6
-- Проверено строк: 140
+- Проверено строк: 116
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/standards.md`
 - `handbook/departments/product/mission.md`
 - `plans/from-buffy/pending-casino-template.md`
-- `tools/seed-earn-tasks.cjs`
+- `tools/preflight-all.sh`
 
 ## Замечания
 - нет

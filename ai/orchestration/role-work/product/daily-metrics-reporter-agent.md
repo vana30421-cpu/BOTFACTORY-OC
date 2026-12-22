@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
 - Проверено файлов: 6
-- Проверено строк: 301
+- Проверено строк: 224
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/checklists/monthly-close-checklist.md`
 - `handbook/departments/product/README.md`
 - `plans/from-buffy/botfactory-oc-protocol.md`
-- `tools/db-integrity.cjs`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

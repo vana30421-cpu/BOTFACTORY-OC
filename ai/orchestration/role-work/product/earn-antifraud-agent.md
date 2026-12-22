@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 6
-- Проверено строк: 220
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/dashboards.md`
 - `handbook/departments/product/agents.md`
 - `plans/from-buffy/casino-hub-spec.md`
-- `tools/deploy-staging.sh`
+- `tools/db-backup.cjs`
 
 ## Замечания
 - нет

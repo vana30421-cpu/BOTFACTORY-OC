@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 6
-- Проверено строк: 178
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/engineering/sops.md`
 - `handbook/departments/post-launch/technical-debt/metrics.md`
 - `handbook/templates/documents/release-checklist.md`
-- `tools/check-casino-games.cjs`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

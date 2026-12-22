@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/qa/screen-smoke-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 6
-- Проверено строк: 185
+- Проверено строк: 162
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -13,7 +13,7 @@
 - `handbook/departments/finance/workflows.md`
 - `handbook/departments/product/quality-gates.md`
 - `plans/from-buffy/quiet-mode.md`
-- `tools/subs-report.cjs`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет
