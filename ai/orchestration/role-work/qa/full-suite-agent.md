@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 7
-- Проверено строк: 118
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
-- `handbook/departments/devops/examples/pipeline-example.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `handbook/templates/documents/board-update.md`
-- `tasks/active/AUTO-ops.md`
+- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-23/engineering/api-architect.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/post-launch/mission.md`
+- `handbook/templates/documents/one-pager.md`
+- `tasks/active/T-002-creator-earn-fixes.md`
 
 ## Замечания
 - нет

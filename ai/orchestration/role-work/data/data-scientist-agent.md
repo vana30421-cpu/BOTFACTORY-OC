@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 401
+- Проверено строк: 222
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/product/workflows.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/executive/cycle-metric.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/finance/playbooks.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `runtime/companyos/purposes.py`
 
 ## Замечания
 - нет

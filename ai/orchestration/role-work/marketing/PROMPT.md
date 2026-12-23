@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 7
-- Проверено строк: 117
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/orchestration/data-digest.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249722.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/governance/definition-of-done.md`
-- `starter-kits/gaming/getting-started.md`
+- `ai/orchestration/documentation-reviewer.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/marketing/psychology.md`
+- `handbook/governance/universal-output-format.md`
+- `starter-kits/iot/agents.md`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 161
+- Проверено строк: 189
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/orchestration/fon-15min.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/marketing/principles.md`
-- `handbook/governance/many-features-rule.md`
-- `starter-kits/healthtech/agents.md`
+- `ai/orchestration/goal-keeper.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `handbook/departments/data/organization.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/guides/okrs.md`
+- `starter-kits/marketplace/README.md`
 
 ## Замечания
 - нет

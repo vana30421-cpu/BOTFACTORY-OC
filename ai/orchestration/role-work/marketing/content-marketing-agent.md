@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/marketing/content-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 182
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/coo-agent.md`
-- `ai/orchestration/execution-lifecycle.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/marketing/playbooks.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/healthtech/README.md`
+- `ai/orchestration/fon-15min.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/marketing/roles.md`
+- `handbook/guides/example-company.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

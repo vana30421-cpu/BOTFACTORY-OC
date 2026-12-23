@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 7
-- Проверено строк: 1309
-- Найдено замечаний: 1
+- Проверено строк: 165
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/inline-to-text-ui-agent.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
-- `findings/README.md`
-- `handbook/departments/hr/quality-gates.md`
-- `handbook/departments/sales/templates/README.md`
-- `scripts/dept_runner.py`
+- `ai/memory/department-memory.md`
+- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
+- `handbook/company/README.md`
+- `handbook/departments/hr/templates/README.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: engineering/release-deploy-agent

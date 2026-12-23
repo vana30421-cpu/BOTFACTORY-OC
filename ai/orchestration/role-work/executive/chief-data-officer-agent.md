@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/chief-data-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 164
+- Проверено строк: 410
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/PROMPT.md`
-- `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/product/customer-journey-agent.md`
-- `handbook/company/vision.md`
-- `handbook/departments/hr/workflows.md`
-- `handbook/departments/security/dashboards.md`
-- `scripts/speed_audit.py`
+- `ai/memory/growth/2026-12-18.md`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/investor-relations/dashboards.md`
+- `handbook/departments/security/principles.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/marketing/README.md`
 - Строк в роли: 16
 - Проверено файлов: 7
-- Проверено строк: 140
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-security-officer-agent.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/marketing/mission.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `starter-kits/gaming/standards.md`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/guides/README.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
 - нет

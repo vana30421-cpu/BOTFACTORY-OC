@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 7
-- Проверено строк: 200
+- Проверено строк: 310
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `runtime/companyos/memory/__init__.py`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/engineering/refactoring-agent.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/product/principles.md`
+- `runtime/companyos/observability/trace.py`
 
 ## Замечания
 - нет

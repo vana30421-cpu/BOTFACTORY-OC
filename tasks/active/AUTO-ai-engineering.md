@@ -1,53 +1,56 @@
-# AUTO ai-engineering — задачи на 23.12.2026 20:10 МСК
+# AUTO ai-engineering — задачи на 24.12.2026 00:56 МСК
 
-- [ ] ai-architect-agent: Действие (23.12, 20:10) ai-architect-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+- [ ] ai-architect-agent: Действие (24.12, 00:56) ai-architect-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- [ ] ai-evaluation-agent: Действие (23.12, 20:10) ai-evaluation-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
+- [ ] ai-evaluation-agent: Действие (24.12, 00:56) ai-evaluation-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
-- [ ] cost-watcher: Действие (23.12, 20:10) cost-watcher: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
+- [ ] cost-watcher: Действие (24.12, 00:56) cost-watcher: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
-- [ ] data-labeler: Действие (23.12, 20:10) data-labeler: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- [ ] data-labeler: Действие (24.12, 00:56) data-labeler: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/data-labeler.md`
-- [ ] dialog-designer: Действие (23.12, 20:10) dialog-designer: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- [ ] dialog-designer: Действие (24.12, 00:56) dialog-designer: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
-- [ ] eval-runner: Действие (23.12, 20:10) eval-runner: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
+- [ ] eval-runner: Действие (24.12, 00:56) eval-runner: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/eval-runner.md`
-- [ ] llm-engineer-agent: Действие (23.12, 20:10) llm-engineer-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/eval-runner.md`
+- [ ] llm-engineer-agent: Действие (24.12, 00:56) llm-engineer-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
-- [ ] ml-engineer-agent: Действие (23.12, 20:10) ml-engineer-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
+- [ ] ml-engineer-agent: Действие (24.12, 00:56) ml-engineer-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- [ ] model-router-w249725: Действие (23.12, 20:10) model-router-w249725: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
+- [ ] model-router-w249725: Действие (24.12, 00:56) model-router-w249725: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
-- [ ] model-router: Действие (23.12, 20:10) model-router: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
+- [ ] model-router-w249731: Действие (24.12, 00:56) model-router-w249731: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/model-router.md`
-- [ ] prompt-optimizer-w249721: Действие (23.12, 20:10) prompt-optimizer-w249721: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
+- [ ] model-router: Действие (24.12, 00:56) model-router: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- [ ] prompt-optimizer-w249722: Действие (23.12, 20:10) prompt-optimizer-w249722: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/model-router.md`
+- [ ] prompt-optimizer-w249721: Действие (24.12, 00:56) prompt-optimizer-w249721: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249722.md`
-- [ ] prompt-optimizer: Действие (23.12, 20:10) prompt-optimizer: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
+- [ ] prompt-optimizer-w249722: Действие (24.12, 00:56) prompt-optimizer-w249722: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
-- [ ] rag-builder: Действие (23.12, 20:10) rag-builder: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
+- [ ] prompt-optimizer: Действие (24.12, 00:56) prompt-optimizer: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/rag-builder.md`
-- [ ] safety-tester-w249722: Действие (23.12, 20:10) safety-tester-w249722: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
+- [ ] rag-builder: Действие (24.12, 00:56) rag-builder: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- [ ] safety-tester-w249729: Действие (23.12, 20:10) safety-tester-w249729: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- [ ] safety-tester-w249722: Действие (24.12, 00:56) safety-tester-w249722: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- [ ] safety-tester: Действие (23.12, 20:10) safety-tester: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - файл: `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
+- [ ] safety-tester-w249729: Действие (24.12, 00:56) safety-tester-w249729: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
   - срок: следующий цикл (ai-engineering)
-  - файл: `ai/work/2026-12-23/ai-engineering/safety-tester.md`
+  - файл: `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
+- [ ] safety-tester: Действие (24.12, 00:56) safety-tester: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.
+  - срок: следующий цикл (ai-engineering)
+  - файл: `ai/work/2026-12-24/ai-engineering/safety-tester.md`

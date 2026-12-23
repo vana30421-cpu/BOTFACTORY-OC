@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/api-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 341
+- Проверено строк: 118
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249725.md`
-- `ai/memory/brain/facts.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/sales/methodology.md`
-- `runtime/tests/test_spawner.py`
+- `ai/agents/customer-success/ticket-triage-w249731.md`
+- `ai/memory/brain/index.json`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `handbook/departments/hr/examples/interview-debrief-example.md`
+- `handbook/departments/sales/quality-gates.md`
+- `scripts/check_real_work.py`
 
 ## Замечания
 - нет

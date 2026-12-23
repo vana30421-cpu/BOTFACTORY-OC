@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/technical-writer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 260
-- Найдено замечаний: 0
+- Проверено строк: 160
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249729.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `handbook/departments/hardware/vision.md`
-- `handbook/departments/sales/decision-frameworks.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/agents/customer-success/renewal-hunter.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/operations/process-optimization-agent.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/departments/sales/playbooks.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: documentation/technical-writer-agent

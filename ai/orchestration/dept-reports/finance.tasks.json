@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T20:10+03:00",
+ "at": "2026-12-24T00:56+03:00",
  "department": "finance",
  "ok": true,
  "roles": 7,
@@ -12,7 +12,7 @@
    "owner": "finance/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/finance/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "finance/cost-optimization-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/finance/cost-optimization-agent.md"
   },
   {

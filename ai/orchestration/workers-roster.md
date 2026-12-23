@@ -252,3 +252,5 @@
 - +23.12 12:58 наняты: ai-engineering/model-router-w249725, customer-success/ticket-triage-w249725; улучшены: prompt-optimizer, renewal-expansion-agent.
 
 - +23.12 20:10 наняты: ai-engineering/safety-tester-w249729, customer-success/renewal-hunter-w249729; улучшены: dialog-designer, customer-onboarding-agent.
+
+- +24.12 00:56 наняты: ai-engineering/model-router-w249731, customer-success/ticket-triage-w249731; улучшены: ml-engineer-agent, nps-runner.

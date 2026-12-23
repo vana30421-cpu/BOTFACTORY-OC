@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 70
 - Проверено файлов: 7
-- Проверено строк: 160
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/deploy-log.md`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `handbook/company/README.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/departments/sales/workflows.md`
-- `scripts/miniapp_smoke.py`
+- `ai/memory/deploys/2026-12-21.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `handbook/company/roles.md`
+- `handbook/departments/hr/workflows.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `starter-kits/ai-startup/agents.md`
 
 ## Замечания
 - нет

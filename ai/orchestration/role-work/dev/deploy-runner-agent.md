@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/dev/deploy-runner-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 7
-- Проверено строк: 215
+- Проверено строк: 218
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-23/product/mvp-planning-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/research/principles.md`
-- `runtime/companyos/tools/__init__.py`
+- `ai/agents/ai-engineering/prompt-optimizer.md`
+- `ai/audits/2026-12-18-night-batch8.md`
+- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-23/product/user-story-agent.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/research/standards.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

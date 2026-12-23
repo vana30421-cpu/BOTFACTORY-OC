@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 7
-- Проверено строк: 80
-- Найдено замечаний: 0
+- Проверено строк: 194
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/post-launch/standards.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `tools/feature-log.cjs`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `plans/from-buffy/rule-many-features.md`
+- `tools/marketing-daily.cjs`
 
 ## Замечания
-- нет
+- tools/marketing-daily.cjs: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: strategy/go-to-market-agent

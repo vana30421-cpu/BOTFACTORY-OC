@@ -1,11 +1,11 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-23 20:10
+- Время (МСК): 2026-12-24 00:56
 - Роль-файлов: 14
 - Ролей OK: 14/14
 - Проверено файлов: 98
-- Проверено строк: 3174
-- Замечаний: 0
+- Проверено строк: 3930
+- Замечаний: 1
 - Артефактов ролей: 14
 
 ## Роли
@@ -22,7 +22,7 @@
 - site-reliability-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/devops/site-reliability-agent.md`
 - speed-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/devops/speed-agent.md`
 - telegram-callback-doctor-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md`
-- webhook-delivery-auditor-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
+- webhook-delivery-auditor-agent: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
 
 ## Итог цикла
-Департамент devops: отработало ролей 14/14, проверено файлов 98, замечаний 0.
+Департамент devops: отработало ролей 14/14, проверено файлов 98, замечаний 1.

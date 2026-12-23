@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 7
-- Проверено строк: 387
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `handbook/departments/finance/checklists/monthly-close-checklist.md`
-- `handbook/departments/product/tools.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
+- `handbook/departments/finance/metrics.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `runtime/companyos/providers/anthropic.py`
 
 ## Замечания
 - нет

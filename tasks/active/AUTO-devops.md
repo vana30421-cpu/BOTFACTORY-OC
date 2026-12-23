@@ -1,38 +1,38 @@
-# AUTO devops — задачи на 23.12.2026 20:10 МСК
+# AUTO devops — задачи на 24.12.2026 00:56 МСК
 
-- [ ] button-smoke-agent: Действие (23.12, 20:10) button-smoke-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+- [ ] button-smoke-agent: Действие (24.12, 00:56) button-smoke-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- [ ] cicd-engineer-agent: Действие (23.12, 20:10) cicd-engineer-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/button-smoke-agent.md`
+- [ ] cicd-engineer-agent: Действие (24.12, 00:56) cicd-engineer-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
-- [ ] cron-ops-agent: Действие (23.12, 20:10) cron-ops-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
+- [ ] cron-ops-agent: Действие (24.12, 00:56) cron-ops-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- [ ] data-restore-agent: Действие (23.12, 20:10) data-restore-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/cron-ops-agent.md`
+- [ ] data-restore-agent: Действие (24.12, 00:56) data-restore-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/data-restore-agent.md`
-- [ ] miniapp-script-check-agent: Действие (23.12, 20:10) miniapp-script-check-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/data-restore-agent.md`
+- [ ] miniapp-script-check-agent: Действие (24.12, 00:56) miniapp-script-check-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
-- [ ] platform-engineer-agent: Действие (23.12, 20:10) platform-engineer-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- [ ] platform-engineer-agent: Действие (24.12, 00:56) platform-engineer-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/platform-engineer-agent.md`
-- [ ] release-engineer-agent: Действие (23.12, 20:10) release-engineer-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/platform-engineer-agent.md`
+- [ ] release-engineer-agent: Действие (24.12, 00:56) release-engineer-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/release-engineer-agent.md`
-- [ ] release-gate-agent: Действие (23.12, 20:10) release-gate-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/release-engineer-agent.md`
+- [ ] release-gate-agent: Действие (24.12, 00:56) release-gate-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/release-gate-agent.md`
-- [ ] site-reliability-agent: Действие (23.12, 20:10) site-reliability-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/release-gate-agent.md`
+- [ ] site-reliability-agent: Действие (24.12, 00:56) site-reliability-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/site-reliability-agent.md`
-- [ ] speed-agent: Действие (23.12, 20:10) speed-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/site-reliability-agent.md`
+- [ ] speed-agent: Действие (24.12, 00:56) speed-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/speed-agent.md`
-- [ ] telegram-callback-doctor-agent: Действие (23.12, 20:10) telegram-callback-doctor-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/speed-agent.md`
+- [ ] telegram-callback-doctor-agent: Действие (24.12, 00:56) telegram-callback-doctor-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- [ ] webhook-delivery-auditor-agent: Действие (23.12, 20:10) webhook-delivery-auditor-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
+  - файл: `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
+- [ ] webhook-delivery-auditor-agent: Действие (24.12, 00:56) webhook-delivery-auditor-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.
   - срок: следующий цикл (devops)
-  - файл: `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+  - файл: `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`

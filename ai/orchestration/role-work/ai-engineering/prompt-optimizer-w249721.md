@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 166
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 455
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator-24-7-verification-15min.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/post-launch/workflows.md`
-- `plans/from-buffy/sura-video-spec.md`
-- `tools/subs-due.cjs`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/companyos/cli.py`
 
 ## Замечания
-- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249721

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/stub-hunter.md`
 - Строк в роли: 10
 - Проверено файлов: 7
-- Проверено строк: 149
-- Найдено замечаний: 1
+- Проверено строк: 124
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/webhook-delivery-auditor-agent.md`
-- `ai/memory/growth/speed-history.json`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/investor-relations/standards.md`
-- `handbook/departments/strategy/README.md`
-- `starter-kits/consumer-app/workflows.md`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/legal/README.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `starter-kits/drone/standards.md`
 
 ## Замечания
-- ai/memory/growth/speed-history.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/stub-hunter

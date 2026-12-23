@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T20:10+03:00",
+ "at": "2026-12-24T00:56+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 19,
- "roles_ok": 19,
- "found": 3,
- "files_changed": 19,
+ "roles": 20,
+ "roles_ok": 20,
+ "found": 2,
+ "files_changed": 20,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -44,7 +44,7 @@
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "ai-engineering/llm-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/llm-engineer-agent.md"
   },
   {
@@ -96,11 +96,19 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249725.md"
   },
   {
+   "title": "Роль ai-engineering/model-router-w249731: цикл выполнен",
+   "owner": "ai-engineering/model-router-w249731",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249731.md"
+  },
+  {
    "title": "Роль ai-engineering/model-router: цикл выполнен",
    "owner": "ai-engineering/model-router",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router.md"
   },
   {
@@ -108,7 +116,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249721",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md"
   },
   {
@@ -132,7 +140,7 @@
    "owner": "ai-engineering/rag-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder.md"
   },
   {

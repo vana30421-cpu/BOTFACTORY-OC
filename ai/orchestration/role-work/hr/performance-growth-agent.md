@@ -9,12 +9,12 @@
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/legal/sops.md`
-- `handbook/departments/strategy/roles.md`
-- `starter-kits/embedded/workflows.md`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/legal/workflows.md`
+- `handbook/departments/strategy/vision.md`
+- `starter-kits/fintech/standards.md`
 
 ## Замечания
 - нет

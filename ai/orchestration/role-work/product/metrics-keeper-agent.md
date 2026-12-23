@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/product/metrics-keeper-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 7
-- Проверено строк: 174
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/compliance-agent.md`
-- `ai/rules/speed-plus-10-percent-hourly.md`
-- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `handbook/templates/department-template/review-process.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `handbook/templates/department-template/workflows.md`
+- `tasks/active/AUTO-operations.md`
 
 ## Замечания
 - нет

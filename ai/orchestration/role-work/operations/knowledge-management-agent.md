@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/operations/knowledge-management-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 7
-- Проверено строк: 342
+- Проверено строк: 132
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/legal-links.md`
-- `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/data/principles.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/guides/company-building-guide.md`
-- `starter-kits/iot/agents.md`
+- `ai/orchestration/metrics-report.md`
+- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/marketing/workflows.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
 - нет

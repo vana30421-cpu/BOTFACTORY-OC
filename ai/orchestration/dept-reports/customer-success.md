@@ -1,16 +1,16 @@
 # Отчёт департамента customer-success
 
-- Время (МСК): 2026-12-23 20:10
-- Роль-файлов: 19
-- Ролей OK: 19/19
-- Проверено файлов: 133
-- Проверено строк: 5917
+- Время (МСК): 2026-12-24 00:56
+- Роль-файлов: 20
+- Ролей OK: 20/20
+- Проверено файлов: 140
+- Проверено строк: 7366
 - Замечаний: 1
-- Артефактов ролей: 19
+- Артефактов ролей: 20
 
 ## Роли
-- PROMPT: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/PROMPT.md`
-- README: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/customer-success/README.md`
+- PROMPT: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/customer-success/PROMPT.md`
+- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/README.md`
 - churn-analyst-w249721: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249721.md`
 - churn-analyst-w249722: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249722.md`
 - churn-analyst: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst.md`
@@ -26,8 +26,9 @@
 - renewal-hunter: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-hunter.md`
 - support-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/support-agent.md`
 - ticket-triage-w249725: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249725.md`
+- ticket-triage-w249731: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249731.md`
 - ticket-triage: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage.md`
 - vip-care: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care.md`
 
 ## Итог цикла
-Департамент customer-success: отработало ролей 19/19, проверено файлов 133, замечаний 1.
+Департамент customer-success: отработало ролей 20/20, проверено файлов 140, замечаний 1.

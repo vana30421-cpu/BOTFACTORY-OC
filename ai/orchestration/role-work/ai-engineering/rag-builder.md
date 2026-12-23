@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 237
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 191
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/product/analytics.md`
-- `plans/queue-1920.md`
-- `tools/web-login-check.cjs`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/hr/recruiting-agent.md`
+- `handbook/departments/engineering/organization.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `runtime/companyos/ids.py`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/rag-builder

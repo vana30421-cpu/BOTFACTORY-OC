@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 7
-- Проверено строк: 177
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-23/product/user-story-agent.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/research/research-framework.md`
-- `runtime/docs/architecture-assessment.md`
+- `ai/agents/ai-engineering/safety-tester-w249729.md`
+- `ai/audits/2026-12-18-redesign-audit.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
+- `handbook/departments/hardware/mission.md`
+- `handbook/departments/research/tools.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет
