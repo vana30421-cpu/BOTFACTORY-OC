@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/README.md`
 - Строк в роли: 83
 - Проверено файлов: 7
-- Проверено строк: 161
+- Проверено строк: 324
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ui-designer-agent.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/hr/quality-gates.md`
-- `handbook/departments/sales/review-process.md`
-- `scripts/button_smoke.py`
+- `ai/memory/deploys/2026-12-20.md`
+- `ai/work/2026-12-22/post-launch/regression-agent.md`
+- `handbook/company/principles.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/departments/sales/tools.md`
+- `scripts/dept_real_work.py`
 
 ## Замечания
 - нет

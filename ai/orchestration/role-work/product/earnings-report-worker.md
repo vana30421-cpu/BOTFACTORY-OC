@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
 - Проверено файлов: 7
-- Проверено строк: 85
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/PROMPT.md`
-- `ai/rules/speed-3x-menus.md`
-- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/operations/vision.md`
-- `handbook/templates/department-template/automation.md`
-- `starter-kits/robotics/standards.md`
+- `ai/rules/speed-50.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/agents.md`
+- `handbook/templates/department-template/metrics.md`
+- `tasks/README.md`
 
 ## Замечания
 - нет

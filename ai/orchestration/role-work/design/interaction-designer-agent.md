@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/interaction-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 320
+- Проверено строк: 312
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/product/tools.md`
-- `runtime/companyos/orchestration/aggregator.py`
+- `ai/agents/ai-engineering/README.md`
+- `ai/audits/2026-12-18-day-adapters.md`
+- `ai/work/2026-12-22/executive/release-gate.md`
+- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/research/agents.md`
+- `runtime/companyos/orchestration/scheduler.py`
 
 ## Замечания
 - нет

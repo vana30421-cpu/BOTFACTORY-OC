@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 164
+- Проверено строк: 197
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
 - `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/post-launch/versioning.md`
-- `plans/from-buffy/rule-many-features.md`
-- `tools/memory-update.cjs`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/product/agents.md`
+- `plans/from-buffy/sura-video-spec.md`
+- `tools/speed-log.cjs`
 
 ## Замечания
 - нет

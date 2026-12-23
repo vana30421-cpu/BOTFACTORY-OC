@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 7
 - Проверено файлов: 7
-- Проверено строк: 257
+- Проверено строк: 277
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/executive/chief-designer-agent.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `handbook/departments/engineering/testing-standards.md`
-- `handbook/departments/product/organization.md`
-- `runtime/companyos/memory/__init__.py`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/ops/cost-watch-agent.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/product/review-process.md`
+- `runtime/companyos/observability/__init__.py`
 
 ## Замечания
 - нет

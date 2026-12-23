@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 166
-- Найдено замечаний: 0
+- Проверено строк: 184
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
+- `.github/workflows/marketing-daily.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
 - `ai/work/2026-12-23/legal/contract-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/product/agents.md`
-- `plans/from-buffy/sura-offline-db.md`
-- `tools/seed-earn-tasks.cjs`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `rules/BUFFY-EGOR.md`
+- `tools/velocity.cjs`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/churn-analyst-w249721

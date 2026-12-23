@@ -1,21 +1,21 @@
 # Роль: ai-engineering/prompt-optimizer
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
-- Строк в роли: 7
+- Строк в роли: 8
 - Проверено файлов: 8
-- Проверено строк: 153
+- Проверено строк: 122
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-check.yml`
-- `ai/agents/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `.github/workflows/creator2-hourly-summary.yml`
+- `ai/agents/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
 - `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `plans/from-buffy/queue-1130.md`
-- `tools/log-deploy.sh`
+- `handbook/departments/engineering/examples/README.md`
+- `handbook/departments/post-launch/workflows.md`
+- `plans/from-buffy/sura-offline-db.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

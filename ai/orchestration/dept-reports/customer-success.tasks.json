@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T06:06+03:00",
+ "at": "2026-12-23T12:58+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 17,
- "roles_ok": 17,
+ "roles": 18,
+ "roles_ok": 18,
  "found": 2,
- "files_changed": 17,
+ "files_changed": 18,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -20,7 +20,7 @@
    "owner": "customer-success/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "customer-success/churn-analyst-w249721",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249721.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "customer-success/churn-analyst-w249722",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249722.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "customer-success/faq-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/faq-builder.md"
   },
   {
@@ -126,6 +126,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/support-agent.md"
+  },
+  {
+   "title": "Роль customer-success/ticket-triage-w249725: цикл выполнен",
+   "owner": "customer-success/ticket-triage-w249725",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249725.md"
   },
   {
    "title": "Роль customer-success/ticket-triage: цикл выполнен",

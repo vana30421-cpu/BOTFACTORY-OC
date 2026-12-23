@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 105
+- Проверено строк: 117
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/rules/claude-code-mode.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/operations/organization.md`
-- `handbook/playbooks/international-expansion.md`
-- `starter-kits/marketplace/standards.md`
+- `ai/rules/cofounder-standard.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/playbooks/validating-an-idea.md`
+- `starter-kits/robotics/README.md`
 
 ## Замечания
 - нет

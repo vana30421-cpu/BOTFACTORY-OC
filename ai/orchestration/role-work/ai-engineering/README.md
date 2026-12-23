@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 8
-- Проверено строк: 174
+- Проверено строк: 150
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-22/devops/cron-ops-agent.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `handbook/departments/documentation/vision.md`
-- `handbook/departments/post-launch/rollback.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `tools/cycle-fast-check.cjs`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/post-launch/standards.md`
+- `plans/from-buffy/morning-20261219.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
 - нет

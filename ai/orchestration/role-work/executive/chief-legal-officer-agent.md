@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/chief-legal-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 126
+- Проверено строк: 117
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/deploys/2026-12-23.md`
-- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/hr/templates/README.md`
-- `handbook/departments/sales/tools.md`
-- `scripts/check_real_work.py`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- `handbook/departments/ai-engineering/README.md`
+- `handbook/departments/hr/workflows.md`
+- `handbook/departments/security/automation.md`
+- `scripts/rich_ui_scan.py`
 
 ## Замечания
 - нет

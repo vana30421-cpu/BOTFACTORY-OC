@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 7
-- Проверено строк: 140
+- Проверено строк: 162
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/speed-x1-5-cloud.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `handbook/departments/design/vision.md`
-- `handbook/departments/post-launch/automation.md`
-- `handbook/templates/department-template/metrics.md`
-- `starter-kits/saas/standards.md`
+- `ai/rules/speed-x2-and-understanding.md`
+- `ai/work/2026-12-23/devops/speed-agent.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `handbook/templates/department-template/quality-gates.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

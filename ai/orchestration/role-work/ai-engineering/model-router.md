@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 112
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
+- `.github/workflows/casino-smoke-15min.yml`
+- `ai/agents/qa/full-suite-agent.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
 - `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/engineering/dashboards.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `tools/invoice-flows-check.cjs`
+- `handbook/departments/engineering/decision-frameworks.md`
+- `handbook/departments/post-launch/tools.md`
+- `plans/from-buffy/speed-brief.md`
+- `tools/memory-update.cjs`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/support-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 7
-- Проверено строк: 267
+- Проверено строк: 181
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/executive/chief-designer-agent.md`
 - `ai/work/2026-12-23/operations/self-improvement-agent.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/product/metrics.md`
-- `runtime/companyos/errors.py`
+- `handbook/departments/engineering/testing-standards.md`
+- `handbook/departments/product/principles.md`
+- `runtime/companyos/memory/scratch.py`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/ops/README.md`
 - Строк в роли: 5
 - Проверено файлов: 7
-- Проверено строк: 237
+- Проверено строк: 207
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
-- `ai/orchestration/planner.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/governance/universal-output-format.md`
-- `starter-kits/healthtech/README.md`
+- `ai/orchestration/reviewer.md`
+- `ai/work/2026-12-23/customer-success/support-agent.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/marketing/workflows.md`
+- `handbook/guides/onboarding-paths.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
 - нет

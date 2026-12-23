@@ -9,12 +9,12 @@
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/creator-24-7-verification.md`
-- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
-- `handbook/departments/design/organization.md`
-- `handbook/departments/operations/quality-gates.md`
-- `handbook/playbooks/running-a-sprint.md`
-- `starter-kits/research-lab/agents.md`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/operations/sops.md`
+- `handbook/templates/department-template/README.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
 - нет

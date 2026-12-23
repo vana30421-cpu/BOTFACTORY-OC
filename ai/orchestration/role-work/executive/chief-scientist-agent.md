@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/chief-scientist-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 1622
-- Найдено замечаний: 1
+- Проверено строк: 94
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/growth/2026-12-18.md`
-- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/hr/workflows.md`
-- `handbook/departments/security/README.md`
-- `scripts/dept_runner.py`
+- `ai/memory/growth/2026-12-20-2200.md`
+- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- `handbook/departments/ai-engineering/automation.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: executive/chief-scientist-agent

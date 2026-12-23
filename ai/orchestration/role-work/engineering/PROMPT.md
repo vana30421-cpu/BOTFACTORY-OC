@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 7
-- Проверено строк: 223
+- Проверено строк: 275
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249722.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/departments/research/vision.md`
-- `runtime/tests/test_agent_map.py`
+- `ai/agents/customer-success/renewal-hunter.md`
+- `ai/memory/architecture-memory.md`
+- `ai/work/2026-12-22/operations/batch-composer-agent.md`
+- `ai/work/2026-12-23/sales/account-executive-agent.md`
+- `handbook/departments/hardware/tools.md`
+- `handbook/departments/sales/channels.md`
+- `runtime/tests/test_memory.py`
 
 ## Замечания
 - нет

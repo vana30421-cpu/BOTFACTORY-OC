@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 355
+- Проверено строк: 216
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/accessibility-agent.md`
-- `ai/memory/company-memory.md`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/departments/sales/metrics.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/memory/context-management.md`
+- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
+- `handbook/departments/hr/mission.md`
+- `handbook/departments/sales/psychology.md`
+- `scripts/button_smoke.py`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/inline-to-text-ui-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 7
-- Проверено строк: 558
+- Проверено строк: 372
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/executive/cto-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/product/templates/README.md`
-- `runtime/companyos/orchestration/agent_map.py`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/executive/legal-links.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `handbook/departments/finance/mission.md`
+- `handbook/departments/research/README.md`
+- `runtime/companyos/orchestration/reviewer.py`
 
 ## Замечания
 - нет

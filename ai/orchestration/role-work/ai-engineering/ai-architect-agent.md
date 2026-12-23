@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/ai-architect-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 8
-- Проверено строк: 155
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/FUNDING.yml`
 - `ai/agents/product/mvp-planning-agent.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `handbook/departments/documentation/workflows.md`
-- `handbook/departments/post-launch/sla.md`
-- `plans/from-buffy/creator-new-base.md`
-- `tools/cycle-log.cjs`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/post-launch/support.md`
+- `plans/from-buffy/night-2026-12-20.md`
+- `tools/dora.cjs`
 
 ## Замечания
 - нет

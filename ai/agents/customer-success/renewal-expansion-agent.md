@@ -65,3 +65,4 @@ Secure renewals on delivered value and grow accounts where more value exists.
 ## 11. Review requirements
 
 Reviewed by the Head of Customer Success and CFO.
+- Улучшение 2026-12-23 12:58 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
 - Проверено файлов: 7
-- Проверено строк: 159
+- Проверено строк: 144
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/recruiting-agent.md`
-- `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/playbooks/scaling-a-team.md`
-- `starter-kits/research-lab/getting-started.md`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `handbook/departments/design/principles.md`
+- `handbook/departments/operations/standards.md`
+- `handbook/templates/department-template/agents.md`
+- `starter-kits/robotics/workflows.md`
 
 ## Замечания
 - нет

@@ -1,16 +1,16 @@
 # Отчёт департамента engineering
 
-- Время (МСК): 2026-12-23 06:06
+- Время (МСК): 2026-12-23 12:58
 - Роль-файлов: 17
 - Ролей OK: 17/17
 - Проверено файлов: 119
-- Проверено строк: 4797
+- Проверено строк: 4756
 - Замечаний: 1
 - Артефактов ролей: 17
 
 ## Роли
 - PROMPT: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/PROMPT.md`
-- README: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/engineering/README.md`
+- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/README.md`
 - api-architect: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/api-architect.md`
 - backend-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/backend-engineer.md`
 - casino-text-guard-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/casino-text-guard-agent.md`
@@ -23,7 +23,7 @@
 - qa-buttons-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/qa-buttons-agent.md`
 - qa-engineer: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/qa-engineer.md`
 - refactoring-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/refactoring-agent.md`
-- release-deploy-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/release-deploy-agent.md`
+- release-deploy-agent: OK, файлов 7, замечаний 1 — `ai/orchestration/role-work/engineering/release-deploy-agent.md`
 - software-architect: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/software-architect.md`
 - webhook-integrations-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/engineering/webhook-integrations-agent.md`
 

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 269
-- Найдено замечаний: 1
+- Проверено строк: 173
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/deploys/2026-12-20.md`
-- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
-- `handbook/company/roles.md`
-- `handbook/departments/hr/roles.md`
-- `handbook/departments/sales/sops.md`
-- `scripts/check-conventions.py`
+- `ai/memory/deploys/2026-12-22.md`
+- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+- `handbook/company/structure.md`
+- `handbook/departments/hr/templates/README.md`
+- `handbook/departments/sales/workflows.md`
+- `scripts/inline_text_audit.py`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: executive/cfo-agent

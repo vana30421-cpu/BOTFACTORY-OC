@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 7
-- Проверено строк: 129
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/executive/chief-designer-agent.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `handbook/templates/documents/prd.md`
-- `tasks/active/AUTO-research.md`
+- `ai/work/2026-12-22/data/data-engineer-agent.md`
+- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

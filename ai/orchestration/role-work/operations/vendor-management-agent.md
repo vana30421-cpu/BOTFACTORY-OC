@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/operations/vendor-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 219
+- Проверено строк: 238
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/accounting-agent.md`
-- `ai/orchestration/owner-orders-weekly.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/governance/quality-gates.md`
-- `starter-kits/gaming/standards.md`
+- `ai/orchestration/planner.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/marketing/tools.md`
+- `handbook/guides/example-company.md`
+- `starter-kits/iot/README.md`
 
 ## Замечания
 - нет

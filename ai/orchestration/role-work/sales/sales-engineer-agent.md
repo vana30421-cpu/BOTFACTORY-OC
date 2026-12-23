@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 135
+- Проверено строк: 118
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/post-launch/playbooks/database-failure.md`
-- `handbook/templates/documents/research-report.md`
-- `tasks/active/AUTO-strategy.md`
+- `ai/work/2026-12-22/design/accessibility-agent.md`
+- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `handbook/workflows/README.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

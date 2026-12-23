@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 7
-- Проверено строк: 295
-- Найдено замечаний: 0
+- Проверено строк: 232
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/inline-to-text-ui-agent.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- `docs/INFRASTRUCTURE.md`
-- `handbook/departments/hr/metrics.md`
-- `handbook/departments/sales/organization.md`
-- `runtime/tests/test_selector.py`
+- `ai/memory/decision-memory.md`
+- `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
+- `findings/README.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/departments/sales/review-process.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: engineering/release-deploy-agent

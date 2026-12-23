@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 7
-- Проверено строк: 186
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/README.md`
-- `ai/memory/retrieval.md`
-- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/legal/sops.md`
-- `handbook/departments/strategy/playbooks.md`
-- `starter-kits/edtech/agents.md`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/legal/tools.md`
+- `handbook/departments/strategy/sops.md`
+- `starter-kits/embedded/standards.md`
 
 ## Замечания
 - нет
