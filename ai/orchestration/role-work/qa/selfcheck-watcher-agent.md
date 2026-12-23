@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 7
-- Проверено строк: 203
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/project-management-agent.md`
-- `ai/work/2026-12-22/ai-engineering/model-router.md`
-- `ai/work/2026-12-23/engineering/frontend-engineer.md`
+- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
 - `handbook/departments/devops/principles.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `handbook/templates/documents/dpa.md`
-- `tasks/active/AUTO-operations.md`
+- `handbook/departments/post-launch/mission.md`
+- `handbook/templates/documents/offer-letter.md`
+- `tasks/active/AUTO-sales.md`
 
 ## Замечания
 - нет

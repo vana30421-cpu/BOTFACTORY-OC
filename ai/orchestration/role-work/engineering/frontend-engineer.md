@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/frontend-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 323
-- Найдено замечаний: 0
+- Проверено строк: 275
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-governance-agent.md`
-- `ai/memory/brain/promises.md`
+- `ai/memory/brain/retro.md`
 - `ai/work/2026-12-22/ops/growth-analyst-agent.md`
 - `ai/work/2026-12-23/security/vulnerability-management-agent.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/departments/sales/mission.md`
-- `runtime/tests/test_spawner.py`
+- `handbook/departments/hr/examples/scorecard-example.md`
+- `handbook/departments/sales/psychology.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: engineering/frontend-engineer

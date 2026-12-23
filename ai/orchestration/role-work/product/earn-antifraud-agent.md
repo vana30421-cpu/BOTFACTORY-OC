@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 7
-- Проверено строк: 181
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/investor-reporting-agent.md`
-- `ai/rules/speed-3x-menus.md`
-- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/rules/self-learning-loop.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
 - `handbook/departments/design/standards.md`
-- `handbook/departments/post-launch/README.md`
-- `handbook/templates/department-template/examples/README.md`
-- `starter-kits/saas/workflows.md`
+- `handbook/departments/post-launch/analytics.md`
+- `handbook/templates/department-template/playbooks.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

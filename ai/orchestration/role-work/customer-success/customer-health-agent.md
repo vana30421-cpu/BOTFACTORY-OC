@@ -2,20 +2,19 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 8
-- Проверено строк: 188
+- Проверено файлов: 7
+- Проверено строк: 200
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/engineering/qa-engineer.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `runtime/companyos/__main__.py`
-- `tools/widget-wm-check.cjs`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `runtime/companyos/memory/__init__.py`
 
 ## Замечания
 - нет

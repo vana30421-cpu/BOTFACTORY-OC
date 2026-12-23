@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:58+03:00",
+ "at": "2026-12-23T20:10+03:00",
  "department": "documentation",
  "ok": true,
  "roles": 5,
@@ -20,7 +20,7 @@
    "owner": "documentation/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/documentation/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "documentation/api-documentation-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/documentation/api-documentation-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "documentation/knowledge-base-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/documentation/knowledge-base-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "documentation/technical-writer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/documentation/technical-writer-agent.md"
   }
  ]

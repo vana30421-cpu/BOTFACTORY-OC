@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249725.md`
 - Строк в роли: 7
 - Проверено файлов: 7
-- Проверено строк: 402
+- Проверено строк: 397
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
 - `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
 - `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
-- `handbook/departments/engineering/tools.md`
-- `handbook/departments/product/quality-gates.md`
-- `runtime/companyos/memory/store.py`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/product/roles.md`
+- `runtime/companyos/orchestration/aggregator.py`
 
 ## Замечания
 - нет

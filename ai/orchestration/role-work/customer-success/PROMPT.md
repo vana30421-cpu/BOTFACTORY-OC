@@ -2,20 +2,19 @@
 
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 8
-- Проверено строк: 170
+- Проверено файлов: 7
+- Проверено строк: 115
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/product/automation.md`
-- `plans/full-bot-audit.md`
-- `tools/subs-due.cjs`
+- `.github/workflows/main-syntax-15min.yml`
+- `ai/agents/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `handbook/departments/engineering/organization.md`
+- `handbook/departments/product/customer-journey.md`
+- `runtime/companyos/__main__.py`
 
 ## Замечания
 - нет

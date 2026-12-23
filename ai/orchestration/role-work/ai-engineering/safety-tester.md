@@ -2,20 +2,19 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 140
+- Проверено файлов: 7
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `handbook/departments/engineering/metrics.md`
-- `handbook/departments/product/analytics.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
-- `tools/stub-trend.cjs`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `handbook/departments/engineering/mission.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/companyos/__init__.py`
 
 ## Замечания
 - нет

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/post-launch/casino-live-check-agent.md`
 - Строк в роли: 16
 - Проверено файлов: 7
-- Проверено строк: 88
+- Проверено строк: 103
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
-- `ai/rules/ai-hiring-every-cycle.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/rules/anti-tupizm.md`
+- `ai/work/2026-12-23/data/data-governance-agent.md`
 - `handbook/departments/design/checklists/design-review-checklist.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `starter-kits/marketplace/workflows.md`
+- `handbook/departments/operations/mission.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `starter-kits/robotics/README.md`
 
 ## Замечания
 - нет

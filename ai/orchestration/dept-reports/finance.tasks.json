@@ -1,10 +1,10 @@
 {
- "at": "2026-12-23T12:58+03:00",
+ "at": "2026-12-23T20:10+03:00",
  "department": "finance",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 3,
+ "found": 2,
  "files_changed": 7,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "finance/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/finance/README.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "finance/accounting-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/finance/accounting-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "finance/financial-planning-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/finance/financial-planning-agent.md"
   },
   {

@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T12:58+03:00",
+ "at": "2026-12-23T20:10+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 18,
- "roles_ok": 18,
- "found": 2,
- "files_changed": 18,
+ "roles": 19,
+ "roles_ok": 19,
+ "found": 3,
+ "files_changed": 19,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -44,7 +44,7 @@
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "ai-engineering/model-router-w249725",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249725.md"
   },
   {
@@ -132,7 +132,7 @@
    "owner": "ai-engineering/rag-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder.md"
   },
   {
@@ -142,6 +142,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249722.md"
+  },
+  {
+   "title": "Роль ai-engineering/safety-tester-w249729: цикл выполнен",
+   "owner": "ai-engineering/safety-tester-w249729",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249729.md"
   },
   {
    "title": "Роль ai-engineering/safety-tester: цикл выполнен",

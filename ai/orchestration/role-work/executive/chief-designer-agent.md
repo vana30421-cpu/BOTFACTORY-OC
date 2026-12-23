@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 104
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/deploys/README.md`
+- `ai/memory/documentation-memory.md`
 - `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
 - `handbook/departments/README.md`
-- `handbook/departments/hr/vision.md`
-- `handbook/departments/security/agents.md`
-- `scripts/miniapp_smoke.py`
+- `handbook/departments/investor-relations/README.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
 - нет

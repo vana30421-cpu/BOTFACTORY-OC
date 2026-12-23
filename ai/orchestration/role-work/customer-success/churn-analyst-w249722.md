@@ -2,20 +2,19 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 551
+- Проверено файлов: 7
+- Проверено строк: 262
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/research/README.md`
-- `ai/work/2026-12-22/engineering/performance-engineer.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/product/customer-journey.md`
-- `runtime/README.md`
-- `tools/web-login-check.cjs`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/legal/contract-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/product/discovery.md`
+- `runtime/companyos/errors.py`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 8
-- Проверено строк: 173
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `ai/agents/product/product-manager.md`
-- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
 - `handbook/departments/engineering/agents.md`
-- `handbook/departments/post-launch/technical-debt/README.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `tools/endpoint-check.cjs`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `plans/from-buffy/pending-testbot-version.md`
+- `tools/log-deploy.sh`
 
 ## Замечания
 - нет

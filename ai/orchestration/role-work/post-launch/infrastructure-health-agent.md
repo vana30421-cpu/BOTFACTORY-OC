@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/post-launch/infrastructure-health-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 105
+- Проверено строк: 131
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/PROMPT.md`
-- `ai/rules/claude-code-standard.md`
-- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/design/interaction-designer-agent.md`
 - `handbook/departments/design/interaction-design.md`
-- `handbook/departments/operations/principles.md`
-- `handbook/playbooks/scaling-a-team.md`
-- `starter-kits/research-lab/workflows.md`
+- `handbook/departments/operations/review-process.md`
+- `handbook/templates/department-template/README.md`
+- `starter-kits/saas/README.md`
 
 ## Замечания
 - нет

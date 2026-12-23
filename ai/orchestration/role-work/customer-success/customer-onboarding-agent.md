@@ -1,20 +1,20 @@
 # Роль: customer-success/customer-onboarding-agent
 
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
-- Строк в роли: 68
+- Строк в роли: 69
 - Проверено файлов: 7
-- Проверено строк: 459
+- Проверено строк: 399
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/product/discovery.md`
-- `runtime/companyos/cli.py`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `handbook/departments/engineering/review-process.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `runtime/companyos/memory/filestore.py`
 
 ## Замечания
 - нет

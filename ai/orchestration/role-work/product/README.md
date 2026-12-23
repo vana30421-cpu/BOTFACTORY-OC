@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
 - Проверено файлов: 7
-- Проверено строк: 91
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/README.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/rules/real-work-not-ok.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
 - `handbook/departments/design/review-process.md`
-- `handbook/departments/operations/tools.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `starter-kits/saas/agents.md`
+- `handbook/departments/operations/workflows.md`
+- `handbook/templates/department-template/metrics.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

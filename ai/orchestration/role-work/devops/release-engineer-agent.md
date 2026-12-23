@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/release-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 240
+- Проверено строк: 193
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249721.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
+- `ai/agents/customer-success/churn-analyst-w249722.md`
+- `ai/audits/README.md`
 - `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
 - `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/departments/research/roles.md`
-- `runtime/docs/architecture-assessment.md`
+- `handbook/departments/hardware/organization.md`
+- `handbook/departments/research/templates/README.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

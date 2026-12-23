@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 184
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 335
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/research/PROMPT.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `handbook/departments/engineering/performance-standards.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `rules/BUFFY-EGOR.md`
-- `tools/velocity.cjs`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `runtime/companyos/config.py`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: customer-success/churn-analyst-w249721

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/security-text-guard.md`
 - Строк в роли: 10
 - Проверено файлов: 7
-- Проверено строк: 76
+- Проверено строк: 98
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/growth/main-syntax-check.json`
+- `ai/memory/growth/speed-audit.json`
 - `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
 - `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/departments/security/standards.md`
-- `starter-kits/climate-tech/getting-started.md`
+- `handbook/departments/investor-relations/sops.md`
+- `handbook/departments/security/workflows.md`
+- `starter-kits/consumer-app/standards.md`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/security-text-guard

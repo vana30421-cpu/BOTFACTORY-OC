@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T12:58+03:00",
+ "at": "2026-12-23T20:10+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
@@ -28,7 +28,7 @@
    "owner": "executive/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/README.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "executive/ai-cofounder-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/ai-cofounder-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "executive/chief-of-staff-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-of-staff-agent.md"
   },
   {
@@ -148,7 +148,7 @@
    "owner": "executive/cycle-metric",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cycle-metric.md"
   },
   {
@@ -164,7 +164,7 @@
    "owner": "executive/legal-links",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/legal-links.md"
   },
   {
@@ -172,7 +172,7 @@
    "owner": "executive/release-gate",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/release-gate.md"
   },
   {
