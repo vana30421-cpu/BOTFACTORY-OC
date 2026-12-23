@@ -242,3 +242,5 @@
 - +23.12 01:00 наняты: ai-engineering/rag-builder, customer-success/nps-runner; улучшены: cost-watcher, customer-onboarding-agent.
 
 - +23.12 01:46 наняты: ai-engineering/eval-runner, customer-success/faq-builder; улучшены: ai-evaluation-agent, customer-health-agent.
+
+- +23.12 03:00 наняты: ai-engineering/prompt-optimizer-w249721, customer-success/churn-analyst-w249721; улучшены: ai-architect-agent, churn-analyst.

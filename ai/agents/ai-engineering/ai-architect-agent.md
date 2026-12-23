@@ -67,3 +67,4 @@ Choose the models, serving, and grounding architecture for each AI feature.
 
 Reviewed by the CTO and the [Reviewer](../../orchestration/reviewer.md).
 - Улучшение 2026-12-23 00:00 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.
+- Улучшение 2026-12-23 03:00 МСК: добавлена проверка качества и отчёт по метрикам в каждом 15-мин цикле.
