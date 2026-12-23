@@ -14,3 +14,9 @@ node --check PASS; casino.test 32/32; casino-main-screen-callbacks PASS; casino-
 
 ## Осталось
 Staging deploy creatorbot-test (VERSION 2026-12-23-2335) и живые нажатия — Buffy.
+
+## Дополнение 23.12 20:57 (batches follow-up)
+- Егор прислал точные тексты экранов, которых не было в screens.jsonl. Выровнены 1 в 1: «Бонусы», «Бонус за ранг» (Без ранга / Железо I, 100 очков, 10 000 очков, доступ к рейкбеку), «VIP статус» (Без VIP, Преимуществ пока нет., 500 000 очков), «Недельный бонус», «Задания» (Ежедневные задания, Завершение: in N hours, Квест 1 с фри-игрой в Русская рулетка, Прогресс: 0 / 1, вкладки Ежедневные/Еженедельные/Назад).
+- Ранги и VIP-тиры переведены в очки: Железо I = 10000, _ddRankIdx = -1 для «Без ранга»; VIP 0 / 500000 / 1500000 / 5000000 / 10000000 / 25000000.
+- Коммит в main botfactory: db14f8c (6d076fb..db14f8c). Тесты: node --check PASS, casino.test 33/33, casino-main-screen-callbacks 54 PASS, casino-start-worker PASS, casino-callback-worker PASS.
+- Ожидается: экраны «Монетки» и подэкраны «Настроек» (Егор пришлёт отдельно). Staging deploy (VERSION 2026-12-23-2355) — Егор/Buffy.
