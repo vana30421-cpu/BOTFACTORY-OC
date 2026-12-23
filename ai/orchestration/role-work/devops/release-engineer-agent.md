@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/release-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 126
+- Проверено строк: 217
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `handbook/templates/documents/release-checklist.md`
-- `tasks/active/AUTO-ops.md`
+- `ai/agents/customer-success/README.md`
+- `ai/audits/2026-12-18-redesign-audit.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `ai/work/2026-12-23/qa/health-verifier-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/research/principles.md`
+- `runtime/companyos/registry/definition.py`
 
 ## Замечания
 - нет

@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 6
-- Проверено строк: 105
+- Проверено файлов: 7
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-22/design/design-system-agent.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `handbook/governance/README.md`
-- `starter-kits/embedded/standards.md`
+- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-23/executive/cro-agent.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `handbook/workflows/sdlc.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

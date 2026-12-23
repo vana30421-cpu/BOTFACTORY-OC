@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/hr/performance-growth-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 268
+- Проверено файлов: 7
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/memory/metrics/README.md`
-- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/research/organization.md`
-- `runtime/companyos/providers/__init__.py`
+- `ai/memory/project-registry.json`
+- `ai/work/2026-12-22/security/vulnerability-management-agent.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/departments/strategy/market-analysis.md`
+- `starter-kits/drone/agents.md`
 
 ## Замечания
 - нет

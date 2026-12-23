@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 6
-- Проверено строк: 134
+- Проверено файлов: 7
+- Проверено строк: 171
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/ad-window-watchdog-agent.md`
-- `ai/rules/telegram-exchange-otpiska.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `starter-kits/climate-tech/standards.md`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `handbook/departments/devops/examples/pipeline-example.md`
+- `handbook/departments/post-launch/deprecation-policy.md`
+- `handbook/templates/department-template/sops.md`
+- `tasks/active/AUTO-devops.md`
 
 ## Замечания
 - нет

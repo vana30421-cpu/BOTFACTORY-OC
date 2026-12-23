@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 7
-- Проверено строк: 97
+- Проверено файлов: 8
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `handbook/departments/design/ux-research.md`
-- `handbook/departments/operations/templates/README.md`
-- `handbook/playbooks/pitching-to-investors.md`
-- `starter-kits/iot/workflows.md`
+- `.github/workflows/rich-ui-audit-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `plans/full-bot-audit.md`
+- `tools/subs-report.cjs`
 
 ## Замечания
 - нет

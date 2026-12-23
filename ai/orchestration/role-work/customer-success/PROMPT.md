@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 7
-- Проверено строк: 107
+- Проверено файлов: 8
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `starter-kits/iot/README.md`
+- `.github/workflows/full-suite-30min.yml`
+- `ai/agents/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/post-launch/workflows.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
 - нет

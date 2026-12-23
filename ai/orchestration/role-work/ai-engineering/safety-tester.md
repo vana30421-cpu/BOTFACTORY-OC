@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 153
+- Проверено файлов: 8
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-check.yml`
-- `ai/agents/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/operations/quality-gates.md`
-- `handbook/playbooks/fundraising.md`
-- `starter-kits/healthtech/workflows.md`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/post-launch/vision.md`
+- `plans/from-buffy/speed-brief.md`
+- `tools/next-fixes.cjs`
 
 ## Замечания
 - нет

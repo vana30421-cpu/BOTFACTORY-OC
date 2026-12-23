@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/hardware/hardware-test-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 191
+- Проверено файлов: 7
+- Проверено строк: 105
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/frontend-engineer.md`
-- `ai/memory/meeting-memory.md`
-- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
-- `handbook/departments/hardware/automation.md`
-- `handbook/departments/research/first-principles.md`
-- `runtime/companyos/orchestration/prompts.py`
+- `ai/memory/metrics/2026-12-22.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/legal/dashboards.md`
+- `handbook/departments/strategy/dashboards.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

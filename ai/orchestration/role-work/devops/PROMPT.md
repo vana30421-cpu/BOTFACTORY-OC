@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 7
-- Проверено строк: 145
+- Проверено строк: 296
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher.md`
-- `ai/audits/2026-12-18-day-submit-check.md`
-- `ai/work/2026-12-22/executive/decision-office.md`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tasks/active/AUTO-finance.md`
+- `ai/agents/ai-engineering/model-router.md`
+- `ai/audits/2026-12-18-night-batch3.md`
+- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-23/product/mvp-planning-agent.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/research/first-principles.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
 - нет

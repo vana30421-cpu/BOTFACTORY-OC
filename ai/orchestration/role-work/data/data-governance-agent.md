@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/data/data-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 180
+- Проверено строк: 540
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `handbook/departments/devops/playbooks.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `handbook/templates/department-template/metrics.md`
-- `starter-kits/robotics/getting-started.md`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `handbook/departments/finance/README.md`
+- `handbook/departments/product/requirements.md`
+- `runtime/companyos/memory/scratch.py`
 
 ## Замечания
 - нет

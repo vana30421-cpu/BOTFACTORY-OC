@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/strategy/business-strategy-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 86
+- Проверено файлов: 7
+- Проверено строк: 193
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `starter-kits/enterprise-b2b/standards.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/from-buffy/casino-hub-spec.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

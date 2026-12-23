@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 178
+- Проверено файлов: 7
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/ip-patent-agent.md`
-- `ai/rules/speed-3x-menus.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/legal/README.md`
-- `handbook/departments/security/standards.md`
-- `starter-kits/README.md`
+- `ai/rules/speed-self-acceleration-log.md`
+- `ai/work/2026-12-23/devops/speed-agent.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/post-launch/analytics.md`
+- `handbook/templates/department-template/examples/README.md`
+- `starter-kits/saas/getting-started.md`
 
 ## Замечания
 - нет

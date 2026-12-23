@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/finance/accounting-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 117
-- Найдено замечаний: 0
+- Проверено файлов: 7
+- Проверено строк: 96
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/README.md`
-- `ai/memory/growth/README.md`
-- `ai/work/2026-12-22/product/mvp-planning-agent.md`
-- `handbook/departments/finance/principles.md`
-- `handbook/departments/product/templates/README.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/memory/growth/speed-audit.json`
+- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
+- `handbook/departments/ai-engineering/quality-gates.md`
+- `handbook/departments/investor-relations/review-process.md`
+- `handbook/departments/security/roles.md`
+- `starter-kits/ai-startup/standards.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: finance/accounting-agent

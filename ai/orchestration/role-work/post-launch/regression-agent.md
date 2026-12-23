@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 180
+- Проверено файлов: 7
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/departments/security/dashboards.md`
-- `scripts/dept_parallel.py`
+- `ai/rules/cofounder-standard.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/operations/principles.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
 - нет

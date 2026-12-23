@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 7
-- Проверено строк: 151
+- Проверено строк: 113
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `handbook/templates/documents/prd.md`
-- `tasks/active/AUTO-marketing.md`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
+- `ai/work/2026-12-22/hr/culture-agent.md`
+- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/research/organization.md`
+- `runtime/companyos/registry/__init__.py`
 
 ## Замечания
 - нет

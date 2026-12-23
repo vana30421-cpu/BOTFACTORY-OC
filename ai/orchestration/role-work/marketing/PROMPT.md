@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
-- Проверено файлов: 6
-- Проверено строк: 398
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 145
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/research/vision.md`
-- `runtime/companyos/tools/builtin.py`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `ai/work/2026-12-23/ai-engineering/model-router.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/marketing/automation.md`
+- `handbook/departments/strategy/templates/README.md`
+- `starter-kits/embedded/workflows.md`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: marketing/PROMPT

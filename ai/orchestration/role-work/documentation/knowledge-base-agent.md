@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 160
+- Проверено строк: 50
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/post-launch/roles.md`
-- `plans/from-buffy/autonomous-queue.md`
-- `tasks/active/T-002-creator-earn-fixes.md`
+- `ai/agents/customer-success/onboarding-coach.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-23/research/market-research-agent.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/departments/research/templates/README.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 6
-- Проверено строк: 556
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 139
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/investor-reporting-agent.md`
-- `ai/rules/quiet-mode.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/investor-relations/standards.md`
-- `handbook/departments/security/principles.md`
-- `scripts/role_cycle.py`
+- `ai/rules/self-learning-loop.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/operations/tools.md`
+- `handbook/templates/department-template/agents.md`
+- `starter-kits/robotics/getting-started.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: product/earn-antifraud-agent

@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 203
+- Проверено строк: 175
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
-- `handbook/departments/devops/sops.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `starter-kits/saas/getting-started.md`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/executive/cro-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/finance/decision-frameworks.md`
+- `handbook/departments/product/standards.md`
+- `runtime/companyos/orchestration/__init__.py`
 
 ## Замечания
 - нет

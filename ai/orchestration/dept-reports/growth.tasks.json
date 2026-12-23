@@ -1,10 +1,10 @@
 {
- "at": "2026-12-23T01:46+03:00",
+ "at": "2026-12-23T06:06+03:00",
  "department": "growth",
  "ok": true,
  "roles": 2,
  "roles_ok": 2,
- "found": 1,
+ "found": 0,
  "files_changed": 2,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "growth/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/growth/README.md"
   },
   {

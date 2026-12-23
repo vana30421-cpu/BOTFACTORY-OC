@@ -1,20 +1,21 @@
 # Роль: ai-engineering/ai-architect-agent
 
 - Файл роли: `ai/agents/ai-engineering/ai-architect-agent.md`
-- Строк в роли: 69
-- Проверено файлов: 7
-- Проверено строк: 266
+- Строк в роли: 71
+- Проверено файлов: 8
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/FUNDING.yml`
 - `ai/agents/product/mvp-planning-agent.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/operations/agents.md`
-- `handbook/governance/request-execution-standard.md`
-- `starter-kits/fintech/standards.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/from-buffy/creator-new-base.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

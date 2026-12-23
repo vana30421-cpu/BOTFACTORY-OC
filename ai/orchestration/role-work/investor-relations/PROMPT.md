@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/investor-relations/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 6
-- Проверено строк: 270
+- Проверено файлов: 7
+- Проверено строк: 273
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/memory/project-memory-template.md`
-- `ai/work/2026-12-22/sales/account-executive-agent.md`
-- `handbook/departments/hardware/playbooks.md`
-- `handbook/departments/research/principles.md`
-- `runtime/companyos/providers/anthropic.py`
+- `ai/memory/request-ledger.schema.json`
+- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/departments/strategy/mission.md`
+- `starter-kits/drone/standards.md`
 
 ## Замечания
 - нет

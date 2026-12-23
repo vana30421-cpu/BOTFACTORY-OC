@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 113
+- Проверено строк: 345
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `handbook/templates/department-template/mission.md`
-- `starter-kits/robotics/standards.md`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- `handbook/departments/finance/agents.md`
+- `handbook/departments/product/review-process.md`
+- `runtime/companyos/memory/store.py`
 
 ## Замечания
 - нет

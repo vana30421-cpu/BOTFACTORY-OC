@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 6
-- Проверено строк: 108
+- Проверено файлов: 7
+- Проверено строк: 83
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/subscriptions-every-cycle.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/climate-tech/getting-started.md`
+- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `handbook/templates/department-template/roles.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

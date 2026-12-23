@@ -1,20 +1,21 @@
 # Роль: customer-success/churn-analyst
 
 - Файл роли: `ai/agents/customer-success/churn-analyst.md`
-- Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 130
+- Строк в роли: 9
+- Проверено файлов: 8
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/docs-check.yml`
-- `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/playbooks/international-expansion.md`
-- `starter-kits/iot/getting-started.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/product/automation.md`
+- `plans/from-buffy/sura-video-spec.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

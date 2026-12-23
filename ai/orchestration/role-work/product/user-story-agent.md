@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 107
+- Проверено файлов: 7
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/speed-plus-10-percent-hourly.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/legal/automation.md`
-- `handbook/departments/security/tools.md`
-- `starter-kits/ai-startup/agents.md`
+- `ai/rules/speed-x2-and-understanding.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `handbook/templates/department-template/mission.md`
+- `starter-kits/saas/workflows.md`
 
 ## Замечания
 - нет

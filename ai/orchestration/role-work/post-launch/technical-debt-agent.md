@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
-- Проверено файлов: 6
-- Проверено строк: 1314
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 159
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/recruiting-agent.md`
-- `ai/rules/claude-code-mode.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/departments/security/examples/threat-model-example.md`
-- `scripts/dept_runner.py`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/operations/review-process.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `starter-kits/research-lab/getting-started.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: post-launch/technical-debt-agent

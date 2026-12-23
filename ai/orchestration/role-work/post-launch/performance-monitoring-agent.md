@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 263
+- Проверено файлов: 7
+- Проверено строк: 159
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
-- `ai/rules/autonomous-15min-big-tasks.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/departments/security/checklists/security-review-checklist.md`
-- `scripts/check_real_work.py`
+- `ai/rules/claude-code-standard.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/operations/playbooks.md`
+- `handbook/playbooks/launching-a-product.md`
+- `starter-kits/marketplace/workflows.md`
 
 ## Замечания
 - нет

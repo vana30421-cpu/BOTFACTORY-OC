@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/executive/security-text-guard.md`
 - Строк в роли: 10
-- Проверено файлов: 6
-- Проверено строк: 295
-- Найдено замечаний: 0
+- Проверено файлов: 7
+- Проверено строк: 175
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/growth/2026-12-22-postmortem.md`
-- `ai/work/2026-12-22/product/earnings-report-worker.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/product/roles.md`
-- `runtime/companyos/memory/filestore.py`
+- `ai/memory/growth/creator-24-7-verify.json`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/investor-relations/playbooks.md`
+- `handbook/departments/security/principles.md`
+- `starter-kits/ai-startup/README.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/security-text-guard

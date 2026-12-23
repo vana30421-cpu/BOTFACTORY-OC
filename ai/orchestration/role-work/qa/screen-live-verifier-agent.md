@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
-- Проверено файлов: 6
-- Проверено строк: 141
+- Проверено файлов: 7
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/legal/principles.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `starter-kits/consumer-app/README.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/engineering/database-engineer.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/post-launch/examples/README.md`
+- `handbook/templates/department-template/templates/README.md`
+- `tasks/active/AUTO-engineering.md`
 
 ## Замечания
 - нет

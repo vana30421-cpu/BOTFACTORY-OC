@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/legal/README.md`
 - Строк в роли: 16
-- Проверено файлов: 6
-- Проверено строк: 231
+- Проверено файлов: 7
+- Проверено строк: 175
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-data-officer-agent.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-22/security/security-architect-agent.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/departments/research/sops.md`
-- `runtime/companyos/registry/definition.py`
+- `ai/orchestration/README.md`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/legal/tools.md`
+- `handbook/departments/strategy/review-process.md`
+- `starter-kits/edtech/workflows.md`
 
 ## Замечания
 - нет

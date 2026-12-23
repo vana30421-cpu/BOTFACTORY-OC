@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T01:46+03:00",
+ "at": "2026-12-23T06:06+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 14,
- "roles_ok": 14,
- "found": 1,
- "files_changed": 14,
+ "roles": 17,
+ "roles_ok": 17,
+ "found": 2,
+ "files_changed": 17,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -22,6 +22,22 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/README.md"
+  },
+  {
+   "title": "Роль customer-success/churn-analyst-w249721: цикл выполнен",
+   "owner": "customer-success/churn-analyst-w249721",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249721.md"
+  },
+  {
+   "title": "Роль customer-success/churn-analyst-w249722: цикл выполнен",
+   "owner": "customer-success/churn-analyst-w249722",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249722.md"
   },
   {
    "title": "Роль customer-success/churn-analyst: цикл выполнен",
@@ -52,7 +68,7 @@
    "owner": "customer-success/faq-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/faq-builder.md"
   },
   {
@@ -60,7 +76,7 @@
    "owner": "customer-success/feedback-digester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/feedback-digester.md"
   },
   {
@@ -86,6 +102,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-expansion-agent.md"
+  },
+  {
+   "title": "Роль customer-success/renewal-hunter-w249722: цикл выполнен",
+   "owner": "customer-success/renewal-hunter-w249722",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249722.md"
   },
   {
    "title": "Роль customer-success/renewal-hunter: цикл выполнен",

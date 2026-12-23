@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/engineering/mobile-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 280
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-scientist-agent.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `plans/from-buffy/global-redesign.md`
-- `tools/check-url-style.cjs`
+- `ai/memory/brain/mistakes.md`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/departments/sales/examples/discovery-notes-example.md`
+- `runtime/tests/test_providers.py`
 
 ## Замечания
 - нет

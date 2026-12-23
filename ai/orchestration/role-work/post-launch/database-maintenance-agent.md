@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/post-launch/database-maintenance-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 185
+- Проверено файлов: 7
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/firmware-engineer-agent.md`
-- `ai/orchestration/task-decomposer.md`
-- `handbook/departments/ai-engineering/organization.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/departments/sales/vision.md`
-- `scripts/button_smoke.py`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `ai/work/2026-12-23/design/interaction-designer-agent.md`
+- `handbook/departments/design/dashboards.md`
+- `handbook/departments/operations/decision-frameworks.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

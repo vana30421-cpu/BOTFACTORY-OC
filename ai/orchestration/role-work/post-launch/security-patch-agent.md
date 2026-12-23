@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/post-launch/security-patch-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 271
+- Проверено файлов: 7
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/investor-relations/playbooks.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `scripts/dept_real_work.py`
+- `ai/rules/creator-24-7-verification.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `starter-kits/research-lab/agents.md`
 
 ## Замечания
 - нет

@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 6
-- Проверено строк: 80
+- Проверено файлов: 7
+- Проверено строк: 112
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `handbook/departments/design/checklists/design-review-checklist.md`
-- `handbook/departments/marketing/vision.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/fintech/README.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/post-launch/review-process.md`
+- `plans/from-buffy/creator-global-plan-20261218.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

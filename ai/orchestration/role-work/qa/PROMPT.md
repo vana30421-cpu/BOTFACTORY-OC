@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 6
-- Проверено строк: 105
+- Проверено файлов: 7
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/README.md`
-- `ai/rules/speed-plus10-every-15min.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/legal/checklists/contract-review-checklist.md`
-- `handbook/departments/security/vision.md`
-- `starter-kits/ai-startup/getting-started.md`
+- `ai/rules/speed-x3-cloud.md`
+- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
+- `handbook/departments/devops/README.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `handbook/templates/department-template/organization.md`
+- `tasks/README.md`
 
 ## Замечания
 - нет

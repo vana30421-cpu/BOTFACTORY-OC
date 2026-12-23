@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/coo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 521
+- Проверено строк: 122
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cron-ops-agent.md`
-- `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `handbook/departments/finance/agents.md`
-- `handbook/departments/product/mission.md`
-- `runtime/README.md`
-- `tools/speed-log.cjs`
+- `ai/memory/growth/2026-12-20-2255.md`
+- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- `handbook/departments/ai-engineering/dashboards.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `scripts/miniapp_smoke.py`
 
 ## Замечания
 - нет

@@ -1,16 +1,16 @@
 # Отчёт департамента growth
 
-- Время (МСК): 2026-12-23 01:46
+- Время (МСК): 2026-12-23 06:06
 - Роль-файлов: 2
 - Ролей OK: 2/2
-- Проверено файлов: 12
-- Проверено строк: 560
-- Замечаний: 1
+- Проверено файлов: 14
+- Проверено строк: 285
+- Замечаний: 0
 - Артефактов ролей: 2
 
 ## Роли
-- README: OK, файлов 6, замечаний 1 — `ai/orchestration/role-work/growth/README.md`
-- retention-analyst-agent: OK, файлов 6, замечаний 0 — `ai/orchestration/role-work/growth/retention-analyst-agent.md`
+- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/growth/README.md`
+- retention-analyst-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/growth/retention-analyst-agent.md`
 
 ## Итог цикла
-Департамент growth: отработало ролей 2/2, проверено файлов 12, замечаний 1.
+Департамент growth: отработало ролей 2/2, проверено файлов 14, замечаний 0.

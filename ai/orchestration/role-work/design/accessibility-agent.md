@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 231
+- Проверено строк: 314
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `handbook/templates/department-template/principles.md`
-- `starter-kits/saas/agents.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/product/sops.md`
+- `runtime/companyos/observability/trace.py`
 
 ## Замечания
 - нет

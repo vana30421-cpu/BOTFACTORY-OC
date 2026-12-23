@@ -1,11 +1,11 @@
 {
- "at": "2026-12-23T01:46+03:00",
+ "at": "2026-12-23T06:06+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 14,
- "roles_ok": 14,
- "found": 1,
- "files_changed": 14,
+ "roles": 17,
+ "roles_ok": 17,
+ "found": 2,
+ "files_changed": 17,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -96,6 +96,22 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router.md"
   },
   {
+   "title": "Роль ai-engineering/prompt-optimizer-w249721: цикл выполнен",
+   "owner": "ai-engineering/prompt-optimizer-w249721",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md"
+  },
+  {
+   "title": "Роль ai-engineering/prompt-optimizer-w249722: цикл выполнен",
+   "owner": "ai-engineering/prompt-optimizer-w249722",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md"
+  },
+  {
    "title": "Роль ai-engineering/prompt-optimizer: цикл выполнен",
    "owner": "ai-engineering/prompt-optimizer",
    "done_when": "замечания роли разобраны",
@@ -110,6 +126,14 @@
    "status": "OK",
    "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder.md"
+  },
+  {
+   "title": "Роль ai-engineering/safety-tester-w249722: цикл выполнен",
+   "owner": "ai-engineering/safety-tester-w249722",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249722.md"
   },
   {
    "title": "Роль ai-engineering/safety-tester: цикл выполнен",

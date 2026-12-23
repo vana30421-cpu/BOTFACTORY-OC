@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 7
-- Проверено строк: 112
+- Проверено файлов: 8
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/operations/standards.md`
-- `handbook/playbooks/launching-a-product.md`
-- `starter-kits/iot/standards.md`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/engineering/performance-engineer.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/product/checklists/README.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

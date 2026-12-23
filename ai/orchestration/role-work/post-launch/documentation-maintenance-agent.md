@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/documentation-maintenance-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 6
-- Проверено строк: 473
-- Найдено замечаний: 1
+- Проверено файлов: 7
+- Проверено строк: 191
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/mechanical-engineer-agent.md`
-- `ai/orchestration/workers-roster.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/departments/security/README.md`
-- `scripts/check-conventions.py`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `starter-kits/marketplace/agents.md`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: post-launch/documentation-maintenance-agent

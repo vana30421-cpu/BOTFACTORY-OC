@@ -1,10 +1,10 @@
 {
- "at": "2026-12-23T01:46+03:00",
+ "at": "2026-12-23T06:06+03:00",
  "department": "hardware",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 2,
+ "found": 0,
  "files_changed": 6,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "hardware/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/hardware/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "hardware/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/hardware/README.md"
   },
   {

@@ -246,3 +246,5 @@
 - +23.12 03:00 наняты: ai-engineering/prompt-optimizer-w249721, customer-success/churn-analyst-w249721; улучшены: ai-architect-agent, churn-analyst.
 
 - +23.12 05:00 наняты: ai-engineering/prompt-optimizer-w249722, customer-success/churn-analyst-w249722; улучшены: llm-engineer-agent, nps-runner.
+
+- +23.12 06:06 наняты: ai-engineering/safety-tester-w249722, customer-success/renewal-hunter-w249722; улучшены: ai-architect-agent, churn-analyst.

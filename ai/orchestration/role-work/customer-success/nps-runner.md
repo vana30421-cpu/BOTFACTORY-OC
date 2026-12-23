@@ -1,20 +1,21 @@
 # Роль: customer-success/nps-runner
 
 - Файл роли: `ai/agents/customer-success/nps-runner.md`
-- Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 139
+- Строк в роли: 8
+- Проверено файлов: 8
+- Проверено строк: 595
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/research/README.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `handbook/departments/devops/README.md`
-- `handbook/departments/operations/workflows.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `starter-kits/marketplace/getting-started.md`
+- `.github/workflows/speed-audit-15min.yml`
+- `ai/agents/sales/PROMPT.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `handbook/departments/engineering/review-process.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `runtime/README.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/customer-success/README.md`
 - Строк в роли: 16
-- Проверено файлов: 7
-- Проверено строк: 154
+- Проверено файлов: 8
+- Проверено строк: 300
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/operations/roles.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `starter-kits/iot/agents.md`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/product/README.md`
+- `plans/from-buffy/sura-app.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

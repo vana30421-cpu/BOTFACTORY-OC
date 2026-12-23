@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 389
+- Проверено файлов: 7
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cro-agent.md`
-- `ai/orchestration/coordinator.md`
-- `handbook/README.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/departments/sales/channels.md`
-- `runtime/tests/support.py`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/marketing/metrics.md`
+- `handbook/governance/README.md`
+- `starter-kits/enterprise-b2b/workflows.md`
 
 ## Замечания
 - нет

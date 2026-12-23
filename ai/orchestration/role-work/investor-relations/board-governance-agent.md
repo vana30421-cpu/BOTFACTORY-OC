@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 6
-- Проверено строк: 231
+- Проверено файлов: 7
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/PROMPT.md`
-- `ai/memory/project-registry.json`
-- `ai/work/2026-12-22/sales/prospecting-agent.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/research/research-ethics.md`
-- `runtime/companyos/providers/openai.py`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/departments/strategy/pitching.md`
+- `starter-kits/edtech/README.md`
 
 ## Замечания
 - нет

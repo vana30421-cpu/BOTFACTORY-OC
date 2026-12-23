@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 140
+- Проверено файлов: 8
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/casino-smoke-15min.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/playbooks/brainstorming-ideas.md`
-- `starter-kits/healthtech/getting-started.md`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `handbook/departments/engineering/definition-of-ready.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `plans/from-buffy/queue-1130.md`
+- `tools/log-deploy.sh`
 
 ## Замечания
 - нет

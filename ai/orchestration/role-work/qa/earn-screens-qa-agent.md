@@ -2,18 +2,19 @@
 
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
-- Проверено файлов: 6
-- Проверено строк: 130
+- Проверено файлов: 7
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/legal/metrics.md`
-- `handbook/departments/strategy/automation.md`
-- `starter-kits/climate-tech/agents.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-23/engineering/backend-engineer.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `handbook/templates/department-template/review-process.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
 - нет

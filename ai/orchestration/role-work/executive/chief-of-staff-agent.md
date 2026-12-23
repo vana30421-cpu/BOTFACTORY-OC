@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 135
+- Проверено строк: 99
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/deploy-runner-agent.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
-- `handbook/departments/engineering/testing-standards.md`
-- `handbook/departments/product/discovery.md`
-- `plans/from-buffy/sura-video-spec.md`
-- `tools/memory-update.cjs`
+- `ai/memory/deploys/README.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `handbook/departments/ai-engineering/README.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/departments/sales/vision.md`
+- `scripts/dept_parallel.py`
 
 ## Замечания
 - нет
