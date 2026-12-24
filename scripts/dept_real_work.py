@@ -124,6 +124,10 @@ def main():
             act = role_action(dept, r, now, cycle)
             out = os.path.join(WORK, day, dept, r + ".md")
             os.makedirs(os.path.dirname(out), exist_ok=True)
+            _readme = os.path.join(WORK, day, dept, "README.md")
+            if not os.path.exists(_readme):
+                with open(_readme, "w", encoding="utf-8") as _fh:
+                    _fh.write(f"# {dept} · {day}\n\nРабочая папка департамента «{dept}» за {day}.\n")
             body = f"# {dept}/{r} — работа {cycle} МСК\n\n{act}\n\n- Статус: результат готов ({cycle}), не проверен\n- Проверка: {MISSIONS.get(dept, ('','','проверка результата'))[2]}\n"
             if not os.path.exists(out):
                 written += 1
