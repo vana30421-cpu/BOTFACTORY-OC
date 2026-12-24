@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/post-launch/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 424
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/orchestration/workers-roster.md`
-- `ai/work/2026-12-23/data/data-engineer-agent.md`
-- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
-- `handbook/departments/documentation/mission.md`
-- `handbook/departments/post-launch/release-management.md`
-- `plans/from-buffy/morning-20261219.md`
-- `tools/endpoint-check.cjs`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `ai/work/2026-12-23/design/design-system-agent.md`
+- `ai/work/2026-12-24/executive/chief-people-officer-agent.md`
+- `handbook/departments/documentation/roles.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `plans/from-buffy/speed-brief.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет

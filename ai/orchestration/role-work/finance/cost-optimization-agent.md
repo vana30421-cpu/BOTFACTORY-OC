@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 181
+- Проверено строк: 192
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/api-documentation-agent.md`
-- `ai/memory/lessons-learned.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/operations/roles.md`
-- `handbook/templates/department-template/decision-frameworks.md`
-- `tasks/active/AUTO-design.md`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `ai/work/2026-12-22/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-24/design/accessibility-agent.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/agents.md`
+- `handbook/templates/department-template/sops.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-24 05:17
+- Время (МСК): 2026-12-24 12:09
 - Роль-файлов: 14
 - Ролей OK: 14/14
 - Проверено файлов: 112
-- Проверено строк: 2009
+- Проверено строк: 1836
 - Замечаний: 2
 - Артефактов ролей: 14
 
@@ -18,11 +18,11 @@
 - miniapp-script-check-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
 - platform-engineer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/devops/platform-engineer-agent.md`
 - release-engineer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/devops/release-engineer-agent.md`
-- release-gate-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/devops/release-gate-agent.md`
+- release-gate-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/devops/release-gate-agent.md`
 - site-reliability-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/devops/site-reliability-agent.md`
 - speed-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/devops/speed-agent.md`
 - telegram-callback-doctor-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md`
-- webhook-delivery-auditor-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
+- webhook-delivery-auditor-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
 
 ## Итог цикла
 Департамент devops: отработало ролей 14/14, проверено файлов 112, замечаний 2.

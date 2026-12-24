@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 8
-- Проверено строк: 138
+- Проверено строк: 107
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer.md`
-- `ai/audits/2026-12-18-night-batch8.md`
-- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-23/qa/casino-smoke-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/departments/strategy/automation.md`
-- `starter-kits/drone/README.md`
+- `ai/agents/ai-engineering/rag-builder.md`
+- `ai/audits/2026-12-18-night-summary.md`
+- `ai/work/2026-12-22/hr/recruiting-agent.md`
+- `ai/work/2026-12-23/qa/screen-smoke-agent.md`
+- `handbook/departments/ai-engineering/prompt-engineering.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/departments/strategy/metrics.md`
+- `starter-kits/embedded/getting-started.md`
 
 ## Замечания
 - нет

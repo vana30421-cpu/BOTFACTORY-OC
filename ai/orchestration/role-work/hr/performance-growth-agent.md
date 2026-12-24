@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/hr/performance-growth-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 160
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `handbook/departments/design/ux-research.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `handbook/templates/documents/adr.md`
-- `tasks/active/AUTO-qa.md`
+- `ai/memory/session-memory.md`
+- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/post-launch/maintenance.md`
+- `handbook/templates/documents/qbr.md`
+- `tasks/active/T-007-casino28-duckydice-batch2.md`
 
 ## Замечания
 - нет

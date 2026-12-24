@@ -1,26 +1,26 @@
-# AUTO operations — задачи на 24.12.2026 05:17 МСК
+# AUTO operations — задачи на 24.12.2026 12:09 МСК
 
-- [ ] ad-window-watchdog-agent: Действие (24.12, 05:17) ad-window-watchdog-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] ad-window-watchdog-agent: Действие (24.12, 12:09) ad-window-watchdog-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
-- [ ] batch-composer-agent: Действие (24.12, 05:17) batch-composer-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] batch-composer-agent: Действие (24.12, 12:09) batch-composer-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/batch-composer-agent.md`
-- [ ] knowledge-management-agent: Действие (24.12, 05:17) knowledge-management-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] knowledge-management-agent: Действие (24.12, 12:09) knowledge-management-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/knowledge-management-agent.md`
-- [ ] process-optimization-agent: Действие (24.12, 05:17) process-optimization-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] process-optimization-agent: Действие (24.12, 12:09) process-optimization-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/process-optimization-agent.md`
-- [ ] project-management-agent: Действие (24.12, 05:17) project-management-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] project-management-agent: Действие (24.12, 12:09) project-management-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/project-management-agent.md`
-- [ ] self-improvement-agent: Действие (24.12, 05:17) self-improvement-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] self-improvement-agent: Действие (24.12, 12:09) self-improvement-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/self-improvement-agent.md`
-- [ ] telegram-tasks-agent: Действие (24.12, 05:17) telegram-tasks-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] telegram-tasks-agent: Действие (24.12, 12:09) telegram-tasks-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- [ ] vendor-management-agent: Действие (24.12, 05:17) vendor-management-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
+- [ ] vendor-management-agent: Действие (24.12, 12:09) vendor-management-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.
   - срок: следующий цикл (operations)
   - файл: `ai/work/2026-12-24/operations/vendor-management-agent.md`

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 173
+- Проверено строк: 361
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
-- `ai/memory/project-registry.json`
-- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `handbook/templates/department-template/tools.md`
-- `tasks/active/AUTO-operations.md`
+- `ai/memory/request-ledger.schema.json`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `handbook/templates/documents/offer-letter.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

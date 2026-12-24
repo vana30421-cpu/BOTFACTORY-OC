@@ -1,11 +1,11 @@
 {
- "at": "2026-12-24T05:17+03:00",
+ "at": "2026-12-24T12:09+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 21,
- "roles_ok": 21,
- "found": 3,
- "files_changed": 21,
+ "roles": 22,
+ "roles_ok": 22,
+ "found": 1,
+ "files_changed": 22,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -76,7 +76,7 @@
    "owner": "customer-success/feedback-digester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/feedback-digester.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "customer-success/renewal-hunter-w249722",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249722.md"
   },
   {
@@ -126,6 +126,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249729.md"
+  },
+  {
+   "title": "Роль customer-success/renewal-hunter-w249737: цикл выполнен",
+   "owner": "customer-success/renewal-hunter-w249737",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249737.md"
   },
   {
    "title": "Роль customer-success/renewal-hunter: цикл выполнен",

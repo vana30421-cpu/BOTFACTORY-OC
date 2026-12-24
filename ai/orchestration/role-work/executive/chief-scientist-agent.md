@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/executive/chief-scientist-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 118
+- Проверено строк: 376
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/growth/2026-12-22-postmortem.md`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
-- `handbook/departments/data/quality-gates.md`
-- `handbook/departments/marketing/workflows.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `starter-kits/research-lab/workflows.md`
+- `ai/memory/growth/2026-12-23.md`
+- `ai/work/2026-12-22/qa/health-verifier-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/templates/department-template/README.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 244
+- Проверено строк: 605
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/departments/sales/mission.md`
-- `scripts/check-conventions.py`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `handbook/departments/hr/examples/interview-debrief-example.md`
+- `handbook/departments/sales/standards.md`
+- `scripts/role_cycle.py`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: customer-success/churn-analyst-w249721

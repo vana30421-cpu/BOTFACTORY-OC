@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 160
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/design-system-agent.md`
-- `ai/memory/deploy-log.md`
-- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/governance/many-features-rule.md`
-- `starter-kits/iot/README.md`
+- `ai/memory/deploys/2026-12-21.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/marketing/roles.md`
+- `handbook/playbooks/README.md`
+- `starter-kits/research-lab/getting-started.md`
 
 ## Замечания
 - нет

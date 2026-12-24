@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 8
-- Проверено строк: 115
+- Проверено строк: 117
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/README.md`
-- `ai/audits/README.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/legal/README.md`
-- `handbook/departments/strategy/go-to-market.md`
-- `starter-kits/edtech/getting-started.md`
+- `ai/agents/customer-success/churn-analyst-w249721.md`
+- `ai/marketing/2026-12-22.md`
+- `ai/work/2026-12-22/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/departments/strategy/review-process.md`
+- `starter-kits/enterprise-b2b/workflows.md`
 
 ## Замечания
 - нет

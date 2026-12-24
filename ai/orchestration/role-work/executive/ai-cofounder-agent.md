@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/executive/ai-cofounder-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 173
+- Проверено строк: 353
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ux-research-agent.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/product/earnings-report-worker.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/guides/okrs.md`
-- `starter-kits/marketplace/getting-started.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/product/product-manager.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
+- `handbook/departments/data/principles.md`
+- `handbook/departments/operations/README.md`
+- `handbook/playbooks/launching-a-product.md`
+- `starter-kits/robotics/workflows.md`
 
 ## Замечания
 - нет

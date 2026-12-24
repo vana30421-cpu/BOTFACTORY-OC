@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/cycle-metric.md`
 - Строк в роли: 10
 - Проверено файлов: 8
-- Проверено строк: 145
-- Найдено замечаний: 0
+- Проверено строк: 182
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-engineer-agent.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `starter-kits/saas/agents.md`
+- `ai/memory/growth/speed-audit.json`
+- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/operations/roles.md`
+- `handbook/templates/department-template/metrics.md`
+- `tasks/active/AUTO-engineering.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/cycle-metric

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 231
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/docs-check.yml`
 - `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
-- `handbook/departments/hardware/review-process.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `runtime/tests/test_selector.py`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `handbook/departments/hardware/vision.md`
+- `handbook/departments/sales/organization.md`
+- `scripts/check_real_work.py`
 
 ## Замечания
 - нет

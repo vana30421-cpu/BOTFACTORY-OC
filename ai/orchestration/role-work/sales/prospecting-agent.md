@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/sales/prospecting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 191
+- Проверено строк: 239
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `handbook/departments/finance/dashboards.md`
-- `handbook/departments/research/agents.md`
-- `runtime/companyos/providers/anthropic.py`
+- `ai/work/2026-12-22/design/accessibility-agent.md`
+- `ai/work/2026-12-23/executive/cmo-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/research/innovation-framework.md`
+- `runtime/companyos/tools/__init__.py`
 
 ## Замечания
 - нет

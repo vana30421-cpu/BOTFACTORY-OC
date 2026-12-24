@@ -1,15 +1,15 @@
 # Отчёт департамента finance
 
-- Время (МСК): 2026-12-24 05:17
+- Время (МСК): 2026-12-24 12:09
 - Роль-файлов: 7
 - Ролей OK: 7/7
 - Проверено файлов: 56
-- Проверено строк: 1019
-- Замечаний: 1
+- Проверено строк: 1064
+- Замечаний: 0
 - Артефактов ролей: 7
 
 ## Роли
-- README: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/finance/README.md`
+- README: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/finance/README.md`
 - accounting-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/finance/accounting-agent.md`
 - cost-optimization-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/finance/cost-optimization-agent.md`
 - financial-planning-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/finance/financial-planning-agent.md`
@@ -18,4 +18,4 @@
 - revenue-billing-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/finance/revenue-billing-agent.md`
 
 ## Итог цикла
-Департамент finance: отработало ролей 7/7, проверено файлов 56, замечаний 1.
+Департамент finance: отработало ролей 7/7, проверено файлов 56, замечаний 0.

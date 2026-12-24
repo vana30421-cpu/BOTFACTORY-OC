@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 423
+- Проверено строк: 115
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/growth/2026-12-18.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/marketing/roles.md`
-- `handbook/guides/onboarding-paths.md`
-- `starter-kits/marketplace/standards.md`
+- `ai/memory/growth/2026-12-20-2200.md`
+- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/operations/agents.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `starter-kits/saas/README.md`
 
 ## Замечания
 - нет

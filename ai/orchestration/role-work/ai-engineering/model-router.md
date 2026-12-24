@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 339
+- Проверено строк: 167
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator-24-7-verification-15min.yml`
 - `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/departments/sales/README.md`
-- `runtime/tests/test_registry.py`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/sales/examples/objection-handling-example.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце

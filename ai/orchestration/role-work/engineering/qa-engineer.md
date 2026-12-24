@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 163
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/accessibility-agent.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/healthtech/workflows.md`
+- `ai/memory/deploys/2026-12-20.md`
+- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/marketing/review-process.md`
+- `handbook/guides/self-development.md`
+- `starter-kits/research-lab/agents.md`
 
 ## Замечания
 - нет

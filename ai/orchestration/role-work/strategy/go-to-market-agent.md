@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 7
-- Проверено строк: 83
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/work/2026-12-22/devops/button-smoke-agent.md`
-- `ai/work/2026-12-23/executive/stub-hunter.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `handbook/departments/finance/templates/README.md`
-- `handbook/departments/research/principles.md`
-- `runtime/run_tests.py`
+- `ai/work/2026-12-22/devops/cron-ops-agent.md`
+- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/research/technology-readiness.md`
+- `runtime/tests/test_memory.py`
 
 ## Замечания
 - нет

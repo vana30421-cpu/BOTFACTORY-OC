@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/engineering/casino-text-guard-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 8
-- Проверено строк: 96
+- Проверено строк: 102
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care.md`
-- `ai/memory/brain/retro.md`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/legal/vision.md`
-- `handbook/departments/strategy/workflows.md`
-- `starter-kits/gaming/agents.md`
+- `ai/memory/constraints.md`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `handbook/governance/quality-gates.md`
+- `starter-kits/iot/standards.md`
 
 ## Замечания
 - нет

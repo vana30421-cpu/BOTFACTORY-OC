@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
 - Строк в роли: 9
 - Проверено файлов: 8
-- Проверено строк: 168
+- Проверено строк: 214
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `handbook/departments/hr/principles.md`
-- `handbook/departments/sales/workflows.md`
-- `scripts/security_gate_scan.py`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `findings/findings.md`
+- `handbook/departments/hr/vision.md`
+- `handbook/departments/security/organization.md`
+- `starter-kits/climate-tech/standards.md`
 
 ## Замечания
 - нет

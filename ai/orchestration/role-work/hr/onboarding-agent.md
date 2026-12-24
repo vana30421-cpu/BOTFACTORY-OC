@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/hr/onboarding-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 168
+- Проверено строк: 200
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/refactoring-agent.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-24/devops/button-smoke-agent.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `handbook/templates/documents/README.md`
-- `tasks/active/AUTO-product.md`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `handbook/templates/documents/prd.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет

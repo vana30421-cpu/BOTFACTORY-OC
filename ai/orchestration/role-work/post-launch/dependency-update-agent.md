@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 257
-- Найдено замечаний: 1
+- Проверено строк: 308
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/hardware-test-agent.md`
-- `ai/rules/balances-refresh.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/executive/cmo-agent.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/post-launch/support.md`
-- `plans/from-buffy/queue-1130.md`
-- `tools/marketing-daily.cjs`
+- `ai/rules/claude-code-standard.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/executive/cto-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `plans/full-bot-audit.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: post-launch/dependency-update-agent

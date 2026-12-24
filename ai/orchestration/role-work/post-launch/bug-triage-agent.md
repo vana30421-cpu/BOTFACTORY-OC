@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/post-launch/bug-triage-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 109
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/PROMPT.md`
-- `ai/rules/anti-tupizm.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
-- `ai/work/2026-12-24/executive/chief-of-staff-agent.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/post-launch/rollback.md`
-- `plans/from-buffy/night-20261219.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-24/executive/cmo-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `plans/from-buffy/sura-offline-db.md`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

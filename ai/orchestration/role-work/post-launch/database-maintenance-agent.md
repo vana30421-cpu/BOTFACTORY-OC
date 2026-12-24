@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/post-launch/database-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 132
+- Проверено строк: 200
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/firmware-engineer-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/design/interaction-designer-agent.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `handbook/departments/documentation/roles.md`
-- `handbook/departments/post-launch/standards.md`
-- `plans/from-buffy/pending-testbot-version.md`
-- `tools/log-deploy.sh`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/executive/cro-agent.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

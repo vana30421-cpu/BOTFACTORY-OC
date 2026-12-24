@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 619
-- Найдено замечаний: 1
+- Проверено строк: 254
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/security/security-gate-agent.md`
-- `handbook/departments/hr/organization.md`
-- `handbook/departments/sales/tools.md`
-- `scripts/role_cycle.py`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `starter-kits/climate-tech/README.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249722

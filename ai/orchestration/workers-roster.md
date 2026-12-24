@@ -256,3 +256,5 @@
 - +24.12 00:56 наняты: ai-engineering/model-router-w249731, customer-success/ticket-triage-w249731; улучшены: ml-engineer-agent, nps-runner.
 
 - +24.12 05:17 наняты: ai-engineering/rag-builder-w249734, customer-success/nps-runner-w249734; улучшены: model-router-w249725, renewal-expansion-agent.
+
+- +24.12 12:09 наняты: ai-engineering/safety-tester-w249737, customer-success/renewal-hunter-w249737; улучшены: dialog-designer, customer-onboarding-agent.

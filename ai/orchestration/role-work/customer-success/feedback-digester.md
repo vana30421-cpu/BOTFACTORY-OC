@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 1323
-- Найдено замечаний: 1
+- Проверено строк: 167
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/executive/MAIN-20.md`
-- `ai/work/2026-12-23/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/departments/sales/review-process.md`
-- `scripts/dept_runner.py`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-23/ops/cost-watch-agent.md`
+- `ai/work/2026-12-24/security/security-gate-agent.md`
+- `handbook/departments/hr/principles.md`
+- `handbook/departments/security/agents.md`
+- `starter-kits/ai-startup/README.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: customer-success/feedback-digester

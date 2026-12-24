@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 162
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/product/customer-journey.md`
-- `runtime/companyos/ids.py`
+- `ai/rules/telegram-exchange-otpiska.md`
+- `ai/work/2026-12-23/engineering/api-architect.md`
+- `ai/work/2026-12-24/hr/onboarding-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/product/mission.md`
+- `runtime/companyos/orchestration/__init__.py`
 
 ## Замечания
 - нет

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T05:17+03:00",
+ "at": "2026-12-24T12:09+03:00",
  "department": "investor-relations",
  "ok": true,
  "roles": 5,
@@ -20,7 +20,7 @@
    "owner": "investor-relations/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/investor-relations/README.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "investor-relations/cap-table-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/investor-relations/cap-table-agent.md"
   },
   {

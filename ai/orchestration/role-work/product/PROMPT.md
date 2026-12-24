@@ -2,20 +2,19 @@
 
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 8
-- Проверено строк: 127
+- Проверено файлов: 7
+- Проверено строк: 212
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/PROMPT.md`
-- `ai/rules/real-work-not-ok.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `plans/from-buffy/sura-video-spec.md`
-- `tools/subs-due.cjs`
+- `ai/rules/self-initiated-global-tasks.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `handbook/departments/engineering/database-standards.md`
+- `handbook/departments/product/automation.md`
+- `runtime/companyos/errors.py`
 
 ## Замечания
 - нет

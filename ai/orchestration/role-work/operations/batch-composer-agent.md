@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 1143
+- Проверено строк: 214
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/decision-office.md`
-- `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `handbook/departments/devops/tools.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/check-provider-sync.cjs`
+- `ai/orchestration/owner-orders-weekly.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/engineering/refactoring-agent.md`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/post-launch/principles.md`
+- `plans/from-buffy/global-redesign.md`
+- `tools/errors-watch.cjs`
 
 ## Замечания
 - нет
