@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-24T09:09:25.748248+00:00",
+  "checked_at": "2026-12-24T11:22:46.900829+00:00",
   "source": "ai/orchestration/dept-reports/cycles.jsonl",
   "goal_min": 30,
   "goal_max": 50,
-  "cycles_last_hour": 1,
-  "roles_done_last_hour": 241,
-  "tasks_done_last_hour": 241,
-  "findings_last_hour": 17,
-  "status": "OK"
+  "cycles_last_hour": 0,
+  "roles_done_last_hour": 0,
+  "tasks_done_last_hour": 0,
+  "findings_last_hour": 0,
+  "status": "BELOW_GOAL"
 }
