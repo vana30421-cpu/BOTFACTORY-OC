@@ -1,21 +1,21 @@
 # Роль: customer-success/renewal-expansion-agent
 
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
-- Строк в роли: 69
+- Строк в роли: 70
 - Проверено файлов: 8
-- Проверено строк: 570
+- Проверено строк: 488
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `README.md`
-- `ai/agents/security/security-gate-agent.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-24/legal/compliance-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/product/quality-gates.md`
-- `runtime/companyos/orchestration/prompts.py`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `handbook/departments/engineering/mission.md`
+- `handbook/departments/product/principles.md`
+- `runtime/companyos/orchestration/reviewer.py`
 
 ## Замечания
 - нет

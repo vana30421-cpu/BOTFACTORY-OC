@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 459
+- Проверено строк: 353
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/product/examples/user-story-example.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/executive/coo-agent.md`
+- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
+- `handbook/departments/engineering/decision-frameworks.md`
+- `handbook/departments/product/examples/README.md`
 - `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания

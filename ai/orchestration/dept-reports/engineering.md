@@ -1,21 +1,21 @@
 # Отчёт департамента engineering
 
-- Время (МСК): 2026-12-24 19:29
+- Время (МСК): 2026-12-25 00:26
 - Роль-файлов: 17
 - Ролей OK: 17/17
 - Проверено файлов: 136
-- Проверено строк: 4533
+- Проверено строк: 4585
 - Замечаний: 2
 - Артефактов ролей: 17
 
 ## Роли
-- PROMPT: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/PROMPT.md`
-- README: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/engineering/README.md`
+- PROMPT: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/engineering/PROMPT.md`
+- README: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/README.md`
 - api-architect: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/api-architect.md`
 - backend-engineer: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/backend-engineer.md`
 - casino-text-guard-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/casino-text-guard-agent.md`
-- cloud-engineer: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/cloud-engineer.md`
-- copy-final-check-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/engineering/copy-final-check-agent.md`
+- cloud-engineer: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/engineering/cloud-engineer.md`
+- copy-final-check-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/copy-final-check-agent.md`
 - database-engineer: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/database-engineer.md`
 - frontend-engineer: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/frontend-engineer.md`
 - mobile-engineer: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/engineering/mobile-engineer.md`

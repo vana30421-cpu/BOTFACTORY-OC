@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 8
-- Проверено строк: 291
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/research/research-ethics.md`
-- `runtime/tests/test_decomposer.py`
+- `ai/agents/ai-engineering/safety-tester-w249740.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/executive/cycle-metric.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `handbook/departments/finance/playbooks.md`
+- `handbook/departments/research/quality-gates.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет

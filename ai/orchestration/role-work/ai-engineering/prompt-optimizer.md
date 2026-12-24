@@ -1,20 +1,20 @@
 # Роль: ai-engineering/prompt-optimizer
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
-- Строк в роли: 8
+- Строк в роли: 9
 - Проверено файлов: 8
-- Проверено строк: 194
+- Проверено строк: 166
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/post-launch/tools.md`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/dev/README.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/executive/legal-links.md`
+- `handbook/departments/documentation/roles.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
 - `runtime/companyos/__init__.py`
 
 ## Замечания

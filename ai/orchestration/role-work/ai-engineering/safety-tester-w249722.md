@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 242
-- Найдено замечаний: 0
+- Проверено строк: 207
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/product/README.md`
+- `.github/workflows/marketing-daily.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `handbook/departments/documentation/tools.md`
+- `handbook/departments/post-launch/vision.md`
 - `runtime/companyos/errors.py`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249722

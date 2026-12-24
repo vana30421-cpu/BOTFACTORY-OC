@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 270
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/sales/PROMPT.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/engineering/database-standards.md`
-- `handbook/departments/product/dashboards.md`
+- `.github/workflows/speed-audit.yml`
+- `ai/agents/sales/README.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-24/growth/README.md`
+- `handbook/departments/engineering/checklists/README.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
 - `runtime/companyos/memory/store.py`
 
 ## Замечания

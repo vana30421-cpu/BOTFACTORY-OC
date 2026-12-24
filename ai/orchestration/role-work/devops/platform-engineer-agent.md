@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 196
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `ai/work/2026-12-24/product/earnings-report-worker.md`
-- `handbook/departments/hardware/automation.md`
-- `handbook/departments/research/workflows.md`
-- `runtime/tests/test_selector.py`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/architecture-memory.md`
+- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/departments/research/vision.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

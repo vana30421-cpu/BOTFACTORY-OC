@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 354
+- Проверено строк: 66
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/growth/2026-12-22.md`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/departments/security/organization.md`
-- `starter-kits/consumer-app/agents.md`
+- `ai/memory/growth/2026-12-25.md`
+- `ai/work/2026-12-22/operations/self-improvement-agent.md`
+- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-24/security/README.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/departments/security/mission.md`
+- `starter-kits/consumer-app/getting-started.md`
 
 ## Замечания
 - нет

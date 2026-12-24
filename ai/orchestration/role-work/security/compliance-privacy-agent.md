@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/security/compliance-privacy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 144
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/devops/site-reliability-agent.md`
-- `ai/work/2026-12-24/engineering/software-architect.md`
-- `handbook/departments/devops/review-process.md`
-- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
-- `plans/from-buffy/creator-new-base.md`
-- `tools/db-backup.cjs`
+- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/engineering/frontend-engineer.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `plans/from-buffy/creator-miniapp-test.md`
+- `tools/db-integrity.cjs`
 
 ## Замечания
 - нет

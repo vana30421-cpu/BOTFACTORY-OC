@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T19:29+03:00",
+ "at": "2026-12-25T00:26+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 17,
@@ -12,7 +12,7 @@
    "owner": "engineering/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "engineering/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/README.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "engineering/cloud-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/cloud-engineer.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "engineering/copy-final-check-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/copy-final-check-agent.md"
   },
   {

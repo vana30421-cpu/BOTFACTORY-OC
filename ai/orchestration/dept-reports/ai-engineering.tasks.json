@@ -1,18 +1,18 @@
 {
- "at": "2026-12-24T19:29+03:00",
+ "at": "2026-12-25T00:26+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 24,
- "roles_ok": 24,
- "found": 4,
- "files_changed": 24,
+ "roles": 25,
+ "roles_ok": 25,
+ "found": 3,
+ "files_changed": 25,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
    "owner": "ai-engineering/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/PROMPT.md"
   },
   {
@@ -54,6 +54,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler.md"
+  },
+  {
+   "title": "Роль ai-engineering/dialog-designer-w249743: цикл выполнен",
+   "owner": "ai-engineering/dialog-designer-w249743",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md"
   },
   {
    "title": "Роль ai-engineering/dialog-designer: цикл выполнен",
@@ -100,7 +108,7 @@
    "owner": "ai-engineering/model-router-w249731",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249731.md"
   },
   {
@@ -108,7 +116,7 @@
    "owner": "ai-engineering/model-router",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router.md"
   },
   {
@@ -164,7 +172,7 @@
    "owner": "ai-engineering/safety-tester-w249722",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249722.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/safety-tester-w249729",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249729.md"
   },
   {

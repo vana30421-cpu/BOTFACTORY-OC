@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/operations/project-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 171
+- Проверено строк: 137
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/security-text-guard.md`
-- `ai/orchestration/security-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/marketing/psychology.md`
-- `handbook/playbooks/brainstorming-ideas.md`
-- `starter-kits/robotics/agents.md`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-22/strategy/README.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/marketing/organization.md`
+- `handbook/playbooks/README.md`
+- `starter-kits/robotics/getting-started.md`
 
 ## Замечания
 - нет

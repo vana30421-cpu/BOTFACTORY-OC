@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 9
-- Проверено строк: 177
+- Проверено строк: 304
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/devops/README.md`
-- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `.github/workflows/casino-smoke-15min.yml`
+- `ai/agents/qa/full-suite-agent.md`
+- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-23/engineering/frontend-engineer.md`
+- `ai/work/2026-12-24/executive/cpo-agent.md`
+- `handbook/departments/documentation/organization.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
 - `plans/full-bot-audit.md`
-- `tools/velocity.cjs`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

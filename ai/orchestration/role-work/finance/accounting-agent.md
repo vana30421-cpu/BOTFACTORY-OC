@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/finance/accounting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 95
+- Проверено строк: 217
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/README.md`
-- `ai/memory/meetings/README.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/agents.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `starter-kits/edtech/workflows.md`
+- `ai/memory/metrics/2026-12-22.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-23/sales/account-executive-agent.md`
+- `handbook/company/roles.md`
+- `handbook/departments/investor-relations/organization.md`
+- `handbook/departments/strategy/dashboards.md`
+- `starter-kits/embedded/README.md`
 
 ## Замечания
 - нет

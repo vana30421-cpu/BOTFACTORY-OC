@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 8
-- Проверено строк: 160
+- Проверено строк: 303
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/audits/2026-12-18-redesign-audit.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
-- `handbook/departments/finance/playbooks.md`
-- `handbook/departments/research/playbooks.md`
-- `runtime/tests/test_ai_mode_state.py`
+- `ai/agents/ai-engineering/safety-tester-w249722.md`
+- `ai/audits/2026-12-18-redesign-ui-full.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-24/post-launch/README.md`
+- `handbook/departments/finance/metrics.md`
+- `handbook/departments/research/organization.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

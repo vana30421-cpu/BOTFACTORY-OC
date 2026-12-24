@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T19:29+03:00",
+ "at": "2026-12-25T00:26+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
@@ -76,7 +76,7 @@
    "owner": "executive/chief-of-staff-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-of-staff-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "executive/chief-people-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-people-officer-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "executive/chief-scientist-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-scientist-agent.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "executive/cmo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cmo-agent.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "executive/cpo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/cpo-agent.md"
   },
   {
@@ -140,7 +140,7 @@
    "owner": "executive/cto-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cto-agent.md"
   },
   {
@@ -148,7 +148,7 @@
    "owner": "executive/cycle-metric",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/cycle-metric.md"
   },
   {
@@ -156,7 +156,7 @@
    "owner": "executive/decision-office",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/decision-office.md"
   },
   {

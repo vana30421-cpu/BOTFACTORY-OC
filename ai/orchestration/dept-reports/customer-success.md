@@ -1,12 +1,12 @@
 # Отчёт департамента customer-success
 
-- Время (МСК): 2026-12-24 19:29
-- Роль-файлов: 24
-- Ролей OK: 24/24
-- Проверено файлов: 192
-- Проверено строк: 8977
+- Время (МСК): 2026-12-25 00:26
+- Роль-файлов: 25
+- Ролей OK: 25/25
+- Проверено файлов: 200
+- Проверено строк: 9011
 - Замечаний: 0
-- Артефактов ролей: 24
+- Артефактов ролей: 25
 
 ## Роли
 - PROMPT: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/PROMPT.md`
@@ -17,6 +17,7 @@
 - customer-health-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-health-agent.md`
 - customer-onboarding-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-onboarding-agent.md`
 - faq-builder: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/faq-builder.md`
+- feedback-digester-w249743: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester-w249743.md`
 - feedback-digester: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester.md`
 - nps-runner-w249734: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/nps-runner-w249734.md`
 - nps-runner-w249741: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/nps-runner-w249741.md`
@@ -35,4 +36,4 @@
 - vip-care: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care.md`
 
 ## Итог цикла
-Департамент customer-success: отработало ролей 24/24, проверено файлов 192, замечаний 0.
+Департамент customer-success: отработало ролей 25/25, проверено файлов 200, замечаний 0.

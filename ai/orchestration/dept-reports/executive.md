@@ -1,10 +1,10 @@
 # Отчёт департамента executive
 
-- Время (МСК): 2026-12-24 19:29
+- Время (МСК): 2026-12-25 00:26
 - Роль-файлов: 23
 - Ролей OK: 23/23
 - Проверено файлов: 184
-- Проверено строк: 4420
+- Проверено строк: 3934
 - Замечаний: 7
 - Артефактов ролей: 23
 
@@ -17,17 +17,17 @@
 - chief-data-officer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/chief-data-officer-agent.md`
 - chief-designer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/chief-designer-agent.md`
 - chief-legal-officer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/chief-legal-officer-agent.md`
-- chief-of-staff-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/chief-of-staff-agent.md`
-- chief-people-officer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/chief-people-officer-agent.md`
-- chief-scientist-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/chief-scientist-agent.md`
+- chief-of-staff-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/chief-of-staff-agent.md`
+- chief-people-officer-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/chief-people-officer-agent.md`
+- chief-scientist-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/chief-scientist-agent.md`
 - chief-security-officer-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/chief-security-officer-agent.md`
-- cmo-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/cmo-agent.md`
+- cmo-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/cmo-agent.md`
 - coo-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/coo-agent.md`
-- cpo-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/cpo-agent.md`
+- cpo-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/cpo-agent.md`
 - cro-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/cro-agent.md`
-- cto-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/cto-agent.md`
-- cycle-metric: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/cycle-metric.md`
-- decision-office: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/decision-office.md`
+- cto-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/executive/cto-agent.md`
+- cycle-metric: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/cycle-metric.md`
+- decision-office: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/decision-office.md`
 - legal-links: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/legal-links.md`
 - release-gate: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/release-gate.md`
 - security-text-guard: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/executive/security-text-guard.md`

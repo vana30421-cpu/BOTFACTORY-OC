@@ -3,22 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249731.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 215
-- Найдено замечаний: 1
+- Проверено строк: 165
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/casino-smoke-15min.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/devops/button-smoke-agent.md`
-- `ai/work/2026-12-23/engineering/software-architect.md`
-- `ai/work/2026-12-24/executive/security-text-guard.md`
-- `handbook/departments/documentation/roles.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `.github/workflows/creator-24-7-verification-15min.yml`
+- `ai/agents/qa/health-verifier-agent.md`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-23/engineering/mobile-engineer.md`
+- `ai/work/2026-12-24/executive/cro-agent.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
 - `plans/queue-1920.md`
-- `tools/web-login-check.cjs`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
+- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
 - plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли

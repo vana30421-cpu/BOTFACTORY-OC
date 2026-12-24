@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 8
-- Проверено строк: 139
+- Проверено строк: 1203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `handbook/departments/devops/metrics.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `tools/check-url-style.cjs`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/engineering/api-architect.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/post-launch/on-call.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

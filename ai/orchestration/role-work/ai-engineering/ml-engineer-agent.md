@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
 - Проверено файлов: 9
-- Проверено строк: 198
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/ai-mode-cycle.yml`
-- `ai/agents/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/executive/legal-links.md`
-- `handbook/departments/documentation/quality-gates.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
+- `.github/workflows/button-smoke-15min.yml`
+- `ai/agents/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/engineering/database-engineer.md`
+- `ai/work/2026-12-24/executive/coo-agent.md`
+- `handbook/departments/documentation/mission.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
 - `plans/from-buffy/team-20-prompt-rollout.md`
-- `tools/subs-report.cjs`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

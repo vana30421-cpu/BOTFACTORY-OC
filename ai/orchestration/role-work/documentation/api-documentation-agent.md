@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/documentation/api-documentation-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 173
+- Проверено строк: 92
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter-w249737.md`
-- `ai/memory/brain/mistakes.md`
-- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/departments/sales/examples/objection-handling-example.md`
-- `scripts/check-structure.py`
+- `ai/memory/brain/retro.md`
+- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/README.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `handbook/departments/hardware/mission.md`
+- `handbook/departments/sales/examples/discovery-notes-example.md`
+- `scripts/check_real_work.py`
 
 ## Замечания
 - нет

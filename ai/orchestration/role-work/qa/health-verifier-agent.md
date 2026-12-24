@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 8
-- Проверено строк: 177
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/ad-window-watchdog-agent.md`
-- `ai/rules/verify-before-report.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
-- `ai/work/2026-12-24/devops/site-reliability-agent.md`
-- `handbook/departments/design/roles.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `handbook/templates/documents/offer-letter.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/rules/speed-x3-cloud.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/continuous-improvement.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `tasks/active/T-007-casino28-duckydice-batch2.md`
 
 ## Замечания
 - нет

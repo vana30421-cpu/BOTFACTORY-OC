@@ -1,11 +1,11 @@
 {
- "at": "2026-12-24T19:29+03:00",
+ "at": "2026-12-25T00:26+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 24,
- "roles_ok": 24,
+ "roles": 25,
+ "roles_ok": 25,
  "found": 0,
- "files_changed": 24,
+ "files_changed": 25,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -70,6 +70,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/faq-builder.md"
+  },
+  {
+   "title": "Роль customer-success/feedback-digester-w249743: цикл выполнен",
+   "owner": "customer-success/feedback-digester-w249743",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/feedback-digester-w249743.md"
   },
   {
    "title": "Роль customer-success/feedback-digester: цикл выполнен",

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 190
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/engineering/README.md`
-- `handbook/departments/design/workflows.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `handbook/templates/documents/sales-proposal.md`
-- `tools/callback-ack.cjs`
+- `ai/rules/time-budget-3min.md`
+- `ai/work/2026-12-23/design/design-system-agent.md`
+- `ai/work/2026-12-24/devops/speed-agent.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `handbook/templates/documents/rfc.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/hardware/electrical-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 103
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/copy-final-check-agent.md`
-- `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/README.md`
-- `handbook/departments/ai-engineering/mission.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/departments/strategy/playbooks.md`
-- `starter-kits/enterprise-b2b/workflows.md`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/product/product-manager.md`
+- `ai/work/2026-12-23/strategy/README.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/departments/strategy/pitching.md`
+- `starter-kits/fintech/README.md`
 
 ## Замечания
 - нет

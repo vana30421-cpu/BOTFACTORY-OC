@@ -9,13 +9,13 @@
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/legal/principles.md`
-- `handbook/departments/strategy/unit-economics.md`
-- `starter-kits/gaming/workflows.md`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- `handbook/departments/ai-engineering/quality-gates.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/departments/strategy/tools.md`
+- `starter-kits/healthtech/README.md`
 
 ## Замечания
 - нет

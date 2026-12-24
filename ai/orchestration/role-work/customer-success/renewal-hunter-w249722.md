@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 461
+- Проверено строк: 432
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/engineering/qa-engineer.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `handbook/departments/engineering/principles.md`
-- `handbook/departments/product/requirements.md`
-- `runtime/companyos/orchestration/reviewer.py`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `handbook/departments/engineering/organization.md`
+- `handbook/departments/product/quality-gates.md`
+- `runtime/companyos/orchestration/scheduler.py`
 
 ## Замечания
 - нет

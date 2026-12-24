@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249729.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 456
+- Проверено строк: 449
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/product/review-process.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/product/requirements.md`
+- `runtime/companyos/orchestration/selector.py`
 
 ## Замечания
 - нет

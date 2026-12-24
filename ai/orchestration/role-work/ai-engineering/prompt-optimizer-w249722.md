@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 463
+- Проверено строк: 532
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/executive/README.md`
-- `ai/work/2026-12-24/finance/accounting-agent.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/post-launch/templates/README.md`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/executive/decision-office.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
 - `runtime/README.md`
 
 ## Замечания

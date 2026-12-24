@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 191
+- Проверено строк: 150
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/knowledge-base-agent.md`
-- `ai/memory/metrics/2026-12-22.md`
-- `ai/work/2026-12-22/product/mvp-planning-agent.md`
-- `ai/work/2026-12-23/security/security-architect-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/departments/strategy/finding-investors.md`
-- `starter-kits/embedded/agents.md`
+- `ai/memory/metrics/2026-12-24.md`
+- `ai/work/2026-12-22/product/README.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `handbook/company/vision.md`
+- `handbook/departments/investor-relations/principles.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `starter-kits/embedded/getting-started.md`
 
 ## Замечания
 - нет

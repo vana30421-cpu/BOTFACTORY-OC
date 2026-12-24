@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 71
-- Найдено замечаний: 0
+- Проверено строк: 91
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/deploy-runner-agent.md`
-- `ai/memory/growth/2026-12-24.md`
-- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-23/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `handbook/departments/hr/templates/README.md`
-- `handbook/departments/security/principles.md`
-- `starter-kits/consumer-app/standards.md`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/security/penetration-testing-agent.md`
+- `handbook/departments/hr/roles.md`
+- `handbook/departments/security/playbooks.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/chief-of-staff-agent

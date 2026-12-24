@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/product/feature-prioritization-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 107
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/speed-50.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-24/dev/README.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/operations/vision.md`
-- `handbook/templates/department-template/standards.md`
-- `tasks/active/AUTO-product.md`
+- `ai/rules/real-work-not-ok.md`
+- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-24/design/interaction-designer-agent.md`
+- `handbook/departments/design/README.md`
+- `handbook/departments/operations/standards.md`
+- `handbook/templates/department-template/sops.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/hardware/firmware-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 290
+- Проверено строк: 159
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/database-engineer.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/qa/health-verifier-agent.md`
-- `ai/work/2026-12-24/ai-engineering/README.md`
-- `handbook/departments/ai-engineering/organization.md`
-- `handbook/departments/legal/automation.md`
-- `handbook/departments/strategy/principles.md`
-- `starter-kits/fintech/README.md`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/investor-relations/workflows.md`
+- `handbook/departments/strategy/playbooks.md`
+- `starter-kits/fintech/agents.md`
 
 ## Замечания
 - нет

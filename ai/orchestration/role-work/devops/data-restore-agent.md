@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/devops/data-restore-agent.md`
 - Строк в роли: 58
 - Проверено файлов: 8
-- Проверено строк: 342
+- Проверено строк: 340
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-health-agent.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-23/operations/self-improvement-agent.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/research/tools.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/agents/customer-success/customer-onboarding-agent.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `handbook/departments/finance/tools.md`
+- `handbook/departments/research/templates/README.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

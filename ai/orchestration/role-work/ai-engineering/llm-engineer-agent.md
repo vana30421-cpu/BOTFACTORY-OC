@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 74
 - Проверено файлов: 9
-- Проверено строк: 140
+- Проверено строк: 195
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/SUPPORT.md`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/executive/decision-office.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `.github/workflows/ai-mode-cycle.yml`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-24/executive/cmo-agent.md`
+- `handbook/departments/documentation/metrics.md`
+- `handbook/departments/post-launch/support.md`
 - `plans/from-buffy/sura-video-spec.md`
-- `tools/subs-due.cjs`
+- `tools/velocity.cjs`
 
 ## Замечания
 - нет

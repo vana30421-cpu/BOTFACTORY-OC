@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer.md`
 - Строк в роли: 10
 - Проверено файлов: 9
-- Проверено строк: 160
+- Проверено строк: 130
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/qa/PROMPT.md`
-- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/executive/cto-agent.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/post-launch/support.md`
+- `.github/SECURITY.md`
+- `ai/agents/qa/README.md`
+- `ai/work/2026-12-22/design/design-system-agent.md`
+- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/post-launch/sops.md`
 - `plans/from-buffy/sura-offline-db.md`
-- `tools/speed-log.cjs`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

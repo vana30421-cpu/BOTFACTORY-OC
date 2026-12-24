@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 190
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/webhooks-creator.md`
-- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `handbook/templates/documents/one-pager.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-24/devops/data-restore-agent.md`
+- `handbook/departments/design/principles.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `handbook/templates/documents/okr.md`
+- `tasks/active/T-010-casino-28-1to1.md`
 
 ## Замечания
 - нет

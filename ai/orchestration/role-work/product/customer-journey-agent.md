@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/product/customer-journey-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 153
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/board-governance-agent.md`
-- `ai/rules/screenshots-hide-keyboard.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `tasks/active/AUTO-marketing.md`
+- `ai/rules/podpiski-tri-integracii.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-24/design/README.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/templates/department-template/principles.md`
+- `tasks/active/AUTO-operations.md`
 
 ## Замечания
 - нет

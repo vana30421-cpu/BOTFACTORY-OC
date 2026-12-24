@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/dev/backup-verifier-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 8
-- Проверено строк: 210
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/audits/README.md`
-- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/research/research-framework.md`
-- `runtime/tests/test_graph.py`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/marketing/2026-12-22.md`
+- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `handbook/departments/finance/principles.md`
+- `handbook/departments/research/research-ethics.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

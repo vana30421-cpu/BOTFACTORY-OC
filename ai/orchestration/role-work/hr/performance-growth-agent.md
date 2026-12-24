@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/hr/performance-growth-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 156
-- Найдено замечаний: 1
+- Проверено строк: 142
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/departments/strategy/templates/README.md`
-- `starter-kits/gaming/getting-started.md`
+- `ai/orchestration/approval-engine.md`
+- `ai/work/2026-12-22/qa/health-verifier-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `starter-kits/gaming/standards.md`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hr/performance-growth-agent
