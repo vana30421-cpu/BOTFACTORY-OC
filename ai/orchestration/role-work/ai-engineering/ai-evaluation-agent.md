@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 8
-- Проверено строк: 136
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,11 +11,11 @@
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `ai/agents/product/product-manager.md`
 - `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `plans/from-buffy/sura-offline-db.md`
-- `tools/scan-placeholders.cjs`
+- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/research/review-process.md`
+- `runtime/tests/test_ai_mode_state.py`
 
 ## Замечания
 - нет

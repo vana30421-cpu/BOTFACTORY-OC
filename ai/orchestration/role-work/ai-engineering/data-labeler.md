@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 172
+- Проверено строк: 262
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,11 +11,11 @@
 - `.github/ISSUE_TEMPLATE/feature_request.md`
 - `ai/agents/product/user-story-agent.md`
 - `ai/work/2026-12-22/devops/release-engineer-agent.md`
-- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
-- `handbook/departments/engineering/checklists/pr-checklist.md`
-- `handbook/departments/post-launch/versioning.md`
-- `plans/from-buffy/sura-video-spec.md`
-- `tools/speed-log.cjs`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/research/sops.md`
+- `runtime/tests/test_context.py`
 
 ## Замечания
 - нет

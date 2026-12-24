@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
-- Проверено файлов: 7
-- Проверено строк: 146
-- Найдено замечаний: 0
+- Проверено файлов: 8
+- Проверено строк: 203
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/cap-table-agent.md`
 - `ai/rules/self-learning-loop.md`
-- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `handbook/templates/department-template/standards.md`
-- `tasks/active/AUTO-hr.md`
+- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/work/2026-12-24/finance/accounting-agent.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/post-launch/vision.md`
+- `plans/queue-1920.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
-- нет
+- plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: product/daily-metrics-reporter-agent

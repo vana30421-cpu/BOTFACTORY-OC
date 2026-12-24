@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/operations/process-optimization-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 156
+- Проверено файлов: 8
+- Проверено строк: 368
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/release-gate.md`
 - `ai/orchestration/owner-orders-weekly.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/operations/README.md`
-- `handbook/playbooks/fundraising.md`
-- `starter-kits/research-lab/agents.md`
+- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
+- `handbook/departments/devops/workflows.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/from-buffy/casino-hub-spec.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

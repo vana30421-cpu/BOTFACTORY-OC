@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
-- Проверено файлов: 7
-- Проверено строк: 148
+- Проверено файлов: 8
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/MAIN-20.md`
 - `ai/memory/user-memory.md`
-- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/marketing/automation.md`
-- `handbook/governance/autonomous-performance-standard.md`
-- `starter-kits/gaming/agents.md`
+- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `handbook/departments/devops/README.md`
+- `handbook/departments/post-launch/examples/README.md`
+- `handbook/templates/documents/employment-agreement.md`
+- `tasks/active/AUTO-security.md`
 
 ## Замечания
 - нет

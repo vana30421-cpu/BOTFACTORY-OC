@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 455
+- Проверено файлов: 8
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,10 +11,11 @@
 - `.github/workflows/creator2-check.yml`
 - `ai/agents/qa/label-collision-checker-agent.md`
 - `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/hr/culture-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `runtime/companyos/cli.py`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `handbook/departments/hardware/playbooks.md`
+- `handbook/departments/sales/agents.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
 - нет

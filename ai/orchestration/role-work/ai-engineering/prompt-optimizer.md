@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 8
-- Проверено файлов: 7
-- Проверено строк: 251
+- Проверено файлов: 8
+- Проверено строк: 411
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,10 +11,11 @@
 - `.github/workflows/dept-parallel-cycle.yml`
 - `ai/agents/qa/screen-smoke-agent.md`
 - `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/companyos/errors.py`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-24/qa/health-verifier-agent.md`
+- `handbook/departments/hardware/quality-gates.md`
+- `handbook/departments/sales/channels.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 459
+- Проверено файлов: 8
+- Проверено строк: 193
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/executive/cmo-agent.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/research/agents.md`
-- `runtime/companyos/providers/__init__.py`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
+- `findings/README.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/security/dashboards.md`
+- `starter-kits/ai-startup/agents.md`
 
 ## Замечания
 - нет

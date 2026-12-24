@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 7
-- Проверено строк: 152
+- Проверено файлов: 8
+- Проверено строк: 115
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249725.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-23/product/feature-prioritization-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/research/research-ethics.md`
-- `runtime/run_tests.py`
+- `ai/agents/ai-engineering/model-router.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/investor-relations/principles.md`
+- `handbook/departments/security/workflows.md`
+- `starter-kits/developer-tools/getting-started.md`
 
 ## Замечания
 - нет

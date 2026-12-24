@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
-- Проверено файлов: 7
-- Проверено строк: 101
+- Проверено файлов: 8
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
 - `ai/rules/cofounder-standard.md`
-- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/operations/vision.md`
-- `handbook/templates/department-template/mission.md`
-- `tasks/active/AUTO-dev.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/executive/cro-agent.md`
+- `handbook/departments/documentation/tools.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `plans/from-buffy/speed-brief.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
 - нет

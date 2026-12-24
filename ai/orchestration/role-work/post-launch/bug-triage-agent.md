@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/post-launch/bug-triage-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 7
-- Проверено строк: 90
+- Проверено файлов: 8
+- Проверено строк: 109
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/PROMPT.md`
 - `ai/rules/anti-tupizm.md`
-- `ai/work/2026-12-23/data/data-governance-agent.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/operations/quality-gates.md`
-- `handbook/templates/department-template/agents.md`
-- `starter-kits/saas/standards.md`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/executive/chief-of-staff-agent.md`
+- `handbook/departments/documentation/principles.md`
+- `handbook/departments/post-launch/rollback.md`
+- `plans/from-buffy/night-20261219.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

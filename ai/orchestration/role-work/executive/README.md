@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/executive/README.md`
 - Строк в роли: 83
-- Проверено файлов: 7
-- Проверено строк: 165
+- Проверено файлов: 8
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ui-designer-agent.md`
-- `ai/memory/deploys/2026-12-23.md`
-- `ai/work/2026-12-22/product/customer-journey-agent.md`
-- `handbook/company/vision.md`
-- `handbook/departments/investor-relations/agents.md`
-- `handbook/departments/security/mission.md`
-- `starter-kits/ai-startup/standards.md`
+- `ai/memory/deploys/README.md`
+- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/guides/example-company.md`
+- `starter-kits/marketplace/agents.md`
 
 ## Замечания
 - нет

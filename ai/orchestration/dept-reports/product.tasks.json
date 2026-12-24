@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T00:56+03:00",
+ "at": "2026-12-24T05:17+03:00",
  "department": "product",
  "ok": true,
  "roles": 12,
  "roles_ok": 12,
- "found": 0,
+ "found": 1,
  "files_changed": 12,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "product/daily-metrics-reporter-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/daily-metrics-reporter-agent.md"
   },
   {

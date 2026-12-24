@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher.md`
 - Строк в роли: 8
 - Проверено файлов: 8
-- Проверено строк: 190
+- Проверено строк: 208
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,11 +11,11 @@
 - `.github/ISSUE_TEMPLATE/config.yml`
 - `ai/agents/product/requests-screen-designer-agent.md`
 - `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `handbook/departments/engineering/checklists/code-review-checklist.md`
-- `handbook/departments/post-launch/tools.md`
-- `plans/from-buffy/sura-video-spec-2.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/research/roles.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

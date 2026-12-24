@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T00:56+03:00",
+ "at": "2026-12-24T05:17+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 5,
+ "found": 6,
  "files_changed": 23,
  "tasks": [
   {
@@ -132,7 +132,7 @@
    "owner": "executive/cro-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cro-agent.md"
   },
   {
@@ -148,7 +148,7 @@
    "owner": "executive/cycle-metric",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/cycle-metric.md"
   },
   {
@@ -156,7 +156,7 @@
    "owner": "executive/decision-office",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/decision-office.md"
   },
   {
@@ -180,7 +180,7 @@
    "owner": "executive/security-text-guard",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/security-text-guard.md"
   },
   {
@@ -188,7 +188,7 @@
    "owner": "executive/stub-hunter",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/stub-hunter.md"
   }
  ]

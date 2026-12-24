@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 7
-- Проверено строк: 199
+- Проверено файлов: 8
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
 - `ai/memory/project-registry.json`
-- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/legal/standards.md`
-- `handbook/departments/strategy/startup-lifecycle.md`
-- `starter-kits/enterprise-b2b/workflows.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
+- `handbook/departments/design/standards.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `handbook/templates/department-template/tools.md`
+- `tasks/active/AUTO-operations.md`
 
 ## Замечания
 - нет

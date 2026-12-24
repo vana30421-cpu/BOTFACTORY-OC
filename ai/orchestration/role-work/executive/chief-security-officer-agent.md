@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 7
-- Проверено строк: 144
+- Проверено файлов: 8
+- Проверено строк: 421
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/button-smoke-agent.md`
-- `ai/memory/growth/2026-12-22-postmortem.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/investor-relations/playbooks.md`
-- `handbook/departments/security/templates/README.md`
-- `starter-kits/consumer-app/getting-started.md`
+- `ai/memory/growth/2026-12-22.md`
+- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/operations/README.md`
+- `handbook/playbooks/hiring-an-engineer.md`
+- `starter-kits/robotics/README.md`
 
 ## Замечания
 - нет

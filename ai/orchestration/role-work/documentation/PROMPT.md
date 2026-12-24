@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 7
-- Проверено строк: 344
+- Проверено файлов: 8
+- Проверено строк: 93
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/marketing/seo-agent.md`
-- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/departments/sales/methodology.md`
-- `scripts/ai_hr_cycle.py`
+- `ai/memory/architecture-memory.md`
+- `ai/work/2026-12-22/operations/batch-composer-agent.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/departments/strategy/review-process.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
 
 ## Замечания
 - нет

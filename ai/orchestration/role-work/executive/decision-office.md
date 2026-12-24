@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
-- Проверено файлов: 7
-- Проверено строк: 165
-- Найдено замечаний: 0
+- Проверено файлов: 8
+- Проверено строк: 170
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-gate-agent.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/investor-relations/templates/README.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/developer-tools/workflows.md`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/standards/README.md`
+- `starter-kits/saas/getting-started.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/decision-office

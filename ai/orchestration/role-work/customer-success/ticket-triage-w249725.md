@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249725.md`
 - Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 410
+- Проверено файлов: 8
+- Проверено строк: 207
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `handbook/departments/finance/checklists/monthly-close-checklist.md`
-- `handbook/departments/product/vision.md`
-- `runtime/companyos/orchestration/selector.py`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `handbook/departments/hr/review-process.md`
+- `handbook/departments/security/agents.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
 - нет

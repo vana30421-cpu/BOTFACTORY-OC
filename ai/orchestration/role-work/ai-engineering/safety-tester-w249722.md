@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 7
-- Проверено строк: 128
+- Проверено файлов: 8
+- Проверено строк: 256
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `handbook/departments/engineering/performance-standards.md`
-- `handbook/departments/product/discovery.md`
-- `runtime/companyos/memory/__init__.py`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/sales/decision-frameworks.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет

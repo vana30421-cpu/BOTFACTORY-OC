@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/ops/cost-watch-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 7
-- Проверено строк: 117
+- Проверено файлов: 8
+- Проверено строк: 175
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/invoice-expiry-watchdog-agent.md`
 - `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/operations/metrics.md`
-- `handbook/playbooks/scaling-a-team.md`
-- `starter-kits/robotics/standards.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/executive/ai-cofounder-agent.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/from-buffy/full-bot-audit.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
 - нет

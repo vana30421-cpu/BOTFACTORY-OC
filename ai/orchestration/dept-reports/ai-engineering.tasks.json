@@ -1,11 +1,11 @@
 {
- "at": "2026-12-24T00:56+03:00",
+ "at": "2026-12-24T05:17+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 20,
- "roles_ok": 20,
+ "roles": 21,
+ "roles_ok": 21,
  "found": 2,
- "files_changed": 20,
+ "files_changed": 21,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -76,7 +76,7 @@
    "owner": "ai-engineering/llm-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/llm-engineer-agent.md"
   },
   {
@@ -136,6 +136,14 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer.md"
   },
   {
+   "title": "Роль ai-engineering/rag-builder-w249734: цикл выполнен",
+   "owner": "ai-engineering/rag-builder-w249734",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder-w249734.md"
+  },
+  {
    "title": "Роль ai-engineering/rag-builder: цикл выполнен",
    "owner": "ai-engineering/rag-builder",
    "done_when": "замечания роли разобраны",
@@ -164,7 +172,7 @@
    "owner": "ai-engineering/safety-tester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester.md"
   }
  ]

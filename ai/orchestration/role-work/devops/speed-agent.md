@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/devops/speed-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 7
-- Проверено строк: 232
-- Найдено замечаний: 0
+- Проверено файлов: 8
+- Проверено строк: 105
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/departments/sales/decision-frameworks.md`
-- `runtime/tests/test_selector.py`
+- `ai/agents/customer-success/feedback-digester.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/legal/metrics.md`
+- `handbook/departments/strategy/playbooks.md`
+- `starter-kits/embedded/workflows.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: devops/speed-agent

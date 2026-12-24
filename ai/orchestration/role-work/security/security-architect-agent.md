@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 135
+- Проверено строк: 228
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/regression-agent.md`
 - `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/executive/cmo-agent.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/post-launch/rollback.md`
-- `plans/from-buffy/night-2026-12-20.md`
-- `tools/dora.cjs`
+- `ai/work/2026-12-23/executive/cpo-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/research/first-principles.md`
+- `runtime/companyos/registry/definition.py`
 
 ## Замечания
 - нет

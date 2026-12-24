@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/customer-success/support-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 7
-- Проверено строк: 439
+- Проверено файлов: 8
+- Проверено строк: 537
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/product/user-personas.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/departments/security/README.md`
+- `scripts/speed_audit.py`
 
 ## Замечания
 - нет

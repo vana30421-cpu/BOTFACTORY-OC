@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/post-launch/casino-live-check-agent.md`
 - Строк в роли: 16
-- Проверено файлов: 7
-- Проверено строк: 218
+- Проверено файлов: 8
+- Проверено строк: 228
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
 - `ai/rules/autonomous-15min-big-tasks.md`
-- `ai/work/2026-12-23/data/data-scientist-agent.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/templates/department-template/automation.md`
-- `starter-kits/saas/workflows.md`
+- `ai/work/2026-12-23/design/design-system-agent.md`
+- `ai/work/2026-12-24/executive/chief-people-officer-agent.md`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/from-buffy/pending-casino-template.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

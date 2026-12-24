@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/legal/compliance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 149
+- Проверено файлов: 8
+- Проверено строк: 220
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
 - `ai/orchestration/continuous-improvement-engine.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/marketing/mission.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/healthtech/getting-started.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/devops/examples/pipeline-example.md`
+- `handbook/departments/post-launch/metrics.md`
+- `handbook/templates/documents/prd.md`
+- `tasks/active/T-004-duckydice-parity-casino28.md`
 
 ## Замечания
 - нет

@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 451
+- Проверено файлов: 8
+- Проверено строк: 231
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/executive/cro-agent.md`
-- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/research/dashboards.md`
-- `runtime/companyos/providers/mock.py`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/executive/cycle-metric.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `handbook/company/README.md`
+- `handbook/departments/hr/vision.md`
+- `handbook/departments/security/metrics.md`
+- `starter-kits/ai-startup/workflows.md`
 
 ## Замечания
 - нет
