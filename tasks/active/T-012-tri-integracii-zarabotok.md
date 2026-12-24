@@ -19,3 +19,9 @@
 
 ## Проверка
 Экран «Заработать»: все три в списке; «Доп. заработок»: все три как ОП-подписки; подписка на канале засчитывается, отписка снимает награду.
+
+## Проверено 17:02
+- Ключ FlowLinks рабочий: POST /api/v1/offer {"user_id":6824942826} → {"status":"NO_OFFERS","offers":[],"count":0}; /check → {"status":"ERROR","error":"offer_not_found"}.
+- Документация: /offer принимает user_id (обяз.), language_code, is_premium, first_name, last_name, limit (1–10). Ответ: status OFFER / NO_OFFERS / FAKE, offer_id, link (мини-апп flowlinks), title, reward, currency, kind (chat/bot/boost), expires_in, text, массив offers.
+- /check {offer_id, user_id}: OK, NOT_OK, INACTIVE, OtherOffer, FAKE, Cancel. Деньги начисляются один раз при первом OK.
+- Бот должен быть добавлен в «Продать трафик → В ботах», одобрен и запущен (@TestCreatorBotf_bot уже одобрен).
