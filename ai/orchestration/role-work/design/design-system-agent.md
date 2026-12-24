@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 106
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/eval-runner.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-23/product/product-manager.md`
-- `handbook/departments/ai-engineering/dashboards.md`
-- `handbook/departments/investor-relations/quality-gates.md`
+- `ai/agents/ai-engineering/ml-engineer-agent.md`
+- `ai/audits/2026-12-18-night-batch2.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/product/earnings-report-worker.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/investor-relations/playbooks.md`
 - `handbook/departments/strategy/automation.md`
-- `starter-kits/drone/getting-started.md`
+- `starter-kits/drone/standards.md`
 
 ## Замечания
 - нет

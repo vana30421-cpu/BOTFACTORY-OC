@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/nps-runner.md`
 - Строк в роли: 9
 - Проверено файлов: 8
-- Проверено строк: 123
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `handbook/departments/hr/review-process.md`
-- `handbook/departments/security/checklists/security-review-checklist.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/engineering/software-architect.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/departments/security/automation.md`
 - `starter-kits/ai-startup/getting-started.md`
 
 ## Замечания

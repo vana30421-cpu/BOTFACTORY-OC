@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 204
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/orchestration/live-check-playbook.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `handbook/departments/devops/workflows.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `ai/orchestration/mars-workbench.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/engineering/backend-engineer.md`
+- `handbook/departments/devops/standards.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
 - `plans/from-buffy/creator-miniapp-test.md`
-- `tools/db-integrity.cjs`
+- `tools/cycle-fast-check.cjs`
 
 ## Замечания
 - нет

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T12:09+03:00",
+ "at": "2026-12-24T18:11+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
@@ -108,7 +108,7 @@
    "owner": "executive/cmo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cmo-agent.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "executive/cpo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/cpo-agent.md"
   },
   {
@@ -132,7 +132,7 @@
    "owner": "executive/cro-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cro-agent.md"
   },
   {
@@ -156,7 +156,7 @@
    "owner": "executive/decision-office",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/decision-office.md"
   },
   {
@@ -164,7 +164,7 @@
    "owner": "executive/legal-links",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/legal-links.md"
   },
   {
@@ -180,7 +180,7 @@
    "owner": "executive/security-text-guard",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/security-text-guard.md"
   },
   {

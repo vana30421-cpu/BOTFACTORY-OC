@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/product/feature-prioritization-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 7
-- Проверено строк: 197
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/product/discovery.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/rules/self-learning-loop.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `handbook/departments/engineering/definition-of-ready.md`
+- `handbook/departments/product/dashboards.md`
+- `runtime/companyos/memory/ledger.py`
 
 ## Замечания
 - нет

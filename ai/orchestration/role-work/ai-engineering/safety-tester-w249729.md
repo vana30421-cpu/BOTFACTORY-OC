@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 1345
-- Найдено замечаний: 1
+- Проверено строк: 242
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/main-syntax-15min.yml`
 - `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/sales/psychology.md`
-- `scripts/dept_runner.py`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
+- `handbook/departments/hardware/tools.md`
+- `handbook/departments/sales/playbooks.md`
+- `scripts/dept_real_work.py`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249729

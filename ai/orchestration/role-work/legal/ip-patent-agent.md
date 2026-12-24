@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 1242
+- Проверено строк: 1090
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-24/engineering/backend-engineer.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
 - `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/creator-24-7-verify.cjs`
+- `tools/check-mini-script.cjs`
 
 ## Замечания
 - нет

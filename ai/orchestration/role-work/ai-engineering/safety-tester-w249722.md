@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 238
+- Проверено строк: 103
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/inline-text-audit-15min.yml`
 - `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/engineering/frontend-engineer.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/sales/principles.md`
-- `scripts/dept_real_work.py`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `handbook/departments/hardware/templates/README.md`
+- `handbook/departments/sales/organization.md`
+- `scripts/dept_parallel.py`
 
 ## Замечания
 - нет

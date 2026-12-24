@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/qa/screen-smoke-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 7
-- Проверено строк: 387
+- Проверено строк: 353
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/work/2026-12-22/ai-engineering/model-router.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
-- `handbook/departments/engineering/templates/README.md`
-- `handbook/departments/product/standards.md`
-- `runtime/companyos/orchestration/selector.py`
+- `ai/rules/visible-product-only.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
+- `handbook/departments/engineering/security-standards.md`
+- `handbook/departments/product/roles.md`
+- `runtime/companyos/orchestration/scheduler.py`
 
 ## Замечания
 - нет

@@ -1,11 +1,11 @@
 # Отчёт департамента operations
 
-- Время (МСК): 2026-12-24 12:09
+- Время (МСК): 2026-12-24 18:11
 - Роль-файлов: 9
 - Ролей OK: 9/9
 - Проверено файлов: 72
-- Проверено строк: 1565
-- Замечаний: 1
+- Проверено строк: 1560
+- Замечаний: 0
 - Артефактов ролей: 9
 
 ## Роли
@@ -17,7 +17,7 @@
 - project-management-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/operations/project-management-agent.md`
 - self-improvement-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/operations/self-improvement-agent.md`
 - telegram-tasks-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/operations/telegram-tasks-agent.md`
-- vendor-management-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/operations/vendor-management-agent.md`
+- vendor-management-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/operations/vendor-management-agent.md`
 
 ## Итог цикла
-Департамент operations: отработало ролей 9/9, проверено файлов 72, замечаний 1.
+Департамент operations: отработало ролей 9/9, проверено файлов 72, замечаний 0.

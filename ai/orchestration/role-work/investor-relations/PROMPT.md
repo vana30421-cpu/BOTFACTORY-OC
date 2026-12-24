@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/investor-relations/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 265
-- Найдено замечаний: 0
+- Проверено строк: 245
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/orchestration/README.md`
-- `ai/work/2026-12-23/ai-engineering/model-router.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/post-launch/mission.md`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/post-launch/maintenance.md`
 - `handbook/templates/documents/research-report.md`
-- `tools/callback-ack.cjs`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: investor-relations/PROMPT

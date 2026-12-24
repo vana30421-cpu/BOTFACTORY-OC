@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 7
-- Проверено строк: 154
+- Проверено файлов: 8
+- Проверено строк: 194
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/quiet-mode.md`
-- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-24/executive/security-text-guard.md`
-- `handbook/departments/engineering/checklists/code-review-checklist.md`
-- `handbook/departments/product/README.md`
-- `runtime/companyos/__main__.py`
+- `ai/rules/freeze-manage-my-bots.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/executive/cro-agent.md`
+- `handbook/departments/engineering/agents.md`
+- `handbook/departments/post-launch/vision.md`
+- `runtime/companyos/__init__.py`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

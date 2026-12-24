@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 204
+- Проверено строк: 187
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `ai/work/2026-12-24/security/security-architect-agent.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/departments/security/README.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `handbook/departments/hr/metrics.md`
+- `handbook/departments/sales/workflows.md`
 - `starter-kits/README.md`
 
 ## Замечания

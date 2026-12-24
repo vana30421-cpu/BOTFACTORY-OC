@@ -1,11 +1,11 @@
 {
- "at": "2026-12-24T12:09+03:00",
+ "at": "2026-12-24T18:11+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 22,
- "roles_ok": 22,
+ "roles": 23,
+ "roles_ok": 23,
  "found": 4,
- "files_changed": 22,
+ "files_changed": 23,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -116,7 +116,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249721",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249722",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md"
   },
   {
@@ -164,7 +164,7 @@
    "owner": "ai-engineering/safety-tester-w249729",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249729.md"
   },
   {
@@ -172,8 +172,16 @@
    "owner": "ai-engineering/safety-tester-w249737",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249737.md"
+  },
+  {
+   "title": "Роль ai-engineering/safety-tester-w249740: цикл выполнен",
+   "owner": "ai-engineering/safety-tester-w249740",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249740.md"
   },
   {
    "title": "Роль ai-engineering/safety-tester: цикл выполнен",

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/cro-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 123
-- Найдено замечаний: 0
+- Проверено строк: 91
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/miniapp-script-check-agent.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/operations/quality-gates.md`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner.md`
+- `handbook/departments/data/vision.md`
+- `handbook/departments/operations/playbooks.md`
 - `handbook/templates/department-template/decision-frameworks.md`
-- `tasks/active/AUTO-devops.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/cro-agent

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/operations/README.md`
 - Строк в роли: 16
 - Проверено файлов: 8
-- Проверено строк: 192
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cto-agent.md`
-- `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
+- `ai/orchestration/metrics-report.md`
+- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `handbook/departments/devops/tools.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
 - `plans/from-buffy/creator-test-analysis.md`
-- `tools/dora.cjs`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 257
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/legal/dashboards.md`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/hr/culture-agent.md`
+- `ai/work/2026-12-23/qa/screen-live-verifier-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/legal/automation.md`
 - `handbook/departments/strategy/pitching.md`
-- `starter-kits/enterprise-b2b/README.md`
+- `starter-kits/enterprise-b2b/agents.md`
 
 ## Замечания
 - нет

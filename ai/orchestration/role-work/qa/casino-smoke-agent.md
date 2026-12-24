@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 367
+- Проверено строк: 267
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/product/quality-gates.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/product/playbooks.md`
+- `runtime/companyos/orchestration/context.py`
 
 ## Замечания
 - нет

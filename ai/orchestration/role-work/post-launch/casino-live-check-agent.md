@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/post-launch/casino-live-check-agent.md`
 - Строк в роли: 16
 - Проверено файлов: 8
-- Проверено строк: 180
+- Проверено строк: 189
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-24/executive/coo-agent.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `ai/rules/balance-check.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
+- `handbook/departments/documentation/roles.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
 - `plans/from-buffy/sura-video-spec-2.md`
-- `tools/subs-report.cjs`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет

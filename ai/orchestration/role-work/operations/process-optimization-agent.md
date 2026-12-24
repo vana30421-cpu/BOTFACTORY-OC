@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/operations/process-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 173
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/release-gate.md`
-- `ai/orchestration/planner.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/engineering/software-architect.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/post-launch/quality-gates.md`
+- `ai/orchestration/qa-reviewer.md`
+- `ai/work/2026-12-23/customer-success/nps-runner.md`
+- `ai/work/2026-12-24/engineering/mobile-engineer.md`
+- `handbook/departments/documentation/agents.md`
+- `handbook/departments/post-launch/principles.md`
 - `plans/from-buffy/night-2026-12-20.md`
-- `tools/invoice-flows-check.cjs`
+- `tools/dora.cjs`
 
 ## Замечания
 - нет

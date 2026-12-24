@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 74
 - Проверено файлов: 8
-- Проверено строк: 257
+- Проверено строк: 299
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
 - `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `runtime/tests/test_tools.py`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
+- `handbook/departments/hardware/metrics.md`
+- `handbook/departments/sales/automation.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

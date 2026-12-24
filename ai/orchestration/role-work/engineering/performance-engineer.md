@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 192
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/post-launch/regression-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/marketing/psychology.md`
+- `ai/memory/deploy-log.md`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/marketing/playbooks.md`
 - `handbook/guides/okrs.md`
-- `starter-kits/marketplace/workflows.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
 - нет

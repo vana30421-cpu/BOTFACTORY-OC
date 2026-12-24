@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T12:09+03:00",
+ "at": "2026-12-24T18:11+03:00",
  "department": "investor-relations",
  "ok": true,
  "roles": 5,
@@ -12,7 +12,7 @@
    "owner": "investor-relations/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/investor-relations/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "investor-relations/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/investor-relations/README.md"
   },
   {

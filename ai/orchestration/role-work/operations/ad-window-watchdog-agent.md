@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/operations/ad-window-watchdog-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 8
-- Проверено строк: 158
+- Проверено строк: 198
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cycle-metric.md`
-- `ai/orchestration/metrics-report.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-24/engineering/qa-engineer.md`
-- `handbook/departments/documentation/automation.md`
-- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `ai/orchestration/owner-orders-weekly.md`
+- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
 - `plans/from-buffy/full-bot-audit.md`
-- `tools/endpoint-check.cjs`
+- `tools/db-backup.cjs`
 
 ## Замечания
 - нет

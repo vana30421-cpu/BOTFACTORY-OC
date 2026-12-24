@@ -4,21 +4,21 @@
 - Строк в роли: 10
 - Проверено файлов: 8
 - Проверено строк: 99
-- Найдено замечаний: 1
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/growth/velocity.json`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/operations/tools.md`
+- `ai/memory/knowledge-base.md`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/operations/standards.md`
 - `handbook/templates/department-template/principles.md`
-- `tasks/active/AUTO-hardware.md`
+- `tasks/active/AUTO-hr.md`
 
 ## Замечания
-- ai/memory/growth/velocity.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/security-text-guard

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T12:09+03:00",
+ "at": "2026-12-24T18:11+03:00",
  "department": "devops",
  "ok": true,
  "roles": 14,
@@ -76,7 +76,7 @@
    "owner": "devops/release-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/release-engineer-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "devops/release-gate-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/release-gate-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "devops/site-reliability-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/site-reliability-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "devops/speed-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/speed-agent.md"
   },
   {

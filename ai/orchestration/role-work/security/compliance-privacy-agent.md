@@ -3,18 +3,18 @@
 - Файл роли: `ai/agents/security/compliance-privacy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 7
-- Проверено строк: 129
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/executive/cto-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/research/organization.md`
-- `runtime/run_tests.py`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/research/mission.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

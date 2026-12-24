@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 189
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/cost-optimization-agent.md`
-- `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-23/data/data-engineer-agent.md`
-- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/post-launch/sla.md`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/post-launch/roles.md`
 - `plans/from-buffy/pending-testbot-version.md`
-- `tools/memory-update.cjs`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

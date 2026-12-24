@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 7
-- Проверено строк: 186
+- Проверено файлов: 8
+- Проверено строк: 645
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
-- `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/post-launch/workflows.md`
-- `runtime/companyos/__init__.py`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/executive/cpo-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/post-launch/versioning.md`
+- `runtime/README.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет
