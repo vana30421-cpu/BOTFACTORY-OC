@@ -1,11 +1,11 @@
 # Отчёт департамента post-launch
 
-- Время (МСК): 2026-12-24 18:11
+- Время (МСК): 2026-12-24 19:29
 - Роль-файлов: 15
 - Ролей OK: 15/15
-- Проверено файлов: 118
-- Проверено строк: 3571
-- Замечаний: 1
+- Проверено файлов: 120
+- Проверено строк: 2432
+- Замечаний: 0
 - Артефактов ролей: 15
 
 ## Роли
@@ -17,13 +17,13 @@
 - casino-stub-remover: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-stub-remover.md`
 - database-maintenance-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/database-maintenance-agent.md`
 - dependency-update-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/dependency-update-agent.md`
-- documentation-maintenance-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
+- documentation-maintenance-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
 - infrastructure-health-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/infrastructure-health-agent.md`
 - maintenance-manager: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/maintenance-manager.md`
 - performance-monitoring-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/performance-monitoring-agent.md`
 - regression-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/regression-agent.md`
-- security-patch-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
-- technical-debt-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
+- security-patch-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
+- technical-debt-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
 
 ## Итог цикла
-Департамент post-launch: отработало ролей 15/15, проверено файлов 118, замечаний 1.
+Департамент post-launch: отработало ролей 15/15, проверено файлов 120, замечаний 0.

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 70
 - Проверено файлов: 8
-- Проверено строк: 140
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/marketing/standards.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `starter-kits/robotics/getting-started.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-23/qa/README.md`
+- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `starter-kits/climate-tech/README.md`
 
 ## Замечания
 - нет

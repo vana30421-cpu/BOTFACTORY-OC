@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 136
+- Проверено файлов: 9
+- Проверено строк: 201
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator2-check.yml`
 - `ai/agents/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/hr/culture-agent.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `scripts/casino_smoke.py`
+- `ai/work/2026-12-22/devops/cron-ops-agent.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `handbook/departments/documentation/standards.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `rules/BUFFY-EGOR.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

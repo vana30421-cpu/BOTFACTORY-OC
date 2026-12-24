@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 181
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/PROMPT.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-23/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/post-launch/mission.md`
-- `handbook/templates/documents/sales-proposal.md`
-- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/departments/strategy/workflows.md`
+- `starter-kits/healthtech/agents.md`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 8
-- Проверено строк: 170
+- Проверено строк: 134
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-architect-agent.md`
-- `ai/audits/2026-12-18-day-hold-reminder.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/departments/security/standards.md`
-- `starter-kits/developer-tools/agents.md`
+- `ai/agents/ai-engineering/cost-watcher.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/research/README.md`
+- `runtime/companyos/registry/__init__.py`
 
 ## Замечания
 - нет

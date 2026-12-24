@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 284
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/decision-office.md`
-- `ai/orchestration/owner-requirements.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/engineering/database-engineer.md`
-- `handbook/departments/devops/workflows.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `plans/from-buffy/global-redesign.md`
-- `tools/db-integrity.cjs`
+- `ai/orchestration/qa-reviewer.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/customer-success/faq-builder.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/marketing/organization.md`
+- `handbook/guides/onboarding-paths.md`
+- `starter-kits/research-lab/standards.md`
 
 ## Замечания
 - нет

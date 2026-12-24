@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 199
+- Проверено строк: 278
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `ai/work/2026-12-23/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `handbook/departments/hr/mission.md`
-- `handbook/departments/security/README.md`
-- `starter-kits/ai-startup/README.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/product/metrics.md`
+- `runtime/companyos/orchestration/aggregator.py`
 
 ## Замечания
 - нет

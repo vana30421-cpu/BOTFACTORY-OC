@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/executive/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 452
+- Проверено строк: 145
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/rich-ui-auditor-agent.md`
-- `ai/memory/growth/2026-12-18.md`
-- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `starter-kits/robotics/standards.md`
+- `ai/memory/growth/2026-12-20-2200.md`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-24/security/README.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/departments/security/dashboards.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
 - нет

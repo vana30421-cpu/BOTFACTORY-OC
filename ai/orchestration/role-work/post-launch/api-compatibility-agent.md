@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/post-launch/api-compatibility-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 350
+- Проверено строк: 213
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `ai/work/2026-12-23/data/data-engineer-agent.md`
-- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
-- `handbook/departments/documentation/quality-gates.md`
-- `handbook/departments/post-launch/technical-debt/README.md`
-- `plans/from-buffy/sura-app.md`
-- `tools/preflight-all.sh`
+- `ai/rules/balance-check.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
+- `handbook/departments/data/metrics.md`
+- `handbook/departments/operations/README.md`
+- `handbook/playbooks/validating-an-idea.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

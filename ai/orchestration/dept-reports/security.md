@@ -1,21 +1,21 @@
 # Отчёт департамента security
 
-- Время (МСК): 2026-12-24 18:11
+- Время (МСК): 2026-12-24 19:29
 - Роль-файлов: 7
 - Ролей OK: 7/7
-- Проверено файлов: 49
-- Проверено строк: 1483
+- Проверено файлов: 56
+- Проверено строк: 1114
 - Замечаний: 0
 - Артефактов ролей: 7
 
 ## Роли
-- PROMPT: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/security/PROMPT.md`
-- README: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/security/README.md`
-- compliance-privacy-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/security/compliance-privacy-agent.md`
-- penetration-testing-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/security/penetration-testing-agent.md`
-- security-architect-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/security/security-architect-agent.md`
-- security-gate-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/security/security-gate-agent.md`
-- vulnerability-management-agent: OK, файлов 7, замечаний 0 — `ai/orchestration/role-work/security/vulnerability-management-agent.md`
+- PROMPT: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/security/PROMPT.md`
+- README: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/security/README.md`
+- compliance-privacy-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/security/compliance-privacy-agent.md`
+- penetration-testing-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/security/penetration-testing-agent.md`
+- security-architect-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/security/security-architect-agent.md`
+- security-gate-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/security/security-gate-agent.md`
+- vulnerability-management-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/security/vulnerability-management-agent.md`
 
 ## Итог цикла
-Департамент security: отработало ролей 7/7, проверено файлов 49, замечаний 0.
+Департамент security: отработало ролей 7/7, проверено файлов 56, замечаний 0.

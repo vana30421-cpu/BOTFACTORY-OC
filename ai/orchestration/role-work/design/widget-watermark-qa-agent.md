@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
 - Проверено файлов: 8
-- Проверено строк: 155
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/audits/2026-12-18-night-summary.md`
-- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-23/qa/casino-smoke-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/investor-relations/tools.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `starter-kits/embedded/agents.md`
+- `ai/agents/ai-engineering/safety-tester-w249722.md`
+- `ai/audits/2026-12-18-redesign-security.md`
+- `ai/work/2026-12-22/executive/stub-hunter.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
+- `handbook/departments/finance/principles.md`
+- `handbook/departments/research/principles.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

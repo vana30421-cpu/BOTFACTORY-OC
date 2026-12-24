@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/documentation-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 207
-- Найдено замечаний: 1
+- Проверено строк: 160
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/mechanical-engineer-agent.md`
-- `ai/rules/cofounder-standard.md`
-- `ai/work/2026-12-23/design/interaction-designer-agent.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/post-launch/technical-debt/tracking.md`
-- `plans/queue-1920.md`
-- `tools/subs-report.cjs`
+- `ai/rules/creator-24-7-verification.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-24/data/data-governance-agent.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/operations/examples/cadence-example.md`
+- `handbook/templates/department-template/checklists/README.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: post-launch/documentation-maintenance-agent

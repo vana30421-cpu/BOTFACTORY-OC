@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/post-launch/infrastructure-health-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 113
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/PROMPT.md`
-- `ai/rules/company-goals.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/executive/cmo-agent.md`
-- `handbook/departments/documentation/vision.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `plans/self-improvement.md`
-- `tools/velocity.cjs`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/customer-success/README.md`
+- `ai/work/2026-12-24/data/data-scientist-agent.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/templates/department-template/dashboards.md`
+- `tasks/active/AUTO-engineering.md`
 
 ## Замечания
 - нет

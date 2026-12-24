@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/cpo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 179
-- Найдено замечаний: 0
+- Проверено строк: 146
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/data-restore-agent.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/operations/organization.md`
-- `handbook/templates/department-template/dashboards.md`
-- `tasks/active/AUTO-devops.md`
+- `ai/memory/growth/speed-audit.json`
+- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
+- `findings/findings.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/security/templates/README.md`
+- `starter-kits/developer-tools/workflows.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/cpo-agent

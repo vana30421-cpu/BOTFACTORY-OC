@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
-- Проверено файлов: 7
-- Проверено строк: 181
+- Проверено файлов: 8
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/README.md`
-- `ai/rules/quiet-mode.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/executive/legal-links.md`
-- `handbook/departments/engineering/checklists/code-review-checklist.md`
-- `handbook/departments/product/analytics.md`
-- `runtime/companyos/errors.py`
+- `ai/rules/retro-every-15min.md`
+- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
+- `handbook/departments/design/README.md`
+- `handbook/departments/operations/roles.md`
+- `handbook/templates/department-template/principles.md`
+- `tasks/active/AUTO-legal.md`
 
 ## Замечания
 - нет

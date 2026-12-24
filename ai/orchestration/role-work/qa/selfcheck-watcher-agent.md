@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 7
-- Проверено строк: 390
+- Проверено файлов: 8
+- Проверено строк: 215
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/project-management-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-23/engineering/database-engineer.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `handbook/departments/engineering/sops.md`
-- `handbook/departments/product/sops.md`
-- `runtime/companyos/orchestration/selector.py`
+- `ai/work/2026-12-22/ai-engineering/README.md`
+- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `handbook/templates/documents/qbr.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

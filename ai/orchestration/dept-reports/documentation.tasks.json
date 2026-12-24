@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T18:11+03:00",
+ "at": "2026-12-24T19:29+03:00",
  "department": "documentation",
  "ok": true,
  "roles": 5,
  "roles_ok": 5,
- "found": 0,
+ "found": 1,
  "files_changed": 5,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "documentation/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/documentation/PROMPT.md"
   },
   {

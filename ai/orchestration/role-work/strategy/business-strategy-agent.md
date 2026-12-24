@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/strategy/business-strategy-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 258
+- Проверено файлов: 8
+- Проверено строк: 122
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
-- `handbook/departments/finance/templates/README.md`
-- `handbook/departments/research/review-process.md`
-- `runtime/tests/test_decomposer.py`
+- `ai/work/2026-12-22/design/accessibility-agent.md`
+- `ai/work/2026-12-23/engineering/README.md`
+- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/from-buffy/pending-casino-template.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

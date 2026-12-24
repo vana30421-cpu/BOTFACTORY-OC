@@ -9,13 +9,13 @@
 
 ## Проверенные файлы
 - `ai/agents/finance/cost-optimization-agent.md`
-- `ai/orchestration/task-routing.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/post-launch/roles.md`
-- `plans/from-buffy/pending-testbot-version.md`
-- `tools/leak-scan.cjs`
+- `ai/rules/README.md`
+- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/playbooks/hiring-an-engineer.md`
+- `starter-kits/saas/README.md`
 
 ## Замечания
 - нет

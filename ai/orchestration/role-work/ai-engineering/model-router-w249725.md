@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
-- Проверено файлов: 8
-- Проверено строк: 300
+- Проверено файлов: 9
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/button-smoke-15min.yml`
 - `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `scripts/ai_hr_cycle.py`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-24/executive/release-gate.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `plans/full-bot-audit.md`
+- `tools/velocity.cjs`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 170
+- Проверено строк: 343
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/research/README.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/departments/sales/psychology.md`
-- `scripts/inline_text_audit.py`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/hardware/README.md`
+- `handbook/departments/engineering/checklists/README.md`
+- `handbook/departments/product/automation.md`
+- `runtime/companyos/memory/filestore.py`
 
 ## Замечания
 - нет

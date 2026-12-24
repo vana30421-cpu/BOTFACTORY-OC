@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 150
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-onboarding-agent.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/legal/compliance-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/departments/strategy/standards.md`
-- `starter-kits/fintech/standards.md`
+- `ai/agents/customer-success/faq-builder.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/research/workflows.md`
+- `runtime/tests/test_selector.py`
 
 ## Замечания
 - нет

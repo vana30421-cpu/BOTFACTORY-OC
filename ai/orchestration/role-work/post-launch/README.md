@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 211
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/README.md`
-- `ai/rules/autonomous-15min-big-tasks.md`
-- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-24/executive/cfo-agent.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/post-launch/support.md`
-- `plans/from-buffy/sura-ai-coach-transfer.md`
-- `tools/next-fixes.cjs`
+- `ai/rules/autonomy-find-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/model-router.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/marketing/workflows.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `tasks/README.md`
 
 ## Замечания
 - нет

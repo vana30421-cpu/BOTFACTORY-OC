@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
-- Проверено файлов: 7
-- Проверено строк: 366
+- Проверено файлов: 8
+- Проверено строк: 212
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
-- `ai/rules/telegram-exchange-otpiska.md`
-- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-24/hr/culture-agent.md`
-- `handbook/departments/engineering/principles.md`
-- `handbook/departments/product/principles.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `ai/rules/tgweb-clicks.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/devops/release-engineer-agent.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `handbook/templates/documents/incident-report.md`
+- `tasks/active/T-004-duckydice-parity-casino28.md`
 
 ## Замечания
 - нет

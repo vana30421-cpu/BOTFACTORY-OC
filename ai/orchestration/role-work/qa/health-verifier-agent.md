@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 7
-- Проверено строк: 322
+- Проверено файлов: 8
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/ad-window-watchdog-agent.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/engineering/backend-engineer.md`
-- `ai/work/2026-12-24/hr/performance-growth-agent.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/product/requirements.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/rules/verify-before-report.md`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/devops/site-reliability-agent.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `handbook/templates/documents/offer-letter.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет

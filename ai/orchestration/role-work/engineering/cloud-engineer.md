@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/engineering/cloud-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 8
-- Проверено строк: 261
+- Проверено строк: 70
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/README.md`
-- `ai/memory/customer-memory.md`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/marketing/decision-frameworks.md`
-- `handbook/governance/request-execution-standard.md`
-- `starter-kits/marketplace/README.md`
+- `ai/memory/decisions/2026-12-21.md`
+- `ai/work/2026-12-22/marketing/README.md`
+- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `handbook/departments/hardware/vision.md`
+- `handbook/departments/sales/quality-gates.md`
+- `scripts/rich_ui_scan.py`
 
 ## Замечания
 - нет

@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/qa/screen-smoke-agent.md`
 - Строк в роли: 20
-- Проверено файлов: 7
-- Проверено строк: 353
+- Проверено файлов: 8
+- Проверено строк: 169
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/visible-product-only.md`
-- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/product/roles.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/work/2026-12-22/README.md`
+- `ai/work/2026-12-23/design/interaction-designer-agent.md`
+- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/examples/README.md`
+- `handbook/templates/documents/prd.md`
+- `tasks/active/T-010-casino-28-1to1.md`
 
 ## Замечания
 - нет

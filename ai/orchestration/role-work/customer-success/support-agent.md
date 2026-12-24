@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/support-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 8
-- Проверено строк: 201
+- Проверено строк: 504
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `handbook/departments/hr/tools.md`
-- `handbook/departments/security/playbooks.md`
-- `starter-kits/consumer-app/README.md`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `handbook/departments/engineering/security-standards.md`
+- `handbook/departments/product/standards.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
 - нет

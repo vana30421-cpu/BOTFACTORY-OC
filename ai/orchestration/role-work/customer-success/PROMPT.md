@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 137
+- Проверено строк: 214
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/sales/review-process.md`
-- `scripts/miniapp_smoke.py`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/executive/cmo-agent.md`
+- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/companyos/memory/ledger.py`
 
 ## Замечания
 - нет

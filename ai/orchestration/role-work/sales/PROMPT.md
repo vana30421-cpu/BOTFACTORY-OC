@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
-- Проверено файлов: 7
-- Проверено строк: 343
+- Проверено файлов: 8
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/executive/MAIN-20.md`
-- `ai/work/2026-12-24/operations/batch-composer-agent.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `runtime/companyos/registry/capabilities.py`
+- `ai/work/2026-12-22/customer-success/README.md`
+- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/work/2026-12-24/engineering/database-engineer.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/post-launch/organization.md`
+- `plans/from-buffy/autonomous-queue.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

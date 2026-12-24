@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 147
+- Проверено строк: 273
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/audits/README.md`
-- `ai/work/2026-12-22/hr/culture-agent.md`
-- `ai/work/2026-12-23/qa/screen-live-verifier-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/legal/automation.md`
-- `handbook/departments/strategy/pitching.md`
-- `starter-kits/enterprise-b2b/agents.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/marketing/2026-12-22.md`
+- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/research/roles.md`
+- `runtime/tests/test_memory.py`
 
 ## Замечания
 - нет

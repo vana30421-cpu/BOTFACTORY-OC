@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/research/problem-discovery-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 7
-- Проверено строк: 93
+- Проверено файлов: 8
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
-- `handbook/departments/finance/agents.md`
-- `handbook/departments/research/automation.md`
-- `runtime/companyos/registry/__init__.py`
+- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/post-launch/on-call.md`
+- `plans/creator-improvements.md`
+- `tools/check-mini-script.cjs`
 
 ## Замечания
 - нет

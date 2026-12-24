@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 8
-- Проверено строк: 123
+- Проверено строк: 114
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/README.md`
-- `ai/orchestration/security-reviewer.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-24/engineering/qa-engineer.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/post-launch/release-management.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `tools/feature-log.cjs`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/marketing/review-process.md`
+- `handbook/playbooks/fundraising.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
 - нет

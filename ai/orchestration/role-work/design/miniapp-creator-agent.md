@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 8
-- Проверено строк: 96
+- Проверено строк: 101
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/finance/financial-planning-agent.md`
-- `ai/work/2026-12-23/product/product-manager.md`
-- `handbook/departments/ai-engineering/dashboards.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `starter-kits/edtech/getting-started.md`
+- `ai/agents/ai-engineering/prompt-optimizer.md`
+- `ai/audits/2026-12-18-night-batch8.md`
+- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/work/2026-12-23/legal/contract-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `handbook/departments/finance/metrics.md`
+- `handbook/departments/research/mission.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

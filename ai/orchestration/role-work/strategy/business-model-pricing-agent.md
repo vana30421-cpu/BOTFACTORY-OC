@@ -2,19 +2,20 @@
 
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 7
-- Проверено строк: 247
+- Проверено файлов: 8
+- Проверено строк: 112
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/customer-journey-agent.md`
-- `ai/work/2026-12-22/design/interaction-designer-agent.md`
-- `ai/work/2026-12-23/executive/cycle-metric.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/finance/standards.md`
-- `handbook/departments/research/research-framework.md`
-- `runtime/tests/test_context.py`
+- `ai/work/2026-12-22/design/README.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `handbook/departments/devops/workflows.md`
+- `handbook/departments/post-launch/principles.md`
+- `plans/from-buffy/night-20261219.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/devops/webhook-delivery-auditor-agent.md`
 - Строк в роли: 27
 - Проверено файлов: 8
-- Проверено строк: 165
+- Проверено строк: 124
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-expansion-agent.md`
-- `ai/memory/brain/decisions.md`
-- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/legal/sops.md`
-- `handbook/departments/strategy/workflows.md`
-- `starter-kits/gaming/workflows.md`
+- `ai/memory/brain/ideas.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/product/user-story-agent.md`
+- `handbook/departments/hardware/mission.md`
+- `handbook/departments/sales/dashboards.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 300
+- Проверено строк: 264
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
-- `findings/README.md`
-- `handbook/departments/hr/workflows.md`
-- `handbook/departments/security/quality-gates.md`
-- `starter-kits/consumer-app/getting-started.md`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/product/tools.md`
+- `runtime/companyos/providers/anthropic.py`
 
 ## Замечания
 - нет

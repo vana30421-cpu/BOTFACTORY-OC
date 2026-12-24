@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 8
-- Проверено строк: 171
+- Проверено строк: 195
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/sales/account-executive-agent.md`
-- `handbook/departments/hr/examples/scorecard-example.md`
-- `handbook/departments/sales/vision.md`
-- `scripts/velocity_check.py`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/executive/decision-office.md`
+- `ai/work/2026-12-24/hr/performance-growth-agent.md`
+- `handbook/departments/engineering/examples/README.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `runtime/companyos/orchestration/__init__.py`
 
 ## Замечания
 - нет

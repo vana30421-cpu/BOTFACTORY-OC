@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 8
-- Проверено строк: 223
-- Найдено замечаний: 1
+- Проверено строк: 463
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator2-hourly-summary.yml`
 - `ai/agents/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `handbook/departments/hardware/review-process.md`
-- `handbook/departments/sales/examples/objection-handling-example.md`
-- `scripts/check-conventions.py`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/executive/README.md`
+- `ai/work/2026-12-24/finance/accounting-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `runtime/README.md`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249722
