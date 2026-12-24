@@ -181,6 +181,8 @@ def run_role(job):
 
 
 def write_if_changed(path, content):
+    # Убираем суррогатные символы (ломают запись в UTF-8 и роняли весь цикл)
+    content = content.encode("utf-8", "replace").decode("utf-8")
     os.makedirs(os.path.dirname(path), exist_ok=True)
     if os.path.exists(path):
         try:
