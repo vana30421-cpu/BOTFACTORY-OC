@@ -1,0 +1,24 @@
+name: Self-improve cycle (15 min)
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  issues: write
+jobs:
+  self-improve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run self-improve
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/self_improve_cycle.py
+      - name: Commit report
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY self-improve"
+          git add ai/memory/self-improvement || true
+          git diff --cached --quiet || git commit -m "Self-improve: отчёт цикла $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || true
