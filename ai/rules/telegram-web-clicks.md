@@ -24,3 +24,9 @@
 2. Пустую вкладку оживить: `bringToFront()` + `waitForTimeout(9000)`, затем перечитать `.bubble`.
 3. Открывать новую вкладку только если после ожидания во всех вкладках 0 сообщений.
 4. Дубли вкладок одного бота закрывать через `preview_close`, чтобы клики не уходили в фоновую копию.
+
+## Скриншоты Telegram Web (25.12.2026)
+
+Проблема: `preview_screenshot` падает с «No browser tab "_current"», если не передать tabId. Потратила вызов впустую.
+
+Правило: скриншот делать прямо из Playwright: `const pg = context.pages().find(x=>x.url().includes('@НужныйБот')); await pg.bringToFront(); await pg.screenshot({path:'shots/<имя>.png'})`. Затем карточкой-артефактом: `doc_create` → `add_image` → `doc_edit` с `/_asset/<id>`.
