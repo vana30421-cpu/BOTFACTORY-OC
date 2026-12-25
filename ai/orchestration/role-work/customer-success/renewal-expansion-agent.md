@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 9
-- Проверено строк: 360
+- Проверено строк: 494
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/executive/release-gate.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/research/quality-gates.md`
-- `runtime/tests/test_memory.py`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `ai/work/2026-12-23/finance/README.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `handbook/departments/finance/sops.md`
+- `handbook/departments/research/tools.md`
+- `scripts/ai_mode_cycle.py`
 
 ## Замечания
 - нет

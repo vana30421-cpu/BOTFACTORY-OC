@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 175
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cto-agent.md`
-- `ai/orchestration/qa-reviewer.md`
-- `ai/work/2026-12-22/security/README.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-25/customer-success/vip-care.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/templates/department-template/principles.md`
-- `tasks/active/AUTO-post-launch.md`
+- `ai/orchestration/runtime.md`
+- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-25/data/data-engineer-agent.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/operations/templates/README.md`
+- `handbook/templates/department-template/workflows.md`
+- `tasks/active/T-004-duckydice-parity-casino28.md`
 
 ## Замечания
 - нет

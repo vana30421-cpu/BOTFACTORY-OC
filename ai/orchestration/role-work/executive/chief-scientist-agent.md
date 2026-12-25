@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/executive/chief-scientist-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 106
+- Проверено строк: 157
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `ai/work/2026-12-22/ops/README.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/legal/automation.md`
-- `handbook/departments/strategy/sops.md`
-- `starter-kits/gaming/standards.md`
+- `ai/memory/growth/speed-history.json`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/speed-history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/chief-scientist-agent

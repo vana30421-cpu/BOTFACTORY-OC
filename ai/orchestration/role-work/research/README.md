@@ -2,21 +2,20 @@
 
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
-- Проверено файлов: 9
-- Проверено строк: 258
+- Проверено файлов: 8
+- Проверено строк: 452
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/README.md`
 - `ai/rules/terms.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
-- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
-- `handbook/departments/documentation/README.md`
-- `handbook/departments/post-launch/roles.md`
-- `plans/from-buffy/sura-app.md`
-- `tools/stub-trend.cjs`
+- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-25/executive/chief-designer-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `runtime/README.md`
 
 ## Замечания
 - нет

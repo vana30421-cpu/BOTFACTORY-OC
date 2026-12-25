@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/hr/culture-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 166
-- Найдено замечаний: 1
+- Проверено строк: 204
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-engineer.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/marketing/principles.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `starter-kits/saas/standards.md`
+- `ai/orchestration/approval-engine.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-25/customer-success/faq-builder.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/templates/README.md`
+- `tasks/active/AUTO-executive.md`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hr/culture-agent

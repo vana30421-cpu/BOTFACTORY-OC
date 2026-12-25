@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/security-patch-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 192
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/devops/platform-engineer-agent.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `handbook/templates/documents/security-review.md`
-- `tools/check-casino-texts.cjs`
+- `ai/rules/freeze-manage-my-bots.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-24/design/README.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/post-launch/observability.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

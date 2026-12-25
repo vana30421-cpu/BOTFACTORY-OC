@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249722.md`
 - Строк в роли: 8
 - Проверено файлов: 9
-- Проверено строк: 224
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/deal-desk-agent.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
 - `ai/work/2026-12-22/devops/release-engineer-agent.md`
-- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-25/operations/README.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `runtime/docs/architecture-assessment.md`
+- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-24/hr/README.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/research/organization.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

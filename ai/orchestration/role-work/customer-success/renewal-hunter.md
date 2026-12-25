@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
 - Строк в роли: 9
 - Проверено файлов: 9
-- Проверено строк: 310
+- Проверено строк: 235
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/PROMPT.md`
-- `ai/audits/2026-12-18-casino-template.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/research/sops.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/agents/ai-engineering/ai-architect-agent.md`
+- `ai/audits/2026-12-18-day-hold-reminder.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/departments/sales/automation.md`
+- `scripts/check-structure.py`
 
 ## Замечания
 - нет

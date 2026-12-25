@@ -1,22 +1,22 @@
 # Роль: customer-success/nps-runner
 
 - Файл роли: `ai/agents/customer-success/nps-runner.md`
-- Строк в роли: 9
+- Строк в роли: 10
 - Проверено файлов: 9
-- Проверено строк: 312
+- Проверено строк: 433
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/investor-relations/README.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/research/playbooks.md`
-- `runtime/tests/test_graph.py`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/engineering/README.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/departments/research/technology-readiness.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет

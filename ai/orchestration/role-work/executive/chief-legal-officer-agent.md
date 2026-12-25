@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/executive/chief-legal-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 110
-- Найдено замечаний: 1
+- Проверено строк: 96
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/growth/button-smoke.json`
-- `ai/work/2026-12-22/operations/self-improvement-agent.md`
-- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-24/security/security-gate-agent.md`
-- `handbook/departments/ai-engineering/dashboards.md`
-- `handbook/departments/investor-relations/workflows.md`
-- `handbook/departments/strategy/quality-gates.md`
-- `starter-kits/gaming/README.md`
+- `ai/memory/growth/creator2-check.json`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `handbook/departments/ai-engineering/metrics.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/departments/strategy/vision.md`
+- `starter-kits/iot/agents.md`
 
 ## Замечания
-- ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/chief-legal-officer-agent

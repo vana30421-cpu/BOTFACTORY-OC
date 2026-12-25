@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/engineering/webhook-integrations-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 9
-- Проверено строк: 240
+- Проверено строк: 460
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/menu-entry-guardian-agent.md`
-- `ai/memory/growth/2026-12-20-2255.md`
-- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-24/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `starter-kits/enterprise-b2b/getting-started.md`
+- `ai/memory/growth/2026-12-21.md`
+- `ai/work/2026-12-22/marketing/seo-agent.md`
+- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/departments/strategy/review-process.md`
+- `starter-kits/gaming/standards.md`
 
 ## Замечания
 - нет

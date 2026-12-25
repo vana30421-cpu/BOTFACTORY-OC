@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 237
-- Найдено замечаний: 1
+- Проверено строк: 212
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
 - `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/data/README.md`
-- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-25/engineering/qa-engineer.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `tools/marketing-daily.cjs`
+- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-24/devops/release-gate-agent.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/post-launch/roles.md`
+- `plans/from-buffy/sura-video-spec-2.md`
+- `tools/velocity.cjs`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: qa/screen-live-verifier-agent

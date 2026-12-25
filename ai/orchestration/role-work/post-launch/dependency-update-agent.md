@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 225
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/hardware-test-agent.md`
-- `ai/rules/cofounder-standard.md`
-- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/devops/README.md`
-- `handbook/departments/design/organization.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `handbook/templates/documents/prd.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/rules/creator-24-7-verification.md`
+- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-24/customer-success/vip-care.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `handbook/workflows/sdlc.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет

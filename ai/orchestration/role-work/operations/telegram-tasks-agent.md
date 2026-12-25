@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 9
-- Проверено строк: 124
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/README.md`
-- `ai/rules/README.md`
-- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-24/customer-success/faq-builder.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/operations/templates/README.md`
-- `handbook/templates/department-template/tools.md`
-- `tasks/active/T-001-all-departments-180-roles-cloud.md`
+- `ai/rules/anti-tupizm.md`
+- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-25/design/interaction-designer-agent.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/post-launch/automation.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
 - нет

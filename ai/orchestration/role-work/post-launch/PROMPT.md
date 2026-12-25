@@ -9,14 +9,14 @@
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/rules/backup-rotation.md`
-- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/post-launch/analytics.md`
-- `handbook/templates/documents/dpa.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/rules/balances-refresh.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `handbook/templates/documents/release-checklist.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

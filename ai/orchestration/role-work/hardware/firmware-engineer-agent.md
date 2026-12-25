@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hardware/firmware-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 163
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/database-engineer.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/guides/self-development.md`
-- `starter-kits/robotics/standards.md`
+- `ai/memory/session-memory.md`
+- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-24/README.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
 - нет

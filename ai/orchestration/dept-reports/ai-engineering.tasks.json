@@ -1,11 +1,11 @@
 {
- "at": "2026-12-25T04:35+03:00",
+ "at": "2026-12-25T11:07+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 26,
- "roles_ok": 26,
+ "roles": 27,
+ "roles_ok": 27,
  "found": 2,
- "files_changed": 26,
+ "files_changed": 27,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -144,6 +144,14 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md"
   },
   {
+   "title": "Роль ai-engineering/prompt-optimizer-w249749: цикл выполнен",
+   "owner": "ai-engineering/prompt-optimizer-w249749",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249749.md"
+  },
+  {
    "title": "Роль ai-engineering/prompt-optimizer: цикл выполнен",
    "owner": "ai-engineering/prompt-optimizer",
    "done_when": "замечания роли разобраны",
@@ -164,7 +172,7 @@
    "owner": "ai-engineering/rag-builder-w249741",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder-w249741.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/rag-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder.md"
   },
   {

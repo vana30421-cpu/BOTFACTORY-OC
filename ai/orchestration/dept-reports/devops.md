@@ -1,19 +1,19 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-25 04:35
+- Время (МСК): 2026-12-25 11:07
 - Роль-файлов: 14
 - Ролей OK: 14/14
 - Проверено файлов: 126
-- Проверено строк: 1706
+- Проверено строк: 1555
 - Замечаний: 2
 - Артефактов ролей: 14
 
 ## Роли
-- PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/PROMPT.md`
+- PROMPT: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/devops/PROMPT.md`
 - README: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/README.md`
 - button-smoke-agent: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
 - cicd-engineer-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/cicd-engineer-agent.md`
-- cron-ops-agent: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
+- cron-ops-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
 - data-restore-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/data-restore-agent.md`
 - miniapp-script-check-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
 - platform-engineer-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/platform-engineer-agent.md`
