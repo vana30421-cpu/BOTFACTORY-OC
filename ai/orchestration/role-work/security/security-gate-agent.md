@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 8
-- Проверено строк: 216
+- Проверено строк: 475
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/regression-agent.md`
-- `ai/work/2026-12-22/ai-engineering/README.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/executive/decision-office.md`
-- `handbook/departments/documentation/vision.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `runtime/companyos/orchestration/aggregator.py`
+- `ai/agents/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-22/README.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-25/executive/security-text-guard.md`
+- `handbook/departments/engineering/automation.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

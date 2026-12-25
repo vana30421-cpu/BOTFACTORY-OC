@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 336
+- Проверено строк: 401
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-22/README.md`
-- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-24/engineering/performance-engineer.md`
-- `ai/work/2026-12-25/executive/cycle-metric.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/product/checklists/README.md`
-- `runtime/companyos/orchestration/agent_map.py`
+- `ai/agents/post-launch/maintenance-manager.md`
+- `ai/rules/webhooks-creator.md`
+- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-24/engineering/refactoring-agent.md`
+- `ai/work/2026-12-25/executive/release-gate.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `runtime/companyos/orchestration/selector.py`
 
 ## Замечания
 - нет

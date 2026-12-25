@@ -1,25 +1,25 @@
 # Роль: customer-success/renewal-expansion-agent
 
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
-- Строк в роли: 70
+- Строк в роли: 71
 - Проверено файлов: 9
-- Проверено строк: 239
+- Проверено строк: 729
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/legal/README.md`
-- `ai/work/2026-12-25/post-launch/api-compatibility-agent.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/research/vision.md`
-- `scripts/check-conventions.py`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/marketing/README.md`
+- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/sales/examples/discovery-notes-example.md`
+- `scripts/role_cycle.py`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: customer-success/renewal-expansion-agent

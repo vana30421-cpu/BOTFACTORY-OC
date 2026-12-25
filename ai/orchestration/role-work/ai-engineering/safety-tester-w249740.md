@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 377
+- Проверено строк: 266
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
+- `.github/workflows/speed-audit-15min.yml`
 - `ai/agents/research/problem-discovery-agent.md`
 - `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/executive/MAIN-20.md`
-- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/research/innovation-framework.md`
-- `runtime/tests/test_decomposer.py`
+- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/research/research-ethics.md`
+- `runtime/tests/test_selector.py`
 
 ## Замечания
 - нет

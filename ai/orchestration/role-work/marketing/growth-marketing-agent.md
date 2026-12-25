@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 208
+- Проверено строк: 169
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/coo-agent.md`
-- `ai/orchestration/planner.md`
-- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/templates/department-template/workflows.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `ai/agents/executive/cmo-agent.md`
+- `ai/orchestration/qa-reviewer.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-25/customer-success/vip-care.md`
+- `handbook/departments/data/vision.md`
+- `handbook/departments/post-launch/agents.md`
+- `handbook/templates/documents/okr.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

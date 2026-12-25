@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/strategy/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 353
+- Проверено строк: 297
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- `ai/work/2026-12-24/engineering/refactoring-agent.md`
-- `ai/work/2026-12-25/executive/release-gate.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `ai/agents/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-25/finance/README.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/product/mission.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 148
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/compliance-agent.md`
+- `ai/agents/legal/README.md`
 - `ai/rules/night-shift.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `tools/memory-update.cjs`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/design/ux-research-agent.md`
+- `ai/work/2026-12-25/engineering/api-architect.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/post-launch/principles.md`
+- `plans/from-buffy/sura-offline-db.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

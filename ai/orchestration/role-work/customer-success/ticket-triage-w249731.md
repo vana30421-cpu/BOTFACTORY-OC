@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 110
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/data-labeler-w249745.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-24/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/sales/decision-frameworks.md`
-- `scripts/main_syntax_check.py`
+- `ai/audits/2026-12-18-day-weekly-report.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `handbook/departments/hardware/mission.md`
+- `handbook/departments/sales/psychology.md`
+- `starter-kits/ai-startup/agents.md`
 
 ## Замечания
 - нет

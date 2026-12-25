@@ -270,3 +270,5 @@
 - +25.12 11:07 наняты: ai-engineering/prompt-optimizer-w249749, customer-success/churn-analyst-w249749; улучшены: llm-engineer-agent, nps-runner.
 
 - +25.12 18:43 наняты: ai-engineering/data-labeler-w249752, customer-success/vip-care-w249752; улучшены: prompt-optimizer-w249721, renewal-hunter.
+
+- +25.12 23:54 наняты: ai-engineering/cost-watcher-w249755, customer-success/onboarding-coach-w249755; улучшены: model-router-w249731, renewal-expansion-agent.

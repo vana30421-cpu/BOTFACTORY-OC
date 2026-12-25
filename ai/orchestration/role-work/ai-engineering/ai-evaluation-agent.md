@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 9
-- Проверено строк: 327
+- Проверено строк: 426
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/bug_report.md`
-- `ai/agents/product/mvp-planning-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/executive/chief-designer-agent.md`
-- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/product/playbooks.md`
-- `runtime/companyos/providers/__init__.py`
+- `ai/agents/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-22/customer-success/README.md`
+- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-24/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-25/hardware/README.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/product/sops.md`
+- `runtime/companyos/registry/parser.py`
 
 ## Замечания
 - нет

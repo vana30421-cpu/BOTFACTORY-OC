@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/security/README.md`
 - Строк в роли: 16
 - Проверено файлов: 8
-- Проверено строк: 110
+- Проверено строк: 217
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/documentation-maintenance-agent.md`
+- `ai/agents/post-launch/dependency-update-agent.md`
 - `ai/rules/verify-before-report.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/engineering/database-engineer.md`
-- `ai/work/2026-12-25/executive/cpo-agent.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/product/agents.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `runtime/companyos/orchestration/prompts.py`
 
 ## Замечания
 - нет

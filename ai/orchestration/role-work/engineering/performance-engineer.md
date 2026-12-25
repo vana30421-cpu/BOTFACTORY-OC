@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 239
+- Проверено строк: 513
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/data-scientist-agent.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/departments/strategy/pitching.md`
-- `starter-kits/gaming/README.md`
+- `ai/agents/data/data-governance-agent.md`
+- `ai/memory/growth/2026-12-18.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `handbook/departments/README.md`
+- `handbook/departments/investor-relations/workflows.md`
+- `handbook/departments/strategy/templates/README.md`
+- `starter-kits/iot/agents.md`
 
 ## Замечания
 - нет

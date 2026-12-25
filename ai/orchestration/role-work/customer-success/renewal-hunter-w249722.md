@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 345
+- Проверено строк: 371
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/legal/compliance-agent.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/research/workflows.md`
-- `scripts/check-links.py`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/sales/examples/objection-handling-example.md`
+- `scripts/scaffold.py`
 
 ## Замечания
 - нет

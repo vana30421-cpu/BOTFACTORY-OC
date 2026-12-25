@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/engineering/README.md`
 - Строк в роли: 22
 - Проверено файлов: 9
-- Проверено строк: 89
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249731.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
-- `handbook/departments/investor-relations/dashboards.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `starter-kits/enterprise-b2b/agents.md`
+- `ai/agents/customer-success/ticket-triage-w249725.md`
+- `ai/memory/deploy-log.md`
+- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
+- `findings/README.md`
+- `handbook/departments/investor-relations/principles.md`
+- `handbook/departments/strategy/pitching.md`
+- `starter-kits/gaming/getting-started.md`
 
 ## Замечания
 - нет

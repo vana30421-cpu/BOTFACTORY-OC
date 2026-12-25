@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/sales/prospecting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 139
+- Проверено строк: 302
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/casino-stub-remover.md`
+- `ai/agents/post-launch/casino-live-check-agent.md`
 - `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
-- `handbook/departments/documentation/quality-gates.md`
-- `handbook/departments/post-launch/vision.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/engineering/database-engineer.md`
+- `ai/work/2026-12-25/executive/cpo-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/companyos/orchestration/decomposer.py`
 
 ## Замечания
 - нет

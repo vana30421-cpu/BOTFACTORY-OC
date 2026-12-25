@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/finance/revenue-billing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 221
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/PROMPT.md`
-- `ai/memory/project-registry.json`
-- `ai/work/2026-12-22/post-launch/regression-agent.md`
-- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/agents/documentation/technical-writer-agent.md`
+- `ai/memory/prompt-memory.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-23/security/security-gate-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/marketing/review-process.md`
+- `handbook/templates/README.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

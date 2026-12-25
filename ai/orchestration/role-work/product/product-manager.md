@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 177
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/contract-agent.md`
+- `ai/agents/legal/compliance-agent.md`
 - `ai/rules/podpiski-tri-integracii.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
-- `handbook/departments/devops/examples/pipeline-example.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `tools/next-fixes.cjs`
+- `ai/work/2026-12-23/customer-success/churn-analyst.md`
+- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-25/engineering/backend-engineer.md`
+- `handbook/departments/devops/principles.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/from-buffy/sura-video-spec-2.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

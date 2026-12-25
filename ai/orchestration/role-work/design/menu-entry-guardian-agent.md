@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/design/menu-entry-guardian-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 9
-- Проверено строк: 99
+- Проверено строк: 79
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-25/qa/README.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/departments/sales/tools.md`
-- `starter-kits/climate-tech/agents.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/qa/health-verifier-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `starter-kits/developer-tools/getting-started.md`
 
 ## Замечания
 - нет

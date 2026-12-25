@@ -1,11 +1,11 @@
 # Отчёт департамента product
 
-- Время (МСК): 2026-12-25 18:43
+- Время (МСК): 2026-12-25 23:54
 - Роль-файлов: 12
 - Ролей OK: 12/12
-- Проверено файлов: 108
-- Проверено строк: 1990
-- Замечаний: 1
+- Проверено файлов: 106
+- Проверено строк: 2067
+- Замечаний: 0
 - Артефактов ролей: 12
 
 ## Роли
@@ -16,11 +16,11 @@
 - earn-antifraud-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/earn-antifraud-agent.md`
 - earnings-report-worker: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/earnings-report-worker.md`
 - feature-prioritization-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/feature-prioritization-agent.md`
-- metrics-keeper-agent: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/product/metrics-keeper-agent.md`
+- metrics-keeper-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/metrics-keeper-agent.md`
 - mvp-planning-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/mvp-planning-agent.md`
 - product-manager: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/product-manager.md`
-- requests-screen-designer-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/requests-screen-designer-agent.md`
-- user-story-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/product/user-story-agent.md`
+- requests-screen-designer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/product/requests-screen-designer-agent.md`
+- user-story-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/product/user-story-agent.md`
 
 ## Итог цикла
-Департамент product: отработало ролей 12/12, проверено файлов 108, замечаний 1.
+Департамент product: отработало ролей 12/12, проверено файлов 106, замечаний 0.

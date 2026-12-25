@@ -2,21 +2,20 @@
 
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 9
-- Проверено строк: 183
+- Проверено файлов: 8
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/PROMPT.md`
+- `ai/agents/legal/privacy-terms-agent.md`
 - `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `handbook/departments/devops/organization.md`
-- `handbook/departments/post-launch/playbooks/rollback.md`
-- `plans/from-buffy/quiet-mode.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/work/2026-12-23/customer-success/faq-builder.md`
+- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
+- `handbook/departments/devops/roles.md`
+- `handbook/departments/post-launch/review-process.md`
+- `plans/full-bot-audit.md`
 
 ## Замечания
 - нет

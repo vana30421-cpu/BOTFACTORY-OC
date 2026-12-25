@@ -1,10 +1,10 @@
 {
- "at": "2026-12-25T18:43+03:00",
+ "at": "2026-12-25T23:54+03:00",
  "department": "devops",
  "ok": true,
  "roles": 14,
  "roles_ok": 14,
- "found": 2,
+ "found": 1,
  "files_changed": 14,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "devops/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "devops/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "devops/button-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/button-smoke-agent.md"
   },
   {

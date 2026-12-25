@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 174
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cpo-agent.md`
-- `ai/orchestration/qa-reviewer.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/operations/standards.md`
-- `handbook/templates/documents/README.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/agents/executive/coo-agent.md`
+- `ai/orchestration/reviewer.md`
+- `ai/work/2026-12-22/sales/README.md`
+- `ai/work/2026-12-24/customer-success/README.md`
+- `ai/work/2026-12-25/data/README.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/post-launch/analytics.md`
+- `handbook/templates/documents/one-pager.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

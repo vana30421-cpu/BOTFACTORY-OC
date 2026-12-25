@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/research/problem-discovery-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 8
-- Проверено строк: 141
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/PROMPT.md`
+- `ai/agents/ops/growth-analyst-agent.md`
 - `ai/rules/task-priority-order.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
-- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-25/executive/chief-designer-agent.md`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `runtime/companyos/ids.py`
+- `ai/work/2026-12-23/design/design-system-agent.md`
+- `ai/work/2026-12-24/engineering/api-architect.md`
+- `ai/work/2026-12-25/executive/chief-people-officer-agent.md`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/product/README.md`
+- `runtime/companyos/observability/trace.py`
 
 ## Замечания
 - нет

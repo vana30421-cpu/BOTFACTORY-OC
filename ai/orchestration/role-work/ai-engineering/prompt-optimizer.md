@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 9
 - Проверено файлов: 9
-- Проверено строк: 151
-- Найдено замечаний: 0
+- Проверено строк: 264
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
+- `.github/workflows/marketing-daily.yml`
 - `ai/agents/qa/web-parity-auditor-agent.md`
 - `ai/work/2026-12-22/design/design-system-agent.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/research/automation.md`
-- `runtime/run_tests.py`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/finance/financial-planning-agent.md`
+- `ai/work/2026-12-25/legal/ip-patent-agent.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/research/metrics.md`
+- `runtime/tests/test_memory.py`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer

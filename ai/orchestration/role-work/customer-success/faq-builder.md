@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 355
+- Проверено строк: 264
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,12 +11,12 @@
 - `CUSTOMIZE.md`
 - `ai/agents/security/penetration-testing-agent.md`
 - `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/research/review-process.md`
-- `runtime/tests/test_selector.py`
+- `ai/work/2026-12-23/executive/coo-agent.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/ops/cost-watch-agent.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/departments/research/workflows.md`
+- `scripts/check_real_work.py`
 
 ## Замечания
 - нет

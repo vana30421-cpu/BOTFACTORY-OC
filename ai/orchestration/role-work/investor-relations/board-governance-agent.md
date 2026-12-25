@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 161
+- Проверено строк: 223
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/MAIN-20.md`
-- `ai/orchestration/data-digest.md`
-- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-24/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/templates/department-template/metrics.md`
-- `tasks/active/AUTO-ops.md`
+- `ai/agents/engineering/webhook-integrations-agent.md`
+- `ai/orchestration/documentation-reviewer.md`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-25/customer-success/onboarding-coach.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/operations/organization.md`
+- `handbook/templates/department-template/standards.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

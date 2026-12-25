@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249743.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 160
+- Проверено строк: 198
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/SUPPORT.md`
+- `.github/workflows/ai-mode-cycle.yml`
 - `ai/agents/qa/README.md`
 - `ai/work/2026-12-22/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-25/hardware/firmware-engineer-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/product/roadmap.md`
-- `runtime/companyos/purposes.py`
+- `ai/work/2026-12-23/engineering/README.md`
+- `ai/work/2026-12-24/executive/cro-agent.md`
+- `ai/work/2026-12-25/hr/culture-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/product/workflows.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

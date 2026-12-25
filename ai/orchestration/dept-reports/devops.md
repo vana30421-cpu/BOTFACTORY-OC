@@ -1,17 +1,17 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-25 18:43
+- Время (МСК): 2026-12-25 23:54
 - Роль-файлов: 14
 - Ролей OK: 14/14
 - Проверено файлов: 126
-- Проверено строк: 1571
-- Замечаний: 2
+- Проверено строк: 1614
+- Замечаний: 1
 - Артефактов ролей: 14
 
 ## Роли
-- PROMPT: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/devops/PROMPT.md`
-- README: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/README.md`
-- button-smoke-agent: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
+- PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/PROMPT.md`
+- README: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/devops/README.md`
+- button-smoke-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
 - cicd-engineer-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/cicd-engineer-agent.md`
 - cron-ops-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
 - data-restore-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/data-restore-agent.md`
@@ -25,4 +25,4 @@
 - webhook-delivery-auditor-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
 
 ## Итог цикла
-Департамент devops: отработало ролей 14/14, проверено файлов 126, замечаний 2.
+Департамент devops: отработало ролей 14/14, проверено файлов 126, замечаний 1.

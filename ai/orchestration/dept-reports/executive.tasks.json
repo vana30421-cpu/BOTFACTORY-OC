@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T18:43+03:00",
+ "at": "2026-12-25T23:54+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
@@ -44,7 +44,7 @@
    "owner": "executive/cfo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cfo-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "executive/chief-designer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-designer-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "executive/chief-legal-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-legal-officer-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "executive/chief-scientist-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-scientist-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "executive/chief-security-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-security-officer-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "executive/coo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/coo-agent.md"
   },
   {

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 8
-- Проверено строк: 356
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ops/README.md`
+- `ai/agents/ops/PROMPT.md`
 - `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/data/data-governance-agent.md`
-- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `runtime/companyos/cli.py`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-25/executive/chief-designer-agent.md`
+- `handbook/departments/documentation/organization.md`
+- `handbook/departments/post-launch/versioning.md`
+- `runtime/companyos/memory/store.py`
 
 ## Замечания
 - нет
