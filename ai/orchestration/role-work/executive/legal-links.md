@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/legal-links.md`
 - Строк в роли: 10
 - Проверено файлов: 9
-- Проверено строк: 297
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/site-reliability-agent.md`
+- `ai/agents/devops/release-gate-agent.md`
 - `ai/memory/meetings/README.md`
-- `ai/work/2026-12-22/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-23/sales/README.md`
-- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/ai-engineering/tools.md`
+- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `handbook/departments/ai-engineering/standards.md`
 - `handbook/departments/legal/tools.md`
-- `handbook/governance/request-execution-standard.md`
-- `starter-kits/research-lab/standards.md`
+- `handbook/guides/README.md`
+- `starter-kits/robotics/agents.md`
 
 ## Замечания
 - нет

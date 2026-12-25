@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 160
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `ai/work/2026-12-25/executive/cto-agent.md`
-- `handbook/departments/documentation/sops.md`
+- `ai/agents/post-launch/database-maintenance-agent.md`
+- `ai/rules/tgweb-clicks.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/executive/cmo-agent.md`
+- `handbook/departments/documentation/review-process.md`
 - `handbook/departments/post-launch/workflows.md`
-- `runtime/companyos/memory/ledger.py`
+- `runtime/companyos/memory/store.py`
 
 ## Замечания
 - нет

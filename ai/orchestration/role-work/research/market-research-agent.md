@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/research/market-research-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 8
-- Проверено строк: 101
+- Проверено строк: 299
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ops/growth-analyst-agent.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/engineering/README.md`
-- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
-- `handbook/departments/documentation/metrics.md`
+- `ai/agents/ops/cost-watch-agent.md`
+- `ai/rules/subscriptions-every-15min.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `ai/work/2026-12-25/executive/cfo-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
 - `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `runtime/companyos/__main__.py`
+- `runtime/companyos/config.py`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/customer-journey-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 169
+- Проверено строк: 144
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/investor-relations/board-governance-agent.md`
-- `ai/rules/night-shift.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-24/design/interaction-designer-agent.md`
-- `ai/work/2026-12-25/documentation/README.md`
-- `handbook/departments/devops/agents.md`
+- `ai/agents/investor-relations/README.md`
+- `ai/rules/finish-tasks-yourself.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-24/design/README.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `handbook/departments/design/workflows.md`
 - `handbook/departments/post-launch/playbooks/README.md`
-- `plans/from-buffy/creator-new-base.md`
-- `tools/dora.cjs`
+- `plans/from-buffy/full-bot-audit.md`
+- `tools/feature-log.cjs`
 
 ## Замечания
 - нет

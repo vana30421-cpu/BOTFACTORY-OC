@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 219
+- Проверено строк: 126
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/culture-agent.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-24/data/data-governance-agent.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `handbook/departments/design/tools.md`
+- `ai/agents/hr/README.md`
+- `ai/rules/deadline-10min.md`
+- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-24/customer-success/vip-care.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `handbook/departments/design/standards.md`
 - `handbook/departments/post-launch/mission.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `tools/cycle-fast-check.cjs`
+- `plans/from-buffy/cloud-cycle.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/feature-prioritization-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 94
+- Проверено строк: 108
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/README.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-24/design/ui-designer-agent.md`
-- `ai/work/2026-12-25/engineering/README.md`
-- `handbook/departments/devops/decision-frameworks.md`
+- `ai/agents/legal/PROMPT.md`
+- `ai/rules/kanopy-deploy.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-24/design/interaction-designer-agent.md`
+- `ai/work/2026-12-25/documentation/README.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
 - `handbook/departments/post-launch/playbooks/database-failure.md`
-- `plans/from-buffy/morning-20261219.md`
-- `tools/invoice-flows-check.cjs`
+- `plans/from-buffy/night-2026-12-21.md`
+- `tools/log-deploy.sh`
 
 ## Замечания
 - нет

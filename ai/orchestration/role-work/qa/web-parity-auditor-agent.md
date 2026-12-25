@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 8
-- Проверено строк: 138
-- Найдено замечаний: 1
+- Проверено строк: 213
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/telegram-exchange-otpiska.md`
-- `ai/work/2026-12-23/design/README.md`
-- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
-- `handbook/departments/documentation/automation.md`
+- `ai/agents/operations/self-improvement-agent.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/devops/release-gate-agent.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `handbook/departments/documentation/README.md`
 - `handbook/departments/post-launch/standards.md`
-- `plans/queue-1920.md`
+- `rules/BUFFY-EGOR.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: qa/web-parity-auditor-agent

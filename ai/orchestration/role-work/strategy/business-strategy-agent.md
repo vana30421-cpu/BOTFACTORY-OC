@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/strategy/business-strategy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 519
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/executive/cfo-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `ai/agents/product/customer-journey-agent.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-25/finance/README.md`
+- `handbook/departments/engineering/automation.md`
 - `handbook/departments/product/examples/README.md`
-- `runtime/companyos/orchestration/orchestrator.py`
+- `runtime/companyos/orchestration/prompts.py`
 
 ## Замечания
 - нет

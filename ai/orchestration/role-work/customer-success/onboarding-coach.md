@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach.md`
 - Строк в роли: 8
 - Проверено файлов: 9
-- Проверено строк: 368
+- Проверено строк: 172
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/README.md`
 - `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/executive/stub-hunter.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/research/templates/README.md`
-- `scripts/ai_hr_cycle.py`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-25/post-launch/README.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/departments/research/tools.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - нет

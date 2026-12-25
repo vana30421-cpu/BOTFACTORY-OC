@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/legal/compliance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 172
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/chief-designer-agent.md`
-- `ai/orchestration/knowledge-manager.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
-- `handbook/departments/data/mission.md`
+- `ai/agents/executive/chief-data-officer-agent.md`
+- `ai/orchestration/goal-keeper.md`
+- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router.md`
+- `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
 - `handbook/departments/operations/metrics.md`
-- `handbook/templates/department-template/playbooks.md`
-- `tasks/active/AUTO-product.md`
+- `handbook/templates/department-template/quality-gates.md`
+- `tasks/active/AUTO-sales.md`
 
 ## Замечания
 - нет

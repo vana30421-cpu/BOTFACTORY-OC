@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/growth/README.md`
 - Строк в роли: 5
 - Проверено файлов: 9
-- Проверено строк: 130
+- Проверено строк: 182
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/api-architect.md`
+- `ai/agents/engineering/README.md`
 - `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/product/earnings-report-worker.md`
-- `ai/work/2026-12-23/strategy/README.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
-- `handbook/departments/customer-success/mission.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
 - `handbook/departments/marketing/mission.md`
-- `handbook/playbooks/fundraising.md`
-- `starter-kits/saas/workflows.md`
+- `handbook/playbooks/hiring-an-engineer.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

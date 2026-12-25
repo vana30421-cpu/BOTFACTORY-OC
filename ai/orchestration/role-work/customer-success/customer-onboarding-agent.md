@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 9
-- Проверено строк: 376
+- Проверено строк: 425
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `CONTRIBUTING.md`
 - `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/executive/cro-agent.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/operations/vendor-management-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/research/research-ethics.md`
-- `runtime/tests/test_registry.py`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/hr/culture-agent.md`
+- `ai/work/2026-12-25/operations/project-management-agent.md`
+- `handbook/departments/finance/examples/runway-model-example.md`
+- `handbook/departments/research/research-framework.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

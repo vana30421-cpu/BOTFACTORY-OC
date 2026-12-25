@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 326
+- Проверено строк: 271
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/product/customer-journey-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/devops/site-reliability-agent.md`
-- `ai/work/2026-12-24/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-25/finance/financial-planning-agent.md`
-- `handbook/departments/engineering/checklists/README.md`
+- `ai/agents/product/README.md`
+- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-23/devops/cron-ops-agent.md`
+- `ai/work/2026-12-24/engineering/software-architect.md`
+- `ai/work/2026-12-25/executive/stub-hunter.md`
+- `handbook/departments/engineering/api-standards.md`
 - `handbook/departments/product/discovery.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `runtime/companyos/orchestration/planner.py`
 
 ## Замечания
 - нет

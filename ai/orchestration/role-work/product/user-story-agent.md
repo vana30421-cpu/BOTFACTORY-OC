@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 149
+- Проверено строк: 178
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/PROMPT.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
-- `handbook/departments/devops/playbooks.md`
+- `ai/agents/legal/privacy-terms-agent.md`
+- `ai/rules/pravila-v-skillah.md`
+- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-24/design/ux-research-agent.md`
+- `ai/work/2026-12-25/engineering/api-architect.md`
+- `handbook/departments/devops/mission.md`
 - `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `tools/memory-update.cjs`
+- `plans/from-buffy/queue-1130.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 353
+- Проверено строк: 461
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
-- `ai/agents/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-24/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-25/growth/retention-analyst-agent.md`
-- `handbook/departments/engineering/decision-frameworks.md`
+- `ai/agents/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-23/devops/release-gate-agent.md`
+- `ai/work/2026-12-24/executive/cfo-agent.md`
+- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
+- `handbook/departments/engineering/dashboards.md`
 - `handbook/departments/product/mission.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

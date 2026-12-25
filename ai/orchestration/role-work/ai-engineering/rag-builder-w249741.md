@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 8
 - Проверено файлов: 9
-- Проверено строк: 189
-- Найдено замечаний: 1
+- Проверено строк: 372
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
+- `.github/workflows/metrics-snapshot.yml`
 - `ai/agents/research/PROMPT.md`
-- `ai/work/2026-12-22/dev/README.md`
-- `ai/work/2026-12-23/executive/MAIN-20.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `runtime/docs/architecture-assessment.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/finance/accounting-agent.md`
+- `ai/work/2026-12-25/legal/compliance-agent.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/research/dashboards.md`
+- `runtime/tests/support.py`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/rag-builder-w249741

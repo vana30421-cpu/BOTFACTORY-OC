@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 192
+- Проверено строк: 175
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/PROMPT.md`
-- `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
-- `handbook/departments/devops/dashboards.md`
+- `ai/agents/investor-relations/investor-reporting-agent.md`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
+- `handbook/departments/devops/automation.md`
 - `handbook/departments/post-launch/playbooks/critical-outage.md`
-- `plans/from-buffy/global-redesign.md`
-- `tools/feature-log.cjs`
+- `plans/from-buffy/night-2026-12-20.md`
+- `tools/legal-links.cjs`
 
 ## Замечания
 - нет

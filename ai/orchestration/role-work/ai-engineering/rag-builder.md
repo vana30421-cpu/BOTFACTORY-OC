@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 131
+- Проверено строк: 250
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
+- `.github/workflows/miniapp-smoke-15min.yml`
 - `ai/agents/research/README.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/executive/README.md`
-- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-25/marketing/README.md`
-- `handbook/departments/engineering/templates/README.md`
-- `handbook/departments/research/dashboards.md`
-- `runtime/run_tests.py`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `handbook/departments/engineering/technical-debt-policy.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `runtime/tests/test_agent_map.py`
 
 ## Замечания
 - нет

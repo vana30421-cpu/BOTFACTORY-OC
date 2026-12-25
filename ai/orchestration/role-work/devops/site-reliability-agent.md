@@ -10,13 +10,13 @@
 ## Проверенные файлы
 - `ai/agents/customer-success/nps-runner.md`
 - `ai/memory/brain/mistakes.md`
-- `ai/work/2026-12-22/growth/README.md`
-- `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/finance/accounting-agent.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-25/sales/deal-desk-agent.md`
 - `handbook/departments/hr/sops.md`
-- `handbook/departments/security/sops.md`
-- `starter-kits/drone/standards.md`
+- `handbook/departments/security/templates/README.md`
+- `starter-kits/edtech/agents.md`
 
 ## Замечания
 - нет

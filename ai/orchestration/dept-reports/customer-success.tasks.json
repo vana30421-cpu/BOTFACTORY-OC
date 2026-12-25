@@ -1,11 +1,11 @@
 {
- "at": "2026-12-25T11:07+03:00",
+ "at": "2026-12-25T18:43+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 27,
- "roles_ok": 27,
- "found": 2,
- "files_changed": 27,
+ "roles": 28,
+ "roles_ok": 28,
+ "found": 3,
+ "files_changed": 28,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -132,7 +132,7 @@
    "owner": "customer-success/renewal-expansion-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-expansion-agent.md"
   },
   {
@@ -156,7 +156,7 @@
    "owner": "customer-success/renewal-hunter-w249737",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249737.md"
   },
   {
@@ -180,7 +180,7 @@
    "owner": "customer-success/support-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/support-agent.md"
   },
   {
@@ -204,7 +204,7 @@
    "owner": "customer-success/ticket-triage",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage.md"
   },
   {
@@ -214,6 +214,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249745.md"
+  },
+  {
+   "title": "Роль customer-success/vip-care-w249752: цикл выполнен",
+   "owner": "customer-success/vip-care-w249752",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249752.md"
   },
   {
    "title": "Роль customer-success/vip-care: цикл выполнен",

@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 9
-- Проверено строк: 262
-- Найдено замечаний: 0
+- Проверено файлов: 8
+- Проверено строк: 158
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/project-management-agent.md`
-- `ai/rules/subscriptions-every-cycle.md`
-- `ai/work/2026-12-23/data/data-governance-agent.md`
-- `ai/work/2026-12-24/devops/speed-agent.md`
-- `ai/work/2026-12-25/executive/MAIN-20.md`
-- `handbook/departments/documentation/README.md`
+- `ai/agents/operations/process-optimization-agent.md`
+- `ai/rules/speed-50.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/refactoring-agent.md`
+- `handbook/departments/devops/vision.md`
 - `handbook/departments/post-launch/sla.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
-- `tools/webhook-delivery-check.cjs`
+- `plans/queue-1920.md`
 
 ## Замечания
-- нет
+- plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: qa/selfcheck-watcher-agent

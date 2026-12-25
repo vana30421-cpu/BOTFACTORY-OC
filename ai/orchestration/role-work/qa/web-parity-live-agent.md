@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/qa/web-parity-live-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 8
-- Проверено строк: 152
+- Проверено строк: 530
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/telegram-input-and-joins.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
-- `ai/work/2026-12-24/documentation/README.md`
-- `ai/work/2026-12-25/executive/cfo-agent.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `ai/agents/operations/telegram-tasks-agent.md`
+- `ai/rules/speed-self-acceleration-log.md`
+- `ai/work/2026-12-23/data/README.md`
+- `ai/work/2026-12-24/devops/site-reliability-agent.md`
+- `ai/work/2026-12-25/engineering/webhook-integrations-agent.md`
+- `handbook/departments/documentation/agents.md`
 - `handbook/departments/post-launch/support.md`
-- `plans/self-improvement.md`
+- `runtime/README.md`
 
 ## Замечания
 - нет

@@ -10,13 +10,13 @@
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach.md`
 - `ai/memory/brain/promises.md`
-- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-25/sales/prospecting-agent.md`
 - `handbook/departments/hr/standards.md`
-- `handbook/departments/security/standards.md`
-- `starter-kits/drone/workflows.md`
+- `handbook/departments/security/tools.md`
+- `starter-kits/edtech/getting-started.md`
 
 ## Замечания
 - нет

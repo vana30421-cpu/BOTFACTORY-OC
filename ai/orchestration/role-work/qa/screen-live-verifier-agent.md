@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 212
+- Проверено строк: 111
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/engineering/software-architect.md`
-- `handbook/departments/devops/vision.md`
+- `ai/agents/operations/batch-composer-agent.md`
+- `ai/rules/self-learning-loop.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/devops/data-restore-agent.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `handbook/departments/devops/templates/README.md`
 - `handbook/departments/post-launch/roles.md`
-- `plans/from-buffy/sura-video-spec-2.md`
-- `tools/velocity.cjs`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

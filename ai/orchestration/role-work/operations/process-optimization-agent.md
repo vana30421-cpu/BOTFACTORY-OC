@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/process-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 449
+- Проверено строк: 213
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/release-gate.md`
-- `ai/orchestration/workers-roster.md`
-- `ai/work/2026-12-22/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-24/customer-success/faq-builder.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `handbook/departments/design/accessibility.md`
+- `ai/agents/executive/legal-links.md`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-22/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-25/data/data-engineer-agent.md`
+- `handbook/departments/data/workflows.md`
 - `handbook/departments/post-launch/README.md`
-- `handbook/templates/documents/dpa.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `handbook/templates/documents/incident-report.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
 - нет

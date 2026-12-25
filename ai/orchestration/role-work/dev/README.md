@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 9
-- Проверено строк: 114
+- Проверено строк: 87
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/PROMPT.md`
 - `ai/marketing/README.md`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-25/qa/screen-live-verifier-agent.md`
 - `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/departments/security/automation.md`
-- `starter-kits/consumer-app/README.md`
+- `handbook/departments/security/dashboards.md`
+- `starter-kits/consumer-app/standards.md`
 
 ## Замечания
 - нет

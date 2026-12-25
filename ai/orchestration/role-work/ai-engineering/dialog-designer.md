@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer.md`
 - Строк в роли: 10
 - Проверено файлов: 9
-- Проверено строк: 432
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/SUPPORT.md`
+- `.github/workflows/ai-mode-cycle.yml`
 - `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/engineering/cloud-engineer.md`
-- `ai/work/2026-12-24/executive/cro-agent.md`
-- `ai/work/2026-12-25/hr/culture-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/product/roadmap.md`
-- `runtime/companyos/providers/mock.py`
+- `ai/work/2026-12-22/customer-success/support-agent.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/executive/cmo-agent.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/product/roles.md`
+- `runtime/companyos/registry/__init__.py`
 
 ## Замечания
 - нет

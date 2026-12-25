@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 179
-- Найдено замечаний: 1
+- Проверено строк: 208
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/performance-engineer.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
-- `handbook/departments/customer-success/standards.md`
+- `ai/agents/engineering/mobile-engineer.md`
+- `ai/orchestration/README.md`
+- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/customer-success/roles.md`
 - `handbook/departments/marketing/sops.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `tasks/active/AUTO-documentation.md`
+- `handbook/templates/README.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hr/PROMPT

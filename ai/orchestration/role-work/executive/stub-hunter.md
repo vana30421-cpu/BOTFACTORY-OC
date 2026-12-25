@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/stub-hunter.md`
 - Строк в роли: 10
 - Проверено файлов: 9
-- Проверено строк: 363
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/webhook-delivery-auditor-agent.md`
+- `ai/agents/devops/telegram-callback-doctor-agent.md`
 - `ai/memory/metrics/2026-12-23.md`
-- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `handbook/departments/customer-success/README.md`
+- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
+- `handbook/departments/ai-engineering/vision.md`
 - `handbook/departments/marketing/README.md`
-- `handbook/guides/company-building-guide.md`
-- `starter-kits/robotics/agents.md`
+- `handbook/guides/okrs.md`
+- `starter-kits/robotics/workflows.md`
 
 ## Замечания
 - нет

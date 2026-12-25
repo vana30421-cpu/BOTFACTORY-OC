@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/database-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 205
+- Проверено строк: 361
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/firmware-engineer-agent.md`
-- `ai/rules/company-goals.md`
-- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `handbook/departments/design/review-process.md`
+- `ai/agents/hardware/electrical-engineer-agent.md`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-25/dev/backup-verifier-agent.md`
+- `handbook/departments/design/principles.md`
 - `handbook/departments/post-launch/feature-requests.md`
-- `handbook/workflows/README.md`
-- `tools/check-prompts.cjs`
+- `plans/creator-improvements.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет
