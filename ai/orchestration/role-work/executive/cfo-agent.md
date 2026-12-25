@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 8
-- Проверено строк: 358
+- Проверено файлов: 9
+- Проверено строк: 374
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/growth/2026-12-22.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-23/product/user-story-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/departments/security/examples/threat-model-example.md`
-- `starter-kits/consumer-app/README.md`
+- `ai/memory/growth/2026-12-23.md`
+- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-23/qa/README.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/investor-relations/templates/README.md`
+- `handbook/departments/strategy/pitching.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
 - нет

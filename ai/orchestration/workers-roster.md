@@ -264,3 +264,5 @@
 - +24.12 19:29 наняты: ai-engineering/rag-builder-w249741, customer-success/nps-runner-w249741; улучшены: cost-watcher, churn-analyst-w249722.
 
 - +25.12 00:26 наняты: ai-engineering/dialog-designer-w249743, customer-success/feedback-digester-w249743; улучшены: prompt-optimizer, renewal-expansion-agent.
+
+- +25.12 04:35 наняты: ai-engineering/data-labeler-w249745, customer-success/vip-care-w249745; улучшены: rag-builder-w249741, renewal-hunter-w249740.

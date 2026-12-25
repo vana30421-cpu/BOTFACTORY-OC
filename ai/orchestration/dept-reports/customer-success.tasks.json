@@ -1,11 +1,11 @@
 {
- "at": "2026-12-25T00:26+03:00",
+ "at": "2026-12-25T04:35+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 25,
- "roles_ok": 25,
+ "roles": 26,
+ "roles_ok": 26,
  "found": 0,
- "files_changed": 25,
+ "files_changed": 26,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -198,6 +198,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage.md"
+  },
+  {
+   "title": "Роль customer-success/vip-care-w249745: цикл выполнен",
+   "owner": "customer-success/vip-care-w249745",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249745.md"
   },
   {
    "title": "Роль customer-success/vip-care: цикл выполнен",

@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/marketing/content-marketing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 8
-- Проверено строк: 320
+- Проверено файлов: 9
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/coo-agent.md`
 - `ai/orchestration/owner-orders-weekly.md`
-- `ai/work/2026-12-22/sales/prospecting-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/governance/request-execution-standard.md`
-- `starter-kits/marketplace/workflows.md`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/templates/department-template/mission.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

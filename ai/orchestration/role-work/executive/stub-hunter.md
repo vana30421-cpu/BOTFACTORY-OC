@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/executive/stub-hunter.md`
 - Строк в роли: 10
-- Проверено файлов: 8
-- Проверено строк: 140
+- Проверено файлов: 9
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/webhook-delivery-auditor-agent.md`
-- `ai/memory/meetings/README.md`
-- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/investor-relations/metrics.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/edtech/standards.md`
+- `ai/memory/metrics/2026-12-18.md`
+- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-23/sales/README.md`
+- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/ai-engineering/standards.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/governance/definition-of-done.md`
+- `starter-kits/marketplace/README.md`
 
 ## Замечания
 - нет

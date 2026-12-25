@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 145
+- Проверено строк: 106
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-23/devops/README.md`
-- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
-- `handbook/departments/devops/examples/pipeline-example.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `plans/from-buffy/creator-global-plan-20261218.md`
-- `tools/cycle-proof.cjs`
+- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-24/engineering/database-engineer.md`
+- `ai/work/2026-12-25/executive/cpo-agent.md`
+- `handbook/departments/documentation/principles.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `runtime/companyos/__main__.py`
 
 ## Замечания
 - нет

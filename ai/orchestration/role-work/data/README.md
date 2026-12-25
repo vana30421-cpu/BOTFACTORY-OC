@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
-- Проверено файлов: 8
-- Проверено строк: 159
+- Проверено файлов: 9
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
-- `handbook/departments/engineering/standards.md`
-- `handbook/departments/product/vision.md`
-- `runtime/companyos/registry/__init__.py`
+- `ai/agents/ai-engineering/dialog-designer-w249743.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-23/hardware/README.md`
+- `ai/work/2026-12-24/operations/README.md`
+- `ai/work/2026-12-25/post-launch/regression-agent.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/departments/sales/README.md`
+- `scripts/button_smoke.py`
 
 ## Замечания
 - нет

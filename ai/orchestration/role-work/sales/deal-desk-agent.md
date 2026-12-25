@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 127
+- Проверено строк: 135
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/dev/README.md`
-- `ai/work/2026-12-24/engineering/backend-engineer.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/post-launch/organization.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `tools/cycle-check.sh`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
+- `handbook/departments/documentation/mission.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `rules/BUFFY-EGOR.md`
 
 ## Замечания
 - нет

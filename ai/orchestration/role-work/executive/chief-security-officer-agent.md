@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 8
-- Проверено строк: 118
+- Проверено файлов: 9
+- Проверено строк: 155
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/button-smoke-agent.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `handbook/departments/hr/templates/README.md`
-- `handbook/departments/security/review-process.md`
-- `starter-kits/developer-tools/getting-started.md`
+- `ai/memory/growth/speed-audit.json`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-23/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `handbook/departments/ai-engineering/examples/model-card-example.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/departments/strategy/standards.md`
+- `starter-kits/gaming/workflows.md`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/chief-security-officer-agent

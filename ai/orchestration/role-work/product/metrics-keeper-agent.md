@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/product/metrics-keeper-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 8
-- Проверено строк: 165
+- Проверено файлов: 9
+- Проверено строк: 172
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/compliance-agent.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/operations/templates/README.md`
-- `handbook/templates/department-template/standards.md`
-- `tasks/active/AUTO-research.md`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/post-launch/organization.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 8
-- Проверено строк: 205
-- Найдено замечаний: 1
+- Проверено файлов: 9
+- Проверено строк: 88
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/ai-task-queue.template.json`
-- `ai/work/2026-12-22/finance/financial-planning-agent.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `handbook/departments/finance/vision.md`
-- `handbook/departments/research/tools.md`
-- `runtime/tests/test_selector.py`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/brain/README.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-25/research/README.md`
+- `handbook/departments/hr/decision-frameworks.md`
+- `handbook/departments/security/automation.md`
+- `starter-kits/climate-tech/standards.md`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: devops/miniapp-script-check-agent

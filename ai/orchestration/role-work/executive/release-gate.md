@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
-- Проверено файлов: 8
-- Проверено строк: 180
+- Проверено файлов: 9
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/speed-agent.md`
-- `ai/memory/meetings/2026-12-19-company-meeting.md`
-- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `handbook/README.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/departments/strategy/agents.md`
-- `starter-kits/edtech/agents.md`
+- `ai/memory/meetings/2026-12-21-1732.md`
+- `ai/work/2026-12-22/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/governance/communication-rules.md`
+- `starter-kits/iot/standards.md`
 
 ## Замечания
 - нет

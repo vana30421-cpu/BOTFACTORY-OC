@@ -1,11 +1,11 @@
 # Отчёт департамента strategy
 
-- Время (МСК): 2026-12-25 00:26
+- Время (МСК): 2026-12-25 04:35
 - Роль-файлов: 6
 - Ролей OK: 6/6
 - Проверено файлов: 48
-- Проверено строк: 659
-- Замечаний: 1
+- Проверено строк: 1356
+- Замечаний: 0
 - Артефактов ролей: 6
 
 ## Роли
@@ -14,7 +14,7 @@
 - business-model-pricing-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/strategy/business-model-pricing-agent.md`
 - business-strategy-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/strategy/business-strategy-agent.md`
 - fundraising-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/strategy/fundraising-agent.md`
-- go-to-market-agent: OK, файлов 8, замечаний 1 — `ai/orchestration/role-work/strategy/go-to-market-agent.md`
+- go-to-market-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/strategy/go-to-market-agent.md`
 
 ## Итог цикла
-Департамент strategy: отработало ролей 6/6, проверено файлов 48, замечаний 1.
+Департамент strategy: отработало ролей 6/6, проверено файлов 48, замечаний 0.

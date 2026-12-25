@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 8
-- Проверено строк: 177
+- Проверено файлов: 9
+- Проверено строк: 145
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/speed-3x-menus.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/design/ux-research-agent.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/post-launch/README.md`
-- `handbook/templates/department-template/workflows.md`
-- `tasks/active/T-001-all-departments-180-roles-cloud.md`
+- `ai/rules/self-initiated-global-tasks.md`
+- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-25/engineering/backend-engineer.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/from-buffy/creator-new-base.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
 - нет

@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 8
-- Проверено строк: 303
+- Проверено файлов: 9
+- Проверено строк: 134
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-24/post-launch/README.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/research/organization.md`
-- `runtime/tests/test_config.py`
+- `ai/agents/ai-engineering/safety-tester-w249729.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
+- `handbook/departments/hardware/roles.md`
+- `handbook/departments/sales/psychology.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
 - нет

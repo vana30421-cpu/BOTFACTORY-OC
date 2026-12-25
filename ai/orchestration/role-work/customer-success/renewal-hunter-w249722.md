@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 432
+- Проверено файлов: 9
+- Проверено строк: 525
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
 - `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `handbook/departments/engineering/organization.md`
-- `handbook/departments/product/quality-gates.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-25/post-launch/README.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/research/research-ethics.md`
+- `runtime/tests/test_orchestrator.py`
 
 ## Замечания
 - нет

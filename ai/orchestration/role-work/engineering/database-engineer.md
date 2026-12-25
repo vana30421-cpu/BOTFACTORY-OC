@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/engineering/database-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 8
-- Проверено строк: 124
+- Проверено файлов: 9
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-engineer-agent.md`
-- `ai/memory/deploys/2026-12-20.md`
-- `ai/work/2026-12-22/legal/README.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `handbook/departments/hardware/tools.md`
-- `handbook/departments/sales/review-process.md`
-- `scripts/security_gate_scan.py`
+- `ai/memory/deploys/2026-12-22.md`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-23/post-launch/regression-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
+- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
+- `handbook/departments/strategy/agents.md`
+- `starter-kits/edtech/standards.md`
 
 ## Замечания
 - нет

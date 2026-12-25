@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst.md`
 - Строк в роли: 9
-- Проверено файлов: 8
-- Проверено строк: 149
+- Проверено файлов: 9
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
 - `ai/work/2026-12-23/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-24/hardware/README.md`
-- `handbook/departments/engineering/checklists/pr-checklist.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `runtime/run_tests.py`
 
 ## Замечания
 - нет

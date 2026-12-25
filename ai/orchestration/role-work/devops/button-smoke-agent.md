@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 8
-- Проверено строк: 319
-- Найдено замечаний: 0
+- Проверено файлов: 9
+- Проверено строк: 116
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249722.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/research/sops.md`
-- `runtime/tests/test_registry.py`
+- `ai/agents/customer-success/churn-analyst.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/hr/agents.md`
+- `handbook/departments/sales/vision.md`
+- `starter-kits/ai-startup/workflows.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: devops/button-smoke-agent

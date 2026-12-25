@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 128
+- Проверено строк: 200
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-22/customer-success/README.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `handbook/departments/devops/organization.md`
-- `handbook/departments/post-launch/playbooks/database-failure.md`
-- `plans/from-buffy/creator-new-base.md`
-- `tools/deploy-staging.sh`
+- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `handbook/departments/documentation/roles.md`
+- `handbook/departments/post-launch/tools.md`
+- `runtime/companyos/errors.py`
 
 ## Замечания
 - нет

@@ -1,20 +1,20 @@
 # Отчёт департамента sales
 
-- Время (МСК): 2026-12-25 00:26
+- Время (МСК): 2026-12-25 04:35
 - Роль-файлов: 6
 - Ролей OK: 6/6
-- Проверено файлов: 48
-- Проверено строк: 2048
-- Замечаний: 0
+- Проверено файлов: 50
+- Проверено строк: 1282
+- Замечаний: 1
 - Артефактов ролей: 6
 
 ## Роли
-- PROMPT: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/sales/PROMPT.md`
-- README: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/sales/README.md`
+- PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/sales/PROMPT.md`
+- README: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/sales/README.md`
 - account-executive-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/sales/account-executive-agent.md`
 - deal-desk-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/sales/deal-desk-agent.md`
 - prospecting-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/sales/prospecting-agent.md`
 - sales-engineer-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/sales/sales-engineer-agent.md`
 
 ## Итог цикла
-Департамент sales: отработало ролей 6/6, проверено файлов 48, замечаний 0.
+Департамент sales: отработало ролей 6/6, проверено файлов 50, замечаний 1.

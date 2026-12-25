@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 467
+- Проверено файлов: 9
+- Проверено строк: 361
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-architect-agent.md`
-- `ai/audits/2026-12-18-day-hold-reminder.md`
-- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/work/2026-12-22/engineering/performance-engineer.md`
 - `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `handbook/departments/engineering/roles.md`
-- `handbook/departments/product/templates/README.md`
-- `runtime/companyos/providers/mock.py`
+- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/research/templates/README.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

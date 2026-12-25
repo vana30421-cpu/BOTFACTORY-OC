@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 353
+- Проверено файлов: 9
+- Проверено строк: 404
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/documentation/README.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
 - `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/product/examples/README.md`
-- `runtime/companyos/orchestration/agent_map.py`
+- `ai/work/2026-12-24/hr/README.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/research/innovation-framework.md`
+- `runtime/tests/test_agent_map.py`
 
 ## Замечания
 - нет

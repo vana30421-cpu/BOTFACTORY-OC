@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/post-launch/api-compatibility-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 8
-- Проверено строк: 195
+- Проверено файлов: 9
+- Проверено строк: 198
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/check-status-before-task.md`
-- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/marketing/tools.md`
-- `handbook/playbooks/scaling-a-team.md`
-- `tasks/active/AUTO-customer-success.md`
+- `ai/rules/balances-refresh.md`
+- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-25/design/ux-research-agent.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `handbook/templates/documents/incident-report.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - нет

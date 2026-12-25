@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/executive/security-text-guard.md`
 - Строк в роли: 10
-- Проверено файлов: 8
-- Проверено строк: 131
+- Проверено файлов: 9
+- Проверено строк: 169
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/investor-relations/examples/investor-update-example.md`
-- `handbook/departments/strategy/automation.md`
-- `starter-kits/edtech/getting-started.md`
+- `ai/memory/meetings/README.md`
+- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/governance/decision-framework.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

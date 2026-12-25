@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/engineering/cloud-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 8
-- Проверено строк: 563
-- Найдено замечаний: 1
+- Проверено файлов: 9
+- Проверено строк: 99
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/README.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-24/qa/health-verifier-agent.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/departments/sales/psychology.md`
-- `scripts/role_cycle.py`
+- `ai/memory/deploys/2026-12-20.md`
+- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `handbook/departments/investor-relations/agents.md`
+- `handbook/departments/security/workflows.md`
+- `starter-kits/edtech/agents.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: engineering/cloud-engineer

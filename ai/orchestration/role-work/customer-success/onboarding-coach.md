@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach.md`
 - Строк в роли: 8
-- Проверено файлов: 8
-- Проверено строк: 286
+- Проверено файлов: 9
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/engineering/README.md`
 - `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `handbook/departments/engineering/metrics.md`
-- `handbook/departments/product/playbooks.md`
-- `runtime/companyos/orchestration/prompts.py`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/ops/cost-watch-agent.md`
+- `handbook/departments/finance/metrics.md`
+- `handbook/departments/research/principles.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

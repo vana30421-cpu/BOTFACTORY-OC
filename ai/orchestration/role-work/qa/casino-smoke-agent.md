@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 8
-- Проверено строк: 228
+- Проверено файлов: 9
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/growth-marketing-agent.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `handbook/templates/documents/dpa.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `ai/rules/speed-plus-10-percent-hourly.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/devops/README.md`
+- `ai/work/2026-12-25/engineering/database-engineer.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `plans/from-buffy/morning-20261219.md`
+- `tools/feature-log.cjs`
 
 ## Замечания
 - нет

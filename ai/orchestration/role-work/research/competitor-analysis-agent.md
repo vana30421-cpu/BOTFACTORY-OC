@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 8
-- Проверено строк: 147
+- Проверено файлов: 9
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/cost-watch-agent.md`
-- `ai/rules/visible-product-only.md`
-- `ai/work/2026-12-23/design/interaction-designer-agent.md`
-- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/post-launch/incident-response.md`
-- `handbook/templates/documents/security-review.md`
-- `tools/check-casino-texts.cjs`
+- `ai/rules/tgweb-clicks.md`
+- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `ai/work/2026-12-25/executive/cfo-agent.md`
+- `handbook/departments/documentation/agents.md`
+- `handbook/departments/post-launch/rollback.md`
+- `plans/from-buffy/sura-offline-db.md`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/engineering/api-architect.md`
 - Строк в роли: 36
-- Проверено файлов: 8
-- Проверено строк: 108
+- Проверено файлов: 9
+- Проверено строк: 69
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249731.md`
-- `ai/memory/decision-memory.md`
-- `ai/work/2026-12-22/hr/recruiting-agent.md`
-- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `handbook/departments/hardware/review-process.md`
-- `handbook/departments/sales/organization.md`
-- `scripts/main_syntax_check.py`
+- `ai/agents/customer-success/ticket-triage.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-24/qa/health-verifier-agent.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `handbook/departments/hr/vision.md`
+- `handbook/departments/security/templates/README.md`
+- `starter-kits/drone/standards.md`
 
 ## Замечания
 - нет

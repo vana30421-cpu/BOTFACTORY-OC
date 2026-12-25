@@ -1,14 +1,14 @@
-# AUTO marketing — задачи на 25.12.2026 00:26 МСК
+# AUTO marketing — задачи на 25.12.2026 04:35 МСК
 
-- [ ] brand-communications-agent: Пост для @BotFactoryCRnew (25.12, 00:26):
+- [ ] brand-communications-agent: Пост для @BotFactoryCRnew (25.12, 04:35):
   - срок: следующий цикл (marketing)
   - файл: `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- [ ] content-marketing-agent: Пост для @BotFactoryCRnew (25.12, 00:26):
+- [ ] content-marketing-agent: Пост для @BotFactoryCRnew (25.12, 04:35):
   - срок: следующий цикл (marketing)
   - файл: `ai/work/2026-12-25/marketing/content-marketing-agent.md`
-- [ ] growth-marketing-agent: Пост для @BotFactoryCRnew (25.12, 00:26):
+- [ ] growth-marketing-agent: Пост для @BotFactoryCRnew (25.12, 04:35):
   - срок: следующий цикл (marketing)
   - файл: `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
-- [ ] seo-agent: Пост для @BotFactoryCRnew (25.12, 00:26):
+- [ ] seo-agent: Пост для @BotFactoryCRnew (25.12, 04:35):
   - срок: следующий цикл (marketing)
   - файл: `ai/work/2026-12-25/marketing/seo-agent.md`

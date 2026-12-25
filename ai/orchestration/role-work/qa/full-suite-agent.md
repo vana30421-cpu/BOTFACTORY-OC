@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 8
-- Проверено строк: 153
+- Проверено файлов: 9
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/speed-x2-and-understanding.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage.md`
-- `ai/work/2026-12-24/devops/button-smoke-agent.md`
-- `handbook/departments/design/mission.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `handbook/templates/documents/incident-report.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/rules/speed-self-acceleration-log.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/mobile-engineer.md`
+- `handbook/departments/devops/principles.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

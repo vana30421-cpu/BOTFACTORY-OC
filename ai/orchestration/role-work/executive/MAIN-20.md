@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 70
-- Проверено файлов: 8
-- Проверено строк: 133
+- Проверено файлов: 9
+- Проверено строк: 273
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/growth/2026-12-20-2255.md`
-- `ai/work/2026-12-22/operations/README.md`
-- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `handbook/departments/hr/examples/scorecard-example.md`
-- `handbook/departments/security/automation.md`
-- `starter-kits/climate-tech/agents.md`
+- `ai/memory/growth/2026-12-20.md`
+- `ai/work/2026-12-22/marketing/seo-agent.md`
+- `ai/work/2026-12-23/product/mvp-planning-agent.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `handbook/company/vision.md`
+- `handbook/departments/investor-relations/review-process.md`
+- `handbook/departments/strategy/market-analysis.md`
+- `starter-kits/enterprise-b2b/standards.md`
 
 ## Замечания
 - нет
