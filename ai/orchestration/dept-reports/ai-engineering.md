@@ -1,12 +1,12 @@
 # Отчёт департамента ai-engineering
 
-- Время (МСК): 2026-12-26 09:59
-- Роль-файлов: 31
-- Ролей OK: 31/31
-- Проверено файлов: 310
-- Проверено строк: 4719
+- Время (МСК): 2026-12-26 17:04
+- Роль-файлов: 32
+- Ролей OK: 32/32
+- Проверено файлов: 320
+- Проверено строк: 4550
 - Замечаний: 2
-- Артефактов ролей: 31
+- Артефактов ролей: 32
 
 ## Роли
 - PROMPT: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/PROMPT.md`
@@ -31,6 +31,7 @@
 - prompt-optimizer-w249721: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md`
 - prompt-optimizer-w249722: OK, файлов 10, замечаний 1 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md`
 - prompt-optimizer-w249749: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249749.md`
+- prompt-optimizer-w249764: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249764.md`
 - prompt-optimizer: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer.md`
 - rag-builder-w249734: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249734.md`
 - rag-builder-w249741: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249741.md`
@@ -42,4 +43,4 @@
 - safety-tester: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester.md`
 
 ## Итог цикла
-Департамент ai-engineering: отработало ролей 31/31, проверено файлов 310, замечаний 2.
+Департамент ai-engineering: отработало ролей 32/32, проверено файлов 320, замечаний 2.

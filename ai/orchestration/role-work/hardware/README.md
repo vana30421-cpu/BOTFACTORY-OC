@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
-- Проверено файлов: 10
-- Проверено строк: 154
+- Проверено файлов: 9
+- Проверено строк: 104
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/backend-engineer.md`
-- `ai/memory/session-memory.md`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `ai/work/2026-12-24/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
-- `handbook/departments/design/mission.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/from-buffy/creator-new-base.md`
-- `tools/log-deploy.sh`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-22/qa/README.md`
+- `ai/work/2026-12-24/ai-engineering/model-router.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `plans/from-buffy/rule-many-features.md`
 
 ## Замечания
 - нет

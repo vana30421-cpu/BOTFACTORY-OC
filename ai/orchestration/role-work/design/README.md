@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
 - Проверено файлов: 10
-- Проверено строк: 111
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/executive/chief-designer-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/investor-relations/vision.md`
-- `handbook/departments/strategy/vision.md`
-- `starter-kits/marketplace/standards.md`
+- `ai/agents/ai-engineering/prompt-optimizer.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `handbook/departments/ai-engineering/automation.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/governance/universal-output-format.md`
+- `starter-kits/saas/standards.md`
 
 ## Замечания
 - нет

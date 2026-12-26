@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 208
+- Проверено строк: 257
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/project-context-cache.md`
-- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `handbook/workflows/sdlc.md`
-- `tools/db-backup.cjs`
+- `ai/memory/project-memory-template.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/design/README.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/post-launch/metrics.md`
+- `plans/from-buffy/global-redesign.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

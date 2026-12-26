@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/executive/ai-cofounder-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 191
-- Найдено замечаний: 0
+- Проверено строк: 333
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/rich-ui-auditor-agent.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/operations/organization.md`
-- `handbook/templates/department-template/workflows.md`
-- `tasks/active/T-012-tri-integracii-zarabotok.md`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/data/principles.md`
+- `handbook/departments/operations/workflows.md`
+- `handbook/templates/documents/release-checklist.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
-- нет
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/ai-cofounder-agent

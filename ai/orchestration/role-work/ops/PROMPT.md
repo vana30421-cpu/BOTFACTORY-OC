@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 260
+- Проверено строк: 288
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/README.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/README.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-25/devops/cron-ops-agent.md`
-- `ai/work/2026-12-26/engineering/performance-engineer.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `runtime/companyos/memory/store.py`
+- `ai/rules/backup-rotation.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-24/data/data-engineer-agent.md`
+- `ai/work/2026-12-25/devops/speed-agent.md`
+- `ai/work/2026-12-26/executive/MAIN-20.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/product/checklists/README.md`
+- `runtime/companyos/orchestration/scheduler.py`
 
 ## Замечания
 - нет

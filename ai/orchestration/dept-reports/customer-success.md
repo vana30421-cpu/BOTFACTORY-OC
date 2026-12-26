@@ -1,12 +1,12 @@
 # Отчёт департамента customer-success
 
-- Время (МСК): 2026-12-26 09:59
-- Роль-файлов: 31
-- Ролей OK: 31/31
-- Проверено файлов: 310
-- Проверено строк: 6093
+- Время (МСК): 2026-12-26 17:04
+- Роль-файлов: 32
+- Ролей OK: 32/32
+- Проверено файлов: 320
+- Проверено строк: 6690
 - Замечаний: 0
-- Артефактов ролей: 31
+- Артефактов ролей: 32
 
 ## Роли
 - PROMPT: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/PROMPT.md`
@@ -14,6 +14,7 @@
 - churn-analyst-w249721: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249721.md`
 - churn-analyst-w249722: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249722.md`
 - churn-analyst-w249749: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249749.md`
+- churn-analyst-w249764: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249764.md`
 - churn-analyst: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst.md`
 - customer-health-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-health-agent.md`
 - customer-onboarding-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-onboarding-agent.md`
@@ -42,4 +43,4 @@
 - vip-care: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care.md`
 
 ## Итог цикла
-Департамент customer-success: отработало ролей 31/31, проверено файлов 310, замечаний 0.
+Департамент customer-success: отработало ролей 32/32, проверено файлов 320, замечаний 0.

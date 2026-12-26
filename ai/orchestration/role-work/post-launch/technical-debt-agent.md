@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
 - Проверено файлов: 9
-- Проверено строк: 232
+- Проверено строк: 221
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-25/engineering/cloud-engineer.md`
-- `ai/work/2026-12-26/executive/cmo-agent.md`
-- `handbook/departments/documentation/vision.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `runtime/companyos/providers/_http.py`
+- `ai/rules/finish-tasks-yourself.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/devops/button-smoke-agent.md`
+- `ai/work/2026-12-25/engineering/qa-engineer.md`
+- `ai/work/2026-12-26/executive/legal-links.md`
+- `handbook/departments/engineering/dashboards.md`
+- `handbook/departments/product/roles.md`
+- `runtime/companyos/tools/policy.py`
 
 ## Замечания
 - нет

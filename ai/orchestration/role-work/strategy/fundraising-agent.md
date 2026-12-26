@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/strategy/fundraising-agent.md`
 - Строк в роли: 66
 - Проверено файлов: 9
-- Проверено строк: 574
-- Найдено замечаний: 1
+- Проверено строк: 111
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/customer-journey-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/executive/cpo-agent.md`
-- `ai/work/2026-12-25/hr/onboarding-agent.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/sales/channels.md`
-- `scripts/role_cycle.py`
+- `ai/work/2026-12-22/ai-engineering/model-router.md`
+- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-24/executive/legal-links.md`
+- `ai/work/2026-12-25/legal/README.md`
+- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/sales/principles.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: strategy/fundraising-agent

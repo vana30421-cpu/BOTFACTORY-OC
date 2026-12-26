@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
 - Проверено файлов: 10
-- Проверено строк: 114
-- Найдено замечаний: 1
+- Проверено строк: 139
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/PROMPT.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/executive/cto-agent.md`
-- `ai/work/2026-12-23/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-25/security/security-architect-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/governance/many-features-rule.md`
-- `starter-kits/robotics/standards.md`
+- `ai/agents/customer-success/README.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/executive/legal-links.md`
+- `ai/work/2026-12-23/ops/README.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/legal/vision.md`
+- `handbook/playbooks/fundraising.md`
+- `tasks/active/AUTO-engineering.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: design/widget-watermark-qa-agent

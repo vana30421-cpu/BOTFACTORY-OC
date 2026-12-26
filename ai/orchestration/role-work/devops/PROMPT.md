@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 304
+- Проверено строк: 93
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/churn-analyst.md`
-- `ai/memory/brain/decisions.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/ops/README.md`
-- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/legal/review-process.md`
-- `handbook/guides/company-building-guide.md`
-- `starter-kits/saas/standards.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/finance/accounting-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/research/README.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `tasks/active/AUTO-hr.md`
 
 ## Замечания
 - нет

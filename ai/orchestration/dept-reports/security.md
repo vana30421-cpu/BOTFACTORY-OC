@@ -1,21 +1,21 @@
 # Отчёт департамента security
 
-- Время (МСК): 2026-12-26 09:59
+- Время (МСК): 2026-12-26 17:04
 - Роль-файлов: 7
 - Ролей OK: 7/7
 - Проверено файлов: 63
-- Проверено строк: 2408
-- Замечаний: 2
+- Проверено строк: 1107
+- Замечаний: 0
 - Артефактов ролей: 7
 
 ## Роли
-- PROMPT: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/security/PROMPT.md`
+- PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/security/PROMPT.md`
 - README: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/security/README.md`
 - compliance-privacy-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/security/compliance-privacy-agent.md`
 - penetration-testing-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/security/penetration-testing-agent.md`
 - security-architect-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/security/security-architect-agent.md`
 - security-gate-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/security/security-gate-agent.md`
-- vulnerability-management-agent: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/security/vulnerability-management-agent.md`
+- vulnerability-management-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/security/vulnerability-management-agent.md`
 
 ## Итог цикла
-Департамент security: отработало ролей 7/7, проверено файлов 63, замечаний 2.
+Департамент security: отработало ролей 7/7, проверено файлов 63, замечаний 0.

@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/hr/recruiting-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 10
-- Проверено строк: 151
+- Проверено файлов: 9
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/refactoring-agent.md`
-- `ai/orchestration/data-digest.md`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `plans/from-buffy/pending-testbot-version.md`
-- `tools/subs-report.cjs`
+- `ai/orchestration/documentation-reviewer.md`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-25/data/data-engineer-agent.md`
+- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/post-launch/principles.md`
+- `plans/self-improvement.md`
 
 ## Замечания
 - нет

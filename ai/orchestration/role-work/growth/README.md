@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/growth/README.md`
 - Строк в роли: 5
 - Проверено файлов: 10
-- Проверено строк: 176
+- Проверено строк: 175
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/PROMPT.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/design/README.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/from-buffy/creator-global-plan-20261218.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-22/product/product-manager.md`
+- `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `plans/from-buffy/pending-testbot-version.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

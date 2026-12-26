@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 129
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/meeting-memory.md`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `handbook/departments/data/principles.md`
-- `handbook/departments/operations/tools.md`
-- `handbook/templates/documents/okr.md`
-- `tools/check-casino-texts.cjs`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/from-buffy/autonomous-queue.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

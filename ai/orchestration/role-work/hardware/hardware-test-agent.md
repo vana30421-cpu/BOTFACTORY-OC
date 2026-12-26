@@ -2,25 +2,24 @@
 
 - Файл роли: `ai/agents/hardware/hardware-test-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 245
-- Найдено замечаний: 1
+- Проверено файлов: 9
+- Проверено строк: 352
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/copy-final-check-agent.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/from-buffy/global-redesign.md`
-- `tools/next-fixes.cjs`
+- `ai/orchestration/ai-operating-modes.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `plans/from-buffy/sura-app.md`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hardware/hardware-test-agent

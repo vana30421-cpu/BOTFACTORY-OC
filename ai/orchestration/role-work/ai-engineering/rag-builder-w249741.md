@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 8
 - Проверено файлов: 10
-- Проверено строк: 174
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/design/ui-designer-agent.md`
-- `ai/work/2026-12-23/executive/chief-designer-agent.md`
-- `ai/work/2026-12-24/hr/performance-growth-agent.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
-- `handbook/departments/hardware/tools.md`
-- `handbook/departments/security/dashboards.md`
-- `starter-kits/developer-tools/workflows.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-26/qa/earn-screens-qa-agent.md`
+- `handbook/departments/hr/examples/scorecard-example.md`
+- `handbook/departments/security/standards.md`
+- `starter-kits/embedded/standards.md`
 
 ## Замечания
 - нет

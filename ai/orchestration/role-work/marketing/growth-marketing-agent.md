@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 203
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/orchestration/runtime.md`
-- `ai/work/2026-12-22/security/README.md`
-- `ai/work/2026-12-24/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/post-launch/roles.md`
-- `runtime/companyos/__init__.py`
+- `ai/orchestration/security-reviewer.md`
+- `ai/work/2026-12-22/security/security-architect-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
+- `handbook/departments/devops/workflows.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `runtime/companyos/observability/__init__.py`
 
 ## Замечания
 - нет

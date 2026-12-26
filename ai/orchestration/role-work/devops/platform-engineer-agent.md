@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 103
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/nps-runner-w249741.md`
-- `ai/memory/brain/retro.md`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/research/README.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/legal/workflows.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tasks/active/AUTO-dev.md`
+- `ai/memory/company-memory.md`
+- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/marketing/playbooks.md`
+- `handbook/templates/department-template/agents.md`
+- `tasks/active/AUTO-product.md`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/site-reliability-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 157
+- Проверено строк: 101
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach-w249757.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/marketing/automation.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/memory/customer-memory.md`
+- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/security/README.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/templates/department-template/dashboards.md`
+- `tasks/active/AUTO-sales.md`
 
 ## Замечания
 - нет

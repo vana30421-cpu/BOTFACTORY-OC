@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/cpo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 246
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cicd-engineer-agent.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/operations/workflows.md`
-- `handbook/templates/documents/prd.md`
-- `tools/check-mini-script.cjs`
+- `ai/memory/meetings/README.md`
+- `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-23/security/security-gate-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
+- `tools/feature-log.cjs`
 
 ## Замечания
 - нет

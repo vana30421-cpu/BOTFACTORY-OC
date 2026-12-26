@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 183
+- Проверено строк: 237
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ui-designer-agent.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `ai/work/2026-12-22/operations/project-management-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/templates/documents/README.md`
-- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
+- `ai/memory/growth/speed-audit.json`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/post-launch/README.md`
+- `handbook/templates/documents/research-report.md`
+- `tools/cycle-check.sh`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/cfo-agent

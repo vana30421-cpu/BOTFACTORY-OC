@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 178
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-people-officer-agent.md`
-- `ai/orchestration/planner.md`
-- `ai/work/2026-12-22/sales/deal-desk-agent.md`
-- `ai/work/2026-12-24/customer-success/faq-builder.md`
-- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `plans/self-improvement.md`
+- `ai/orchestration/qa-reviewer.md`
+- `ai/work/2026-12-22/security/README.md`
+- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-26/engineering/backend-engineer.md`
+- `handbook/departments/devops/templates/README.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `runtime/companyos/memory/scratch.py`
 
 ## Замечания
 - нет

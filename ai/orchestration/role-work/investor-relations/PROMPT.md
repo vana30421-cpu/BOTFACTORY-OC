@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/investor-relations/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 10
-- Проверено строк: 155
+- Проверено файлов: 9
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- `ai/work/2026-12-26/devops/README.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/post-launch/playbooks/critical-outage.md`
-- `plans/from-buffy/queue-1130.md`
-- `tools/velocity.cjs`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-25/data/data-governance-agent.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `rules/BUFFY-EGOR.md`
 
 ## Замечания
 - нет

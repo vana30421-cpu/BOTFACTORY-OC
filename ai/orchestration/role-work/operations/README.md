@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 425
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-22/security/penetration-testing-agent.md`
-- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `ai/work/2026-12-26/engineering/README.md`
-- `handbook/departments/devops/review-process.md`
-- `handbook/departments/post-launch/sla.md`
-- `runtime/companyos/cli.py`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-22/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-25/devops/button-smoke-agent.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `handbook/departments/documentation/agents.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `runtime/companyos/orchestration/__init__.py`
 
 ## Замечания
 - нет

@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T09:59+03:00",
+ "at": "2026-12-26T17:04+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 31,
- "roles_ok": 31,
+ "roles": 32,
+ "roles_ok": 32,
  "found": 0,
- "files_changed": 31,
+ "files_changed": 32,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -46,6 +46,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249749.md"
+  },
+  {
+   "title": "Роль customer-success/churn-analyst-w249764: цикл выполнен",
+   "owner": "customer-success/churn-analyst-w249764",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249764.md"
   },
   {
    "title": "Роль customer-success/churn-analyst: цикл выполнен",

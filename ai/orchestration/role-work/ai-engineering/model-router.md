@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 89
+- Проверено строк: 141
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/inline-text-audit-15min.yml`
 - `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/design/design-system-agent.md`
-- `ai/work/2026-12-23/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-26/product/README.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/sales/vision.md`
-- `starter-kits/consumer-app/standards.md`
+- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-24/hr/onboarding-agent.md`
+- `ai/work/2026-12-25/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/product/mvp-planning-agent.md`
+- `handbook/departments/hr/README.md`
+- `handbook/departments/security/organization.md`
+- `starter-kits/edtech/agents.md`
 
 ## Замечания
 - нет

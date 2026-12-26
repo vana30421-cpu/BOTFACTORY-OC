@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/hr/culture-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 186
+- Проверено файлов: 9
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
-- `ai/orchestration/continuous-improvement-engine.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `plans/from-buffy/night-20261219.md`
-- `tools/speed-log.cjs`
+- `ai/orchestration/coordinator.md`
+- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-25/customer-success/vip-care.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

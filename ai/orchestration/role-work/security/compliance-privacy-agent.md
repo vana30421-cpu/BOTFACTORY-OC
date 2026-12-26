@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/security/compliance-privacy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 177
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `ai/rules/webhooks-creator.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-25/growth/README.md`
-- `ai/work/2026-12-26/marketing/content-marketing-agent.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/research/standards.md`
-- `scripts/check-structure.py`
+- `ai/work/2026-12-22/README.md`
+- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-25/hr/README.md`
+- `ai/work/2026-12-26/operations/process-optimization-agent.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/departments/sales/dashboards.md`
+- `scripts/speed_audit.py`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/vendor-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 206
+- Проверено строк: 345
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/stub-hunter.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/engineering/mobile-engineer.md`
-- `handbook/departments/documentation/README.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/rules/autonomy-find-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `handbook/departments/documentation/organization.md`
+- `handbook/departments/product/automation.md`
+- `runtime/companyos/orchestration/reviewer.py`
 
 ## Замечания
 - нет

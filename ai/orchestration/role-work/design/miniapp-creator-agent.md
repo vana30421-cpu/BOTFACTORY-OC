@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 10
-- Проверено строк: 166
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249729.md`
-- `ai/marketing/2026-12-25.md`
-- `ai/work/2026-12-22/executive/cmo-agent.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/governance/definition-of-done.md`
-- `starter-kits/research-lab/workflows.md`
+- `ai/agents/ai-engineering/safety-tester-w249737.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/executive/cro-agent.md`
+- `ai/work/2026-12-23/operations/project-management-agent.md`
+- `ai/work/2026-12-24/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `handbook/departments/ai-engineering/examples/model-card-example.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/guides/self-development.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
 - нет

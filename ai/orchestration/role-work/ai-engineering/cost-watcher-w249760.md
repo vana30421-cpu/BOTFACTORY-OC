@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 155
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
 - `ai/agents/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/legal/compliance-agent.md`
-- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/sales/mission.md`
-- `starter-kits/ai-startup/agents.md`
+- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-23/engineering/database-engineer.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
+- `handbook/departments/hardware/organization.md`
+- `handbook/departments/sales/tools.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
 - нет

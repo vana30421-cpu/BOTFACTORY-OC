@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 115
+- Проверено строк: 114
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/ai-mode-cycle.yml`
 - `ai/agents/qa/README.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/engineering/database-engineer.md`
-- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/sales/principles.md`
-- `starter-kits/ai-startup/workflows.md`
+- `ai/work/2026-12-22/customer-success/vip-care.md`
+- `ai/work/2026-12-23/engineering/performance-engineer.md`
+- `ai/work/2026-12-24/growth/README.md`
+- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
+- `handbook/departments/hardware/quality-gates.md`
+- `handbook/departments/security/README.md`
+- `starter-kits/developer-tools/getting-started.md`
 
 ## Замечания
 - нет

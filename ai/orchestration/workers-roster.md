@@ -283,3 +283,5 @@
 - Выполнено: 524–917 задач в день.
 - Не выполнено: 262–393 задач в день.
 Считаем по kanopy: каждая задача — вклад сотрудника, итог за день по всем проектам.
+
+- +26.12 17:04 наняты: ai-engineering/prompt-optimizer-w249764, customer-success/churn-analyst-w249764; улучшены: cost-watcher-w249757, customer-health-agent.
