@@ -1,18 +1,18 @@
 # Отчёт департамента ops
 
-- Время (МСК): 2026-12-26 03:55
+- Время (МСК): 2026-12-26 09:59
 - Роль-файлов: 4
 - Ролей OK: 4/4
 - Проверено файлов: 36
-- Проверено строк: 855
-- Замечаний: 1
+- Проверено строк: 1265
+- Замечаний: 0
 - Артефактов ролей: 4
 
 ## Роли
 - PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/ops/PROMPT.md`
 - README: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/ops/README.md`
-- cost-watch-agent: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/ops/cost-watch-agent.md`
+- cost-watch-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/ops/cost-watch-agent.md`
 - growth-analyst-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/ops/growth-analyst-agent.md`
 
 ## Итог цикла
-Департамент ops: отработало ролей 4/4, проверено файлов 36, замечаний 1.
+Департамент ops: отработало ролей 4/4, проверено файлов 36, замечаний 0.

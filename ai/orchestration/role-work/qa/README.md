@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/qa/README.md`
 - Строк в роли: 5
-- Проверено файлов: 8
-- Проверено строк: 320
+- Проверено файлов: 9
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/push-posle-rebase.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-25/engineering/qa-engineer.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `runtime/companyos/memory/filestore.py`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/devops/speed-agent.md`
+- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-26/finance/financial-planning-agent.md`
+- `handbook/departments/engineering/examples/README.md`
+- `handbook/departments/product/templates/README.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

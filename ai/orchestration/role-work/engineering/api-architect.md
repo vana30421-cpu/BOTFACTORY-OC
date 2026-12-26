@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/engineering/api-architect.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 161
+- Проверено файлов: 10
+- Проверено строк: 124
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249731.md`
-- `ai/memory/deploys/2026-12-22.md`
-- `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `handbook/company/vision.md`
-- `handbook/departments/legal/README.md`
-- `handbook/departments/strategy/vision.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/memory/deploys/2026-12-24.md`
+- `ai/work/2026-12-22/investor-relations/README.md`
+- `ai/work/2026-12-23/product/earnings-report-worker.md`
+- `ai/work/2026-12-24/security/security-gate-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/templates/department-template/automation.md`
+- `tasks/active/AUTO-post-launch.md`
 
 ## Замечания
 - нет

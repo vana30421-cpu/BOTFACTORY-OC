@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/dev/deploy-runner-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 9
-- Проверено строк: 113
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 118
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249722.md`
-- `ai/memory/ai-task-queue.template.json`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `handbook/departments/hr/workflows.md`
-- `handbook/departments/strategy/dashboards.md`
-- `starter-kits/enterprise-b2b/workflows.md`
+- `ai/agents/customer-success/churn-analyst-w249749.md`
+- `ai/memory/brain/README.md`
+- `ai/work/2026-12-22/executive/release-gate.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/qa/health-verifier-agent.md`
+- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
+- `handbook/departments/ai-engineering/evaluation-and-testing.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/guides/README.md`
+- `starter-kits/saas/getting-started.md`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: dev/deploy-runner-agent

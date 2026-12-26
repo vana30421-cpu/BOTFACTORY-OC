@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 275
+- Проверено файлов: 10
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-25/operations/batch-composer-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/research/technology-readiness.md`
-- `scripts/check-links.py`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/design/ux-research-agent.md`
+- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/product/mvp-planning-agent.md`
+- `handbook/departments/hardware/vision.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `starter-kits/drone/README.md`
 
 ## Замечания
 - нет

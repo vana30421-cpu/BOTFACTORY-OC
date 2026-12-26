@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner-w249741.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 233
+- Проверено файлов: 10
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-25/post-launch/infrastructure-health-agent.md`
-- `handbook/departments/hardware/dashboards.md`
-- `handbook/departments/sales/playbooks.md`
-- `starter-kits/ai-startup/agents.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-26/research/competitor-analysis-agent.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/departments/strategy/automation.md`
+- `starter-kits/enterprise-b2b/standards.md`
 
 ## Замечания
 - нет

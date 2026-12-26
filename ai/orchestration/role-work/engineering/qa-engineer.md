@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 225
+- Проверено файлов: 10
+- Проверено строк: 467
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/growth/2026-12-20.md`
-- `ai/work/2026-12-22/legal/ip-patent-agent.md`
-- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/legal/playbooks.md`
-- `handbook/governance/many-features-rule.md`
-- `starter-kits/robotics/agents.md`
+- `ai/memory/growth/2026-12-21.md`
+- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/operations/agents.md`
+- `handbook/templates/department-template/quality-gates.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

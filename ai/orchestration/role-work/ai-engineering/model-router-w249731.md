@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249731.md`
 - Строк в роли: 8
-- Проверено файлов: 9
-- Проверено строк: 273
+- Проверено файлов: 10
+- Проверено строк: 113
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/docs-check.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `handbook/departments/finance/README.md`
-- `handbook/departments/research/principles.md`
-- `runtime/tests/test_selector.py`
+- `.github/workflows/full-suite-30min.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-22/design/accessibility-agent.md`
+- `ai/work/2026-12-23/engineering/software-architect.md`
+- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
+- `handbook/departments/hardware/principles.md`
+- `handbook/departments/sales/tools.md`
+- `starter-kits/consumer-app/getting-started.md`
 
 ## Замечания
 - нет

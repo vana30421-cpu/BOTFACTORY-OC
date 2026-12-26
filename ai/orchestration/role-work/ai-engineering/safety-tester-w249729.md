@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
-- Проверено файлов: 9
-- Проверено строк: 188
+- Проверено файлов: 10
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `handbook/departments/finance/organization.md`
-- `handbook/departments/research/tools.md`
-- `scripts/check_real_work.py`
+- `.github/workflows/speed-audit-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/dev/README.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/post-launch/README.md`
+- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
+- `handbook/departments/hr/README.md`
+- `handbook/departments/security/metrics.md`
+- `starter-kits/drone/getting-started.md`
 
 ## Замечания
 - нет

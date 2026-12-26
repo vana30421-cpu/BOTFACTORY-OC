@@ -1,15 +1,15 @@
 # Отчёт департамента marketing
 
-- Время (МСК): 2026-12-26 03:55
+- Время (МСК): 2026-12-26 09:59
 - Роль-файлов: 6
 - Ролей OK: 6/6
 - Проверено файлов: 54
-- Проверено строк: 1403
-- Замечаний: 0
+- Проверено строк: 1449
+- Замечаний: 1
 - Артефактов ролей: 6
 
 ## Роли
-- PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/marketing/PROMPT.md`
+- PROMPT: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/marketing/PROMPT.md`
 - README: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/marketing/README.md`
 - brand-communications-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/marketing/brand-communications-agent.md`
 - content-marketing-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/marketing/content-marketing-agent.md`
@@ -17,4 +17,4 @@
 - seo-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/marketing/seo-agent.md`
 
 ## Итог цикла
-Департамент marketing: отработало ролей 6/6, проверено файлов 54, замечаний 0.
+Департамент marketing: отработало ролей 6/6, проверено файлов 54, замечаний 1.

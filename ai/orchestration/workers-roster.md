@@ -274,3 +274,5 @@
 - +25.12 23:54 наняты: ai-engineering/cost-watcher-w249755, customer-success/onboarding-coach-w249755; улучшены: model-router-w249731, renewal-expansion-agent.
 
 - +26.12 03:55 наняты: ai-engineering/cost-watcher-w249757, customer-success/onboarding-coach-w249757; улучшены: safety-tester-w249729, vip-care.
+
+- +26.12 09:59 наняты: ai-engineering/cost-watcher-w249760, customer-success/onboarding-coach-w249760; улучшены: safety-tester, ticket-triage-w249725.

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249757.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 306
+- Проверено файлов: 10
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/finance/accounting-agent.md`
-- `ai/work/2026-12-24/operations/README.md`
-- `ai/work/2026-12-25/post-launch/regression-agent.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/departments/sales/quality-gates.md`
-- `starter-kits/ai-startup/workflows.md`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/operations/self-improvement-agent.md`
+- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-26/research/problem-discovery-agent.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/departments/strategy/dashboards.md`
+- `starter-kits/fintech/agents.md`
 
 ## Замечания
 - нет

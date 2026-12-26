@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/growth/README.md`
 - Строк в роли: 5
-- Проверено файлов: 9
-- Проверено строк: 129
+- Проверено файлов: 10
+- Проверено строк: 176
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/PROMPT.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/templates/department-template/principles.md`
-- `tasks/active/T-001-all-departments-180-roles-cloud.md`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/design/README.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `plans/from-buffy/creator-global-plan-20261218.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

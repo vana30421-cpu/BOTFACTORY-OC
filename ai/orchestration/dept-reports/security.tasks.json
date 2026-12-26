@@ -1,10 +1,10 @@
 {
- "at": "2026-12-26T03:55+03:00",
+ "at": "2026-12-26T09:59+03:00",
  "department": "security",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 0,
+ "found": 2,
  "files_changed": 7,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "security/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/security/PROMPT.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "security/vulnerability-management-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/security/vulnerability-management-agent.md"
   }
  ]

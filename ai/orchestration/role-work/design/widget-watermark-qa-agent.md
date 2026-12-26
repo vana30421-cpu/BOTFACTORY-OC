@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
-- Проверено файлов: 9
-- Проверено строк: 152
-- Найдено замечаний: 0
+- Проверено файлов: 10
+- Проверено строк: 114
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/executive/coo-agent.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/research/problem-discovery-agent.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/departments/strategy/agents.md`
-- `starter-kits/enterprise-b2b/README.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/executive/cto-agent.md`
+- `ai/work/2026-12-23/operations/process-optimization-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/governance/many-features-rule.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/widget-watermark-qa-agent

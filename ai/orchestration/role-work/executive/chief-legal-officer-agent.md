@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/executive/chief-legal-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 150
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 180
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/PROMPT.md`
-- `ai/memory/growth/speed-history.json`
-- `ai/work/2026-12-22/operations/project-management-agent.md`
-- `ai/work/2026-12-23/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tasks/active/AUTO-data.md`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-23/research/market-research-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/operations/review-process.md`
+- `handbook/templates/documents/dpa.md`
+- `tasks/active/T-016-moi-podpiski-pustye.md`
 
 ## Замечания
-- ai/memory/growth/speed-history.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/chief-legal-officer-agent

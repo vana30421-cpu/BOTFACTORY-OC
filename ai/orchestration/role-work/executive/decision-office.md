@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
-- Проверено файлов: 9
-- Проверено строк: 205
+- Проверено файлов: 10
+- Проверено строк: 338
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/platform-engineer-agent.md`
-- `ai/memory/metrics/2026-12-22.md`
-- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/marketing/psychology.md`
-- `handbook/templates/README.md`
-- `tasks/active/AUTO-investor-relations.md`
+- `ai/memory/metrics/2026-12-23.md`
+- `ai/work/2026-12-22/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-26/customer-success/support-agent.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/post-launch/automation.md`
+- `handbook/templates/documents/rfc.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

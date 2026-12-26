@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T03:55+03:00",
+ "at": "2026-12-26T09:59+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
@@ -20,7 +20,7 @@
    "owner": "executive/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/PROMPT.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "executive/ai-cofounder-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/ai-cofounder-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "executive/cfo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/cfo-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "executive/chief-legal-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-legal-officer-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "executive/chief-of-staff-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-of-staff-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "executive/chief-scientist-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-scientist-agent.md"
   },
   {

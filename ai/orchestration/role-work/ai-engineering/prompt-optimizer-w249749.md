@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 437
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 132
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/engineering/software-architect.md`
-- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
-- `handbook/departments/finance/dashboards.md`
-- `handbook/departments/research/review-process.md`
-- `scripts/ai_mode_cycle.py`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-24/hr/README.md`
+- `ai/work/2026-12-25/operations/self-improvement-agent.md`
+- `ai/work/2026-12-26/product/earn-antifraud-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/security/agents.md`
+- `starter-kits/developer-tools/agents.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249749

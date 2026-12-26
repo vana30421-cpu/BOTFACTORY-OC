@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
-- Проверено файлов: 9
-- Проверено строк: 267
+- Проверено файлов: 10
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/design/accessibility-agent.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/research/research-ethics.md`
-- `runtime/tests/test_tools.py`
+- `.github/workflows/main-syntax-15min.yml`
+- `ai/agents/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `ai/work/2026-12-26/product/customer-journey-agent.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/departments/sales/workflows.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
 - нет

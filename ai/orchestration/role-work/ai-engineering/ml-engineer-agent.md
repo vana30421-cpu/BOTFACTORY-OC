@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
-- Проверено файлов: 9
-- Проверено строк: 301
+- Проверено файлов: 10
+- Проверено строк: 187
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/data/data-engineer-agent.md`
-- `ai/work/2026-12-23/engineering/mobile-engineer.md`
-- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-25/legal/contract-agent.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/research/organization.md`
-- `runtime/tests/test_reviewer.py`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/data/data-scientist-agent.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `handbook/departments/hardware/organization.md`
+- `handbook/departments/sales/standards.md`
+- `starter-kits/consumer-app/README.md`
 
 ## Замечания
 - нет

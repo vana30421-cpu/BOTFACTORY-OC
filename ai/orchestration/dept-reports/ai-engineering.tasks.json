@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T03:55+03:00",
+ "at": "2026-12-26T09:59+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 30,
- "roles_ok": 30,
- "found": 4,
- "files_changed": 30,
+ "roles": 31,
+ "roles_ok": 31,
+ "found": 2,
+ "files_changed": 31,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -56,6 +56,14 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249757.md"
   },
   {
+   "title": "Роль ai-engineering/cost-watcher-w249760: цикл выполнен",
+   "owner": "ai-engineering/cost-watcher-w249760",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249760.md"
+  },
+  {
    "title": "Роль ai-engineering/cost-watcher: цикл выполнен",
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
@@ -100,7 +108,7 @@
    "owner": "ai-engineering/dialog-designer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer.md"
   },
   {
@@ -108,7 +116,7 @@
    "owner": "ai-engineering/eval-runner",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner.md"
   },
   {
@@ -164,7 +172,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249722",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249749",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249749.md"
   },
   {
@@ -196,7 +204,7 @@
    "owner": "ai-engineering/rag-builder-w249741",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder-w249741.md"
   },
   {
@@ -244,7 +252,7 @@
    "owner": "ai-engineering/safety-tester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester.md"
   }
  ]

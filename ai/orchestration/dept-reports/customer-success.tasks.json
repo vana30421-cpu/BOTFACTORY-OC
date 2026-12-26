@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T03:55+03:00",
+ "at": "2026-12-26T09:59+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 30,
- "roles_ok": 30,
- "found": 1,
- "files_changed": 30,
+ "roles": 31,
+ "roles_ok": 31,
+ "found": 0,
+ "files_changed": 31,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -44,7 +44,7 @@
    "owner": "customer-success/churn-analyst-w249749",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249749.md"
   },
   {
@@ -134,6 +134,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249757.md"
+  },
+  {
+   "title": "Роль customer-success/onboarding-coach-w249760: цикл выполнен",
+   "owner": "customer-success/onboarding-coach-w249760",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249760.md"
   },
   {
    "title": "Роль customer-success/onboarding-coach: цикл выполнен",

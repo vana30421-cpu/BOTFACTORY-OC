@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 253
+- Проверено строк: 133
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
-- `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `handbook/templates/documents/research-report.md`
-- `tools/check-prompts.cjs`
+- `ai/orchestration/metrics-report.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/devops/site-reliability-agent.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 353
+- Проверено строк: 178
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-people-officer-agent.md`
-- `ai/orchestration/owner-requirements.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-25/data/analytics-engineer-agent.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/post-launch/continuous-improvement.md`
-- `handbook/templates/documents/security-review.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/orchestration/planner.md`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/customer-success/faq-builder.md`
+- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/self-improvement.md`
 
 ## Замечания
 - нет

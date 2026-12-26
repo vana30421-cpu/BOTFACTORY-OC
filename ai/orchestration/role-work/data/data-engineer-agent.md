@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 119
+- Проверено файлов: 10
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249725.md`
-- `ai/audits/2026-12-18-night-batch8.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
-- `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/departments/security/mission.md`
-- `starter-kits/drone/agents.md`
+- `ai/agents/ai-engineering/model-router-w249731.md`
+- `ai/audits/2026-12-18-night-summary.md`
+- `ai/work/2026-12-22/executive/README.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
+- `findings/README.md`
+- `handbook/departments/investor-relations/sops.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

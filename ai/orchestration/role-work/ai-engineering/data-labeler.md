@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 336
+- Проверено файлов: 10
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/ai-mode-cycle.yml`
-- `ai/agents/qa/README.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `ai/work/2026-12-25/investor-relations/board-governance-agent.md`
-- `handbook/departments/engineering/standards.md`
-- `handbook/departments/research/ideation.md`
-- `runtime/tests/test_memory.py`
+- `.github/workflows/button-smoke-15min.yml`
+- `ai/agents/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-22/customer-success/vip-care.md`
+- `ai/work/2026-12-23/engineering/frontend-engineer.md`
+- `ai/work/2026-12-24/finance/financial-planning-agent.md`
+- `ai/work/2026-12-25/marketing/README.md`
+- `ai/work/2026-12-26/post-launch/dependency-update-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/sales/psychology.md`
+- `starter-kits/climate-tech/README.md`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/engineering/database-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 173
+- Проверено файлов: 10
+- Проверено строк: 439
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/README.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-23/product/earnings-report-worker.md`
-- `ai/work/2026-12-24/security/penetration-testing-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/governance/decision-framework.md`
-- `starter-kits/research-lab/agents.md`
+- `ai/memory/growth/2026-12-18.md`
+- `ai/work/2026-12-22/legal/compliance-agent.md`
+- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/templates/department-template/metrics.md`
+- `tasks/active/AUTO-security.md`
 
 ## Замечания
 - нет

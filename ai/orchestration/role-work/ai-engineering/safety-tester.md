@@ -1,25 +1,26 @@
 # Роль: ai-engineering/safety-tester
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
-- Строк в роли: 8
-- Проверено файлов: 9
-- Проверено строк: 1311
-- Найдено замечаний: 1
+- Строк в роли: 9
+- Проверено файлов: 10
+- Проверено строк: 177
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/sales/README.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/hr/performance-growth-agent.md`
-- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
-- `handbook/departments/finance/quality-gates.md`
-- `handbook/departments/sales/README.md`
-- `scripts/dept_runner.py`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/executive/cmo-agent.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/departments/security/playbooks.md`
+- `starter-kits/edtech/README.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/devops/release-gate-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 9
-- Проверено строк: 174
+- Проверено файлов: 10
+- Проверено строк: 97
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
-- `ai/memory/brain/retro.md`
-- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/departments/strategy/pitching.md`
-- `starter-kits/gaming/workflows.md`
+- `ai/agents/customer-success/onboarding-coach-w249755.md`
+- `ai/memory/constraints.md`
+- `ai/work/2026-12-22/growth/README.md`
+- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/marketing/agents.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
 - нет

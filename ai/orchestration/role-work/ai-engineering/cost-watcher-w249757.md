@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249757.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 271
+- Проверено файлов: 10
+- Проверено строк: 159
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/feature_request.md`
 - `ai/agents/product/product-manager.md`
-- `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-24/executive/cto-agent.md`
-- `ai/work/2026-12-25/hr/onboarding-agent.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/research/dashboards.md`
-- `runtime/tests/test_context.py`
+- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-23/engineering/backend-engineer.md`
+- `ai/work/2026-12-24/executive/security-text-guard.md`
+- `ai/work/2026-12-25/legal/README.md`
+- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/departments/sales/metrics.md`
+- `starter-kits/ai-startup/README.md`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 221
+- Проверено файлов: 10
+- Проверено строк: 271
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/marketing/README.md`
-- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
-- `handbook/departments/hardware/automation.md`
-- `handbook/departments/sales/mission.md`
-- `starter-kits/README.md`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-23/finance/README.md`
+- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
+- `handbook/departments/hr/review-process.md`
+- `handbook/departments/strategy/README.md`
+- `starter-kits/enterprise-b2b/agents.md`
 
 ## Замечания
 - нет

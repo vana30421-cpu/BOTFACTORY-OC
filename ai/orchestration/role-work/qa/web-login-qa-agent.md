@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/qa/web-login-qa-agent.md`
 - Строк в роли: 24
-- Проверено файлов: 8
-- Проверено строк: 274
+- Проверено файлов: 9
+- Проверено строк: 200
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/speed-plus10-every-15min.md`
-- `ai/work/2026-12-23/data/data-engineer-agent.md`
-- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-25/executive/chief-designer-agent.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/product/agents.md`
-- `runtime/companyos/orchestration/aggregator.py`
+- `ai/rules/speed-self-acceleration-log.md`
+- `ai/work/2026-12-23/design/README.md`
+- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

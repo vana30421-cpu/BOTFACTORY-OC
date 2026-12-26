@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 9
-- Проверено строк: 192
+- Проверено файлов: 10
+- Проверено строк: 266
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/executive/cro-agent.md`
-- `ai/work/2026-12-24/legal/compliance-agent.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `handbook/departments/finance/vision.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `scripts/security_gate_scan.py`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/departments/security/templates/README.md`
+- `starter-kits/embedded/getting-started.md`
 
 ## Замечания
 - нет

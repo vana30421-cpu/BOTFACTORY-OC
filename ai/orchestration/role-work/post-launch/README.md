@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 180
+- Проверено строк: 385
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/payments-reconciliation-agent.md`
-- `ai/rules/ceo-cikl-15-min.md`
-- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-25/devops/button-smoke-agent.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `tools/preflight-all.sh`
+- `ai/rules/check-status-before-task.md`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-24/data/data-engineer-agent.md`
+- `ai/work/2026-12-25/devops/release-gate-agent.md`
+- `ai/work/2026-12-26/engineering/software-architect.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/post-launch/vision.md`
+- `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания
 - нет

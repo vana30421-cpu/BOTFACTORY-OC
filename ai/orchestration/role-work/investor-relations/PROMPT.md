@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/investor-relations/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 9
-- Проверено строк: 138
+- Проверено файлов: 10
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/orchestration/data-digest.md`
-- `ai/work/2026-12-22/qa/health-verifier-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/data/principles.md`
-- `handbook/departments/operations/standards.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
+- `ai/orchestration/documentation-reviewer.md`
+- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage.md`
+- `ai/work/2026-12-26/devops/README.md`
+- `handbook/departments/design/usability-testing.md`
+- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `plans/from-buffy/queue-1130.md`
+- `tools/velocity.cjs`
 
 ## Замечания
 - нет

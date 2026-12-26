@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249743.md`
 - Строк в роли: 7
-- Проверено файлов: 9
-- Проверено строк: 440
+- Проверено файлов: 10
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/engineering/cloud-engineer.md`
-- `ai/work/2026-12-24/executive/security-text-guard.md`
-- `ai/work/2026-12-25/investor-relations/cap-table-agent.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/research/innovation-framework.md`
-- `runtime/tests/test_orchestrator.py`
+- `.github/workflows/casino-smoke-15min.yml`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-22/data/README.md`
+- `ai/work/2026-12-23/engineering/mobile-engineer.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/sales/quality-gates.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
 - нет

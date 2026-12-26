@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 194
+- Проверено файлов: 10
+- Проверено строк: 162
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/marketing/README.md`
-- `handbook/playbooks/brainstorming-ideas.md`
-- `tasks/active/AUTO-customer-success.md`
+- `ai/memory/growth/speed-history.json`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/templates/documents/board-update.md`
+- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- ai/memory/growth/speed-history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/chief-designer-agent

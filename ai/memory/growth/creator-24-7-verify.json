@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-26T03:15:35.186Z",
+  "ts": "2026-12-26T06:59:54.870Z",
   "status": "FAIL",
-  "sha": "aa783b6",
+  "sha": "8848bfa",
   "total": 11,
   "failedBlocking": 1,
   "failedAll": 1,
@@ -13,7 +13,7 @@
     },
     "test:ui.test.cjs": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/ui.test.cjs\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/botfactory/tests/creator2/ui.test.cjs\"",
       "blocking": true
     },
     "test:empty-data.test.cjs": {

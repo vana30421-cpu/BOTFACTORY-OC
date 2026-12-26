@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/executive/legal-links.md`
 - Строк в роли: 10
-- Проверено файлов: 9
-- Проверено строк: 172
+- Проверено файлов: 10
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-engineer-agent.md`
-- `ai/memory/metrics/2026-12-23.md`
-- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `handbook/templates/department-template/README.md`
-- `tasks/active/AUTO-legal.md`
+- `ai/memory/metrics/2026-12-24.md`
+- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-23/security/security-gate-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `tools/cycle-check.sh`
 
 ## Замечания
 - нет

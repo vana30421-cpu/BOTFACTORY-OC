@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 9
-- Проверено строк: 100
+- Проверено строк: 274
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/security-text-guard.md`
-- `ai/rules/anti-tupizm.md`
-- `ai/work/2026-12-22/strategy/README.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `ai/work/2026-12-22/strategy/fundraising-agent.md`
+- `ai/work/2026-12-24/customer-success/support-agent.md`
+- `ai/work/2026-12-25/devops/button-smoke-agent.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `handbook/departments/devops/workflows.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `runtime/companyos/memory/ledger.py`
 
 ## Замечания
 - нет

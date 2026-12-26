@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/engineering/copy-final-check-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 9
-- Проверено строк: 190
+- Проверено файлов: 10
+- Проверено строк: 110
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care.md`
-- `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-23/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/governance/communication-rules.md`
-- `starter-kits/research-lab/README.md`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/legal/README.md`
+- `ai/work/2026-12-23/product/product-manager.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/marketing/standards.md`
+- `handbook/templates/department-template/examples/README.md`
+- `tasks/active/AUTO-sales.md`
 
 ## Замечания
 - нет

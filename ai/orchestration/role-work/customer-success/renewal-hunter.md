@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
 - Строк в роли: 10
-- Проверено файлов: 9
-- Проверено строк: 89
+- Проверено файлов: 10
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249757.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-25/product/earnings-report-worker.md`
-- `handbook/departments/hardware/roles.md`
-- `handbook/departments/sales/vision.md`
-- `starter-kits/consumer-app/agents.md`
+- `ai/agents/ai-engineering/cost-watcher.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/security/penetration-testing-agent.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/departments/strategy/mission.md`
+- `starter-kits/gaming/workflows.md`
 
 ## Замечания
 - нет

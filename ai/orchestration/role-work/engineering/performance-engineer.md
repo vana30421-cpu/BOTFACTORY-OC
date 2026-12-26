@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 172
+- Проверено файлов: 10
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-governance-agent.md`
-- `ai/memory/growth/2026-12-20-2200.md`
-- `ai/work/2026-12-22/legal/compliance-agent.md`
-- `ai/work/2026-12-23/product/mvp-planning-agent.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/governance/failure-handling.md`
-- `starter-kits/research-lab/workflows.md`
+- `ai/memory/growth/2026-12-20-2255.md`
+- `ai/work/2026-12-22/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/marketing/workflows.md`
+- `handbook/templates/department-template/playbooks.md`
+- `tasks/active/T-002-creator-earn-fixes.md`
 
 ## Замечания
 - нет

@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
-- Проверено файлов: 8
-- Проверено строк: 529
+- Проверено файлов: 9
+- Проверено строк: 397
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/cap-table-agent.md`
-- `ai/rules/kanopy-deploy.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-24/dev/README.md`
-- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/post-launch/rollback.md`
-- `runtime/README.md`
+- `ai/rules/keepalive.md`
+- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-26/executive/decision-office.md`
+- `handbook/departments/engineering/checklists/README.md`
+- `handbook/departments/product/principles.md`
+- `runtime/companyos/registry/capabilities.py`
 
 ## Замечания
 - нет

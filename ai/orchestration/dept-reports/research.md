@@ -1,20 +1,20 @@
 # Отчёт департамента research
 
-- Время (МСК): 2026-12-26 03:55
+- Время (МСК): 2026-12-26 09:59
 - Роль-файлов: 6
 - Ролей OK: 6/6
-- Проверено файлов: 48
-- Проверено строк: 2029
+- Проверено файлов: 54
+- Проверено строк: 1795
 - Замечаний: 0
 - Артефактов ролей: 6
 
 ## Роли
-- PROMPT: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/research/PROMPT.md`
-- README: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/research/README.md`
-- competitor-analysis-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/research/competitor-analysis-agent.md`
-- market-research-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/research/market-research-agent.md`
-- opportunity-ranking-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/research/opportunity-ranking-agent.md`
-- problem-discovery-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/research/problem-discovery-agent.md`
+- PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/research/PROMPT.md`
+- README: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/research/README.md`
+- competitor-analysis-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/research/competitor-analysis-agent.md`
+- market-research-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/research/market-research-agent.md`
+- opportunity-ranking-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/research/opportunity-ranking-agent.md`
+- problem-discovery-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/research/problem-discovery-agent.md`
 
 ## Итог цикла
-Департамент research: отработало ролей 6/6, проверено файлов 48, замечаний 0.
+Департамент research: отработало ролей 6/6, проверено файлов 54, замечаний 0.

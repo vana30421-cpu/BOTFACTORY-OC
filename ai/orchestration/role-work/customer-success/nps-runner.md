@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner.md`
 - Строк в роли: 10
-- Проверено файлов: 9
-- Проверено строк: 206
+- Проверено файлов: 10
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/executive/stub-hunter.md`
-- `ai/work/2026-12-24/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `handbook/departments/hardware/decision-frameworks.md`
-- `handbook/departments/sales/principles.md`
-- `starter-kits/ai-startup/getting-started.md`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/operations/process-optimization-agent.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-26/research/market-research-agent.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/strategy/business-model.md`
+- `starter-kits/enterprise-b2b/workflows.md`
 
 ## Замечания
 - нет

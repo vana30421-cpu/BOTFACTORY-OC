@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/hardware/mechanical-engineer-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 9
-- Проверено строк: 196
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 270
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/database-engineer.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/operations/organization.md`
-- `handbook/templates/department-template/tools.md`
-- `tasks/active/T-007-casino28-duckydice-batch2.md`
+- `ai/orchestration/ai-operating-modes.md`
+- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/post-launch/observability.md`
+- `plans/from-buffy/morning-20261219.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hardware/mechanical-engineer-agent

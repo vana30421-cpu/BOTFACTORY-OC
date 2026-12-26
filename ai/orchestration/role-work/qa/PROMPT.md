@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 8
-- Проверено строк: 167
+- Проверено файлов: 9
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
-- `handbook/departments/documentation/README.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `runtime/companyos/memory/__init__.py`
+- `ai/rules/push-posle-rebase.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/devops/site-reliability-agent.md`
+- `ai/work/2026-12-25/executive/README.md`
+- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
+- `handbook/departments/engineering/documentation-requirements.md`
+- `handbook/departments/product/standards.md`
+- `runtime/companyos/tools/policy.py`
 
 ## Замечания
 - нет

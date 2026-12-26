@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 8
-- Проверено строк: 364
+- Проверено файлов: 9
+- Проверено строк: 92
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/PROMPT.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/devops/release-engineer-agent.md`
-- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-25/growth/README.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/product/templates/README.md`
-- `runtime/companyos/tools/builtin.py`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/devops/speed-agent.md`
+- `ai/work/2026-12-24/executive/cmo-agent.md`
+- `ai/work/2026-12-25/hr/README.md`
+- `ai/work/2026-12-26/operations/process-optimization-agent.md`
+- `handbook/departments/finance/principles.md`
+- `handbook/departments/sales/agents.md`
+- `scripts/miniapp_smoke.py`
 
 ## Замечания
 - нет

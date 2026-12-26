@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 9
-- Проверено строк: 165
+- Проверено строк: 283
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
-- `ai/rules/balance-check.md`
-- `ai/work/2026-12-23/README.md`
-- `ai/work/2026-12-24/customer-success/support-agent.md`
-- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/post-launch/organization.md`
-- `plans/from-buffy/morning-20261219.md`
-- `tools/memory-update.cjs`
+- `ai/rules/balances-refresh.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-26/engineering/refactoring-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/post-launch/tools.md`
+- `runtime/companyos/observability/trace.py`
 
 ## Замечания
 - нет

@@ -2,20 +2,21 @@
 
 - Файл роли: `ai/agents/sales/README.md`
 - Строк в роли: 16
-- Проверено файлов: 8
-- Проверено строк: 327
+- Проверено файлов: 9
+- Проверено строк: 254
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `ai/work/2026-12-25/executive/cto-agent.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `runtime/companyos/orchestration/synthesizer.py`
+- `ai/rules/terms.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-25/finance/README.md`
+- `ai/work/2026-12-26/legal/README.md`
+- `handbook/departments/engineering/vision.md`
+- `handbook/departments/research/principles.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет
