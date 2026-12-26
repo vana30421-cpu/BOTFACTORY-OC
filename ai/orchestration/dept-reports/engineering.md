@@ -1,11 +1,11 @@
 # Отчёт департамента engineering
 
-- Время (МСК): 2026-12-26 17:04
+- Время (МСК): 2026-12-26 21:51
 - Роль-файлов: 17
 - Ролей OK: 17/17
 - Проверено файлов: 170
-- Проверено строк: 3973
-- Замечаний: 0
+- Проверено строк: 5560
+- Замечаний: 2
 - Артефактов ролей: 17
 
 ## Роли
@@ -24,8 +24,8 @@
 - qa-engineer: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/engineering/qa-engineer.md`
 - refactoring-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/engineering/refactoring-agent.md`
 - release-deploy-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/engineering/release-deploy-agent.md`
-- software-architect: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/engineering/software-architect.md`
-- webhook-integrations-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/engineering/webhook-integrations-agent.md`
+- software-architect: OK, файлов 10, замечаний 1 — `ai/orchestration/role-work/engineering/software-architect.md`
+- webhook-integrations-agent: OK, файлов 10, замечаний 1 — `ai/orchestration/role-work/engineering/webhook-integrations-agent.md`
 
 ## Итог цикла
-Департамент engineering: отработало ролей 17/17, проверено файлов 170, замечаний 0.
+Департамент engineering: отработало ролей 17/17, проверено файлов 170, замечаний 2.

@@ -10,14 +10,14 @@
 ## Проверенные файлы
 - `.github/FUNDING.yml`
 - `ai/agents/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/engineering/backend-engineer.md`
-- `ai/work/2026-12-24/finance/README.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
-- `handbook/departments/hardware/decision-frameworks.md`
-- `handbook/departments/sales/roles.md`
-- `starter-kits/consumer-app/README.md`
+- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-23/engineering/database-engineer.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `starter-kits/drone/workflows.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-26T17:04+03:00",
+ "at": "2026-12-26T21:51+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 8,
+ "found": 6,
  "files_changed": 23,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "executive/MAIN-20",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/MAIN-20.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "executive/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/README.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "executive/ai-cofounder-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/executive/ai-cofounder-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "executive/cfo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/cfo-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "executive/chief-designer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-designer-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "executive/chief-legal-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-legal-officer-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "executive/chief-of-staff-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-of-staff-agent.md"
   },
   {
@@ -164,7 +164,7 @@
    "owner": "executive/legal-links",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/legal-links.md"
   },
   {

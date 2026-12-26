@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/self-improvement-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 9
-- Проверено строк: 377
+- Проверено строк: 344
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/release-gate.md`
-- `ai/rules/autonomous-15min-big-tasks.md`
-- `ai/work/2026-12-23/README.md`
-- `ai/work/2026-12-24/customer-success/vip-care.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/product/agents.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/rules/autonomy-find-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-24/design/README.md`
+- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-26/executive/chief-designer-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/product/metrics.md`
+- `runtime/companyos/registry/capabilities.py`
 
 ## Замечания
 - нет

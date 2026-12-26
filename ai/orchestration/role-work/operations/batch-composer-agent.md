@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 250
+- Проверено строк: 425
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cto-agent.md`
-- `ai/rules/README.md`
-- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-24/customer-success/support-agent.md`
-- `ai/work/2026-12-25/devops/cron-ops-agent.md`
-- `ai/work/2026-12-26/engineering/performance-engineer.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/post-launch/versioning.md`
-- `runtime/companyos/orchestration/aggregator.py`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `ai/work/2026-12-23/README.md`
+- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-25/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-26/executive/README.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/product/discovery.md`
+- `runtime/companyos/providers/mock.py`
 
 ## Замечания
 - нет

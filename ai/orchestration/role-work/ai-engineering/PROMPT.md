@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 130
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-22/customer-success/README.md`
-- `ai/work/2026-12-23/engineering/README.md`
-- `ai/work/2026-12-24/executive/security-text-guard.md`
-- `ai/work/2026-12-25/legal/contract-agent.md`
-- `ai/work/2026-12-26/post-launch/casino-live-check-agent.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/sales/quality-gates.md`
-- `starter-kits/climate-tech/standards.md`
+- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `starter-kits/drone/getting-started.md`
 
 ## Замечания
 - нет

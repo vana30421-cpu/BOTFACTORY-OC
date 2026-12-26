@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 208
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/departments/security/sops.md`
-- `starter-kits/embedded/getting-started.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/executive/cpo-agent.md`
+- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `starter-kits/gaming/getting-started.md`
 
 ## Замечания
 - нет

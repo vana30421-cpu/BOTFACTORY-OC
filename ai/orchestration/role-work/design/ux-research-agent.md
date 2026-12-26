@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 145
+- Проверено строк: 144
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/PROMPT.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/executive/decision-office.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `handbook/departments/ai-engineering/organization.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tasks/active/AUTO-documentation.md`
+- `ai/agents/customer-success/README.md`
+- `ai/memory/ai-task-queue.template.json`
+- `ai/work/2026-12-22/executive/stub-hunter.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/marketing/organization.md`
+- `handbook/templates/department-template/automation.md`
+- `tasks/active/AUTO-sales.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/ux-research-agent

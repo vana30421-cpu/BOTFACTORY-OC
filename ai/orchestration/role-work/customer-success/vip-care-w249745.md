@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/vip-care-w249745.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 290
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/llm-engineer-agent.md`
-- `ai/audits/2026-12-18-night-batch7-tests.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/legal/README.md`
-- `handbook/governance/communication-rules.md`
-- `starter-kits/research-lab/workflows.md`
+- `ai/agents/ai-engineering/ml-engineer-agent.md`
+- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
+- `ai/work/2026-12-22/executive/cfo-agent.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/guides/onboarding-paths.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

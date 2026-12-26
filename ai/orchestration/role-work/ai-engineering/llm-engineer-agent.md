@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 75
 - Проверено файлов: 10
-- Проверено строк: 95
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/engineering/software-architect.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `ai/work/2026-12-26/product/earn-antifraud-agent.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `starter-kits/drone/getting-started.md`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/design/design-system-agent.md`
+- `ai/work/2026-12-23/executive/cfo-agent.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
+- `handbook/departments/hr/examples/scorecard-example.md`
+- `handbook/departments/security/tools.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
 
 ## Замечания
 - нет

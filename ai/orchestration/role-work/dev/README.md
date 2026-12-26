@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 10
-- Проверено строк: 144
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249722.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/marketing/README.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `tasks/active/AUTO-finance.md`
+- `ai/agents/customer-success/churn-analyst-w249749.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/sales/README.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/marketing/psychology.md`
+- `handbook/templates/department-template/decision-frameworks.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

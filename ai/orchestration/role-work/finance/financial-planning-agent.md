@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 139
+- Проверено файлов: 9
+- Проверено строк: 101
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/README.md`
-- `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/product/earnings-report-worker.md`
-- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/post-launch/observability.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `tools/stub-trend.cjs`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/product/product-manager.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-25/customer-success/support-agent.md`
+- `ai/work/2026-12-26/dev/README.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

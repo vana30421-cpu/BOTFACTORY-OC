@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 9
-- Проверено строк: 228
+- Проверено строк: 402
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/orchestration/planner.md`
-- `ai/work/2026-12-22/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner.md`
-- `ai/work/2026-12-25/design/ux-research-agent.md`
-- `ai/work/2026-12-26/engineering/api-architect.md`
-- `handbook/departments/devops/standards.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `runtime/companyos/memory/ledger.py`
+- `ai/orchestration/reviewer.md`
+- `ai/work/2026-12-22/security/security-architect-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/engineering/performance-engineer.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/product/agents.md`
+- `runtime/companyos/orchestration/reviewer.py`
 
 ## Замечания
 - нет

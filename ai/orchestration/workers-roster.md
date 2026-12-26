@@ -285,3 +285,5 @@
 Считаем по kanopy: каждая задача — вклад сотрудника, итог за день по всем проектам.
 
 - +26.12 17:04 наняты: ai-engineering/prompt-optimizer-w249764, customer-success/churn-analyst-w249764; улучшены: cost-watcher-w249757, customer-health-agent.
+
+- +26.12 21:51 наняты: ai-engineering/cost-watcher-w249766, customer-success/onboarding-coach-w249766; улучшены: cost-watcher-w249755, churn-analyst-w249749.

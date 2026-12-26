@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 173
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249731.md`
-- `ai/audits/2026-12-18-night-summary.md`
-- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-25/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/legal/checklists/contract-review-checklist.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `starter-kits/robotics/getting-started.md`
+- `ai/agents/ai-engineering/model-router.md`
+- `ai/audits/2026-12-18-redesign-security.md`
+- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/qa/README.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/playbooks/brainstorming-ideas.md`
+- `tasks/active/AUTO-engineering.md`
 
 ## Замечания
 - нет

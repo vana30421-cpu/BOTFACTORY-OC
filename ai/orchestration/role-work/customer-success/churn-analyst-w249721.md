@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 355
+- Проверено строк: 238
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/marketing/seo-agent.md`
-- `ai/work/2026-12-25/product/README.md`
-- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `starter-kits/fintech/getting-started.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `ai/work/2026-12-24/operations/self-improvement-agent.md`
+- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-26/sales/prospecting-agent.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/departments/strategy/principles.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
 - нет

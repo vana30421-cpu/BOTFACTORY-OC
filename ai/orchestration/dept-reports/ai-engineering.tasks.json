@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T17:04+03:00",
+ "at": "2026-12-26T21:51+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 32,
- "roles_ok": 32,
+ "roles": 33,
+ "roles_ok": 33,
  "found": 2,
- "files_changed": 32,
+ "files_changed": 33,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -64,6 +64,14 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249760.md"
   },
   {
+   "title": "Роль ai-engineering/cost-watcher-w249766: цикл выполнен",
+   "owner": "ai-engineering/cost-watcher-w249766",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249766.md"
+  },
+  {
    "title": "Роль ai-engineering/cost-watcher: цикл выполнен",
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
@@ -100,7 +108,7 @@
    "owner": "ai-engineering/dialog-designer-w249743",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md"
   },
   {
@@ -108,7 +116,7 @@
    "owner": "ai-engineering/dialog-designer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer.md"
   },
   {
@@ -164,7 +172,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249721",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249722",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md"
   },
   {

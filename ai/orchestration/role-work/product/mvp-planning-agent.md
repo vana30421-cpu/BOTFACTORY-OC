@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 288
+- Проверено строк: 451
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/pravila-v-skillah.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-24/devops/speed-agent.md`
-- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/research/agents.md`
-- `runtime/tests/test_decomposer.py`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/research/organization.md`
+- `scripts/ai_mode_cycle.py`
 
 ## Замечания
 - нет

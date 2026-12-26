@@ -8,16 +8,16 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/ops/cost-watch-agent.md`
-- `ai/work/2026-12-26/product/mvp-planning-agent.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/security/organization.md`
-- `starter-kits/edtech/agents.md`
+- `.github/workflows/main-syntax-15min.yml`
+- `ai/agents/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/qa/health-verifier-agent.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/departments/strategy/agents.md`
+- `starter-kits/fintech/agents.md`
 
 ## Замечания
 - нет

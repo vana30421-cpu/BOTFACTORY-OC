@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 104
-- Найдено замечаний: 0
+- Проверено строк: 161
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/backend-engineer.md`
-- `ai/memory/user-memory.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/ai-engineering/model-router.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/post-launch/playbooks/critical-outage.md`
-- `plans/from-buffy/rule-many-features.md`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/devops/data-restore-agent.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `runtime/companyos/__main__.py`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hardware/README

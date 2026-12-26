@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 377
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/README.md`
-- `ai/memory/growth/2026-12-22.md`
-- `ai/work/2026-12-22/operations/README.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/templates/documents/incident-report.md`
-- `tools/check-casino-games.cjs`
+- `ai/memory/growth/2026-12-26.md`
+- `ai/work/2026-12-22/operations/process-optimization-agent.md`
+- `ai/work/2026-12-23/research/market-research-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `handbook/workflows/sdlc.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

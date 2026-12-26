@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 10
-- Проверено строк: 200
+- Проверено файлов: 9
+- Проверено строк: 481
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/README.md`
-- `ai/memory/self-improvement/latest.md`
-- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-26/design/ui-designer-agent.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `plans/from-buffy/queue-1130.md`
-- `tools/webhook-delivery-check.cjs`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/post-launch/principles.md`
+- `runtime/README.md`
 
 ## Замечания
 - нет

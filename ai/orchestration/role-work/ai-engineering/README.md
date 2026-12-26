@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 93
+- Проверено строк: 86
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/engineering/api-architect.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/legal/ip-patent-agent.md`
-- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
-- `handbook/departments/hardware/dashboards.md`
-- `handbook/departments/sales/review-process.md`
-- `starter-kits/climate-tech/workflows.md`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
+- `handbook/departments/hardware/roles.md`
+- `handbook/departments/security/dashboards.md`
+- `starter-kits/drone/standards.md`
 
 ## Замечания
 - нет

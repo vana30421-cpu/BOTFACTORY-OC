@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
-- Проверено файлов: 10
-- Проверено строк: 257
+- Проверено файлов: 9
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/project-memory-template.md`
-- `ai/work/2026-12-22/product/customer-journey-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/design/README.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/from-buffy/global-redesign.md`
-- `tools/scan-placeholders.cjs`
+- `ai/memory/project-registry.json`
+- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-26/design/ui-designer-agent.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `plans/from-buffy/sura-offline-db.md`
 
 ## Замечания
 - нет
