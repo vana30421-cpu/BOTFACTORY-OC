@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 10
-- Проверено строк: 267
+- Проверено строк: 235
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/growth/README.md`
-- `ai/work/2026-12-24/post-launch/README.md`
-- `ai/work/2026-12-25/qa/full-suite-agent.md`
-- `ai/work/2026-12-26/security/security-gate-agent.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/departments/strategy/startup-lifecycle.md`
-- `starter-kits/marketplace/standards.md`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/engineering/README.md`
+- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/research/README.md`
+- `findings/findings.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/governance/founder-report-template.md`
+- `starter-kits/saas/standards.md`
 
 ## Замечания
 - нет

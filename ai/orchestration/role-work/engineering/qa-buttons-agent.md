@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 10
-- Проверено строк: 432
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-scientist-agent.md`
-- `ai/memory/growth/2026-12-22.md`
-- `ai/work/2026-12-22/operations/batch-composer-agent.md`
-- `ai/work/2026-12-23/research/README.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
-- `handbook/departments/data/quality-gates.md`
-- `handbook/departments/post-launch/analytics.md`
-- `handbook/templates/documents/status-report.md`
-- `tools/deploy-staging.sh`
+- `ai/memory/growth/2026-12-27.md`
+- `ai/work/2026-12-22/operations/self-improvement-agent.md`
+- `ai/work/2026-12-23/sales/account-executive-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `plans/from-buffy/full-bot-audit.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

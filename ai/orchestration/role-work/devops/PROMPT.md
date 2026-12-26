@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 193
+- Проверено строк: 152
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-health-agent.md`
-- `ai/memory/brain/index.json`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/marketing/roles.md`
-- `handbook/templates/department-template/mission.md`
-- `tasks/active/T-003-sura-dodelka.md`
+- `ai/agents/customer-success/customer-onboarding-agent.md`
+- `ai/memory/brain/mistakes.md`
+- `ai/work/2026-12-22/hardware/README.md`
+- `ai/work/2026-12-23/product/README.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/operations/decision-frameworks.md`
+- `handbook/templates/documents/adr.md`
+- `tools/check-casino-games.cjs`
 
 ## Замечания
 - нет

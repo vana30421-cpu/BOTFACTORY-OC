@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 224
-- Найдено замечаний: 1
+- Проверено строк: 195
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/ip-patent-agent.md`
-- `ai/rules/real-work-not-ok.md`
-- `ai/work/2026-12-23/data/README.md`
-- `ai/work/2026-12-24/engineering/backend-engineer.md`
-- `ai/work/2026-12-25/executive/cto-agent.md`
-- `ai/work/2026-12-26/hr/onboarding-agent.md`
-- `handbook/departments/engineering/templates/README.md`
-- `handbook/departments/research/quality-gates.md`
-- `scripts/check-conventions.py`
+- `ai/rules/screenshots-hide-keyboard.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/engineering/mobile-engineer.md`
+- `ai/work/2026-12-25/finance/accounting-agent.md`
+- `ai/work/2026-12-26/legal/compliance-agent.md`
+- `handbook/departments/finance/decision-frameworks.md`
+- `handbook/departments/sales/README.md`
+- `scripts/self_improve_cycle.py`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: product/user-story-agent

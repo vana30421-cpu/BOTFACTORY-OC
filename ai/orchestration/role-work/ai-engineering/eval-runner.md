@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 125
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/design/accessibility-agent.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/qa/README.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/departments/security/templates/README.md`
-- `starter-kits/enterprise-b2b/agents.md`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-24/legal/contract-agent.md`
+- `ai/work/2026-12-25/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/strategy/go-to-market.md`
+- `starter-kits/healthtech/agents.md`
 
 ## Замечания
 - нет

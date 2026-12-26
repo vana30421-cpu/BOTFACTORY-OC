@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 9
-- Проверено строк: 139
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/contract-agent.md`
-- `ai/rules/quiet-mode.md`
-- `ai/work/2026-12-23/customer-success/vip-care.md`
-- `ai/work/2026-12-24/engineering/api-architect.md`
-- `ai/work/2026-12-25/executive/cro-agent.md`
-- `ai/work/2026-12-26/hr/culture-agent.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/research/principles.md`
-- `scripts/casino_smoke.py`
+- `ai/rules/retro-every-15min.md`
+- `ai/work/2026-12-23/data/data-governance-agent.md`
+- `ai/work/2026-12-24/engineering/frontend-engineer.md`
+- `ai/work/2026-12-25/finance/README.md`
+- `ai/work/2026-12-26/legal/README.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/research/workflows.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
 - нет

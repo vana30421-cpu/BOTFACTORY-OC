@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 164
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/departments/strategy/examples/business-model-example.md`
-- `starter-kits/gaming/getting-started.md`
+- `.github/workflows/self-improve-15min.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
+- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-25/product/product-manager.md`
+- `ai/work/2026-12-26/sales/deal-desk-agent.md`
+- `handbook/departments/investor-relations/examples/investor-update-example.md`
+- `handbook/departments/strategy/roles.md`
+- `starter-kits/marketplace/getting-started.md`
 
 ## Замечания
 - нет

@@ -1,14 +1,14 @@
-# AUTO hardware — задачи на 26.12.2026 21:51 МСК
+# AUTO hardware — задачи на 27.12.2026 01:38 МСК
 
-- [ ] electrical-engineer-agent: Действие (26.12, 21:51) electrical-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
+- [ ] electrical-engineer-agent: Действие (27.12, 01:38) electrical-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
   - срок: следующий цикл (hardware)
-  - файл: `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- [ ] firmware-engineer-agent: Действие (26.12, 21:51) firmware-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
+  - файл: `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
+- [ ] firmware-engineer-agent: Действие (27.12, 01:38) firmware-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
   - срок: следующий цикл (hardware)
-  - файл: `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- [ ] hardware-test-agent: Действие (26.12, 21:51) hardware-test-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
+  - файл: `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
+- [ ] hardware-test-agent: Действие (27.12, 01:38) hardware-test-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
   - срок: следующий цикл (hardware)
-  - файл: `ai/work/2026-12-26/hardware/hardware-test-agent.md`
-- [ ] mechanical-engineer-agent: Действие (26.12, 21:51) mechanical-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
+  - файл: `ai/work/2026-12-27/hardware/hardware-test-agent.md`
+- [ ] mechanical-engineer-agent: Действие (27.12, 01:38) mechanical-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.
   - срок: следующий цикл (hardware)
-  - файл: `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+  - файл: `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`

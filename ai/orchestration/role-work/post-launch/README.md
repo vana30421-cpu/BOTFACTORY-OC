@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 214
+- Проверено строк: 365
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/payments-reconciliation-agent.md`
-- `ai/rules/claude-code-mode.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-24/design/ui-designer-agent.md`
-- `ai/work/2026-12-25/engineering/database-engineer.md`
-- `ai/work/2026-12-26/executive/cpo-agent.md`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/product/roadmap.md`
-- `runtime/docs/architecture-assessment.md`
+- `ai/rules/cofounder-standard.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-24/devops/README.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `ai/work/2026-12-26/executive/stub-hunter.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `runtime/tests/test_registry.py`
 
 ## Замечания
 - нет

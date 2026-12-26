@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 108
+- Проверено строк: 114
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/executive/decision-office.md`
-- `ai/work/2026-12-25/legal/compliance-agent.md`
-- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
-- `handbook/departments/hardware/dashboards.md`
-- `handbook/departments/sales/sops.md`
-- `starter-kits/consumer-app/standards.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/finance/accounting-agent.md`
+- `ai/work/2026-12-25/marketing/seo-agent.md`
+- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
+- `handbook/departments/hardware/roles.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `starter-kits/edtech/getting-started.md`
 
 ## Замечания
 - нет

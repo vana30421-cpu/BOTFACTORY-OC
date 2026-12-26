@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 162
+- Проверено строк: 192
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/executive/release-gate.md`
-- `ai/work/2026-12-24/operations/batch-composer-agent.md`
-- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-26/research/problem-discovery-agent.md`
-- `handbook/departments/investor-relations/agents.md`
-- `handbook/departments/strategy/mission.md`
-- `starter-kits/healthtech/standards.md`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/ops/README.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/security/security-architect-agent.md`
+- `handbook/departments/investor-relations/quality-gates.md`
+- `handbook/departments/strategy/unit-economics.md`
+- `starter-kits/research-lab/standards.md`
 
 ## Замечания
 - нет

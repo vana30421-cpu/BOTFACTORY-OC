@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hardware/hardware-test-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 259
+- Проверено строк: 248
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/copy-final-check-agent.md`
-- `ai/orchestration/ceo-agent.md`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-25/data/data-governance-agent.md`
-- `ai/work/2026-12-26/devops/release-engineer-agent.md`
-- `handbook/departments/devops/metrics.md`
-- `handbook/departments/post-launch/roles.md`
-- `runtime/companyos/errors.py`
+- `ai/orchestration/coordinator.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst.md`
+- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
+- `handbook/departments/devops/templates/README.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `runtime/companyos/orchestration/context.py`
 
 ## Замечания
 - нет

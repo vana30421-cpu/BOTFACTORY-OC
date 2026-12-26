@@ -1,10 +1,10 @@
 {
- "at": "2026-12-26T21:51+03:00",
+ "at": "2026-12-27T01:38+03:00",
  "department": "qa",
  "ok": true,
  "roles": 14,
  "roles_ok": 14,
- "found": 2,
+ "found": 0,
  "files_changed": 14,
  "tasks": [
   {
@@ -52,7 +52,7 @@
    "owner": "qa/full-suite-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/full-suite-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "qa/selfcheck-watcher-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/selfcheck-watcher-agent.md"
   },
   {

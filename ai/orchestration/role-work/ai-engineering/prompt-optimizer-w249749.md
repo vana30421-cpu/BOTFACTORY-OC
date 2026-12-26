@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 110
+- Проверено строк: 102
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/research/PROMPT.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
-- `handbook/departments/hr/review-process.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `starter-kits/fintech/workflows.md`
+- `.github/workflows/rich-ui-audit-15min.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/operations/README.md`
+- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-26/research/problem-discovery-agent.md`
+- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
+- `handbook/departments/strategy/principles.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

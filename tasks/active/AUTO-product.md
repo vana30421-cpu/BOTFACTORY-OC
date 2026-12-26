@@ -1,32 +1,32 @@
-# AUTO product — задачи на 26.12.2026 21:51 МСК
+# AUTO product — задачи на 27.12.2026 01:38 МСК
 
-- [ ] customer-journey-agent: Фича (26.12): единый экран «Заработок» без лишних строк. Действие customer-journey-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] customer-journey-agent: Фича (27.12): единый экран «Заработок» без лишних строк. Действие customer-journey-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/customer-journey-agent.md`
-- [ ] daily-metrics-reporter-agent: Фича (26.12): единый экран «Заработок» без лишних строк. Действие daily-metrics-reporter-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/customer-journey-agent.md`
+- [ ] daily-metrics-reporter-agent: Фича (27.12): казино #28: 27 игр с рабочими ставками. Действие daily-metrics-reporter-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
-- [ ] earn-antifraud-agent: Фича (26.12): автозапуск заданий @Exchange_BotFactoryBot по расписанию. Действие earn-antifraud-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
+- [ ] earn-antifraud-agent: Фича (27.12): раздел «Проекты» в Sura с целями и подзадачами. Действие earn-antifraud-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/earn-antifraud-agent.md`
-- [ ] earnings-report-worker: Фича (26.12): тепловая карта Sura по расписанию. Действие earnings-report-worker: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- [ ] earnings-report-worker: Фича (27.12): казино #28: 27 игр с рабочими ставками. Действие earnings-report-worker: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/earnings-report-worker.md`
-- [ ] feature-prioritization-agent: Фича (26.12): казино #28: 27 игр с рабочими ставками. Действие feature-prioritization-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/earnings-report-worker.md`
+- [ ] feature-prioritization-agent: Фича (27.12): тепловая карта Sura по расписанию. Действие feature-prioritization-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/feature-prioritization-agent.md`
-- [ ] metrics-keeper-agent: Фича (26.12): раздел «Проекты» в Sura с целями и подзадачами. Действие metrics-keeper-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/feature-prioritization-agent.md`
+- [ ] metrics-keeper-agent: Фича (27.12): единый экран «Заработок» без лишних строк. Действие metrics-keeper-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/metrics-keeper-agent.md`
-- [ ] mvp-planning-agent: Фича (26.12): раздел «Проекты» в Sura с целями и подзадачами. Действие mvp-planning-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/metrics-keeper-agent.md`
+- [ ] mvp-planning-agent: Фича (27.12): раздел «Проекты» в Sura с целями и подзадачами. Действие mvp-planning-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/mvp-planning-agent.md`
-- [ ] product-manager: Фича (26.12): раздел «Проекты» в Sura с целями и подзадачами. Действие product-manager: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/mvp-planning-agent.md`
+- [ ] product-manager: Фича (27.12): казино #28: 27 игр с рабочими ставками. Действие product-manager: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/product-manager.md`
-- [ ] requests-screen-designer-agent: Фича (26.12): казино #28: 27 игр с рабочими ставками. Действие requests-screen-designer-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/product-manager.md`
+- [ ] requests-screen-designer-agent: Фича (27.12): автозапуск заданий @Exchange_BotFactoryBot по расписанию. Действие requests-screen-designer-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
-- [ ] user-story-agent: Фича (26.12): автозапуск заданий @Exchange_BotFactoryBot по расписанию. Действие user-story-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- [ ] user-story-agent: Фича (27.12): раздел «Проекты» в Sura с целями и подзадачами. Действие user-story-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
-  - файл: `ai/work/2026-12-26/product/user-story-agent.md`
+  - файл: `ai/work/2026-12-27/product/user-story-agent.md`

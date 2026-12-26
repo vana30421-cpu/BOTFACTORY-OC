@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 184
+- Проверено строк: 108
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/PROMPT.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `ai/work/2026-12-25/executive/MAIN-20.md`
-- `ai/work/2026-12-26/finance/accounting-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/research/agents.md`
-- `runtime/tests/test_improvement_journal.py`
+- `ai/rules/freeze-manage-my-bots.md`
+- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `ai/work/2026-12-24/devops/speed-agent.md`
+- `ai/work/2026-12-25/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-26/hardware/README.md`
+- `handbook/departments/engineering/roles.md`
+- `handbook/departments/research/organization.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 221
+- Проверено строк: 242
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-25/qa/health-verifier-agent.md`
-- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/departments/strategy/templates/README.md`
-- `starter-kits/marketplace/workflows.md`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-25/research/market-research-agent.md`
+- `handbook/company/README.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/governance/quality-gates.md`
+- `tasks/README.md`
 
 ## Замечания
 - нет

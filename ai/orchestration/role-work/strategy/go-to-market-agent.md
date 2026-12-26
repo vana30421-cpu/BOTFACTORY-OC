@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 9
-- Проверено строк: 98
+- Проверено строк: 106
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-24/finance/financial-planning-agent.md`
-- `ai/work/2026-12-25/marketing/seo-agent.md`
-- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/security/automation.md`
-- `starter-kits/drone/agents.md`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
+- `ai/work/2026-12-23/engineering/frontend-engineer.md`
+- `ai/work/2026-12-24/hardware/README.md`
+- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-26/product/earnings-report-worker.md`
+- `handbook/departments/hr/agents.md`
+- `handbook/departments/security/roles.md`
+- `starter-kits/enterprise-b2b/README.md`
 
 ## Замечания
 - нет

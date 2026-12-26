@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
 - Проверено файлов: 10
-- Проверено строк: 135
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/hr/performance-growth-agent.md`
-- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `handbook/departments/customer-success/sops.md`
-- `handbook/departments/operations/decision-frameworks.md`
-- `handbook/templates/department-template/workflows.md`
-- `tasks/active/T-016-moi-podpiski-pustye.md`
+- `ai/memory/deploys/2026-12-20.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/operations/templates/README.md`
+- `handbook/templates/documents/research-report.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
 - нет

@@ -8,16 +8,16 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249757.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `starter-kits/robotics/workflows.md`
+- `ai/agents/ai-engineering/cost-watcher-w249766.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/work/2026-12-22/engineering/refactoring-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `handbook/departments/ai-engineering/automation.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/playbooks/brainstorming-ideas.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

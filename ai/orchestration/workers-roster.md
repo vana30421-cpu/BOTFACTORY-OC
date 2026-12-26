@@ -287,3 +287,5 @@
 - +26.12 17:04 наняты: ai-engineering/prompt-optimizer-w249764, customer-success/churn-analyst-w249764; улучшены: cost-watcher-w249757, customer-health-agent.
 
 - +26.12 21:51 наняты: ai-engineering/cost-watcher-w249766, customer-success/onboarding-coach-w249766; улучшены: cost-watcher-w249755, churn-analyst-w249749.
+
+- +27.12 01:38 наняты: ai-engineering/eval-runner-w249768, customer-success/faq-builder-w249768; улучшены: cost-watcher, churn-analyst-w249722.

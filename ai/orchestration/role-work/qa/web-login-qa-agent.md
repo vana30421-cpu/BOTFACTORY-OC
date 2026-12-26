@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/qa/web-login-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 9
-- Проверено строк: 275
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-24/engineering/software-architect.md`
-- `ai/work/2026-12-25/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-26/marketing/README.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/sales/README.md`
-- `scripts/scaffold.py`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/dev/README.md`
+- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-26/operations/knowledge-management-agent.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/sales/organization.md`
+- `starter-kits/climate-tech/standards.md`
 
 ## Замечания
 - нет

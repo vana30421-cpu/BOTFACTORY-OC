@@ -10,14 +10,14 @@
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
-- `handbook/departments/hardware/roles.md`
-- `handbook/departments/security/dashboards.md`
-- `starter-kits/drone/standards.md`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-23/engineering/performance-engineer.md`
+- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-25/ops/README.md`
+- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/departments/security/standards.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
 
 ## Замечания
 - нет

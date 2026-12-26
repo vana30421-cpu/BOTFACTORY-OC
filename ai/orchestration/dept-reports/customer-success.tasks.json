@@ -1,11 +1,11 @@
 {
- "at": "2026-12-26T21:51+03:00",
+ "at": "2026-12-27T01:38+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 33,
- "roles_ok": 33,
+ "roles": 34,
+ "roles_ok": 34,
  "found": 0,
- "files_changed": 33,
+ "files_changed": 34,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -78,6 +78,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/customer-onboarding-agent.md"
+  },
+  {
+   "title": "Роль customer-success/faq-builder-w249768: цикл выполнен",
+   "owner": "customer-success/faq-builder-w249768",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/faq-builder-w249768.md"
   },
   {
    "title": "Роль customer-success/faq-builder: цикл выполнен",

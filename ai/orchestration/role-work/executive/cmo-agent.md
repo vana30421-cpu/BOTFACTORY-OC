@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 10
-- Проверено строк: 144
+- Проверено файлов: 9
+- Проверено строк: 89
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/meetings/README.md`
-- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/customer-success/faq-builder.md`
-- `ai/work/2026-12-26/data/data-engineer-agent.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/post-launch/mission.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `tools/subs-report.cjs`
+- `ai/memory/metrics/2026-12-22.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `handbook/departments/design/standards.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
 - Проверено файлов: 10
-- Проверено строк: 114
-- Найдено замечаний: 1
+- Проверено строк: 191
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-24/legal/compliance-agent.md`
-- `ai/work/2026-12-25/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-26/qa/label-collision-checker-agent.md`
-- `handbook/departments/hr/principles.md`
-- `handbook/departments/strategy/automation.md`
-- `starter-kits/fintech/getting-started.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/executive/cpo-agent.md`
+- `ai/work/2026-12-24/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-26/research/market-research-agent.md`
+- `handbook/departments/investor-relations/agents.md`
+- `handbook/departments/strategy/pitching.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249721

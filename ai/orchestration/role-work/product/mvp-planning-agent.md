@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 451
-- Найдено замечаний: 0
+- Проверено строк: 507
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-25/executive/coo-agent.md`
-- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/engineering/sops.md`
-- `handbook/departments/research/organization.md`
-- `scripts/ai_mode_cycle.py`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-25/executive/security-text-guard.md`
+- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/research/tools.md`
+- `scripts/role_cycle.py`
 
 ## Замечания
-- нет
+- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: product/mvp-planning-agent

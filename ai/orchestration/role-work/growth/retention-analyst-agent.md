@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 9
-- Проверено строк: 481
-- Найдено замечаний: 0
+- Проверено строк: 151
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/README.md`
-- `ai/memory/user-memory.md`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
-- `handbook/departments/devops/automation.md`
-- `handbook/departments/post-launch/principles.md`
-- `runtime/README.md`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-25/design/accessibility-agent.md`
+- `ai/work/2026-12-26/devops/speed-agent.md`
+- `handbook/departments/devops/quality-gates.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `runtime/companyos/observability/__init__.py`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: growth/retention-analyst-agent

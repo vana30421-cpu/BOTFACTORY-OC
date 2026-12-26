@@ -1,11 +1,11 @@
-# AUTO investor-relations — задачи на 26.12.2026 21:51 МСК
+# AUTO investor-relations — задачи на 27.12.2026 01:38 МСК
 
-- [ ] board-governance-agent: Действие (26.12, 21:51) board-governance-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations; срок: следующий цикл; проверка: файл в ir/.
+- [ ] board-governance-agent: Действие (27.12, 01:38) board-governance-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations; срок: следующий цикл; проверка: файл в ir/.
   - срок: следующий цикл (investor-relations)
-  - файл: `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
-- [ ] cap-table-agent: Действие (26.12, 21:51) cap-table-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations; срок: следующий цикл; проверка: файл в ir/.
+  - файл: `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
+- [ ] cap-table-agent: Действие (27.12, 01:38) cap-table-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations; срок: следующий цикл; проверка: файл в ir/.
   - срок: следующий цикл (investor-relations)
-  - файл: `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
-- [ ] investor-reporting-agent: Действие (26.12, 21:51) investor-reporting-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations; срок: следующий цикл; проверка: файл в ir/.
+  - файл: `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- [ ] investor-reporting-agent: Действие (27.12, 01:38) investor-reporting-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations; срок: следующий цикл; проверка: файл в ir/.
   - срок: следующий цикл (investor-relations)
-  - файл: `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
+  - файл: `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`

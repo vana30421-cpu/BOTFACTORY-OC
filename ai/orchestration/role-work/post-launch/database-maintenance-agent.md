@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/database-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 138
+- Проверено строк: 339
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
-- `ai/rules/deadline-10min.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-25/engineering/qa-engineer.md`
-- `ai/work/2026-12-26/executive/legal-links.md`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/product/tools.md`
-- `runtime/tests/test_ai_mode_state.py`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-25/executive/cfo-agent.md`
+- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/research/ideation.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

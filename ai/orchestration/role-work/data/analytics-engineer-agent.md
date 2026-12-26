@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 262
+- Проверено строк: 96
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/legal/standards.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tasks/active/AUTO-executive.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/executive/cmo-agent.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/marketing/metrics.md`
+- `handbook/templates/department-template/automation.md`
+- `tasks/active/AUTO-strategy.md`
 
 ## Замечания
 - нет

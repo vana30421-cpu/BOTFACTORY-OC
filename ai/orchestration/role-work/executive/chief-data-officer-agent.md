@@ -2,25 +2,24 @@
 
 - Файл роли: `ai/agents/executive/chief-data-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 10
-- Проверено строк: 167
-- Найдено замечаний: 1
+- Проверено файлов: 9
+- Проверено строк: 171
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ux-research-agent.md`
-- `ai/memory/growth/stub-trend.json`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-25/customer-success/README.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `tools/next-fixes.cjs`
+- `ai/memory/knowledge-base.md`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-26/data/data-governance-agent.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `plans/from-buffy/rule-many-features.md`
 
 ## Замечания
-- ai/memory/growth/stub-trend.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/chief-data-officer-agent

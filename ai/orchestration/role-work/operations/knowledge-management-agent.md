@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/knowledge-management-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 9
-- Проверено строк: 177
+- Проверено строк: 328
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cycle-metric.md`
-- `ai/rules/anti-tupizm.md`
-- `ai/work/2026-12-23/ai-engineering/README.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
-- `handbook/departments/documentation/roles.md`
-- `handbook/departments/product/examples/README.md`
-- `runtime/companyos/providers/openai.py`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-26/executive/chief-security-officer-agent.md`
+- `handbook/departments/engineering/automation.md`
+- `handbook/departments/product/roles.md`
+- `runtime/tests/support.py`
 
 ## Замечания
 - нет

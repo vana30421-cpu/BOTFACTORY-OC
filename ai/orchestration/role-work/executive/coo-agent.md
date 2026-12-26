@@ -2,22 +2,21 @@
 
 - Файл роли: `ai/agents/executive/coo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 10
-- Проверено строк: 180
+- Проверено файлов: 9
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/button-smoke-agent.md`
-- `ai/memory/metrics/2026-12-18.md`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-26/data/data-governance-agent.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/from-buffy/night-20261219.md`
-- `tools/velocity.cjs`
+- `ai/memory/metrics/2026-12-23.md`
+- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/full-bot-audit.md`
 
 ## Замечания
 - нет

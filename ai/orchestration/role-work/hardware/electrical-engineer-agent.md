@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/hardware/electrical-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 493
+- Проверено строк: 419
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/casino-text-guard-agent.md`
-- `ai/orchestration/ai-operating-modes.md`
-- `ai/work/2026-12-22/qa/health-verifier-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-25/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/post-launch/release-management.md`
-- `runtime/companyos/cli.py`
+- `ai/orchestration/ceo-agent.md`
+- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-25/design/interaction-designer-agent.md`
+- `ai/work/2026-12-26/documentation/README.md`
+- `handbook/departments/devops/sops.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания
 - нет

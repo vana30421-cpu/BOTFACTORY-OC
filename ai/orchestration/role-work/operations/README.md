@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/operations/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 180
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/rules/README.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/customer-success/vip-care.md`
-- `ai/work/2026-12-25/devops/site-reliability-agent.md`
-- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/companyos/providers/_http.py`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-24/design/README.md`
+- `ai/work/2026-12-25/engineering/README.md`
+- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/product/requirements.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

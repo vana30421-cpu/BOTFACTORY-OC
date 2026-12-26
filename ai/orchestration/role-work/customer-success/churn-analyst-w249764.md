@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 186
+- Проверено строк: 493
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-24/ops/README.md`
-- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/departments/strategy/roles.md`
-- `starter-kits/marketplace/README.md`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/hardware/README.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/strategy/go-to-market-agent.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/governance/definition-of-done.md`
+- `starter-kits/saas/README.md`
 
 ## Замечания
 - нет

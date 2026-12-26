@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/qa/screen-live-verifier-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 146
+- Проверено строк: 237
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/ad-window-watchdog-agent.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `ai/work/2026-12-23/design/interaction-designer-agent.md`
-- `ai/work/2026-12-24/engineering/qa-engineer.md`
-- `ai/work/2026-12-25/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-26/legal/contract-agent.md`
-- `handbook/departments/finance/dashboards.md`
-- `handbook/departments/research/tools.md`
-- `scripts/miniapp_smoke.py`
+- `ai/rules/speed-x2-and-understanding.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/executive/README.md`
+- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-26/operations/README.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/departments/sales/methodology.md`
+- `starter-kits/climate-tech/README.md`
 
 ## Замечания
 - нет
