@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 9
-- Проверено строк: 195
+- Проверено строк: 227
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/orchestration/metrics-report.md`
-- `ai/work/2026-12-22/research/README.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/operations/tools.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
+- `ai/orchestration/owner-orders-weekly.md`
+- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-24/customer-success/README.md`
+- `ai/work/2026-12-25/data/README.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

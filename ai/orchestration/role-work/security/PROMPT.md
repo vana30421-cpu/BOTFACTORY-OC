@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 264
+- Проверено строк: 208
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/database-maintenance-agent.md`
-- `ai/rules/time-budget-3min.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `ai/work/2026-12-25/executive/cto-agent.md`
-- `handbook/departments/documentation/vision.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/rules/verify-before-report.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-25/executive/security-text-guard.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/product/playbooks.md`
+- `runtime/companyos/providers/openai.py`
 
 ## Замечания
 - нет

@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 8
-- Проверено строк: 220
+- Проверено строк: 193
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/bug-triage-agent.md`
-- `ai/rules/terms.md`
-- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-25/executive/coo-agent.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/product/checklists/README.md`
-- `runtime/companyos/orchestration/context.py`
+- `ai/rules/test-progon-creator2.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-25/executive/decision-office.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/product/metrics.md`
+- `runtime/companyos/providers/_http.py`
 
 ## Замечания
 - нет

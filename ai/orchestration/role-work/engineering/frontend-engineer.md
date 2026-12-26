@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/engineering/frontend-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 202
+- Проверено строк: 480
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/analytics-engineer-agent.md`
-- `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/investor-relations/README.md`
-- `ai/work/2026-12-23/product/README.md`
-- `ai/work/2026-12-24/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/investor-relations/tools.md`
-- `handbook/departments/strategy/standards.md`
-- `starter-kits/healthtech/workflows.md`
+- `ai/memory/growth/2026-12-18.md`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-23/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/governance/definition-of-done.md`
+- `starter-kits/research-lab/getting-started.md`
 
 ## Замечания
 - нет

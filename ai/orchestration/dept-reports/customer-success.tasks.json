@@ -1,11 +1,11 @@
 {
- "at": "2026-12-25T23:54+03:00",
+ "at": "2026-12-26T03:55+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 29,
- "roles_ok": 29,
- "found": 3,
- "files_changed": 29,
+ "roles": 30,
+ "roles_ok": 30,
+ "found": 1,
+ "files_changed": 30,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -44,7 +44,7 @@
    "owner": "customer-success/churn-analyst-w249749",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249749.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "customer-success/churn-analyst",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "customer-success/nps-runner-w249734",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/nps-runner-w249734.md"
   },
   {
@@ -128,6 +128,14 @@
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249755.md"
   },
   {
+   "title": "Роль customer-success/onboarding-coach-w249757: цикл выполнен",
+   "owner": "customer-success/onboarding-coach-w249757",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249757.md"
+  },
+  {
    "title": "Роль customer-success/onboarding-coach: цикл выполнен",
    "owner": "customer-success/onboarding-coach",
    "done_when": "замечания роли разобраны",
@@ -140,7 +148,7 @@
    "owner": "customer-success/renewal-expansion-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-expansion-agent.md"
   },
   {

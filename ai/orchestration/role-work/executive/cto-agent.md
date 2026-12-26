@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/cto-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 188
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/data-restore-agent.md`
-- `ai/memory/meetings/2026-12-19-company-meeting.md`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
-- `handbook/departments/ai-engineering/tools.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/playbooks/README.md`
-- `starter-kits/saas/workflows.md`
+- `ai/memory/meetings/README.md`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-23/sales/account-executive-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/dashboards.md`
+- `handbook/departments/marketing/playbooks.md`
+- `handbook/playbooks/validating-an-idea.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 439
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/research/mission.md`
-- `runtime/tests/test_orchestrator.py`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `handbook/departments/finance/examples/budget-variance-example.md`
+- `handbook/departments/research/sops.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - нет

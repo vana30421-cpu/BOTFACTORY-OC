@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 8
-- Проверено строк: 206
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/post-launch/review-process.md`
-- `plans/full-bot-audit.md`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-24/devops/data-restore-agent.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `runtime/companyos/memory/__init__.py`
 
 ## Замечания
 - нет

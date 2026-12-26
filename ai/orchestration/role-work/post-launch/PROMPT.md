@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/post-launch/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 182
+- Проверено строк: 116
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/invoice-expiry-watchdog-agent.md`
-- `ai/rules/balance-check.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-25/design/ux-research-agent.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/post-launch/hotfix-policy.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `tools/db-backup.cjs`
+- `ai/rules/balances-refresh.md`
+- `ai/work/2026-12-23/ai-engineering/README.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-25/devops/README.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `plans/from-buffy/night-2026-12-20.md`
+- `tools/next-fixes.cjs`
 
 ## Замечания
 - нет

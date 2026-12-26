@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 8
-- Проверено строк: 253
+- Проверено строк: 340
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/api-compatibility-agent.md`
-- `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/engineering/cloud-engineer.md`
-- `ai/work/2026-12-25/executive/cmo-agent.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/product/automation.md`
-- `runtime/companyos/orchestration/aggregator.py`
+- `ai/rules/terms.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `handbook/departments/engineering/agents.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
 - нет

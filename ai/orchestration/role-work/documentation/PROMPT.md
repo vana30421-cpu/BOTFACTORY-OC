@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 111
+- Проверено строк: 107
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter-w249722.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/strategy/README.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/departments/strategy/go-to-market.md`
-- `starter-kits/fintech/agents.md`
+- `ai/memory/decision-memory.md`
+- `ai/work/2026-12-22/hardware/README.md`
+- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-24/research/README.md`
+- `findings/findings.md`
+- `handbook/departments/investor-relations/roles.md`
+- `handbook/departments/strategy/roles.md`
+- `starter-kits/healthtech/workflows.md`
 
 ## Замечания
 - нет

@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/devops/cicd-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 168
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-health-agent.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/executive/decision-office.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/departments/security/vision.md`
-- `starter-kits/embedded/README.md`
+- `ai/agents/customer-success/customer-onboarding-agent.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
+- `handbook/departments/strategy/go-to-market.md`
+- `starter-kits/fintech/standards.md`
 
 ## Замечания
 - нет

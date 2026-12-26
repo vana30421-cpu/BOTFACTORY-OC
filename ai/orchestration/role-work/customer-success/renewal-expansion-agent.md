@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 9
-- Проверено строк: 729
-- Найдено замечаний: 1
+- Проверено строк: 138
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/marketing/README.md`
-- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `scripts/role_cycle.py`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `handbook/departments/hardware/organization.md`
+- `handbook/departments/sales/roles.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: customer-success/renewal-expansion-agent

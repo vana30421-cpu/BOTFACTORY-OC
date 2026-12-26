@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 9
-- Проверено строк: 275
+- Проверено строк: 192
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/devops/cron-ops-agent.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/operations/vendor-management-agent.md`
-- `handbook/departments/finance/principles.md`
-- `handbook/departments/research/tools.md`
-- `scripts/check-links.py`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/executive/cro-agent.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/sales/examples/discovery-notes-example.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
 - нет

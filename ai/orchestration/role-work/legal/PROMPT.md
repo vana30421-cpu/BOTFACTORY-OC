@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 9
-- Проверено строк: 247
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/README.md`
-- `ai/orchestration/fon-15min.md`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/data/organization.md`
-- `handbook/departments/operations/quality-gates.md`
-- `handbook/templates/department-template/vision.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/orchestration/goal-keeper.md`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/post-launch/README.md`
+- `handbook/templates/documents/one-pager.md`
+- `tools/check-casino-games.cjs`
 
 ## Замечания
 - нет

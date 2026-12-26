@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
 - Проверено файлов: 9
-- Проверено строк: 226
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/platform-engineer-agent.md`
-- `ai/memory/meetings/README.md`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/memory/metrics/2026-12-22.md`
+- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/marketing/psychology.md`
+- `handbook/templates/README.md`
+- `tasks/active/AUTO-investor-relations.md`
 
 ## Замечания
 - нет

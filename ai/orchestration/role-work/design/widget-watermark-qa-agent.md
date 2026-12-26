@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
 - Проверено файлов: 9
-- Проверено строк: 116
+- Проверено строк: 152
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/marketing/2026-12-25.md`
-- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
-- `handbook/departments/hr/metrics.md`
-- `handbook/departments/security/principles.md`
-- `starter-kits/drone/getting-started.md`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/memory/README.md`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-25/research/problem-discovery-agent.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/strategy/agents.md`
+- `starter-kits/enterprise-b2b/README.md`
 
 ## Замечания
 - нет

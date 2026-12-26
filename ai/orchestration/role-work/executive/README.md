@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/executive/README.md`
 - Строк в роли: 83
 - Проверено файлов: 9
-- Проверено строк: 178
-- Найдено замечаний: 0
+- Проверено строк: 168
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/growth/2026-12-25.md`
-- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-23/qa/README.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/governance/definition-of-done.md`
-- `starter-kits/research-lab/README.md`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/operations/README.md`
+- `ai/work/2026-12-23/qa/health-verifier-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `handbook/departments/ai-engineering/prompt-engineering.md`
+- `handbook/departments/legal/templates/README.md`
+- `handbook/guides/okrs.md`
+- `starter-kits/saas/standards.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/README

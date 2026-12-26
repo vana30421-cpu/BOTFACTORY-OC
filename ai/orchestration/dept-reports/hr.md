@@ -1,15 +1,15 @@
 # Отчёт департамента hr
 
-- Время (МСК): 2026-12-25 23:54
+- Время (МСК): 2026-12-26 03:55
 - Роль-файлов: 6
 - Ролей OK: 6/6
 - Проверено файлов: 54
-- Проверено строк: 1175
-- Замечаний: 1
+- Проверено строк: 1188
+- Замечаний: 0
 - Артефактов ролей: 6
 
 ## Роли
-- PROMPT: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/hr/PROMPT.md`
+- PROMPT: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/hr/PROMPT.md`
 - README: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/hr/README.md`
 - culture-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/hr/culture-agent.md`
 - onboarding-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/hr/onboarding-agent.md`
@@ -17,4 +17,4 @@
 - recruiting-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/hr/recruiting-agent.md`
 
 ## Итог цикла
-Департамент hr: отработало ролей 6/6, проверено файлов 54, замечаний 1.
+Департамент hr: отработало ролей 6/6, проверено файлов 54, замечаний 0.

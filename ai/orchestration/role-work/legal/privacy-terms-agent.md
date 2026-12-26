@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/legal/privacy-terms-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 211
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-legal-officer-agent.md`
-- `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/operations/templates/README.md`
-- `handbook/templates/documents/dpa.md`
-- `tasks/active/T-012-tri-integracii-zarabotok.md`
+- `ai/orchestration/metrics-report.md`
+- `ai/work/2026-12-22/research/market-research-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-25/customer-success/vip-care.md`
+- `handbook/departments/design/README.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `handbook/templates/documents/rfc.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет

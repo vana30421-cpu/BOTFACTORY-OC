@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/legal/README.md`
 - Строк в роли: 16
 - Проверено файлов: 9
-- Проверено строк: 158
+- Проверено строк: 202
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/orchestration/goal-keeper.md`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
-- `handbook/departments/data/playbooks.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/templates/department-template/workflows.md`
-- `tasks/active/T-007-casino28-duckydice-batch2.md`
+- `ai/orchestration/knowledge-manager.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/post-launch/agents.md`
+- `handbook/templates/documents/prd.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
 - нет

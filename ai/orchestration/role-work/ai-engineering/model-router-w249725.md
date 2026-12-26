@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 9
-- Проверено строк: 144
+- Проверено строк: 417
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `ai/work/2026-12-25/investor-relations/board-governance-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/research/dashboards.md`
-- `runtime/tests/test_ai_mode_state.py`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/data/data-governance-agent.md`
+- `ai/work/2026-12-23/engineering/performance-engineer.md`
+- `ai/work/2026-12-24/finance/financial-planning-agent.md`
+- `ai/work/2026-12-25/legal/ip-patent-agent.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/research/playbooks.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

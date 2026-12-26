@@ -1,10 +1,10 @@
 {
- "at": "2026-12-25T23:54+03:00",
+ "at": "2026-12-26T03:55+03:00",
  "department": "ops",
  "ok": true,
  "roles": 4,
  "roles_ok": 4,
- "found": 0,
+ "found": 1,
  "files_changed": 4,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "ops/cost-watch-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ops/cost-watch-agent.md"
   },
   {

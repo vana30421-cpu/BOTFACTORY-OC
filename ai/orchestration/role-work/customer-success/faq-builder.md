@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 264
+- Проверено строк: 320
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/ops/cost-watch-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/research/workflows.md`
-- `scripts/check_real_work.py`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/sales/methodology.md`
+- `scripts/speed_audit.py`
 
 ## Замечания
 - нет

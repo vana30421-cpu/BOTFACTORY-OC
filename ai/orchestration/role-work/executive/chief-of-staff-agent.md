@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 9
-- Проверено строк: 244
-- Найдено замечаний: 1
+- Проверено строк: 114
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/legal/roles.md`
-- `handbook/governance/request-execution-standard.md`
-- `starter-kits/robotics/agents.md`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/operations/self-improvement-agent.md`
+- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `handbook/departments/ai-engineering/templates/README.md`
+- `handbook/departments/marketing/automation.md`
+- `handbook/playbooks/fundraising.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/chief-of-staff-agent

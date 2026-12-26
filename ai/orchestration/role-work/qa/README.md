@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/qa/README.md`
 - Строк в роли: 5
 - Проверено файлов: 8
-- Проверено строк: 120
-- Найдено замечаний: 1
+- Проверено строк: 320
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/customer-success/feedback-digester.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/engineering/database-engineer.md`
-- `handbook/departments/devops/sops.md`
-- `handbook/departments/post-launch/roles.md`
-- `plans/queue-1920.md`
+- `ai/rules/push-posle-rebase.md`
+- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-25/engineering/qa-engineer.md`
+- `handbook/departments/documentation/agents.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `runtime/companyos/memory/filestore.py`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: qa/README

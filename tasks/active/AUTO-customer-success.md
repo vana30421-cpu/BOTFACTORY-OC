@@ -1,83 +1,86 @@
-# AUTO customer-success — задачи на 25.12.2026 23:54 МСК
+# AUTO customer-success — задачи на 26.12.2026 03:55 МСК
 
-- [ ] churn-analyst-w249721: Действие (25.12, 23:54) churn-analyst-w249721: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+- [ ] churn-analyst-w249721: Действие (26.12, 03:55) churn-analyst-w249721: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
-- [ ] churn-analyst-w249722: Действие (25.12, 23:54) churn-analyst-w249722: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- [ ] churn-analyst-w249722: Действие (26.12, 03:55) churn-analyst-w249722: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
-- [ ] churn-analyst-w249749: Действие (25.12, 23:54) churn-analyst-w249749: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
+- [ ] churn-analyst-w249749: Действие (26.12, 03:55) churn-analyst-w249749: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- [ ] churn-analyst: Действие (25.12, 23:54) churn-analyst: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- [ ] churn-analyst: Действие (26.12, 03:55) churn-analyst: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/churn-analyst.md`
-- [ ] customer-health-agent: Действие (25.12, 23:54) customer-health-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- [ ] customer-health-agent: Действие (26.12, 03:55) customer-health-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/customer-health-agent.md`
-- [ ] customer-onboarding-agent: Действие (25.12, 23:54) customer-onboarding-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- [ ] customer-onboarding-agent: Действие (26.12, 03:55) customer-onboarding-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
-- [ ] faq-builder: Действие (25.12, 23:54) faq-builder: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
+- [ ] faq-builder: Действие (26.12, 03:55) faq-builder: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/faq-builder.md`
-- [ ] feedback-digester-w249743: Действие (25.12, 23:54) feedback-digester-w249743: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/faq-builder.md`
+- [ ] feedback-digester-w249743: Действие (26.12, 03:55) feedback-digester-w249743: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
-- [ ] feedback-digester: Действие (25.12, 23:54) feedback-digester: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- [ ] feedback-digester: Действие (26.12, 03:55) feedback-digester: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- [ ] nps-runner-w249734: Действие (25.12, 23:54) nps-runner-w249734: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/feedback-digester.md`
+- [ ] nps-runner-w249734: Действие (26.12, 03:55) nps-runner-w249734: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- [ ] nps-runner-w249741: Действие (25.12, 23:54) nps-runner-w249741: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- [ ] nps-runner-w249741: Действие (26.12, 03:55) nps-runner-w249741: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/nps-runner-w249741.md`
-- [ ] nps-runner: Действие (25.12, 23:54) nps-runner: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
+- [ ] nps-runner: Действие (26.12, 03:55) nps-runner: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/nps-runner.md`
-- [ ] onboarding-coach-w249755: Действие (25.12, 23:54) onboarding-coach-w249755: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/nps-runner.md`
+- [ ] onboarding-coach-w249755: Действие (26.12, 03:55) onboarding-coach-w249755: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
-- [ ] onboarding-coach: Действие (25.12, 23:54) onboarding-coach: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
+- [ ] onboarding-coach-w249757: Действие (26.12, 03:55) onboarding-coach-w249757: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/onboarding-coach.md`
-- [ ] renewal-expansion-agent: Действие (25.12, 23:54) renewal-expansion-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
+- [ ] onboarding-coach: Действие (26.12, 03:55) onboarding-coach: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
-- [ ] renewal-hunter-w249722: Действие (25.12, 23:54) renewal-hunter-w249722: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- [ ] renewal-expansion-agent: Действие (26.12, 03:55) renewal-expansion-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
-- [ ] renewal-hunter-w249729: Действие (25.12, 23:54) renewal-hunter-w249729: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
+- [ ] renewal-hunter-w249722: Действие (26.12, 03:55) renewal-hunter-w249722: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
-- [ ] renewal-hunter-w249737: Действие (25.12, 23:54) renewal-hunter-w249737: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- [ ] renewal-hunter-w249729: Действие (26.12, 03:55) renewal-hunter-w249729: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
-- [ ] renewal-hunter-w249740: Действие (25.12, 23:54) renewal-hunter-w249740: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
+- [ ] renewal-hunter-w249737: Действие (26.12, 03:55) renewal-hunter-w249737: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
-- [ ] renewal-hunter: Действие (25.12, 23:54) renewal-hunter: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/renewal-hunter-w249737.md`
+- [ ] renewal-hunter-w249740: Действие (26.12, 03:55) renewal-hunter-w249740: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/renewal-hunter.md`
-- [ ] support-agent: Действие (25.12, 23:54) support-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
+- [ ] renewal-hunter: Действие (26.12, 03:55) renewal-hunter: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/support-agent.md`
-- [ ] ticket-triage-w249725: Действие (25.12, 23:54) ticket-triage-w249725: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/renewal-hunter.md`
+- [ ] support-agent: Действие (26.12, 03:55) support-agent: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
-- [ ] ticket-triage-w249731: Действие (25.12, 23:54) ticket-triage-w249731: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/support-agent.md`
+- [ ] ticket-triage-w249725: Действие (26.12, 03:55) ticket-triage-w249725: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
-- [ ] ticket-triage: Действие (25.12, 23:54) ticket-triage: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
+- [ ] ticket-triage-w249731: Действие (26.12, 03:55) ticket-triage-w249731: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- [ ] vip-care-w249745: Действие (25.12, 23:54) vip-care-w249745: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
+- [ ] ticket-triage: Действие (26.12, 03:55) ticket-triage: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
-- [ ] vip-care-w249752: Действие (25.12, 23:54) vip-care-w249752: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/ticket-triage.md`
+- [ ] vip-care-w249745: Действие (26.12, 03:55) vip-care-w249745: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- [ ] vip-care: Действие (25.12, 23:54) vip-care: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - файл: `ai/work/2026-12-26/customer-success/vip-care-w249745.md`
+- [ ] vip-care-w249752: Действие (26.12, 03:55) vip-care-w249752: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
   - срок: следующий цикл (customer-success)
-  - файл: `ai/work/2026-12-25/customer-success/vip-care.md`
+  - файл: `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
+- [ ] vip-care: Действие (26.12, 03:55) vip-care: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.
+  - срок: следующий цикл (customer-success)
+  - файл: `ai/work/2026-12-26/customer-success/vip-care.md`

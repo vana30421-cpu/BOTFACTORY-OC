@@ -3,19 +3,19 @@
 - Файл роли: `ai/agents/strategy/README.md`
 - Строк в роли: 16
 - Проверено файлов: 8
-- Проверено строк: 182
+- Проверено строк: 237
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/executive/MAIN-20.md`
-- `ai/work/2026-12-25/finance/accounting-agent.md`
-- `handbook/departments/engineering/checklists/pr-checklist.md`
-- `handbook/departments/product/organization.md`
-- `runtime/companyos/providers/_http.py`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/product/standards.md`
+- `runtime/companyos/tools/__init__.py`
 
 ## Замечания
 - нет

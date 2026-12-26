@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 9
-- Проверено строк: 369
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-scientist-agent.md`
-- `ai/memory/growth/2026-12-19.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-23/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/legal/README.md`
-- `handbook/departments/strategy/tools.md`
-- `starter-kits/iot/getting-started.md`
+- `ai/memory/growth/2026-12-20-2255.md`
+- `ai/work/2026-12-22/legal/contract-agent.md`
+- `ai/work/2026-12-23/product/product-manager.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/governance/founder-report-template.md`
+- `starter-kits/robotics/README.md`
 
 ## Замечания
 - нет

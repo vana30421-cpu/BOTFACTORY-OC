@@ -1,22 +1,22 @@
 # Роль: customer-success/vip-care
 
 - Файл роли: `ai/agents/customer-success/vip-care.md`
-- Строк в роли: 7
+- Строк в роли: 8
 - Проверено файлов: 9
-- Проверено строк: 141
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-25/product/earnings-report-worker.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/sales/sops.md`
-- `starter-kits/climate-tech/README.md`
+- `ai/agents/ai-engineering/eval-runner.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/qa/README.md`
+- `handbook/departments/hr/README.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `starter-kits/developer-tools/standards.md`
 
 ## Замечания
 - нет

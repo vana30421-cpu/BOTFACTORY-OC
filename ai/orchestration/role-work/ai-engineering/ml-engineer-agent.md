@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
 - Проверено файлов: 9
-- Проверено строк: 342
+- Проверено строк: 301
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-check.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/data/README.md`
-- `ai/work/2026-12-23/engineering/cloud-engineer.md`
-- `ai/work/2026-12-24/executive/legal-links.md`
-- `ai/work/2026-12-25/investor-relations/README.md`
-- `handbook/departments/engineering/roles.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `runtime/tests/test_agent_map.py`
+- `.github/workflows/creator2-hourly-summary.yml`
+- `ai/agents/qa/health-verifier-agent.md`
+- `ai/work/2026-12-22/data/data-engineer-agent.md`
+- `ai/work/2026-12-23/engineering/mobile-engineer.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `handbook/departments/engineering/vision.md`
+- `handbook/departments/research/organization.md`
+- `runtime/tests/test_reviewer.py`
 
 ## Замечания
 - нет

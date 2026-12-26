@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249743.md`
 - Строк в роли: 7
 - Проверено файлов: 9
-- Проверено строк: 190
+- Проверено строк: 494
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/sales/README.md`
-- `scripts/dept_parallel.py`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `ai/work/2026-12-23/executive/decision-office.md`
+- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/sales/metrics.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
 - нет

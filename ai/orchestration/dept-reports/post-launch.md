@@ -1,11 +1,11 @@
 # Отчёт департамента post-launch
 
-- Время (МСК): 2026-12-25 23:54
+- Время (МСК): 2026-12-26 03:55
 - Роль-файлов: 15
 - Ролей OK: 15/15
-- Проверено файлов: 135
-- Проверено строк: 2743
-- Замечаний: 1
+- Проверено файлов: 132
+- Проверено строк: 2454
+- Замечаний: 0
 - Артефактов ролей: 15
 
 ## Роли
@@ -20,10 +20,10 @@
 - documentation-maintenance-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
 - infrastructure-health-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/post-launch/infrastructure-health-agent.md`
 - maintenance-manager: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/post-launch/maintenance-manager.md`
-- performance-monitoring-agent: OK, файлов 9, замечаний 1 — `ai/orchestration/role-work/post-launch/performance-monitoring-agent.md`
-- regression-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/post-launch/regression-agent.md`
-- security-patch-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
-- technical-debt-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
+- performance-monitoring-agent: OK, файлов 9, замечаний 0 — `ai/orchestration/role-work/post-launch/performance-monitoring-agent.md`
+- regression-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/regression-agent.md`
+- security-patch-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
+- technical-debt-agent: OK, файлов 8, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
 
 ## Итог цикла
-Департамент post-launch: отработало ролей 15/15, проверено файлов 135, замечаний 1.
+Департамент post-launch: отработало ролей 15/15, проверено файлов 132, замечаний 0.

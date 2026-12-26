@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 9
-- Проверено строк: 99
+- Проверено строк: 190
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/research/problem-discovery-agent.md`
-- `handbook/departments/hr/roles.md`
-- `handbook/departments/security/tools.md`
-- `starter-kits/edtech/workflows.md`
+- `ai/agents/customer-success/customer-health-agent.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/executive/release-gate.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
 - нет

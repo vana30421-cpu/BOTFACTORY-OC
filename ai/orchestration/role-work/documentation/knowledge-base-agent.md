@@ -3,20 +3,20 @@
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 9
-- Проверено строк: 88
+- Проверено строк: 128
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter-w249740.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/strategy/fundraising-agent.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/departments/strategy/metrics.md`
-- `starter-kits/fintech/workflows.md`
+- `ai/memory/department-memory.md`
+- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `handbook/company/mission.md`
+- `handbook/departments/investor-relations/templates/README.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
 - нет
