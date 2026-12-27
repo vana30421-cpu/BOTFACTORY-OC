@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 159
-- Найдено замечаний: 1
+- Проверено файлов: 11
+- Проверено строк: 150
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/research/competitor-analysis-agent.md`
-- `handbook/departments/investor-relations/README.md`
-- `handbook/departments/strategy/organization.md`
-- `starter-kits/iot/agents.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-22/dev/README.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-25/product/user-story-agent.md`
+- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `tasks/active/AUTO-legal.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/model-router

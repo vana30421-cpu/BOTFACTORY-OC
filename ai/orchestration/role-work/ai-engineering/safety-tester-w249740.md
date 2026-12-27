@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 192
+- Проверено файлов: 11
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/devops/release-engineer-agent.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-24/ops/README.md`
-- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/security/security-architect-agent.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/departments/strategy/unit-economics.md`
-- `starter-kits/research-lab/standards.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/devops/site-reliability-agent.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/marketing/decision-frameworks.md`
+- `handbook/templates/department-template/automation.md`
+- `tasks/active/T-002-creator-earn-fixes.md`
 
 ## Замечания
 - нет

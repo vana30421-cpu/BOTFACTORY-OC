@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/design/rich-ui-auditor-agent.md`
 - Строк в роли: 63
-- Проверено файлов: 10
-- Проверено строк: 146
-- Найдено замечаний: 1
+- Проверено файлов: 11
+- Проверено строк: 197
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/PROMPT.md`
-- `ai/memory/ai-task-queue.template.json`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/marketing/tools.md`
-- `handbook/templates/department-template/roles.md`
-- `tasks/active/T-012-tri-integracii-zarabotok.md`
+- `ai/agents/customer-success/README.md`
+- `ai/memory/brain/README.md`
+- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-23/post-launch/regression-agent.md`
+- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `plans/from-buffy/full-bot-audit.md`
+- `tools/subs-report.cjs`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: design/rich-ui-auditor-agent

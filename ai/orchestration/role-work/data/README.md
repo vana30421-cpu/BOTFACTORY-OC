@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
-- Проверено файлов: 10
-- Проверено строк: 117
+- Проверено файлов: 11
+- Проверено строк: 143
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-23/operations/project-management-agent.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/templates/department-template/agents.md`
-- `tasks/active/AUTO-security.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/ops/cost-watch-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/operations/workflows.md`
+- `handbook/workflows/README.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

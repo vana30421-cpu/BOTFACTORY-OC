@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249729.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 134
+- Проверено файлов: 11
+- Проверено строк: 315
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249752.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/legal/standards.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `tasks/active/AUTO-hr.md`
+- `ai/agents/ai-engineering/data-labeler.md`
+- `ai/audits/2026-12-18-night-batch4.md`
+- `ai/work/2026-12-22/executive/README.md`
+- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
+- `handbook/departments/customer-success/roles.md`
+- `handbook/departments/operations/mission.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

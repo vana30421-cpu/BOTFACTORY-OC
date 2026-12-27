@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
-- Проверено файлов: 10
-- Проверено строк: 191
+- Проверено файлов: 11
+- Проверено строк: 130
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/research/market-research-agent.md`
-- `handbook/departments/investor-relations/agents.md`
-- `handbook/departments/strategy/pitching.md`
-- `starter-kits/iot/getting-started.md`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/executive/decision-office.md`
+- `ai/work/2026-12-24/operations/process-optimization-agent.md`
+- `ai/work/2026-12-25/qa/README.md`
+- `ai/work/2026-12-26/security/penetration-testing-agent.md`
+- `handbook/departments/ai-engineering/automation.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/playbooks/hiring-an-engineer.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

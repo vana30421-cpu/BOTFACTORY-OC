@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T01:38+03:00",
+ "at": "2026-12-27T04:55+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 17,
  "roles_ok": 17,
- "found": 4,
+ "found": 5,
  "files_changed": 17,
  "tasks": [
   {
@@ -44,7 +44,7 @@
    "owner": "engineering/casino-text-guard-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/casino-text-guard-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "engineering/qa-buttons-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/qa-buttons-agent.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "engineering/qa-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/qa-engineer.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/refactoring-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/refactoring-agent.md"
   },
   {
@@ -132,7 +132,7 @@
    "owner": "engineering/software-architect",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/software-architect.md"
   },
   {

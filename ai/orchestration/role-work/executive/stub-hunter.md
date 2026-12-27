@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/executive/stub-hunter.md`
 - Строк в роли: 10
-- Проверено файлов: 9
-- Проверено строк: 259
+- Проверено файлов: 10
+- Проверено строк: 372
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/speed-agent.md`
-- `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-26/devops/button-smoke-agent.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/post-launch/release-management.md`
-- `runtime/companyos/errors.py`
+- `ai/memory/request-ledger.schema.json`
+- `ai/work/2026-12-22/qa/README.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-25/data/data-scientist-agent.md`
+- `ai/work/2026-12-26/devops/speed-agent.md`
+- `ai/work/2026-12-27/executive/MAIN-20.md`
+- `handbook/departments/documentation/standards.md`
+- `handbook/departments/product/playbooks.md`
+- `runtime/companyos/tools/policy.py`
 
 ## Замечания
 - нет

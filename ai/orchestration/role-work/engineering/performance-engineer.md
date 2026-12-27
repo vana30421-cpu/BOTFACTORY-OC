@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 424
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-governance-agent.md`
-- `ai/memory/growth/2026-12-23.md`
-- `ai/work/2026-12-22/operations/project-management-agent.md`
-- `ai/work/2026-12-23/sales/README.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `plans/from-buffy/creator-test-analysis.md`
-- `tools/speed-log.cjs`
+- `ai/memory/growth/README.md`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-26/data/README.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/post-launch/support.md`
+- `runtime/companyos/observability/__init__.py`
 
 ## Замечания
 - нет

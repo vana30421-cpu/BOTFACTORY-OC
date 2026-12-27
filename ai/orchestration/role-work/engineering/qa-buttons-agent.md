@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 10
-- Проверено строк: 232
-- Найдено замечаний: 0
+- Проверено строк: 320
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-scientist-agent.md`
-- `ai/memory/growth/2026-12-27.md`
-- `ai/work/2026-12-22/operations/self-improvement-agent.md`
-- `ai/work/2026-12-23/sales/account-executive-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `plans/from-buffy/full-bot-audit.md`
-- `tools/stub-trend.cjs`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/ops/README.md`
+- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst.md`
+- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `runtime/companyos/observability/trace.py`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/qa-buttons-agent

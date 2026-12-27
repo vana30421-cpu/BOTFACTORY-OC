@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/design/inline-to-text-ui-agent.md`
 - Строк в роли: 64
-- Проверено файлов: 10
-- Проверено строк: 160
-- Найдено замечаний: 0
+- Проверено файлов: 11
+- Проверено строк: 233
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249729.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/executive/release-gate.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/marketing/roles.md`
-- `handbook/templates/department-template/playbooks.md`
-- `tasks/active/T-007-casino28-duckydice-batch2.md`
+- `ai/agents/ai-engineering/safety-tester-w249737.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/finance/README.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/from-buffy/creator-improvements.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/inline-to-text-ui-agent

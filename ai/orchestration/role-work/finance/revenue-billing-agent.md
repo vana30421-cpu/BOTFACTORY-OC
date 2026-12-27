@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/finance/revenue-billing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 328
+- Проверено файлов: 10
+- Проверено строк: 346
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/technical-writer-agent.md`
-- `ai/memory/user-memory.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-25/data/data-scientist-agent.md`
-- `ai/work/2026-12-26/devops/release-gate-agent.md`
-- `handbook/departments/devops/playbooks.md`
-- `handbook/departments/post-launch/support.md`
-- `runtime/companyos/memory/store.py`
+- `ai/orchestration/README.md`
+- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-26/engineering/README.md`
+- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/product/sops.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

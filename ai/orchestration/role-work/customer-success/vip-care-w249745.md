@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care-w249745.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 185
+- Проверено файлов: 11
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249725.md`
-- `ai/audits/2026-12-18-redesign-audit.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/qa/health-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `handbook/standards/README.md`
-- `tasks/active/AUTO-qa.md`
+- `ai/agents/ai-engineering/model-router-w249769.md`
+- `ai/audits/2026-12-18-redesign-ui-full.md`
+- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/operations/templates/README.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/operations/process-optimization-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 242
+- Проверено файлов: 10
+- Проверено строк: 128
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/decision-office.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-24/design/interaction-designer-agent.md`
-- `ai/work/2026-12-25/engineering/cloud-engineer.md`
-- `ai/work/2026-12-26/executive/cmo-agent.md`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/product/sops.md`
-- `runtime/tests/test_agent_map.py`
+- `ai/rules/backup-rotation.md`
+- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-24/design/ux-research-agent.md`
+- `ai/work/2026-12-25/engineering/qa-engineer.md`
+- `ai/work/2026-12-26/executive/security-text-guard.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/sales/agents.md`
+- `starter-kits/README.md`
 
 ## Замечания
 - нет

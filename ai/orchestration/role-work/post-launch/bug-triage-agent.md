@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/bug-triage-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 303
+- Проверено файлов: 10
+- Проверено строк: 99
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/README.md`
-- `ai/rules/creator-24-7-verification.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-25/executive/MAIN-20.md`
-- `ai/work/2026-12-26/finance/accounting-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/rules/deadline-10min.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/devops/release-engineer-agent.md`
+- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-27/operations/README.md`
+- `handbook/departments/finance/sops.md`
+- `handbook/departments/sales/playbooks.md`
+- `starter-kits/consumer-app/agents.md`
 
 ## Замечания
 - нет

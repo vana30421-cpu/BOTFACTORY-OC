@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 160
+- Проверено файлов: 10
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/brand-communications-agent.md`
-- `ai/rules/speed-50.md`
-- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-24/engineering/refactoring-agent.md`
-- `ai/work/2026-12-25/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-26/marketing/README.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `starter-kits/ai-startup/README.md`
+- `ai/rules/speed-plus-10-percent-hourly.md`
+- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-24/executive/README.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/operations/process-optimization-agent.md`
+- `ai/work/2026-12-27/product/customer-journey-agent.md`
+- `handbook/departments/hr/README.md`
+- `handbook/departments/security/sops.md`
+- `starter-kits/enterprise-b2b/standards.md`
 
 ## Замечания
 - нет

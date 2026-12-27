@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/security/README.md`
 - Строк в роли: 16
-- Проверено файлов: 9
-- Проверено строк: 113
+- Проверено файлов: 10
+- Проверено строк: 115
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/documentation/README.md`
-- `ai/work/2026-12-24/executive/security-text-guard.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/departments/security/checklists/security-review-checklist.md`
-- `starter-kits/drone/workflows.md`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/finance/financial-planning-agent.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `starter-kits/marketplace/getting-started.md`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
-- Проверено файлов: 9
-- Проверено строк: 248
+- Проверено файлов: 10
+- Проверено строк: 222
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cto-agent.md`
-- `ai/rules/autonomous-15min-big-tasks.md`
-- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-24/design/design-system-agent.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `ai/work/2026-12-26/executive/chief-scientist-agent.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/product/roadmap.md`
-- `runtime/tests/__init__.py`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-25/engineering/performance-engineer.md`
+- `ai/work/2026-12-26/executive/legal-links.md`
+- `ai/work/2026-12-27/investor-relations/README.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/research/workflows.md`
+- `scripts/speed_audit.py`
 
 ## Замечания
 - нет

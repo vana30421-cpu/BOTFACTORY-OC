@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/infrastructure-health-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 479
+- Проверено файлов: 10
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/hardware-test-agent.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-26/growth/README.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/research/mission.md`
-- `scripts/ai_mode_cycle.py`
+- `ai/rules/finish-tasks-yourself.md`
+- `ai/work/2026-12-23/customer-success/nps-runner.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `ai/work/2026-12-25/executive/cpo-agent.md`
+- `ai/work/2026-12-26/hr/onboarding-agent.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/sales/sops.md`
+- `starter-kits/developer-tools/getting-started.md`
 
 ## Замечания
 - нет

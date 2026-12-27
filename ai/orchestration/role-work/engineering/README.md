@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/README.md`
 - Строк в роли: 22
 - Проверено файлов: 10
-- Проверено строк: 137
+- Проверено строк: 394
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249725.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
-- `handbook/departments/data/quality-gates.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `plans/from-buffy/autonomous-queue.md`
-- `tools/leak-scan.cjs`
+- `ai/agents/customer-success/ticket-triage-w249731.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/marketing/seo-agent.md`
+- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `runtime/companyos/errors.py`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/backend-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 308
+- Проверено строк: 109
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage.md`
-- `ai/memory/growth/2026-12-19.md`
-- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `tools/log-deploy.sh`
+- `ai/memory/growth/2026-12-20-2255.md`
+- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/customer-success/support-agent.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/post-launch/release-management.md`
+- `runtime/companyos/memory/__init__.py`
 
 ## Замечания
 - нет

@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
-- Проверено файлов: 9
-- Проверено строк: 286
+- Проверено файлов: 10
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
-- `handbook/departments/devops/dashboards.md`
-- `handbook/departments/post-launch/review-process.md`
-- `runtime/companyos/ids.py`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/executive/README.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/product/principles.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

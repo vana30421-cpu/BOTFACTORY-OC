@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/qa/label-collision-checker-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 9
-- Проверено строк: 152
+- Проверено файлов: 10
+- Проверено строк: 107
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/speed-x1-5-cloud.md`
-- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-24/executive/MAIN-20.md`
-- `ai/work/2026-12-25/hardware/README.md`
-- `ai/work/2026-12-26/marketing/seo-agent.md`
-- `handbook/departments/finance/quality-gates.md`
-- `handbook/departments/sales/examples/objection-handling-example.md`
-- `starter-kits/ai-startup/workflows.md`
+- `ai/rules/speed-x2-and-understanding.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `ai/work/2026-12-25/hr/onboarding-agent.md`
+- `ai/work/2026-12-26/operations/vendor-management-agent.md`
+- `ai/work/2026-12-27/product/feature-prioritization-agent.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/departments/security/vision.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
 - нет

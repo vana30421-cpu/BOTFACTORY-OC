@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/security-patch-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 199
+- Проверено файлов: 10
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
-- `ai/rules/kanban-v-realnom-vremeni.md`
-- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- `handbook/departments/engineering/sops.md`
-- `handbook/departments/research/principles.md`
-- `scripts/check-links.py`
+- `ai/rules/kanopy-deploy.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/engineering/README.md`
+- `ai/work/2026-12-25/executive/decision-office.md`
+- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-27/ops/cost-watch-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/sales/vision.md`
+- `starter-kits/drone/agents.md`
 
 ## Замечания
 - нет

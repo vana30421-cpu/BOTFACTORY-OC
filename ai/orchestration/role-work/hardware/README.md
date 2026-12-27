@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
-- Проверено файлов: 9
-- Проверено строк: 168
+- Проверено файлов: 10
+- Проверено строк: 248
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/backend-engineer.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/customer-success/README.md`
-- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `runtime/companyos/orchestration/__init__.py`
+- `ai/orchestration/ceo-agent.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-26/engineering/cloud-engineer.md`
+- `ai/work/2026-12-27/executive/cmo-agent.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/product/user-personas.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

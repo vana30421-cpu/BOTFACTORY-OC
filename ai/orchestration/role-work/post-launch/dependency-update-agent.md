@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 340
+- Проверено файлов: 10
+- Проверено строк: 151
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/electrical-engineer-agent.md`
-- `ai/rules/deploy-posle-chata.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst.md`
-- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
-- `handbook/departments/engineering/principles.md`
-- `handbook/departments/research/innovation-framework.md`
-- `runtime/tests/test_tools.py`
+- `ai/rules/dva-sposoba-skorosti.md`
+- `ai/work/2026-12-23/customer-success/faq-builder.md`
+- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-25/executive/cmo-agent.md`
+- `ai/work/2026-12-26/hr/README.md`
+- `ai/work/2026-12-27/operations/process-optimization-agent.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/sales/review-process.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

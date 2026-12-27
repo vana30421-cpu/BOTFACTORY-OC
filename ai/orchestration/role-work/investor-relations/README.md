@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
-- Проверено файлов: 9
-- Проверено строк: 268
+- Проверено файлов: 10
+- Проверено строк: 592
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/software-architect.md`
-- `ai/orchestration/live-check-playbook.md`
-- `ai/work/2026-12-22/sales/deal-desk-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-25/devops/button-smoke-agent.md`
-- `ai/work/2026-12-26/engineering/frontend-engineer.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/product/automation.md`
-- `runtime/companyos/orchestration/synthesizer.py`
+- `ai/orchestration/mars-workbench.md`
+- `ai/work/2026-12-22/security/README.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-25/devops/release-gate-agent.md`
+- `ai/work/2026-12-26/executive/MAIN-20.md`
+- `ai/work/2026-12-27/finance/accounting-agent.md`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/research/innovation-framework.md`
+- `scripts/ai_mode_cycle.py`
 
 ## Замечания
 - нет

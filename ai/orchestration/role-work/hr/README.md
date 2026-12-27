@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/hr/README.md`
 - Строк в роли: 16
-- Проверено файлов: 9
-- Проверено строк: 328
+- Проверено файлов: 10
+- Проверено строк: 313
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/mobile-engineer.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-24/customer-success/faq-builder.md`
-- `ai/work/2026-12-25/design/ux-research-agent.md`
-- `ai/work/2026-12-26/engineering/api-architect.md`
-- `handbook/departments/devops/workflows.md`
-- `handbook/departments/post-launch/versioning.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-27/executive/decision-office.md`
+- `handbook/departments/engineering/examples/README.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `runtime/tests/test_reviewer.py`
 
 ## Замечания
 - нет

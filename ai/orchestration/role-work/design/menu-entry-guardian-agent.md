@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/design/menu-entry-guardian-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 10
-- Проверено строк: 107
+- Проверено файлов: 11
+- Проверено строк: 136
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/sales/account-executive-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/marketing/standards.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `tasks/active/T-010-casino-28-1to1.md`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/memory/ai-task-queue.template.json`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/from-buffy/creator-new-base.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/menu-entry-guardian-agent

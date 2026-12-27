@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 8
-- Проверено файлов: 10
-- Проверено строк: 221
+- Проверено файлов: 11
+- Проверено строк: 111
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
-- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-23/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/marketing/decision-frameworks.md`
-- `handbook/templates/department-template/README.md`
-- `tasks/active/AUTO-sales.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/ops/README.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/operations/vision.md`
+- `handbook/templates/documents/status-report.md`
+- `tools/feature-log.cjs`
 
 ## Замечания
 - нет

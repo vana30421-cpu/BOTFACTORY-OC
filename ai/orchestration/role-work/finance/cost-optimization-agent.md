@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 348
+- Проверено файлов: 10
+- Проверено строк: 126
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/PROMPT.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/data/README.md`
-- `ai/work/2026-12-26/devops/data-restore-agent.md`
-- `handbook/departments/devops/examples/pipeline-example.md`
-- `handbook/departments/post-launch/rollback.md`
-- `runtime/companyos/memory/filestore.py`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-25/design/design-system-agent.md`
+- `ai/work/2026-12-26/documentation/README.md`
+- `ai/work/2026-12-27/executive/cfo-agent.md`
+- `handbook/departments/documentation/vision.md`
+- `handbook/departments/product/requirements.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

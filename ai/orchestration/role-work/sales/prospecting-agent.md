@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/sales/prospecting-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 109
+- Проверено файлов: 10
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-22/README.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/executive/decision-office.md`
-- `ai/work/2026-12-25/legal/ip-patent-agent.md`
-- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/security/README.md`
-- `starter-kits/drone/agents.md`
+- `ai/work/2026-12-22/ai-engineering/README.md`
+- `ai/work/2026-12-23/documentation/README.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-27/qa/web-parity-auditor-agent.md`
+- `handbook/departments/hr/workflows.md`
+- `handbook/departments/strategy/pitching.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
-- Проверено файлов: 10
-- Проверено строк: 86
+- Проверено файлов: 11
+- Проверено строк: 201
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
-- `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/departments/security/standards.md`
-- `starter-kits/enterprise-b2b/getting-started.md`
+- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/hr/onboarding-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/qa/full-suite-agent.md`
+- `ai/work/2026-12-27/security/security-gate-agent.md`
+- `handbook/departments/investor-relations/sops.md`
+- `handbook/governance/communication-rules.md`
+- `starter-kits/saas/README.md`
 
 ## Замечания
 - нет

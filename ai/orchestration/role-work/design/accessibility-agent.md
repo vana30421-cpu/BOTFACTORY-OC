@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 149
+- Проверено файлов: 11
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/executive/decision-office.md`
-- `ai/work/2026-12-23/post-launch/README.md`
-- `ai/work/2026-12-24/research/market-research-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `handbook/templates/department-template/mission.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `ai/agents/ai-engineering/safety-tester-w249722.md`
+- `ai/memory/README.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
 - нет

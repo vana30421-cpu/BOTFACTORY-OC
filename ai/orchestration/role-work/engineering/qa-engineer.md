@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 216
-- Найдено замечаний: 0
+- Проверено строк: 196
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/growth/README.md`
-- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-26/customer-success/support-agent.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/from-buffy/global-redesign.md`
-- `tools/subs-due.cjs`
+- `ai/memory/growth/creator-24-7-verify.json`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-26/data/data-engineer-agent.md`
+- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `runtime/companyos/orchestration/__init__.py`
 
 ## Замечания
-- нет
+- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/qa-engineer

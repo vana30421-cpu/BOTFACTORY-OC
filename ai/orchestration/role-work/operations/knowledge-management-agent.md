@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/operations/knowledge-management-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 9
-- Проверено строк: 328
+- Проверено файлов: 10
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cycle-metric.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-26/executive/chief-security-officer-agent.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/product/roles.md`
-- `runtime/tests/support.py`
+- `ai/rules/autonomy-find-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-26/executive/release-gate.md`
+- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
+- `handbook/departments/finance/checklists/monthly-close-checklist.md`
+- `handbook/departments/sales/README.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
 - нет

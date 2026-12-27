@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 10
-- Проверено строк: 155
+- Проверено строк: 94
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/brain/retro.md`
-- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
-- `handbook/departments/customer-success/sops.md`
-- `handbook/departments/operations/metrics.md`
-- `handbook/templates/documents/dpa.md`
-- `tools/check-earn-screens.cjs`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/constraints.md`
+- `ai/work/2026-12-22/hr/README.md`
+- `ai/work/2026-12-23/product/mvp-planning-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/post-launch/observability.md`
+- `plans/from-buffy/quiet-mode.md`
 
 ## Замечания
 - нет

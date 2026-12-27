@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T01:38+03:00",
+ "at": "2026-12-27T04:55+03:00",
  "department": "growth",
  "ok": true,
  "roles": 2,
@@ -12,7 +12,7 @@
    "owner": "growth/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/growth/README.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "growth/retention-analyst-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/growth/retention-analyst-agent.md"
   }
  ]

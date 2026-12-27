@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 10
-- Проверено строк: 235
+- Проверено файлов: 11
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/engineering/README.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-25/research/README.md`
-- `findings/findings.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/governance/founder-report-template.md`
-- `starter-kits/saas/standards.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `ai/work/2026-12-23/hr/onboarding-agent.md`
+- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/sales/prospecting-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer.md`
+- `handbook/departments/ai-engineering/workflows.md`
+- `handbook/departments/marketing/roles.md`
+- `handbook/templates/department-template/quality-gates.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
 - нет

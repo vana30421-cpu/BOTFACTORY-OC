@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 240
+- Проверено файлов: 10
+- Проверено строк: 284
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/meetings/2026-12-19-company-meeting.md`
-- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-26/design/accessibility-agent.md`
-- `handbook/departments/design/quality-gates.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `plans/from-buffy/sura-app.md`
+- `ai/memory/meetings/README.md`
+- `ai/work/2026-12-22/post-launch/regression-agent.md`
+- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-27/engineering/backend-engineer.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/product/analytics.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
 - нет

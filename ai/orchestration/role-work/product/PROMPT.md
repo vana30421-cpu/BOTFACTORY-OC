@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 9
-- Проверено строк: 166
+- Проверено файлов: 10
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/keepalive.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-24/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-25/executive/coo-agent.md`
-- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/research/research-ethics.md`
-- `scripts/check_real_work.py`
+- `ai/rules/night-shift.md`
+- `ai/work/2026-12-23/customer-success/support-agent.md`
+- `ai/work/2026-12-24/engineering/backend-engineer.md`
+- `ai/work/2026-12-25/executive/release-gate.md`
+- `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-27/post-launch/README.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/security/README.md`
+- `starter-kits/drone/standards.md`
 
 ## Замечания
 - нет

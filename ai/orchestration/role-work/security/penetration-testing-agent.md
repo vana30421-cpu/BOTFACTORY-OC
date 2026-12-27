@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 109
+- Проверено файлов: 10
+- Проверено строк: 118
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-24/finance/README.md`
-- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
-- `handbook/departments/hardware/review-process.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `starter-kits/edtech/agents.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/engineering/api-architect.md`
+- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/operations/project-management-agent.md`
+- `ai/work/2026-12-26/product/earnings-report-worker.md`
+- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
+- `handbook/departments/investor-relations/dashboards.md`
+- `handbook/departments/strategy/roles.md`
+- `starter-kits/marketplace/workflows.md`
 
 ## Замечания
 - нет

@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 198
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 109
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/research/playbooks.md`
-- `scripts/check-conventions.py`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `ai/work/2026-12-26/investor-relations/README.md`
+- `ai/work/2026-12-27/ops/README.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/departments/sales/tools.md`
+- `starter-kits/drone/README.md`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: post-launch/regression-agent

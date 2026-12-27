@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 9
-- Проверено строк: 162
+- Проверено файлов: 10
+- Проверено строк: 176
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-24/executive/cfo-agent.md`
-- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-26/operations/batch-composer-agent.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/sales/mission.md`
-- `starter-kits/climate-tech/getting-started.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-24/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-25/investor-relations/README.md`
+- `ai/work/2026-12-26/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/product/product-manager.md`
+- `handbook/departments/hr/examples/scorecard-example.md`
+- `handbook/departments/strategy/agents.md`
+- `starter-kits/gaming/README.md`
 
 ## Замечания
 - нет

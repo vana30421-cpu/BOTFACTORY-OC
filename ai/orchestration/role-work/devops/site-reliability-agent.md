@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/site-reliability-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 167
+- Проверено строк: 85
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249760.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/investor-relations/README.md`
-- `ai/work/2026-12-23/product/user-story-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/templates/documents/qbr.md`
-- `tools/cycle-log.cjs`
+- `ai/agents/customer-success/onboarding-coach-w249766.md`
+- `ai/memory/deploys/2026-12-20.md`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-23/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/data/data-scientist-agent.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

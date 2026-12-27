@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 183
+- Проверено файлов: 11
+- Проверено строк: 202
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/executive/cycle-metric.md`
-- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-25/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-26/sales/README.md`
-- `handbook/departments/investor-relations/dashboards.md`
-- `handbook/departments/strategy/quality-gates.md`
-- `starter-kits/marketplace/README.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/legal/tools.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `tasks/active/AUTO-post-launch.md`
 
 ## Замечания
 - нет

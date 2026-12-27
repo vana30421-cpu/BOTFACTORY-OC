@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst.md`
 - Строк в роли: 9
-- Проверено файлов: 10
-- Проверено строк: 244
+- Проверено файлов: 11
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
-- `docs/INFRASTRUCTURE.md`
-- `handbook/departments/investor-relations/workflows.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `starter-kits/saas/agents.md`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/engineering/README.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-25/sales/account-executive-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/templates/department-template/playbooks.md`
+- `tasks/active/T-010-casino-28-1to1.md`
 
 ## Замечания
 - нет

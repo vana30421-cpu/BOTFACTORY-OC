@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
-- Проверено файлов: 10
-- Проверено строк: 132
+- Проверено файлов: 11
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/full-suite-30min.yml`
 - `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
-- `handbook/departments/hr/tools.md`
-- `handbook/departments/strategy/market-analysis.md`
-- `starter-kits/healthtech/standards.md`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-23/executive/coo-agent.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `ai/work/2026-12-25/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-26/sales/deal-desk-agent.md`
+- `handbook/company/vision.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/playbooks/README.md`
+- `tasks/active/AUTO-growth.md`
 
 ## Замечания
 - нет

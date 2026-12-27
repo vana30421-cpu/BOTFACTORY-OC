@@ -1,6 +1,6 @@
-# AUTO dev — задачи на 27.12.2026 01:38 МСК
+# AUTO dev — задачи на 27.12.2026 04:55 МСК
 
-- [ ] backup-verifier-agent: Задача разработки (27.12): добавить синхронизацию календаря Sura с Google. Действие backup-verifier-agent: правка в botfactory + зелёный тест. Срок: 23.12 06:00 МСК.
+- [ ] backup-verifier-agent: Задача разработки (27.12): довести 27 игр казино #28 без заглушек. Действие backup-verifier-agent: правка в botfactory + зелёный тест. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (dev)
   - файл: `ai/work/2026-12-27/dev/backup-verifier-agent.md`
 - [ ] deploy-runner-agent: Задача разработки (27.12): добавить синхронизацию календаря Sura с Google. Действие deploy-runner-agent: правка в botfactory + зелёный тест. Срок: 23.12 06:00 МСК.

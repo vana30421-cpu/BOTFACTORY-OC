@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 9
-- Проверено файлов: 10
-- Проверено строк: 152
+- Проверено файлов: 11
+- Проверено строк: 198
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/devops/README.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/operations/batch-composer-agent.md`
-- `ai/work/2026-12-25/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/sales/account-executive-agent.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/departments/strategy/review-process.md`
-- `starter-kits/marketplace/agents.md`
+- `.github/workflows/self-improve-15min.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/operations/vendor-management-agent.md`
+- `ai/work/2026-12-25/qa/full-suite-agent.md`
+- `ai/work/2026-12-26/strategy/README.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/legal/vision.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `tasks/active/AUTO-product.md`
 
 ## Замечания
 - нет

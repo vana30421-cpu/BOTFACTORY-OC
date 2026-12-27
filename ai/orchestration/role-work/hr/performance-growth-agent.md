@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/hr/performance-growth-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 9
-- Проверено строк: 397
+- Проверено файлов: 10
+- Проверено строк: 357
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-engineer.md`
-- `ai/orchestration/fon-15min.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-25/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-26/engineering/cloud-engineer.md`
-- `handbook/departments/documentation/automation.md`
-- `handbook/departments/product/README.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/orchestration/goal-keeper.md`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-27/executive/security-text-guard.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

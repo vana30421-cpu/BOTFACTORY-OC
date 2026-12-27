@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 9
-- Проверено строк: 151
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 401
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/README.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `ai/work/2026-12-26/devops/speed-agent.md`
-- `handbook/departments/devops/quality-gates.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/orchestration/ai-operating-modes.md`
+- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst.md`
+- `ai/work/2026-12-25/design/ui-designer-agent.md`
+- `ai/work/2026-12-26/engineering/backend-engineer.md`
+- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
+- `handbook/departments/engineering/checklists/README.md`
+- `handbook/departments/product/templates/README.md`
+- `runtime/tests/test_decomposer.py`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: growth/retention-analyst-agent

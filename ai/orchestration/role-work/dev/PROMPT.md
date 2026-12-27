@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/dev/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 10
-- Проверено строк: 132
+- Проверено файлов: 11
+- Проверено строк: 131
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249749.md`
-- `ai/memory/brain/facts.md`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-24/security/penetration-testing-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/operations/agents.md`
-- `handbook/templates/department-template/tools.md`
-- `tasks/active/T-016-moi-podpiski-pustye.md`
+- `ai/agents/customer-success/churn-analyst-w249764.md`
+- `ai/memory/brain/index.json`
+- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-23/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

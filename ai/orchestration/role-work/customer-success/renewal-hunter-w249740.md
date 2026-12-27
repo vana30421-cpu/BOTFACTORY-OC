@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249740.md`
 - Строк в роли: 8
-- Проверено файлов: 10
-- Проверено строк: 142
+- Проверено файлов: 11
+- Проверено строк: 179
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer-w249743.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/executive/README.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/playbooks/international-expansion.md`
-- `tasks/active/AUTO-legal.md`
+- `ai/agents/ai-engineering/dialog-designer.md`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/work/2026-12-22/executive/cfo-agent.md`
+- `ai/work/2026-12-23/operations/README.md`
+- `ai/work/2026-12-24/qa/health-verifier-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/operations/playbooks.md`
+- `handbook/templates/documents/okr.md`
+- `tools/cycle-fast-check.cjs`
 
 ## Замечания
 - нет

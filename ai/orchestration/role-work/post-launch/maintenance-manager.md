@@ -2,21 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
-- Проверено файлов: 9
-- Проверено строк: 183
+- Проверено файлов: 10
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/mechanical-engineer-agent.md`
-- `ai/rules/finish-tasks-yourself.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/devops/site-reliability-agent.md`
-- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/research/opportunity-scoring.md`
-- `scripts/button_smoke.py`
+- `ai/rules/freeze-manage-my-bots.md`
+- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-24/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-25/executive/cro-agent.md`
+- `ai/work/2026-12-26/hr/performance-growth-agent.md`
+- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/sales/standards.md`
+- `starter-kits/developer-tools/standards.md`
 
 ## Замечания
 - нет

@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249743.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 546
+- Проверено файлов: 11
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-23/hr/culture-agent.md`
-- `ai/work/2026-12-24/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/governance/request-execution-standard.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/investor-relations/README.md`
+- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/templates/department-template/sops.md`
+- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
 
 ## Замечания
 - нет

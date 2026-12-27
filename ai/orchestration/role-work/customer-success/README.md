@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/README.md`
 - Строк в роли: 16
-- Проверено файлов: 10
-- Проверено строк: 259
+- Проверено файлов: 11
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/post-launch/README.md`
-- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-26/strategy/README.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/governance/README.md`
-- `starter-kits/robotics/agents.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-23/hardware/README.md`
+- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-25/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/marketing/mission.md`
+- `handbook/templates/department-template/decision-frameworks.md`
+- `tasks/active/T-004-duckydice-parity-casino28.md`
 
 ## Замечания
 - нет

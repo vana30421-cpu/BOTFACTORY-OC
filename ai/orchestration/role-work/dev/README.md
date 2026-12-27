@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 5
 - Проверено файлов: 10
-- Проверено строк: 100
+- Проверено строк: 187
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249764.md`
-- `ai/memory/brain/ideas.md`
-- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-23/post-launch/regression-agent.md`
-- `ai/work/2026-12-24/security/security-architect-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/templates/department-template/vision.md`
-- `tools/block-report.cjs`
+- `ai/agents/customer-success/churn-analyst.md`
+- `ai/memory/brain/journal.md`
+- `ai/work/2026-12-22/hardware/README.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `plans/from-buffy/night-20261219.md`
 
 ## Замечания
 - нет
