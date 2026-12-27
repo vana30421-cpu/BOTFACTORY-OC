@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
-- Проверено файлов: 11
-- Проверено строк: 155
+- Проверено файлов: 10
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/marketing/2026-12-23.md`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
-- `handbook/departments/data/standards.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/from-buffy/morning-20261219.md`
-- `tools/widget-wm-check.cjs`
+- `ai/agents/ai-engineering/prompt-optimizer.md`
+- `ai/marketing/2026-12-25.md`
+- `ai/work/2026-12-22/executive/release-gate.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
+- `handbook/departments/design/decision-frameworks.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `plans/from-buffy/sura-video-spec.md`
 
 ## Замечания
 - нет

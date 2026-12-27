@@ -293,3 +293,5 @@
 - +27.12 04:55 наняты: ai-engineering/model-router-w249769, customer-success/ticket-triage-w249769; улучшены: data-labeler, faq-builder.
 
 - +27.12 11:18 наняты: ai-engineering/rag-builder-w249773, customer-success/nps-runner-w249773; улучшены: rag-builder-w249741, ticket-triage-w249725.
+
+- +27.12 18:31 наняты: ai-engineering/data-labeler-w249776, customer-success/vip-care-w249776; улучшены: rag-builder-w249734, support-agent.

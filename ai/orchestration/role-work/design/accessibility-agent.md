@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 123
-- Найдено замечаний: 1
+- Проверено строк: 135
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249729.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-24/strategy/README.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/from-buffy/queue-1130.md`
+- `ai/agents/ai-engineering/safety-tester-w249737.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-23/product/customer-journey-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `runtime/companyos/__init__.py`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: design/accessibility-agent

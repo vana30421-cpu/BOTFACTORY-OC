@@ -1,24 +1,24 @@
 # Роль: ai-engineering/rag-builder-w249734
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
-- Строк в роли: 7
+- Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 191
+- Проверено строк: 342
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/marketing/playbooks.md`
-- `handbook/templates/department-template/organization.md`
-- `tasks/active/T-011-dohod-op-v-zarabotok.md`
+- `.github/workflows/speed-audit.yml`
+- `ai/agents/sales/PROMPT.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-23/growth/README.md`
+- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/sales/deal-desk-agent.md`
+- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/operations/README.md`
+- `handbook/templates/documents/board-update.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/nps-runner-w249741.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 229
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-evaluation-agent.md`
-- `ai/audits/2026-12-18-day-smart-pick.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
-- `handbook/departments/customer-success/sops.md`
-- `handbook/departments/operations/principles.md`
-- `handbook/templates/documents/qbr.md`
-- `tools/deploy-staging.sh`
+- `ai/agents/ai-engineering/cost-watcher-w249755.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/engineering/refactoring-agent.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

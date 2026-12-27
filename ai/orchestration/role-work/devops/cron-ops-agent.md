@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 10
-- Проверено строк: 287
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner-w249741.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/investor-relations/README.md`
-- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-27/design/design-system-agent.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `runtime/companyos/config.py`
+- `ai/agents/customer-success/nps-runner-w249773.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-23/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-26/customer-success/support-agent.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `runtime/companyos/orchestration/context.py`
 
 ## Замечания
 - нет

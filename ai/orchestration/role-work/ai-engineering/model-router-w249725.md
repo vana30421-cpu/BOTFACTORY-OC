@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 199
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/executive/cycle-metric.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/templates/department-template/README.md`
-- `tasks/active/T-002-creator-earn-fixes.md`
+- `.github/workflows/main-syntax-15min.yml`
+- `ai/agents/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-22/dev/README.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249766.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/templates/department-template/roles.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 144
+- Проверено строк: 96
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
-- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
-- `handbook/departments/hr/dashboards.md`
-- `handbook/departments/strategy/README.md`
-- `starter-kits/gaming/agents.md`
+- `ai/rules/screenshots-hide-keyboard.md`
+- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-25/investor-relations/README.md`
+- `ai/work/2026-12-26/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
+- `handbook/departments/hr/roles.md`
+- `handbook/departments/strategy/mission.md`
+- `starter-kits/marketplace/agents.md`
 
 ## Замечания
 - нет

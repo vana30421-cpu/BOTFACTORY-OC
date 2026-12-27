@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 310
+- Проверено строк: 224
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/PROMPT.md`
-- `ai/memory/metrics/2026-12-24.md`
-- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router.md`
-- `ai/work/2026-12-25/data/README.md`
-- `ai/work/2026-12-26/devops/release-gate-agent.md`
-- `ai/work/2026-12-27/engineering/software-architect.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/product/quality-gates.md`
-- `runtime/tests/support.py`
+- `ai/memory/metrics/2026-12-25.md`
+- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-25/design/design-system-agent.md`
+- `ai/work/2026-12-26/engineering/README.md`
+- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/research/agents.md`
+- `runtime/tests/test_selector.py`
 
 ## Замечания
 - нет

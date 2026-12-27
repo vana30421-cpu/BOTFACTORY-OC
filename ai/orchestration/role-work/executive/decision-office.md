@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
 - Проверено файлов: 10
-- Проверено строк: 249
-- Найдено замечаний: 0
+- Проверено строк: 344
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/platform-engineer-agent.md`
-- `ai/memory/project-memory.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-25/design/design-system-agent.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-27/executive/chief-designer-agent.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/product/templates/README.md`
-- `runtime/tests/test_improvement_journal.py`
+- `ai/memory/project-registry.json`
+- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-24/customer-success/README.md`
+- `ai/work/2026-12-25/design/ux-research-agent.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `ai/work/2026-12-27/executive/cro-agent.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/research/ideation.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: executive/decision-office

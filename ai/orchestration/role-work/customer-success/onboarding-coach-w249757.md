@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249757.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 189
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249766.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-24/qa/full-suite-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249740.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/templates/documents/sales-proposal.md`
-- `tools/feature-log.cjs`
+- `ai/agents/ai-engineering/cost-watcher.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-27/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `plans/from-buffy/creator-new-base.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

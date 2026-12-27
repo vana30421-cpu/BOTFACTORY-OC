@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249731.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 154
-- Найдено замечаний: 0
+- Проверено строк: 147
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/operations/self-improvement-agent.md`
-- `ai/work/2026-12-25/qa/full-suite-agent.md`
-- `ai/work/2026-12-26/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/marketing/automation.md`
-- `handbook/templates/department-template/agents.md`
-- `tasks/active/T-002-techmode-admin.md`
+- `.github/workflows/marketing-daily.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/post-launch/README.md`
+- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/marketing/review-process.md`
+- `handbook/templates/department-template/sops.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249731

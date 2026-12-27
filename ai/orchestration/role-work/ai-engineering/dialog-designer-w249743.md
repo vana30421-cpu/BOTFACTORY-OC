@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249743.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 205
-- Найдено замечаний: 1
+- Проверено строк: 249
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator-24-7-verification-15min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/marketing/seo-agent.md`
-- `ai/work/2026-12-25/product/product-manager.md`
-- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/legal/standards.md`
-- `handbook/playbooks/pitching-to-investors.md`
-- `tasks/active/AUTO-qa.md`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/full-suite-agent.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/executive/cro-agent.md`
+- `ai/work/2026-12-24/operations/project-management-agent.md`
+- `ai/work/2026-12-25/qa/health-verifier-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/marketing/metrics.md`
+- `handbook/templates/department-template/mission.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
-- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/dialog-designer-w249743

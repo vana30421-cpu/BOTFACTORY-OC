@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 187
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/devops/button-smoke-agent.md`
-- `ai/work/2026-12-23/finance/README.md`
-- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/templates/department-template/examples/README.md`
-- `tasks/active/T-007-casino28-duckydice-batch2.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/devops/cron-ops-agent.md`
+- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-25/research/problem-discovery-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer.md`
+- `handbook/departments/ai-engineering/workflows.md`
+- `handbook/departments/marketing/tools.md`
+- `handbook/templates/department-template/workflows.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

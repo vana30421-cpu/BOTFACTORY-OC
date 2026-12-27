@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/design/ui-designer-agent.md`
-- `ai/memory/meeting-memory.md`
-- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-25/customer-success/support-agent.md`
-- `ai/work/2026-12-26/devops/button-smoke-agent.md`
-- `ai/work/2026-12-27/engineering/frontend-engineer.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `runtime/companyos/status.py`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/devops/speed-agent.md`
+- `ai/work/2026-12-27/executive/MAIN-20.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/product/standards.md`
+- `runtime/tests/test_memory.py`
 
 ## Замечания
 - нет

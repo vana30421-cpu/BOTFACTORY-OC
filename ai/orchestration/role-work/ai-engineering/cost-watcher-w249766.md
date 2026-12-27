@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 214
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SECURITY.md`
 - `ai/agents/product/user-story-agent.md`
-- `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/executive/chief-designer-agent.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/legal/principles.md`
-- `handbook/playbooks/fundraising.md`
-- `tasks/active/AUTO-marketing.md`
+- `ai/work/2026-12-22/data/data-scientist-agent.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `ai/work/2026-12-25/product/user-story-agent.md`
+- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/marketing/agents.md`
+- `handbook/templates/department-template/automation.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 275
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
-- `handbook/departments/customer-success/principles.md`
-- `handbook/departments/operations/metrics.md`
-- `handbook/templates/documents/offer-letter.md`
-- `tools/cycle-log.cjs`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester.md`
+- `handbook/departments/data/README.md`
+- `handbook/departments/operations/vision.md`
+- `plans/from-buffy/autonomous-queue.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
 - нет

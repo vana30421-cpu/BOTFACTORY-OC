@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249757.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 227
+- Проверено строк: 213
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/feature_request.md`
 - `ai/agents/product/product-manager.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/executive/cfo-agent.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-25/product/customer-journey-agent.md`
-- `ai/work/2026-12-26/research/problem-discovery-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/playbooks/brainstorming-ideas.md`
-- `tasks/active/AUTO-investor-relations.md`
+- `ai/work/2026-12-22/data/data-engineer-agent.md`
+- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/product/product-manager.md`
+- `ai/work/2026-12-26/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/legal/workflows.md`
+- `handbook/templates/department-template/README.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

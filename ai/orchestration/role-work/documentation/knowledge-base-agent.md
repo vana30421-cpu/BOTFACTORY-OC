@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 362
+- Проверено строк: 788
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/marketing/seo-agent.md`
-- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `handbook/departments/devops/metrics.md`
-- `handbook/departments/post-launch/technical-debt/README.md`
-- `runtime/companyos/orchestration/agent_map.py`
+- `ai/agents/customer-success/support-agent.md`
+- `ai/memory/growth/2026-12-18.md`
+- `ai/work/2026-12-22/operations/batch-composer-agent.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-26/design/accessibility-agent.md`
+- `ai/work/2026-12-27/devops/speed-agent.md`
+- `handbook/departments/devops/tools.md`
+- `handbook/departments/product/agents.md`
+- `runtime/companyos/providers/mock.py`
 
 ## Замечания
 - нет

@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/hardware/electrical-engineer-agent.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-25/executive/legal-links.md`
-- `ai/work/2026-12-26/legal/README.md`
-- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `starter-kits/embedded/README.md`
+- `ai/rules/finish-tasks-yourself.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/finance/financial-planning-agent.md`
+- `ai/work/2026-12-26/marketing/seo-agent.md`
+- `ai/work/2026-12-27/post-launch/performance-monitoring-agent.md`
+- `handbook/departments/hardware/workflows.md`
+- `handbook/departments/security/tools.md`
+- `starter-kits/gaming/README.md`
 
 ## Замечания
 - нет

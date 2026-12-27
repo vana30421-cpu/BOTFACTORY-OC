@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/design/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 184
+- Проверено строк: 135
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-24/security/security-gate-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/post-launch/incident-response.md`
-- `plans/from-buffy/pending-creator-tasks.md`
+- `ai/agents/ai-engineering/safety-tester-w249722.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/ai-engineering/README.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `rules/BUFFY-EGOR.md`
 
 ## Замечания
 - нет

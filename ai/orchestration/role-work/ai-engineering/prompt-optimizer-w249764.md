@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 185
+- Проверено строк: 272
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/finance/accounting-agent.md`
-- `ai/work/2026-12-24/post-launch/README.md`
-- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/marketing/mission.md`
-- `handbook/templates/department-template/metrics.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `.github/workflows/self-improve-15min.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/marketing/vision.md`
+- `handbook/templates/documents/README.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет

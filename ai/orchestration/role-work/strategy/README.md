@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/hr/culture-agent.md`
-- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/strategy/business-model-pricing-agent.md`
-- `handbook/departments/investor-relations/workflows.md`
-- `handbook/governance/quality-gates.md`
-- `tasks/active/AUTO-design.md`
+- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
+- `handbook/company/mission.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `tasks/active/AUTO-post-launch.md`
 
 ## Замечания
 - нет

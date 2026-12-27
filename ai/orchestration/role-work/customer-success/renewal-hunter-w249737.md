@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249737.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 1082
+- Проверено файлов: 10
+- Проверено строк: 118
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/eval-runner-w249768.md`
-- `ai/audits/2026-12-18-night-batch7-tests.md`
-- `ai/work/2026-12-22/executive/chief-designer-agent.md`
-- `ai/work/2026-12-23/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/post-launch/agents.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/next-fixes.cjs`
+- `ai/audits/2026-12-18-night-batch8.md`
+- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/research/problem-discovery-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
+- `handbook/departments/data/sops.md`
+- `handbook/departments/post-launch/examples/README.md`
+- `plans/from-buffy/night-20261219.md`
 
 ## Замечания
 - нет

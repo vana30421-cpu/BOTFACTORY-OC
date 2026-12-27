@@ -2,26 +2,25 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 261
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 129
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/dialog-designer-w249743.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/operations/workflows.md`
-- `plans/creator-improvements.md`
-- `tools/marketing-daily.cjs`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/work/2026-12-22/executive/chief-designer-agent.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/post-launch/deprecation-policy.md`
+- `plans/from-buffy/night-2026-12-20.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249722

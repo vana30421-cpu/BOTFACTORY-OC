@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 9
 - Проверено файлов: 11
-- Проверено строк: 199
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/devops/cron-ops-agent.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-24/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249757.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/marketing/organization.md`
-- `handbook/templates/department-template/mission.md`
-- `tasks/active/T-010-casino-28-1to1.md`
+- `.github/workflows/speed-audit-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/sales/account-executive-agent.md`
+- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/marketing/workflows.md`
+- `handbook/templates/documents/adr.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

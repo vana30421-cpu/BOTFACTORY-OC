@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 138
+- Проверено строк: 115
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/executive/release-gate.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-26/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/mission.md`
-- `handbook/departments/marketing/dashboards.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/ai-engineering/templates/README.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/templates/department-template/templates/README.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
 - нет

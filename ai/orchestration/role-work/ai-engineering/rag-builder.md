@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 173
+- Проверено строк: 217
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/devops/release-engineer-agent.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `ai/work/2026-12-22/devops/site-reliability-agent.md`
+- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
+- `handbook/templates/documents/incident-report.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 397
+- Проверено строк: 290
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-25/sales/account-executive-agent.md`
-- `ai/work/2026-12-27/ai-engineering/dialog-designer.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/marketing/standards.md`
-- `handbook/templates/department-template/standards.md`
-- `tools/callback-ack.cjs`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-25/security/security-gate-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/templates/documents/one-pager.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 146
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/research/PROMPT.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/ops/README.md`
-- `ai/work/2026-12-25/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/ai-engineering/README.md`
-- `handbook/departments/ai-engineering/organization.md`
-- `handbook/departments/marketing/decision-frameworks.md`
-- `handbook/templates/department-template/dashboards.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `.github/workflows/rich-ui-audit-15min.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/research/market-research-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/marketing/standards.md`
+- `handbook/templates/department-template/tools.md`
+- `tools/check-earn-screens.cjs`
 
 ## Замечания
 - нет

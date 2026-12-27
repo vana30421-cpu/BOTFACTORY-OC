@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 207
+- Проверено строк: 513
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/hr/README.md`
-- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-25/security/README.md`
-- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/marketing/workflows.md`
-- `handbook/templates/department-template/workflows.md`
-- `tools/check-earn-screens.cjs`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
+- `ai/work/2026-12-22/engineering/README.md`
+- `ai/work/2026-12-23/hr/recruiting-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/operations/principles.md`
+- `handbook/templates/documents/research-report.md`
+- `tools/feature-log.cjs`
 
 ## Замечания
 - нет

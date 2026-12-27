@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 10
-- Проверено строк: 166
+- Проверено строк: 169
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
-- `ai/rules/cofounder-standard.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-26/hr/culture-agent.md`
-- `ai/work/2026-12-27/operations/project-management-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/sales/tools.md`
-- `starter-kits/drone/getting-started.md`
+- `ai/rules/company-goals.md`
+- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `ai/work/2026-12-25/executive/decision-office.md`
+- `ai/work/2026-12-26/legal/compliance-agent.md`
+- `ai/work/2026-12-27/post-launch/bug-triage-agent.md`
+- `handbook/departments/hardware/quality-gates.md`
+- `handbook/departments/security/playbooks.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
 
 ## Замечания
 - нет

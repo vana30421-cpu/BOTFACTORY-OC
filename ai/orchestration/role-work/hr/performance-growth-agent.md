@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/hr/performance-growth-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 150
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-engineer.md`
-- `ai/orchestration/knowledge-manager.md`
-- `ai/work/2026-12-22/security/README.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-27/growth/README.md`
-- `handbook/departments/engineering/sops.md`
-- `handbook/departments/research/review-process.md`
-- `scripts/miniapp_smoke.py`
+- `ai/orchestration/live-check-playbook.md`
+- `ai/work/2026-12-22/security/security-architect-agent.md`
+- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/backend-engineer.md`
+- `ai/work/2026-12-26/executive/cto-agent.md`
+- `ai/work/2026-12-27/hr/onboarding-agent.md`
+- `handbook/departments/finance/checklists/monthly-close-checklist.md`
+- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
 - нет

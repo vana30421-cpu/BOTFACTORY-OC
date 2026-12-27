@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/README.md`
 - Строк в роли: 15
 - Проверено файлов: 10
-- Проверено строк: 233
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249737.md`
-- `ai/memory/deploys/2026-12-27.md`
-- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/post-launch/standards.md`
-- `runtime/companyos/observability/trace.py`
+- `ai/agents/customer-success/renewal-hunter-w249740.md`
+- `ai/memory/deploys/README.md`
+- `ai/work/2026-12-22/operations/README.md`
+- `ai/work/2026-12-23/sales/account-executive-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-26/data/data-scientist-agent.md`
+- `ai/work/2026-12-27/devops/release-gate-agent.md`
+- `handbook/departments/devops/standards.md`
+- `handbook/departments/post-launch/workflows.md`
+- `runtime/companyos/providers/_http.py`
 
 ## Замечания
 - нет

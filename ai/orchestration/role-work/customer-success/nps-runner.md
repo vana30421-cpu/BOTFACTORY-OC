@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/nps-runner.md`
 - Строк в роли: 10
 - Проверено файлов: 11
-- Проверено строк: 150
+- Проверено строк: 245
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249757.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/templates/documents/research-report.md`
-- `tools/endpoint-check.cjs`
+- `ai/agents/ai-engineering/cost-watcher-w249760.md`
+- `ai/audits/2026-12-18-day-weekly-report.md`
+- `ai/work/2026-12-22/engineering/software-architect.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `plans/from-buffy/creator-improvements.md`
+- `tools/subs-report.cjs`
 
 ## Замечания
 - нет

@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 409
+- Проверено строк: 299
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/README.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/product/automation.md`
-- `runtime/companyos/providers/mock.py`
+- `ai/memory/growth/speed-audit.json`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/engineering/mobile-engineer.md`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/product/playbooks.md`
+- `runtime/tests/support.py`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/refactoring-agent

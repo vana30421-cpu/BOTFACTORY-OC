@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/executive/decision-office.md`
-- `ai/rules/balance-check.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-26/growth/README.md`
-- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/sales/principles.md`
-- `starter-kits/consumer-app/workflows.md`
+- `ai/rules/balances-refresh.md`
+- `ai/work/2026-12-23/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-25/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-26/hr/onboarding-agent.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/security/automation.md`
+- `starter-kits/edtech/workflows.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 11
-- Проверено строк: 220
+- Проверено строк: 338
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/strategy/README.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/operations/decision-frameworks.md`
-- `handbook/templates/documents/incident-report.md`
-- `tools/cycle-check.sh`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/work/2026-12-22/engineering/database-engineer.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/qa/README.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/operations/templates/README.md`
+- `handbook/workflows/sdlc.md`
+- `tools/memory-update.cjs`
 
 ## Замечания
 - нет

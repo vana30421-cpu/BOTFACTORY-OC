@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 11
-- Проверено строк: 212
+- Проверено строк: 334
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/marketing/tools.md`
-- `handbook/templates/department-template/tools.md`
-- `tools/check-casino-games.cjs`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/hr/onboarding-agent.md`
+- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/operations/organization.md`
+- `handbook/templates/documents/qbr.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

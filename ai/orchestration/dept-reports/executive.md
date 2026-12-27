@@ -1,16 +1,16 @@
 # Отчёт департамента executive
 
-- Время (МСК): 2026-12-27 11:18
+- Время (МСК): 2026-12-27 18:31
 - Роль-файлов: 23
 - Ролей OK: 23/23
 - Проверено файлов: 230
-- Проверено строк: 7000
+- Проверено строк: 6715
 - Замечаний: 2
 - Артефактов ролей: 23
 
 ## Роли
 - MAIN-20: OK, файлов 10, замечаний 1 — `ai/orchestration/role-work/executive/MAIN-20.md`
-- PROMPT: OK, файлов 10, замечаний 1 — `ai/orchestration/role-work/executive/PROMPT.md`
+- PROMPT: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/PROMPT.md`
 - README: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/README.md`
 - ai-cofounder-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/ai-cofounder-agent.md`
 - cfo-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/cfo-agent.md`
@@ -27,7 +27,7 @@
 - cro-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/cro-agent.md`
 - cto-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/cto-agent.md`
 - cycle-metric: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/cycle-metric.md`
-- decision-office: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/decision-office.md`
+- decision-office: OK, файлов 10, замечаний 1 — `ai/orchestration/role-work/executive/decision-office.md`
 - legal-links: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/legal-links.md`
 - release-gate: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/release-gate.md`
 - security-text-guard: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/executive/security-text-guard.md`

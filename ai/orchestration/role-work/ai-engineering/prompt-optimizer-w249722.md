@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 135
+- Проверено строк: 197
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/research/README.md`
-- `ai/work/2026-12-22/devops/README.md`
-- `ai/work/2026-12-23/executive/stub-hunter.md`
-- `ai/work/2026-12-24/ops/cost-watch-agent.md`
-- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
-- `handbook/departments/ai-engineering/playbooks.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/templates/department-template/decision-frameworks.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/templates/department-template/vision.md`
+- `tools/check-mini-script.cjs`
 
 ## Замечания
 - нет

@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 231
-- Найдено замечаний: 0
+- Проверено строк: 97
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/documentation/knowledge-base-agent.md`
-- `handbook/departments/documentation/README.md`
-- `handbook/departments/product/analytics.md`
-- `runtime/companyos/providers/anthropic.py`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `handbook/departments/documentation/principles.md`
+- `handbook/departments/product/organization.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
-- нет
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/qa-engineer

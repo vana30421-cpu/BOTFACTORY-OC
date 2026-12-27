@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/technical-writer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 590
+- Проверено строк: 374
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/support-agent.md`
-- `ai/memory/growth/2026-12-18.md`
-- `ai/work/2026-12-22/operations/README.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `runtime/companyos/orchestration/aggregator.py`
+- `ai/agents/customer-success/ticket-triage-w249725.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-26/design/design-system-agent.md`
+- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/product/analytics.md`
+- `runtime/companyos/providers/openai.py`
 
 ## Замечания
 - нет

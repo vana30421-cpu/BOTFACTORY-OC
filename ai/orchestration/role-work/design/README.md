@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
 - Проверено файлов: 10
-- Проверено строк: 98
-- Найдено замечаний: 0
+- Проверено строк: 493
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/finance/README.md`
-- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/from-buffy/pending-testbot-version.md`
+- `ai/agents/ai-engineering/safety-tester-w249729.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-23/product/README.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `runtime/README.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/README
