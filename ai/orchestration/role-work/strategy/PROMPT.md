@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/strategy/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 139
+- Проверено строк: 178
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-26/security/penetration-testing-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/marketing/README.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/marketing/principles.md`
+- `handbook/templates/department-template/standards.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

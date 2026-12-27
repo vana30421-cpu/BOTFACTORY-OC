@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/README.md`
 - Строк в роли: 15
 - Проверено файлов: 10
-- Проверено строк: 411
+- Проверено строк: 312
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249740.md`
-- `ai/memory/growth/2026-12-18.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-23/security/penetration-testing-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/engineering/api-architect.md`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/product/metrics.md`
-- `runtime/tests/__init__.py`
+- `ai/agents/customer-success/renewal-hunter.md`
+- `ai/memory/growth/2026-12-20-2200.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-26/devops/data-restore-agent.md`
+- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
+- `handbook/departments/documentation/tools.md`
+- `handbook/departments/product/tools.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

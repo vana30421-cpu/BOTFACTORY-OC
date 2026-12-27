@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 158
+- Проверено строк: 216
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/research/README.md`
-- `ai/work/2026-12-22/devops/cron-ops-agent.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-25/security/README.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249769.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/operations/metrics.md`
-- `handbook/templates/documents/qbr.md`
-- `tools/feature-log.cjs`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249773.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/operations/vision.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

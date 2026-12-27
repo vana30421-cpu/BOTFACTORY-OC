@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 329
+- Проверено строк: 190
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator-24-7-verification-15min.yml`
 - `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/ops/cost-watch-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249752.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/templates/documents/README.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/sales/account-executive-agent.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249725.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/templates/documents/research-report.md`
+- `tools/log-deploy.sh`
 
 ## Замечания
 - .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце

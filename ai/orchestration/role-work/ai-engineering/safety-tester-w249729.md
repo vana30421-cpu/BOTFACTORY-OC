@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
-- Проверено файлов: 11
-- Проверено строк: 1317
+- Проверено файлов: 10
+- Проверено строк: 247
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249722.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/operations/tools.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/speed-log.cjs`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
+- `handbook/departments/data/metrics.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/from-buffy/night-20261219.md`
 
 ## Замечания
 - нет

@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 285
+- Проверено файлов: 10
+- Проверено строк: 245
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/post-launch/automation.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `tools/webhook-delivery-check.cjs`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-27/customer-success/faq-builder.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `plans/from-buffy/rule-many-features.md`
 
 ## Замечания
 - нет

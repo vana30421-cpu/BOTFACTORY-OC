@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
-- Проверено файлов: 11
-- Проверено строк: 177
+- Проверено файлов: 10
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/operations/roles.md`
-- `handbook/workflows/README.md`
-- `tools/next-fixes.cjs`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-27/customer-success/README.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `plans/from-buffy/global-redesign.md`
 
 ## Замечания
 - нет

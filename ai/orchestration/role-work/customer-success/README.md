@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/README.md`
 - Строк в роли: 16
-- Проверено файлов: 11
-- Проверено строк: 596
+- Проверено файлов: 10
+- Проверено строк: 227
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `README.md`
-- `ai/agents/security/security-gate-agent.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/README.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/post-launch/analytics.md`
-- `plans/from-buffy/creator-improvements.md`
-- `tools/web-login-check.cjs`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `plans/from-buffy/quiet-mode.md`
 
 ## Замечания
 - нет

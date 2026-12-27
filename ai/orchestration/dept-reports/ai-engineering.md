@@ -1,12 +1,12 @@
 # Отчёт департамента ai-engineering
 
-- Время (МСК): 2026-12-27 23:03
-- Роль-файлов: 38
-- Ролей OK: 38/38
-- Проверено файлов: 418
-- Проверено строк: 8838
+- Время (МСК): 2026-12-28 02:54
+- Роль-файлов: 39
+- Ролей OK: 39/39
+- Проверено файлов: 417
+- Проверено строк: 8794
 - Замечаний: 3
-- Артефактов ролей: 38
+- Артефактов ролей: 39
 
 ## Роли
 - PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/PROMPT.md`
@@ -22,7 +22,7 @@
 - data-labeler-w249752: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249752.md`
 - data-labeler-w249776: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249776.md`
 - data-labeler: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/ai-engineering/data-labeler.md`
-- dialog-designer-w249743: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md`
+- dialog-designer-w249743: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md`
 - dialog-designer: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/dialog-designer.md`
 - eval-runner-w249768: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/eval-runner-w249768.md`
 - eval-runner: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/eval-runner.md`
@@ -31,22 +31,23 @@
 - model-router-w249725: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249725.md`
 - model-router-w249731: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/ai-engineering/model-router-w249731.md`
 - model-router-w249769: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249769.md`
+- model-router-w249780: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249780.md`
 - model-router: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router.md`
 - prompt-optimizer-w249721: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md`
 - prompt-optimizer-w249722: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md`
 - prompt-optimizer-w249749: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249749.md`
-- prompt-optimizer-w249764: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249764.md`
-- prompt-optimizer-w249779: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249779.md`
-- prompt-optimizer: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer.md`
-- rag-builder-w249734: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249734.md`
-- rag-builder-w249741: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249741.md`
-- rag-builder-w249773: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249773.md`
-- rag-builder: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder.md`
-- safety-tester-w249722: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249722.md`
-- safety-tester-w249729: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249729.md`
-- safety-tester-w249737: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249737.md`
-- safety-tester-w249740: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249740.md`
-- safety-tester: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester.md`
+- prompt-optimizer-w249764: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249764.md`
+- prompt-optimizer-w249779: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249779.md`
+- prompt-optimizer: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer.md`
+- rag-builder-w249734: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249734.md`
+- rag-builder-w249741: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249741.md`
+- rag-builder-w249773: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder-w249773.md`
+- rag-builder: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/rag-builder.md`
+- safety-tester-w249722: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249722.md`
+- safety-tester-w249729: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249729.md`
+- safety-tester-w249737: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249737.md`
+- safety-tester-w249740: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249740.md`
+- safety-tester: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester.md`
 
 ## Итог цикла
-Департамент ai-engineering: отработало ролей 38/38, проверено файлов 418, замечаний 3.
+Департамент ai-engineering: отработало ролей 39/39, проверено файлов 417, замечаний 3.

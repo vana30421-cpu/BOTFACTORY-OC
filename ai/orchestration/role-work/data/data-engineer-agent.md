@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 298
-- Найдено замечаний: 0
+- Проверено строк: 452
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249773.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/finance/financial-planning-agent.md`
-- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-27/data/data-governance-agent.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `runtime/companyos/memory/store.py`
+- `ai/agents/ai-engineering/rag-builder.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-23/product/mvp-planning-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: data/data-engineer-agent

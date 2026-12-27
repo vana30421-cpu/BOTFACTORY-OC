@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249766.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 176
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/ops/README.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/post-launch/observability.md`
-- `plans/from-buffy/sura-video-spec-2.md`
+- `ai/agents/ai-engineering/dialog-designer-w249743.md`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `runtime/companyos/memory/__init__.py`
 
 ## Замечания
 - нет

@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
 - Проверено файлов: 10
-- Проверено строк: 179
-- Найдено замечаний: 0
+- Проверено строк: 199
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-architect-agent.md`
-- `ai/audits/2026-12-18-day-hold-reminder.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
-- `handbook/departments/data/quality-gates.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/from-buffy/pending-casino-template.md`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/work/2026-12-22/engineering/software-architect.md`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/organization.md`
+- `plans/queue-1920.md`
 
 ## Замечания
-- нет
+- plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: customer-success/faq-builder

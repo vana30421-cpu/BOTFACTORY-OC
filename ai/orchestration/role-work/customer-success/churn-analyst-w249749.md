@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249749.md`
 - Строк в роли: 8
 - Проверено файлов: 10
-- Проверено строк: 236
+- Проверено строк: 212
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `plans/from-buffy/creator-test-analysis.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester.md`
+- `handbook/departments/data/sops.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
 
 ## Замечания
 - нет

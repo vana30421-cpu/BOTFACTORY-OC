@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/release-gate-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 10
-- Проверено строк: 222
+- Проверено строк: 245
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249766.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-23/sales/account-executive-agent.md`
-- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/companyos/status.py`
+- `ai/agents/customer-success/onboarding-coach.md`
+- `ai/memory/deploys/2026-12-26.md`
+- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner.md`
+- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-27/engineering/cloud-engineer.md`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/product/review-process.md`
+- `runtime/tests/test_memory.py`
 
 ## Замечания
 - нет

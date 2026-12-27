@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 117
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-25/product/user-story-agent.md`
-- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/marketing/decision-frameworks.md`
-- `handbook/templates/department-template/mission.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/work/2026-12-22/customer-success/vip-care.md`
+- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/templates/documents/README.md`
+- `tools/cycle-fast-check.cjs`
 
 ## Замечания
 - нет

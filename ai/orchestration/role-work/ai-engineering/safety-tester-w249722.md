@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 220
+- Проверено файлов: 10
+- Проверено строк: 371
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/operations/templates/README.md`
-- `plans/from-buffy/autonomous-queue.md`
-- `tools/seed-earn-tasks.cjs`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-24/qa/README.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/from-buffy/night-2026-12-21.md`
 
 ## Замечания
 - нет

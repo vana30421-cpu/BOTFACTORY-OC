@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 191
-- Найдено замечаний: 0
+- Проверено строк: 172
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/PROMPT.md`
-- `ai/orchestration/README.md`
-- `ai/work/2026-12-22/research/README.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-25/devops/speed-agent.md`
-- `ai/work/2026-12-26/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-27/hardware/README.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/sales/agents.md`
-- `starter-kits/climate-tech/README.md`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-24/customer-success/support-agent.md`
+- `ai/work/2026-12-25/engineering/README.md`
+- `ai/work/2026-12-26/executive/decision-office.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `handbook/departments/finance/mission.md`
+- `handbook/departments/sales/principles.md`
+- `starter-kits/drone/README.md`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: finance/cost-optimization-agent

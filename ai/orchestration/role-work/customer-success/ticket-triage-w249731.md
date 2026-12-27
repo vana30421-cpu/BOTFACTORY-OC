@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 374
+- Проверено строк: 376
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/model-router.md`
-- `ai/audits/README.md`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
-- `handbook/departments/design/mission.md`
-- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
-- `runtime/companyos/cli.py`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/executive/legal-links.md`
+- `ai/work/2026-12-23/post-launch/regression-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/post-launch/roles.md`
+- `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания
 - нет

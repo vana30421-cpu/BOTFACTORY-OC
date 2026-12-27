@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/sales/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 139
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-26/research/README.md`
-- `findings/findings.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `tasks/active/AUTO-research.md`
+- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-23/engineering/database-engineer.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `ai/work/2026-12-26/sales/sales-engineer-agent.md`
+- `handbook/departments/ai-engineering/README.md`
+- `handbook/departments/legal/workflows.md`
+- `handbook/templates/department-template/dashboards.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
 - нет

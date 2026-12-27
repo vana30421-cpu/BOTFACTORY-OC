@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 75
 - Проверено файлов: 11
-- Проверено строк: 191
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/full-suite-30min.yml`
 - `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/dev/README.md`
-- `ai/work/2026-12-23/finance/README.md`
-- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-25/research/problem-discovery-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/operations/agents.md`
-- `handbook/templates/documents/incident-report.md`
-- `tools/db-backup.cjs`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/workflows/README.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

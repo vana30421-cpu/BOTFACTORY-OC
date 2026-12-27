@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/hr/recruiting-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 151
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/refactoring-agent.md`
-- `ai/orchestration/metrics-report.md`
-- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-25/engineering/qa-engineer.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/sales/sops.md`
-- `starter-kits/drone/standards.md`
+- `ai/orchestration/owner-orders-weekly.md`
+- `ai/work/2026-12-23/README.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/security/metrics.md`
+- `starter-kits/enterprise-b2b/standards.md`
 
 ## Замечания
 - нет

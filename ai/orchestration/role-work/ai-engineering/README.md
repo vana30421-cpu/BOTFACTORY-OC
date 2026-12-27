@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 11
-- Проверено строк: 132
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/work/2026-12-22/data/README.md`
-- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-24/marketing/seo-agent.md`
-- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/strategy/fundraising-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/templates/department-template/playbooks.md`
-- `tasks/active/T-016-moi-podpiski-pustye.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/operations/process-optimization-agent.md`
+- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/marketing/templates/README.md`
+- `handbook/templates/documents/board-update.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

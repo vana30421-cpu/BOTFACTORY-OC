@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T23:03+03:00",
+ "at": "2026-12-28T02:54+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 38,
- "roles_ok": 38,
+ "roles": 39,
+ "roles_ok": 39,
  "found": 1,
- "files_changed": 38,
+ "files_changed": 39,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -100,7 +100,7 @@
    "owner": "customer-success/faq-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/faq-builder.md"
   },
   {
@@ -212,7 +212,7 @@
    "owner": "customer-success/renewal-hunter-w249729",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249729.md"
   },
   {
@@ -270,6 +270,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249769.md"
+  },
+  {
+   "title": "Роль customer-success/ticket-triage-w249780: цикл выполнен",
+   "owner": "customer-success/ticket-triage-w249780",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249780.md"
   },
   {
    "title": "Роль customer-success/ticket-triage: цикл выполнен",

@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T23:03+03:00",
+ "at": "2026-12-28T02:54+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 38,
- "roles_ok": 38,
+ "roles": 39,
+ "roles_ok": 39,
  "found": 3,
- "files_changed": 38,
+ "files_changed": 39,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -116,7 +116,7 @@
    "owner": "ai-engineering/dialog-designer-w249743",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md"
   },
   {
@@ -184,6 +184,14 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249769.md"
   },
   {
+   "title": "Роль ai-engineering/model-router-w249780: цикл выполнен",
+   "owner": "ai-engineering/model-router-w249780",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249780.md"
+  },
+  {
    "title": "Роль ai-engineering/model-router: цикл выполнен",
    "owner": "ai-engineering/model-router",
    "done_when": "замечания роли разобраны",
@@ -236,7 +244,7 @@
    "owner": "ai-engineering/prompt-optimizer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer.md"
   },
   {

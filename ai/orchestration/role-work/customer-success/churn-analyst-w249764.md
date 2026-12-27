@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 8
 - Проверено файлов: 10
-- Проверено строк: 230
+- Проверено строк: 328
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/qa/full-suite-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `plans/from-buffy/full-bot-audit.md`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/post-launch/maintenance.md`
+- `plans/from-buffy/sura-app.md`
 
 ## Замечания
 - нет

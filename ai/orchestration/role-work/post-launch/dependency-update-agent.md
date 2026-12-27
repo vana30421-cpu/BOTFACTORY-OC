@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/hardware/electrical-engineer-agent.md`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-26/ops/README.md`
-- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/departments/strategy/market-analysis.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-25/hr/recruiting-agent.md`
+- `ai/work/2026-12-26/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-27/qa/full-suite-agent.md`
+- `handbook/departments/investor-relations/README.md`
+- `handbook/departments/strategy/templates/README.md`
+- `starter-kits/saas/agents.md`
 
 ## Замечания
 - нет

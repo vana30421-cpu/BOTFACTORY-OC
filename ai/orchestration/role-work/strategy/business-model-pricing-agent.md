@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 113
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/PROMPT.md`
-- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-23/executive/README.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/security/security-gate-agent.md`
-- `handbook/departments/ai-engineering/dashboards.md`
-- `handbook/departments/marketing/automation.md`
-- `handbook/templates/department-template/decision-frameworks.md`
-- `tasks/active/T-011-dohod-op-v-zarabotok.md`
+- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `handbook/templates/department-template/tools.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

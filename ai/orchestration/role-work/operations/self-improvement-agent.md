@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/operations/self-improvement-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 10
-- Проверено строк: 87
+- Проверено строк: 141
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/release-gate.md`
-- `ai/rules/chistka-gotovyh.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-24/documentation/README.md`
-- `ai/work/2026-12-25/executive/release-gate.md`
-- `ai/work/2026-12-26/marketing/README.md`
-- `ai/work/2026-12-27/post-launch/dependency-update-agent.md`
-- `handbook/departments/hardware/tools.md`
-- `handbook/departments/security/tools.md`
-- `starter-kits/gaming/getting-started.md`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-24/engineering/api-architect.md`
+- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-26/operations/process-optimization-agent.md`
+- `ai/work/2026-12-27/product/customer-journey-agent.md`
+- `handbook/departments/hr/metrics.md`
+- `handbook/departments/strategy/idea-validation.md`
+- `starter-kits/marketplace/getting-started.md`
 
 ## Замечания
 - нет

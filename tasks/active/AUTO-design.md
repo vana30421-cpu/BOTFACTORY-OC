@@ -1,32 +1,32 @@
-# AUTO design — задачи на 27.12.2026 23:03 МСК
+# AUTO design — задачи на 28.12.2026 02:54 МСК
 
-- [ ] accessibility-agent: Экран (27.12): Sura: прозрачные прошедшие события в календаре. Действие accessibility-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+- [ ] accessibility-agent: Экран (28.12): «Заработок»: таблица Показатель/Значение без дублей. Действие accessibility-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/accessibility-agent.md`
-- [ ] design-system-agent: Экран (27.12): Sura: вкладки и канбан «Запланировано». Действие design-system-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/accessibility-agent.md`
+- [ ] design-system-agent: Экран (28.12): Sura: вкладки и канбан «Запланировано». Действие design-system-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/design-system-agent.md`
-- [ ] inline-to-text-ui-agent: Экран (27.12): Sura: прозрачные прошедшие события в календаре. Действие inline-to-text-ui-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/design-system-agent.md`
+- [ ] inline-to-text-ui-agent: Экран (28.12): Sura: прозрачные прошедшие события в календаре. Действие inline-to-text-ui-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
-- [ ] interaction-designer-agent: Экран (27.12): «Мой кабинет»: убрать лишние строки, оставить баланс и 3 кнопки. Действие interaction-designer-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/inline-to-text-ui-agent.md`
+- [ ] interaction-designer-agent: Экран (28.12): Sura: вкладки и канбан «Запланировано». Действие interaction-designer-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- [ ] menu-entry-guardian-agent: Экран (27.12): «Мой кабинет»: убрать лишние строки, оставить баланс и 3 кнопки. Действие menu-entry-guardian-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/interaction-designer-agent.md`
+- [ ] menu-entry-guardian-agent: Экран (28.12): казино #28: карточки игр в стиле Ducky Dice. Действие menu-entry-guardian-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
-- [ ] miniapp-creator-agent: Экран (27.12): Sura: прозрачные прошедшие события в календаре. Действие miniapp-creator-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/menu-entry-guardian-agent.md`
+- [ ] miniapp-creator-agent: Экран (28.12): Sura: прозрачные прошедшие события в календаре. Действие miniapp-creator-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/miniapp-creator-agent.md`
-- [ ] rich-ui-auditor-agent: Экран (27.12): Sura: прозрачные прошедшие события в календаре. Действие rich-ui-auditor-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/miniapp-creator-agent.md`
+- [ ] rich-ui-auditor-agent: Экран (28.12): Sura: прозрачные прошедшие события в календаре. Действие rich-ui-auditor-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
-- [ ] ui-designer-agent: Экран (27.12): казино #28: карточки игр в стиле Ducky Dice. Действие ui-designer-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
+- [ ] ui-designer-agent: Экран (28.12): «Мой кабинет»: убрать лишние строки, оставить баланс и 3 кнопки. Действие ui-designer-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/ui-designer-agent.md`
-- [ ] ux-research-agent: Экран (27.12): казино #28: карточки игр в стиле Ducky Dice. Действие ux-research-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/ui-designer-agent.md`
+- [ ] ux-research-agent: Экран (28.12): «Заработок»: таблица Показатель/Значение без дублей. Действие ux-research-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/ux-research-agent.md`
-- [ ] widget-watermark-qa-agent: Экран (27.12): Sura: вкладки и канбан «Запланировано». Действие widget-watermark-qa-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
+  - файл: `ai/work/2026-12-28/design/ux-research-agent.md`
+- [ ] widget-watermark-qa-agent: Экран (28.12): «Заработок»: таблица Показатель/Значение без дублей. Действие widget-watermark-qa-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (design)
-  - файл: `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+  - файл: `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 10
-- Проверено строк: 195
+- Проверено строк: 181
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/project-management-agent.md`
-- `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/ops/cost-watch-agent.md`
-- `ai/work/2026-12-26/qa/full-suite-agent.md`
-- `ai/work/2026-12-27/security/security-gate-agent.md`
-- `handbook/departments/legal/README.md`
-- `handbook/guides/example-company.md`
-- `tasks/active/AUTO-hr.md`
+- `ai/rules/tgweb-clicks.md`
+- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-24/hardware/README.md`
+- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-26/research/README.md`
+- `findings/findings.md`
+- `handbook/departments/legal/principles.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
 - нет

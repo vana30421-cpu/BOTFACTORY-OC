@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
 - Проверено файлов: 10
-- Проверено строк: 151
+- Проверено строк: 281
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249722.md`
-- `ai/memory/deploys/2026-12-27.md`
-- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/documentation/knowledge-base-agent.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/product/examples/README.md`
-- `runtime/companyos/tools/policy.py`
+- `ai/agents/customer-success/renewal-hunter-w249729.md`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/operations/process-optimization-agent.md`
+- `ai/work/2026-12-23/security/security-gate-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/product/sops.md`
+- `runtime/tests/test_registry.py`
 
 ## Замечания
 - нет

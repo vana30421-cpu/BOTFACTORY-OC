@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 221
+- Проверено файлов: 10
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/hardware/README.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-25/security/security-architect-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/templates/documents/rfc.md`
-- `tools/legal-links.cjs`
+- `.github/workflows/speed-audit-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-26/ai-engineering/README.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/post-launch/agents.md`
+- `plans/from-buffy/creator-miniapp-test.md`
 
 ## Замечания
 - нет

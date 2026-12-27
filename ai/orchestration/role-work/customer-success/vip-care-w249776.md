@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/vip-care-w249776.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 334
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/marketing/2026-12-25.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `runtime/companyos/memory/filestore.py`
+- `ai/agents/ai-engineering/prompt-optimizer.md`
+- `ai/marketing/2026-12-27.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `runtime/companyos/orchestration/prompts.py`
 
 ## Замечания
 - нет

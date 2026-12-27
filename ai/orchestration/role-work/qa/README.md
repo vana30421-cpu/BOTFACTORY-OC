@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/qa/README.md`
 - Строк в роли: 5
 - Проверено файлов: 10
-- Проверено строк: 297
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `ai/work/2026-12-23/devops/README.md`
-- `ai/work/2026-12-24/executive/cto-agent.md`
-- `ai/work/2026-12-25/marketing/seo-agent.md`
-- `ai/work/2026-12-26/product/earnings-report-worker.md`
-- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
-- `handbook/departments/investor-relations/playbooks.md`
-- `handbook/governance/decision-framework.md`
-- `tasks/active/AUTO-customer-success.md`
+- `ai/rules/speed-x1-5-cloud.md`
+- `ai/work/2026-12-23/devops/cron-ops-agent.md`
+- `ai/work/2026-12-24/executive/security-text-guard.md`
+- `ai/work/2026-12-25/operations/self-improvement-agent.md`
+- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-27/security/penetration-testing-agent.md`
+- `handbook/departments/legal/README.md`
+- `handbook/guides/onboarding-paths.md`
+- `tasks/active/AUTO-operations.md`
 
 ## Замечания
 - нет

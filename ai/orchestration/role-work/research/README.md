@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 170
+- Проверено строк: 210
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/verify-before-report.md`
-- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/strategy/business-model-pricing-agent.md`
-- `handbook/departments/legal/checklists/contract-review-checklist.md`
-- `handbook/guides/self-development.md`
-- `tasks/active/AUTO-marketing.md`
+- `ai/rules/visible-product-only.md`
+- `ai/work/2026-12-23/engineering/README.md`
+- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-25/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
+- `handbook/company/mission.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/standards/README.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
 - нет

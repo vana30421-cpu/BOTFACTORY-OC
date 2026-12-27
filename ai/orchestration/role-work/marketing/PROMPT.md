@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 10
-- Проверено строк: 150
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/rules/agents-md-v2-20261225.md`
-- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-24/devops/button-smoke-agent.md`
-- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-26/hr/onboarding-agent.md`
-- `ai/work/2026-12-27/operations/self-improvement-agent.md`
-- `handbook/departments/hardware/examples/test-plan-example.md`
-- `handbook/departments/security/examples/threat-model-example.md`
-- `starter-kits/enterprise-b2b/README.md`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-25/executive/cro-agent.md`
+- `ai/work/2026-12-26/legal/contract-agent.md`
+- `ai/work/2026-12-27/post-launch/casino-live-check-agent.md`
+- `handbook/departments/hardware/templates/README.md`
+- `handbook/departments/security/vision.md`
+- `starter-kits/healthtech/README.md`
 
 ## Замечания
 - нет

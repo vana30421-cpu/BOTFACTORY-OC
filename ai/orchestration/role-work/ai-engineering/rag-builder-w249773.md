@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 235
+- Проверено файлов: 10
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/hr/README.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/customer-success/sops.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/workflows/sdlc.md`
-- `tools/preflight-all.sh`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/hr/recruiting-agent.md`
+- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `plans/from-buffy/morning-20261219.md`
 
 ## Замечания
 - нет

@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/post-launch/PROMPT.md`
-- `ai/work/2026-12-22/ai-engineering/README.md`
-- `ai/work/2026-12-23/engineering/backend-engineer.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
-- `findings/README.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `tasks/active/AUTO-qa.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-24/hr/performance-growth-agent.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-26/sales/prospecting-agent.md`
+- `handbook/departments/README.md`
+- `handbook/departments/legal/vision.md`
+- `handbook/templates/department-template/checklists/README.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

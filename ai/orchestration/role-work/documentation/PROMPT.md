@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 154
+- Проверено строк: 450
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249737.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/design/ui-designer-agent.md`
-- `ai/work/2026-12-27/engineering/README.md`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/product/examples/user-story-example.md`
-- `runtime/run_tests.py`
+- `ai/agents/customer-success/renewal-hunter-w249740.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/operations/self-improvement-agent.md`
+- `ai/work/2026-12-23/strategy/README.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/engineering/performance-engineer.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/product/templates/README.md`
+- `runtime/tests/test_reviewer.py`
 
 ## Замечания
 - нет

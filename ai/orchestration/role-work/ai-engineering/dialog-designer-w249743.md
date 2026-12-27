@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249743.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 224
-- Найдено замечаний: 0
+- Проверено строк: 332
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator2-check.yml`
 - `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-25/research/README.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/ai-engineering/tools.md`
-- `handbook/departments/marketing/tools.md`
-- `handbook/templates/documents/adr.md`
-- `tools/cycle-check.sh`
+- `ai/work/2026-12-22/design/ui-designer-agent.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-25/sales/deal-desk-agent.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/operations/mission.md`
+- `handbook/templates/documents/rfc.md`
+- `tools/marketing-daily.cjs`
 
 ## Замечания
-- нет
+- tools/marketing-daily.cjs: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/dialog-designer-w249743

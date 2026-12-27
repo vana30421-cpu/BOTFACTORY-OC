@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 294
+- Проверено строк: 221
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249779.md`
-- `ai/memory/brain/promises.md`
-- `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `ai/work/2026-12-23/qa/full-suite-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-26/customer-success/support-agent.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `handbook/departments/devops/metrics.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/agents/customer-success/churn-analyst.md`
+- `ai/memory/company-memory.md`
+- `ai/work/2026-12-22/investor-relations/README.md`
+- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-26/data/data-engineer-agent.md`
+- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
+- `handbook/departments/devops/tools.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/companyos/status.py`
 
 ## Замечания
 - нет

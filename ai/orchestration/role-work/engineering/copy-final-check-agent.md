@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/copy-final-check-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 10
-- Проверено строк: 409
-- Найдено замечаний: 0
+- Проверено строк: 213
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care.md`
-- `ai/memory/growth/README.md`
-- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-24/ai-engineering/README.md`
-- `ai/work/2026-12-25/customer-success/support-agent.md`
-- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-27/engineering/qa-engineer.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/product/sops.md`
-- `runtime/tests/test_orchestrator.py`
+- `ai/memory/growth/creator-24-7-verify.json`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
+- `handbook/departments/engineering/dashboards.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `scripts/check-structure.py`
 
 ## Замечания
-- нет
+- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/copy-final-check-agent

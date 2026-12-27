@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 130
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/rules/podpiski-tri-integracii.md`
-- `ai/work/2026-12-23/data/data-governance-agent.md`
-- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-25/hr/onboarding-agent.md`
-- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-27/qa/README.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/departments/strategy/playbooks.md`
-- `starter-kits/research-lab/agents.md`
+- `ai/rules/posle-pravki-bf-main.md`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-25/legal/README.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/governance/README.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

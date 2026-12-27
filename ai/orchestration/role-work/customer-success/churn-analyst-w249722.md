@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249722.md`
 - Строк в роли: 9
-- Проверено файлов: 11
-- Проверено строк: 283
+- Проверено файлов: 10
+- Проверено строк: 221
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/legal/compliance-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249722.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `plans/from-buffy/creator-new-base.md`
-- `tools/widget-wm-check.cjs`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/engineering/database-engineer.md`
+- `ai/work/2026-12-23/marketing/README.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `plans/from-buffy/speed-brief.md`
 
 ## Замечания
 - нет

@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 100
+- Проверено строк: 307
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-23/product/earnings-report-worker.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-27/design/README.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/post-launch/review-process.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/agents/ai-engineering/safety-tester-w249729.md`
+- `ai/memory/ai-task-queue.template.json`
+- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `handbook/departments/devops/metrics.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: data/data-scientist-agent

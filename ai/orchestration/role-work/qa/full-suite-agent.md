@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 10
-- Проверено строк: 192
+- Проверено строк: 179
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/growth-marketing-agent.md`
-- `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/devops/data-restore-agent.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-26/product/product-manager.md`
-- `ai/work/2026-12-27/sales/deal-desk-agent.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/governance/founder-report-template.md`
-- `tasks/active/AUTO-devops.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/devops/release-engineer-agent.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/strategy/README.md`
+- `handbook/departments/legal/dashboards.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 155
+- Проверено строк: 340
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/marketing/README.md`
-- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-23/product/customer-journey-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/agents/ai-engineering/rag-builder-w249773.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `runtime/companyos/orchestration/selector.py`
 
 ## Замечания
 - нет

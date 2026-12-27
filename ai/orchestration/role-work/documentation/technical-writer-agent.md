@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/technical-writer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 135
+- Проверено строк: 617
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249725.md`
-- `ai/memory/growth/2026-12-20-2255.md`
-- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-27/engineering/cloud-engineer.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/product/playbooks.md`
-- `runtime/tests/test_ai_mode_state.py`
+- `ai/agents/customer-success/ticket-triage-w249731.md`
+- `ai/memory/growth/2026-12-21.md`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-25/customer-success/support-agent.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/engineering/release-deploy-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/product/workflows.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет

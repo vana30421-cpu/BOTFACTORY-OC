@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/nps-runner-w249741.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 111
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249760.md`
-- `ai/audits/2026-12-18-day-weekly-report.md`
-- `ai/work/2026-12-22/executive/MAIN-20.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
-- `handbook/departments/data/standards.md`
-- `handbook/departments/post-launch/hotfix-policy.md`
-- `plans/from-buffy/quiet-mode.md`
+- `ai/agents/ai-engineering/cost-watcher-w249766.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/design/dashboards.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `runtime/companyos/__init__.py`
 
 ## Замечания
 - нет

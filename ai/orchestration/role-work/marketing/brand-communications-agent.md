@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/marketing/brand-communications-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 122
+- Проверено строк: 267
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/rules/anti-tupizm.md`
-- `ai/work/2026-12-23/ai-engineering/model-router.md`
-- `ai/work/2026-12-24/devops/cron-ops-agent.md`
-- `ai/work/2026-12-25/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-26/hr/recruiting-agent.md`
-- `ai/work/2026-12-27/operations/vendor-management-agent.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/security/mission.md`
-- `starter-kits/enterprise-b2b/getting-started.md`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-24/devops/release-gate-agent.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `ai/work/2026-12-26/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
+- `handbook/departments/hardware/vision.md`
+- `handbook/departments/strategy/README.md`
+- `starter-kits/healthtech/getting-started.md`
 
 ## Замечания
 - нет

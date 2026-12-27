@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 387
+- Проверено строк: 233
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249757.md`
-- `ai/memory/deploys/2026-12-22.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/design/accessibility-agent.md`
-- `ai/work/2026-12-27/devops/speed-agent.md`
-- `handbook/departments/devops/workflows.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `runtime/companyos/registry/parser.py`
+- `ai/agents/customer-success/onboarding-coach-w249760.md`
+- `ai/memory/deploys/2026-12-24.md`
+- `ai/work/2026-12-22/marketing/seo-agent.md`
+- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-27/engineering/backend-engineer.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/product/quality-gates.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет

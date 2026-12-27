@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249779.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 257
+- Проверено строк: 306
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/engineering/frontend-engineer.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/qa/health-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/post-launch/continuous-improvement.md`
-- `plans/from-buffy/global-redesign.md`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/work/2026-12-22/engineering/performance-engineer.md`
+- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/post-launch/metrics.md`
+- `plans/from-buffy/sura-offline-db.md`
 
 ## Замечания
 - нет

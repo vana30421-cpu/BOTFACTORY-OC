@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/investor-relations/investor-reporting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 165
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/PROMPT.md`
-- `ai/orchestration/reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-24/design/ui-designer-agent.md`
-- `ai/work/2026-12-25/executive/MAIN-20.md`
-- `ai/work/2026-12-26/hardware/README.md`
-- `ai/work/2026-12-27/marketing/seo-agent.md`
-- `handbook/departments/finance/workflows.md`
-- `handbook/departments/sales/workflows.md`
-- `starter-kits/edtech/standards.md`
+- `ai/orchestration/runtime.md`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-26/hr/recruiting-agent.md`
+- `ai/work/2026-12-27/operations/vendor-management-agent.md`
+- `handbook/departments/hardware/playbooks.md`
+- `handbook/departments/security/quality-gates.md`
+- `starter-kits/fintech/standards.md`
 
 ## Замечания
 - нет

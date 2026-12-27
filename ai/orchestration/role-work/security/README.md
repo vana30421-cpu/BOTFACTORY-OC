@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/security/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 183
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/investor-relations/README.md`
-- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-26/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/legal/sops.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `tasks/active/T-002-techmode-admin.md`
+- `ai/work/2026-12-22/ai-engineering/model-router.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-25/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/marketing/decision-frameworks.md`
+- `handbook/templates/department-template/playbooks.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

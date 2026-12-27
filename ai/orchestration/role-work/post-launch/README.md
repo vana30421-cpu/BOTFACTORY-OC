@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 149
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/payments-reconciliation-agent.md`
-- `ai/rules/deploy-after-chat-commit.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/engineering/cloud-engineer.md`
-- `ai/work/2026-12-25/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-26/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/departments/strategy/dashboards.md`
-- `starter-kits/iot/README.md`
+- `ai/rules/deploy-posle-chata.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/post-launch/README.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `starter-kits/robotics/README.md`
 
 ## Замечания
 - нет
