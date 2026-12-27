@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/sales/prospecting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 170
+- Проверено строк: 116
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/engineering/backend-engineer.md`
-- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-27/strategy/README.md`
-- `handbook/departments/legal/README.md`
-- `handbook/guides/README.md`
-- `tasks/active/AUTO-executive.md`
+- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-23/engineering/database-engineer.md`
+- `ai/work/2026-12-24/hr/onboarding-agent.md`
+- `ai/work/2026-12-25/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
+- `handbook/company/mission.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `tasks/active/AUTO-strategy.md`
 
 ## Замечания
 - нет

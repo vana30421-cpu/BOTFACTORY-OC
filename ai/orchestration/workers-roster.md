@@ -295,3 +295,5 @@
 - +27.12 11:18 наняты: ai-engineering/rag-builder-w249773, customer-success/nps-runner-w249773; улучшены: rag-builder-w249741, ticket-triage-w249725.
 
 - +27.12 18:31 наняты: ai-engineering/data-labeler-w249776, customer-success/vip-care-w249776; улучшены: rag-builder-w249734, support-agent.
+
+- +27.12 23:03 наняты: ai-engineering/prompt-optimizer-w249779, customer-success/churn-analyst-w249779; улучшены: cost-watcher-w249757, churn-analyst-w249764.

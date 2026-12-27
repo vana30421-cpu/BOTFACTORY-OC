@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249722.md`
 - Строк в роли: 9
 - Проверено файлов: 11
-- Проверено строк: 233
+- Проверено строк: 283
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-25/strategy/fundraising-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/operations/quality-gates.md`
-- `handbook/templates/documents/rfc.md`
-- `tools/invoice-flows-check.cjs`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249722.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `plans/from-buffy/creator-new-base.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

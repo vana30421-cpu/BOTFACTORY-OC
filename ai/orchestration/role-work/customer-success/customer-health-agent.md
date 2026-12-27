@@ -2,26 +2,25 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 11
+- Проверено файлов: 10
 - Проверено строк: 263
-- Найдено замечаний: 1
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/operations/standards.md`
-- `handbook/workflows/README.md`
-- `tools/marketing-daily.cjs`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/engineering/performance-engineer.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/data/organization.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/from-buffy/night-2026-12-20.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: customer-success/customer-health-agent

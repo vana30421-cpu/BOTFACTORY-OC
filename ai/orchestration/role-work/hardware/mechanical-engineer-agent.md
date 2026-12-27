@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/hardware/mechanical-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 156
+- Проверено строк: 198
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/database-engineer.md`
-- `ai/orchestration/execution-engine.md`
-- `ai/work/2026-12-22/sales/prospecting-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-26/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/research/workflows.md`
-- `starter-kits/ai-startup/agents.md`
+- `ai/orchestration/fon-15min.md`
+- `ai/work/2026-12-22/security/penetration-testing-agent.md`
+- `ai/work/2026-12-24/data/data-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-26/executive/security-text-guard.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/sales/playbooks.md`
+- `starter-kits/developer-tools/getting-started.md`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 273
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/finance/accounting-agent.md`
-- `ai/work/2026-12-25/operations/project-management-agent.md`
-- `ai/work/2026-12-26/product/product-manager.md`
-- `ai/work/2026-12-27/sales/deal-desk-agent.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/governance/decision-framework.md`
-- `tasks/README.md`
+- `ai/rules/verify-before-report.md`
+- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-24/growth/README.md`
+- `ai/work/2026-12-25/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-27/strategy/business-model-pricing-agent.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/guides/self-development.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 513
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `README.md`
-- `ai/agents/security/security-gate-agent.md`
-- `ai/work/2026-12-22/engineering/README.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/operations/principles.md`
-- `handbook/templates/documents/research-report.md`
-- `tools/feature-log.cjs`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/automation.md`
+- `plans/from-buffy/creator-miniapp-test.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

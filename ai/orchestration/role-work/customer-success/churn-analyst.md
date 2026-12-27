@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst.md`
 - Строк в роли: 9
-- Проверено файлов: 11
-- Проверено строк: 224
+- Проверено файлов: 10
+- Проверено строк: 310
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249722.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/operations/sops.md`
-- `handbook/templates/documents/status-report.md`
-- `tools/log-deploy.sh`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/marketing/README.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/from-buffy/morning-20261219.md`
 
 ## Замечания
 - нет

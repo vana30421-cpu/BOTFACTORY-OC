@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T18:31+03:00",
+ "at": "2026-12-27T23:03+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 17,
  "roles_ok": 17,
- "found": 6,
+ "found": 7,
  "files_changed": 17,
  "tasks": [
   {
@@ -68,7 +68,7 @@
    "owner": "engineering/database-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/database-engineer.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "engineering/frontend-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/frontend-engineer.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "engineering/mobile-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/mobile-engineer.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "engineering/qa-buttons-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/qa-buttons-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/refactoring-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/refactoring-agent.md"
   },
   {
@@ -132,7 +132,7 @@
    "owner": "engineering/software-architect",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/software-architect.md"
   },
   {
@@ -140,7 +140,7 @@
    "owner": "engineering/webhook-integrations-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/webhook-integrations-agent.md"
   }
  ]

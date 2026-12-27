@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T18:31+03:00",
+ "at": "2026-12-27T23:03+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 2,
+ "found": 3,
  "files_changed": 23,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "executive/MAIN-20",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/MAIN-20.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "executive/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/README.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "executive/chief-of-staff-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-of-staff-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "executive/coo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/coo-agent.md"
   },
   {
@@ -156,7 +156,7 @@
    "owner": "executive/decision-office",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/decision-office.md"
   },
   {

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249769.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 136
+- Проверено строк: 346
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249769.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/from-buffy/rule-many-features.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `runtime/companyos/config.py`
 
 ## Замечания
 - нет

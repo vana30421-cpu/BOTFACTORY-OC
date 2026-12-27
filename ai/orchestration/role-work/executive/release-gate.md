@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
 - Проверено файлов: 10
-- Проверено строк: 365
+- Проверено строк: 234
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-gate-agent.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-25/dev/README.md`
-- `ai/work/2026-12-26/engineering/performance-engineer.md`
-- `ai/work/2026-12-27/executive/cycle-metric.md`
-- `handbook/departments/engineering/metrics.md`
-- `handbook/departments/research/metrics.md`
-- `scripts/check-structure.py`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-26/executive/cfo-agent.md`
+- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/research/templates/README.md`
+- `starter-kits/ai-startup/README.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249737.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 460
+- Проверено строк: 283
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-25/security/security-architect-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `handbook/templates/documents/okr.md`
-- `tools/db-integrity.cjs`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/hr/recruiting-agent.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/operations/vision.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

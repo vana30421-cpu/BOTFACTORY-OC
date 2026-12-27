@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 286
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter-w249737.md`
-- `ai/memory/deploys/2026-12-27.md`
-- `ai/work/2026-12-22/marketing/seo-agent.md`
-- `ai/work/2026-12-23/sales/README.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-26/data/data-governance-agent.md`
-- `ai/work/2026-12-27/devops/release-engineer-agent.md`
-- `handbook/departments/devops/sops.md`
-- `handbook/departments/post-launch/vision.md`
-- `runtime/companyos/providers/__init__.py`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/design/ui-designer-agent.md`
+- `ai/work/2026-12-27/engineering/README.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `runtime/run_tests.py`
 
 ## Замечания
 - нет

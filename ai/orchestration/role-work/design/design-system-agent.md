@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 112
-- Найдено замечаний: 1
+- Проверено строк: 236
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/memory/ai-task-queue.template.json`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `runtime/companyos/__main__.py`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/memory/brain/README.md`
+- `ai/work/2026-12-22/hardware/README.md`
+- `ai/work/2026-12-23/product/product-manager.md`
+- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `handbook/departments/devops/README.md`
+- `handbook/departments/post-launch/sops.md`
+- `runtime/companyos/orchestration/aggregator.py`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: design/design-system-agent

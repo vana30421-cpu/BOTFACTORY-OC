@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 245
+- Проверено строк: 235
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/devops/release-gate-agent.md`
-- `ai/work/2026-12-23/hardware/README.md`
-- `ai/work/2026-12-24/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249725.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tools/cycle-fast-check.cjs`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/operations/sops.md`
+- `handbook/workflows/sdlc.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
 - нет

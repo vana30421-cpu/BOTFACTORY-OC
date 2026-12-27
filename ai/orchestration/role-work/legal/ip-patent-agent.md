@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 196
+- Проверено строк: 396
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
-- `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/sales/psychology.md`
-- `starter-kits/developer-tools/getting-started.md`
+- `ai/orchestration/workers-roster.md`
+- `ai/work/2026-12-23/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-25/executive/chief-designer-agent.md`
+- `ai/work/2026-12-26/hr/README.md`
+- `ai/work/2026-12-27/operations/process-optimization-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/security/dashboards.md`
+- `starter-kits/embedded/standards.md`
 
 ## Замечания
 - нет

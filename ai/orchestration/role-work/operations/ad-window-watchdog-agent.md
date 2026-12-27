@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/operations/ad-window-watchdog-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 10
-- Проверено строк: 135
+- Проверено строк: 107
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cro-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-25/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/sales/workflows.md`
-- `starter-kits/edtech/agents.md`
+- `ai/rules/balance-check.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-24/devops/release-gate-agent.md`
+- `ai/work/2026-12-25/executive/cro-agent.md`
+- `ai/work/2026-12-26/legal/README.md`
+- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/departments/security/review-process.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
 - нет

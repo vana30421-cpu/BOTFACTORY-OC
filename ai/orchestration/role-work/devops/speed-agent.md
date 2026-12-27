@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/speed-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 10
-- Проверено строк: 401
+- Проверено строк: 406
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-expansion-agent.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/data/README.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `handbook/departments/devops/quality-gates.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `runtime/companyos/orchestration/selector.py`
+- `ai/memory/deploys/2026-12-26.md`
+- `ai/work/2026-12-22/operations/README.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `ai/work/2026-12-25/customer-success/faq-builder.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/product/discovery.md`
+- `runtime/companyos/tools/builtin.py`
 
 ## Замечания
 - нет

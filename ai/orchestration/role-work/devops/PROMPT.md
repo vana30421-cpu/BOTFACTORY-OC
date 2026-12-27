@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 267
+- Проверено строк: 190
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/feedback-digester-w249743.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/hr/recruiting-agent.md`
-- `ai/work/2026-12-23/qa/full-suite-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
-- `handbook/departments/devops/agents.md`
-- `handbook/departments/post-launch/sla.md`
-- `runtime/companyos/observability/trace.py`
+- `ai/memory/decision-memory.md`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-23/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/customer-success/vip-care.md`
+- `ai/work/2026-12-27/devops/cron-ops-agent.md`
+- `handbook/departments/devops/review-process.md`
+- `handbook/departments/post-launch/vision.md`
+- `runtime/companyos/providers/anthropic.py`
 
 ## Замечания
 - нет

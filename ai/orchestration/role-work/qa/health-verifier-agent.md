@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 10
-- Проверено строк: 182
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- `ai/work/2026-12-24/executive/cro-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-27/qa/web-parity-auditor-agent.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/departments/strategy/startup-lifecycle.md`
-- `starter-kits/robotics/agents.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-24/executive/security-text-guard.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-27/sales/prospecting-agent.md`
+- `handbook/departments/investor-relations/sops.md`
+- `handbook/governance/many-features-rule.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
 - нет

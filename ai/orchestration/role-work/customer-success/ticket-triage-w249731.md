@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
 - Проверено файлов: 10
-- Проверено строк: 207
+- Проверено строк: 374
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249731.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
-- `ai/work/2026-12-22/executive/coo-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/from-buffy/quiet-mode.md`
+- `ai/agents/ai-engineering/model-router.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/executive/cycle-metric.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `runtime/companyos/cli.py`
 
 ## Замечания
 - нет

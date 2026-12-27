@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 217
+- Проверено строк: 241
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/security/README.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249731.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
-- `handbook/templates/documents/incident-report.md`
-- `tools/cycle-log.cjs`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-25/strategy/fundraising-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249773.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/operations/standards.md`
+- `plans/creator-improvements.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

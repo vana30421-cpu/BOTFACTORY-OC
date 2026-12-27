@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 231
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/devops/site-reliability-agent.md`
-- `ai/work/2026-12-24/finance/README.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `ai/work/2026-12-26/product/mvp-planning-agent.md`
-- `ai/work/2026-12-27/sales/account-executive-agent.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/governance/communication-rules.md`
-- `starter-kits/saas/workflows.md`
+- `ai/rules/time-budget-3min.md`
+- `ai/work/2026-12-23/documentation/README.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/post-launch/README.md`
+- `ai/work/2026-12-26/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/strategy/README.md`
+- `handbook/departments/legal/automation.md`
+- `handbook/guides/onboarding-paths.md`
+- `tasks/active/AUTO-legal.md`
 
 ## Замечания
 - нет

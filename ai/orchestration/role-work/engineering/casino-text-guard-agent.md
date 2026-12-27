@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/casino-text-guard-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 10
-- Проверено строк: 338
+- Проверено строк: 357
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249752.md`
-- `ai/memory/growth/2026-12-22-postmortem.md`
-- `ai/work/2026-12-22/operations/vendor-management-agent.md`
-- `ai/work/2026-12-23/security/security-gate-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/companyos/registry/parser.py`
+- `ai/memory/growth/2026-12-23.md`
+- `ai/work/2026-12-22/post-launch/README.md`
+- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/engineering/performance-engineer.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/product/roadmap.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

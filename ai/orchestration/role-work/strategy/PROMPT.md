@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/strategy/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 142
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/investor-relations/README.md`
-- `ai/work/2026-12-25/post-launch/regression-agent.md`
-- `ai/work/2026-12-26/research/market-research-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/playbooks/fundraising.md`
-- `tasks/active/AUTO-ops.md`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
+- `ai/work/2026-12-23/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-24/legal/contract-agent.md`
+- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-26/security/penetration-testing-agent.md`
+- `handbook/departments/ai-engineering/automation.md`
+- `handbook/departments/marketing/README.md`
+- `handbook/templates/department-template/checklists/README.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - нет

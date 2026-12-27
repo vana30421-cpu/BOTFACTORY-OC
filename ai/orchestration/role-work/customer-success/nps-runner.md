@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner.md`
 - Строк в роли: 10
-- Проверено файлов: 11
-- Проверено строк: 245
+- Проверено файлов: 10
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249760.md`
-- `ai/audits/2026-12-18-day-weekly-report.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `plans/from-buffy/creator-improvements.md`
-- `tools/subs-report.cjs`
+- `ai/agents/ai-engineering/cost-watcher.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-23/operations/project-management-agent.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/post-launch/maintenance.md`
+- `plans/from-buffy/speed-brief.md`
 
 ## Замечания
 - нет

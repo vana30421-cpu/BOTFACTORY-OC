@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/post-launch/documentation-maintenance-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 161
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/firmware-engineer-agent.md`
-- `ai/rules/freeze-manage-my-bots.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-26/operations/README.md`
-- `ai/work/2026-12-27/post-launch/regression-agent.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/security/vision.md`
-- `starter-kits/gaming/agents.md`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/engineering/qa-engineer.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/ops/cost-watch-agent.md`
+- `ai/work/2026-12-27/product/mvp-planning-agent.md`
+- `handbook/departments/hr/principles.md`
+- `handbook/departments/strategy/metrics.md`
+- `starter-kits/marketplace/getting-started.md`
 
 ## Замечания
 - нет

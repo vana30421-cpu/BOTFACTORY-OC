@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/growth/README.md`
 - Строк в роли: 5
 - Проверено файлов: 10
-- Проверено строк: 261
+- Проверено строк: 150
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/PROMPT.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `ai/work/2026-12-26/executive/cfo-agent.md`
-- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/research/roles.md`
-- `scripts/scaffold.py`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `ai/work/2026-12-22/sales/README.md`
+- `ai/work/2026-12-24/customer-success/support-agent.md`
+- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-26/executive/cpo-agent.md`
+- `ai/work/2026-12-27/hr/README.md`
+- `handbook/departments/finance/checklists/monthly-close-checklist.md`
+- `handbook/departments/sales/decision-frameworks.md`
+- `starter-kits/consumer-app/README.md`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/cro-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 500
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cron-ops-agent.md`
-- `ai/memory/project-context-cache.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-26/engineering/cloud-engineer.md`
-- `ai/work/2026-12-27/executive/cmo-agent.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `scripts/ai_mode_cycle.py`
+- `ai/memory/project-memory.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst.md`
+- `ai/work/2026-12-25/devops/README.md`
+- `ai/work/2026-12-26/engineering/software-architect.md`
+- `ai/work/2026-12-27/executive/stub-hunter.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/research/review-process.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
 - нет

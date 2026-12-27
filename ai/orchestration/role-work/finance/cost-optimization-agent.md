@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 123
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/PROMPT.md`
-- `ai/memory/session-memory.md`
-- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-24/customer-success/feedback-digester.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/engineering/software-architect.md`
-- `ai/work/2026-12-27/executive/stub-hunter.md`
-- `handbook/departments/engineering/principles.md`
-- `handbook/departments/research/principles.md`
-- `scripts/inline_text_audit.py`
+- `ai/orchestration/README.md`
+- `ai/work/2026-12-22/research/README.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-25/devops/speed-agent.md`
+- `ai/work/2026-12-26/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-27/hardware/README.md`
+- `handbook/departments/engineering/vision.md`
+- `handbook/departments/sales/agents.md`
+- `starter-kits/climate-tech/README.md`
 
 ## Замечания
 - нет

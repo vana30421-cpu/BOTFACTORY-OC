@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 182
+- Проверено строк: 298
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/marketing/2026-12-27.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `plans/full-bot-audit.md`
+- `ai/agents/ai-engineering/rag-builder-w249773.md`
+- `ai/memory/README.md`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-27/data/data-governance-agent.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `runtime/companyos/memory/store.py`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 240
+- Проверено строк: 1317
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-25/security/penetration-testing-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/operations/decision-frameworks.md`
-- `handbook/templates/documents/offer-letter.md`
-- `tools/db-backup.cjs`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-26/ai-engineering/README.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249722.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/operations/tools.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
+- `tools/speed-log.cjs`
 
 ## Замечания
 - нет

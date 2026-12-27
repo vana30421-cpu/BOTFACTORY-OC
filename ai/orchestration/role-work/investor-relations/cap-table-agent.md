@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 259
+- Проверено строк: 171
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/MAIN-20.md`
-- `ai/orchestration/owner-requirements.md`
-- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-24/design/accessibility-agent.md`
-- `ai/work/2026-12-25/engineering/frontend-engineer.md`
-- `ai/work/2026-12-26/executive/security-text-guard.md`
-- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/sales/methodology.md`
-- `starter-kits/consumer-app/agents.md`
+- `ai/orchestration/qa-reviewer.md`
+- `ai/work/2026-12-23/ai-engineering/README.md`
+- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-25/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-27/marketing/growth-marketing-agent.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/sales/vision.md`
+- `starter-kits/edtech/getting-started.md`
 
 ## Замечания
 - нет

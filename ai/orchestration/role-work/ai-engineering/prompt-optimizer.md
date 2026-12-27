@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 9
 - Проверено файлов: 11
-- Проверено строк: 206
-- Найдено замечаний: 0
+- Проверено строк: 255
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-25/sales/account-executive-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/marketing/workflows.md`
-- `handbook/templates/documents/adr.md`
-- `tools/check-url-style.cjs`
+- `.github/workflows/speed-audit.yml`
+- `ai/agents/sales/PROMPT.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-24/product/README.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/customer-success/quality-gates.md`
+- `handbook/departments/operations/quality-gates.md`
+- `handbook/templates/documents/security-review.md`
+- `tools/marketing-daily.cjs`
 
 ## Замечания
-- нет
+- tools/marketing-daily.cjs: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer

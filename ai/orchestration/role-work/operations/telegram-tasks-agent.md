@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 10
-- Проверено строк: 87
+- Проверено строк: 88
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/security-text-guard.md`
-- `ai/rules/chek-list-pered-otvetom.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/executive/coo-agent.md`
-- `ai/work/2026-12-26/investor-relations/README.md`
-- `ai/work/2026-12-27/ops/README.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `starter-kits/embedded/getting-started.md`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst.md`
+- `ai/work/2026-12-24/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-25/executive/security-text-guard.md`
+- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/hardware/vision.md`
+- `handbook/departments/security/vision.md`
+- `starter-kits/gaming/standards.md`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/cto-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 216
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/data-restore-agent.md`
-- `ai/memory/project-memory-template.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/research/examples/opportunity-score-example.md`
-- `scripts/button_smoke.py`
+- `ai/memory/project-registry.json`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-25/devops/button-smoke-agent.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-27/finance/README.md`
+- `handbook/departments/engineering/review-process.md`
+- `handbook/departments/research/roles.md`
+- `scripts/self_improve_cycle.py`
 
 ## Замечания
 - нет

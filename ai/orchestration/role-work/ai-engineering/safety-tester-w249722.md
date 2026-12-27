@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 209
+- Проверено строк: 220
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249769.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/operations/dashboards.md`
-- `handbook/templates/documents/meeting-notes.md`
-- `tools/cycle-proof.cjs`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/hr/onboarding-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/operations/templates/README.md`
+- `plans/from-buffy/autonomous-queue.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
 - нет

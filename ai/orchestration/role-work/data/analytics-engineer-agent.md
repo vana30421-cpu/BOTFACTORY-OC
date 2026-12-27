@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 10
-- Проверено строк: 140
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249734.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
+- `ai/agents/ai-engineering/rag-builder-w249741.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/product/customer-journey-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `handbook/departments/design/standards.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `runtime/companyos/memory/scratch.py`
 
 ## Замечания
 - нет

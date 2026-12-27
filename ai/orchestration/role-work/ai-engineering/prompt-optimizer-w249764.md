@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 272
+- Проверено строк: 221
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/self-improve-15min.yml`
 - `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/marketing/vision.md`
-- `handbook/templates/documents/README.md`
-- `tools/check-provider-sync.cjs`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-23/hardware/README.md`
+- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/operations/playbooks.md`
+- `handbook/templates/documents/rfc.md`
+- `tools/legal-links.cjs`
 
 ## Замечания
 - нет

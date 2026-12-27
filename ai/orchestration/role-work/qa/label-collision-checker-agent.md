@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/qa/label-collision-checker-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 10
-- Проверено строк: 101
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-24/executive/cto-agent.md`
-- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-26/product/README.md`
-- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
-- `handbook/departments/investor-relations/dashboards.md`
-- `handbook/departments/strategy/templates/README.md`
-- `starter-kits/robotics/getting-started.md`
+- `ai/rules/task-priority-order.md`
+- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-24/executive/stub-hunter.md`
+- `ai/work/2026-12-25/operations/project-management-agent.md`
+- `ai/work/2026-12-26/product/user-story-agent.md`
+- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
+- `handbook/departments/investor-relations/standards.md`
+- `handbook/governance/quality-gates.md`
+- `tasks/active/AUTO-engineering.md`
 
 ## Замечания
 - нет

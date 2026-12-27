@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/engineering/api-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 449
+- Проверено строк: 304
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage.md`
-- `ai/memory/growth/2026-12-20.md`
-- `ai/work/2026-12-22/operations/self-improvement-agent.md`
-- `ai/work/2026-12-23/security/penetration-testing-agent.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `runtime/companyos/registry/capabilities.py`
+- `ai/memory/growth/2026-12-22-postmortem.md`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/product/requirements.md`
+- `runtime/tests/test_decomposer.py`
 
 ## Замечания
 - нет

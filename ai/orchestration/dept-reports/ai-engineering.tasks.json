@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T18:31+03:00",
+ "at": "2026-12-27T23:03+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 37,
- "roles_ok": 37,
- "found": 2,
- "files_changed": 37,
+ "roles": 38,
+ "roles_ok": 38,
+ "found": 3,
+ "files_changed": 38,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -224,11 +224,19 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249764.md"
   },
   {
+   "title": "Роль ai-engineering/prompt-optimizer-w249779: цикл выполнен",
+   "owner": "ai-engineering/prompt-optimizer-w249779",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249779.md"
+  },
+  {
    "title": "Роль ai-engineering/prompt-optimizer: цикл выполнен",
    "owner": "ai-engineering/prompt-optimizer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer.md"
   },
   {

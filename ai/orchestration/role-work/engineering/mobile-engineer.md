@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/mobile-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 258
-- Найдено замечаний: 1
+- Проверено строк: 196
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-engineer-agent.md`
-- `ai/memory/growth/button-smoke.json`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-27/engineering/cloud-engineer.md`
-- `handbook/departments/documentation/mission.md`
-- `handbook/departments/product/examples/user-story-example.md`
-- `runtime/companyos/tools/policy.py`
+- `ai/memory/growth/creator2-check.json`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/engineering/software-architect.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/product/tools.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
-- ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/mobile-engineer

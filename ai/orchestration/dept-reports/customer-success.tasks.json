@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T18:31+03:00",
+ "at": "2026-12-27T23:03+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 37,
- "roles_ok": 37,
+ "roles": 38,
+ "roles_ok": 38,
  "found": 1,
- "files_changed": 37,
+ "files_changed": 38,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -56,6 +56,14 @@
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249764.md"
   },
   {
+   "title": "Роль customer-success/churn-analyst-w249779: цикл выполнен",
+   "owner": "customer-success/churn-analyst-w249779",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249779.md"
+  },
+  {
    "title": "Роль customer-success/churn-analyst: цикл выполнен",
    "owner": "customer-success/churn-analyst",
    "done_when": "замечания роли разобраны",
@@ -68,7 +76,7 @@
    "owner": "customer-success/customer-health-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/customer-health-agent.md"
   },
   {
@@ -204,7 +212,7 @@
    "owner": "customer-success/renewal-hunter-w249729",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249729.md"
   },
   {

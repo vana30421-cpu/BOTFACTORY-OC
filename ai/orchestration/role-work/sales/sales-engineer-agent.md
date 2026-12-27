@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 323
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/strategy/business-model-pricing-agent.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/guides/company-building-guide.md`
-- `tasks/active/AUTO-finance.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/engineering/frontend-engineer.md`
+- `ai/work/2026-12-24/hr/performance-growth-agent.md`
+- `ai/work/2026-12-25/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/research/problem-discovery-agent.md`
+- `handbook/company/principles.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

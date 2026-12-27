@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 10
-- Проверено строк: 135
+- Проверено строк: 122
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/hr/performance-growth-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-26/research/README.md`
-- `findings/findings.md`
-- `handbook/departments/legal/metrics.md`
-- `handbook/playbooks/brainstorming-ideas.md`
-- `tasks/active/AUTO-marketing.md`
+- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-26/security/README.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/legal/vision.md`
+- `handbook/templates/department-template/agents.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет

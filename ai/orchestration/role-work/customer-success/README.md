@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/README.md`
 - Строк в роли: 16
 - Проверено файлов: 11
-- Проверено строк: 218
+- Проверено строк: 596
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/product/earnings-report-worker.md`
-- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/templates/documents/release-checklist.md`
-- `tools/errors-watch.cjs`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/qa/README.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-27/customer-success/README.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/from-buffy/creator-improvements.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет
