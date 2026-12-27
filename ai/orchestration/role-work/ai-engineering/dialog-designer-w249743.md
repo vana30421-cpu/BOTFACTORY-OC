@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249743.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 409
+- Проверено строк: 205
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator-24-7-verification-15min.yml`
 - `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/design/design-system-agent.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/product/customer-journey-agent.md`
-- `ai/work/2026-12-26/research/market-research-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/guides/company-building-guide.md`
-- `tasks/active/AUTO-devops.md`
+- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `ai/work/2026-12-25/product/product-manager.md`
+- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/legal/standards.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце

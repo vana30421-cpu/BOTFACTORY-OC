@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/hr/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 313
-- Найдено замечаний: 0
+- Проверено строк: 1361
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/mobile-engineer.md`
-- `ai/orchestration/execution-engine.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-27/executive/decision-office.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/orchestration/execution-lifecycle.md`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `ai/work/2026-12-26/executive/cfo-agent.md`
+- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
+- `handbook/departments/engineering/review-process.md`
+- `handbook/departments/research/quality-gates.md`
+- `scripts/dept_runner.py`
 
 ## Замечания
-- нет
+- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: hr/README

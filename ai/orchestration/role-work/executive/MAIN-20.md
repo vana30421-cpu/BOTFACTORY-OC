@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 70
 - Проверено файлов: 10
-- Проверено строк: 613
-- Найдено замечаний: 0
+- Проверено строк: 414
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/growth/speed-log-2026-12-19.md`
-- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/design/design-system-agent.md`
-- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
-- `handbook/departments/devops/sops.md`
-- `handbook/departments/post-launch/technical-debt/tracking.md`
-- `runtime/companyos/orchestration/orchestrator.py`
+- `ai/memory/growth/stub-trend.json`
+- `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/dev/README.md`
+- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/product/dashboards.md`
+- `runtime/companyos/registry/capabilities.py`
 
 ## Замечания
-- нет
+- ai/memory/growth/stub-trend.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/MAIN-20

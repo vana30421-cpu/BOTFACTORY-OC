@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/design/rich-ui-auditor-agent.md`
 - Строк в роли: 63
-- Проверено файлов: 11
-- Проверено строк: 197
+- Проверено файлов: 10
+- Проверено строк: 94
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/README.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-23/post-launch/regression-agent.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/from-buffy/full-bot-audit.md`
-- `tools/subs-report.cjs`
+- `ai/agents/customer-success/churn-analyst-w249721.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/growth/README.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `plans/from-buffy/sura-offline-db.md`
 
 ## Замечания
 - нет

@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 126
+- Проверено строк: 122
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-22/README.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/marketing/seo-agent.md`
-- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
-- `handbook/departments/hr/vision.md`
-- `handbook/departments/strategy/organization.md`
-- `starter-kits/iot/standards.md`
+- `ai/work/2026-12-22/ai-engineering/README.md`
+- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/operations/self-improvement-agent.md`
+- `ai/work/2026-12-26/product/mvp-planning-agent.md`
+- `ai/work/2026-12-27/sales/account-executive-agent.md`
+- `handbook/departments/investor-relations/organization.md`
+- `handbook/departments/strategy/vision.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
 - нет

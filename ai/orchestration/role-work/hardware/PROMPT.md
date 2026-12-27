@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/hardware/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 267
+- Проверено строк: 208
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/api-architect.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-25/design/ux-research-agent.md`
-- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
-- `handbook/departments/engineering/checklists/code-review-checklist.md`
-- `handbook/departments/product/tools.md`
-- `runtime/tests/test_graph.py`
+- `ai/orchestration/ceo-agent.md`
+- `ai/work/2026-12-22/research/README.md`
+- `ai/work/2026-12-24/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-26/engineering/refactoring-agent.md`
+- `ai/work/2026-12-27/executive/release-gate.md`
+- `handbook/departments/engineering/mission.md`
+- `handbook/departments/research/innovation-framework.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - нет

@@ -1,24 +1,24 @@
 # Роль: customer-success/ticket-triage-w249725
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249725.md`
-- Строк в роли: 8
+- Строк в роли: 9
 - Проверено файлов: 11
-- Проверено строк: 258
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/llm-engineer-agent.md`
-- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/templates/documents/qbr.md`
-- `tools/db-backup.cjs`
+- `ai/agents/ai-engineering/model-router-w249725.md`
+- `ai/audits/2026-12-18-redesign-audit.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/customer-success/faq-builder.md`
+- `handbook/departments/data/organization.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `plans/from-buffy/creator-global-plan-20261218.md`
+- `tools/speed-log.cjs`
 
 ## Замечания
 - нет

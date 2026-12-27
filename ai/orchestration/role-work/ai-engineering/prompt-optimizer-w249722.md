@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 131
+- Проверено строк: 135
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/rich-ui-audit-15min.yml`
 - `ai/agents/research/README.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/security/security-architect-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/legal/standards.md`
-- `handbook/playbooks/international-expansion.md`
-- `tasks/active/AUTO-operations.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/ops/cost-watch-agent.md`
+- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `handbook/templates/department-template/decision-frameworks.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет

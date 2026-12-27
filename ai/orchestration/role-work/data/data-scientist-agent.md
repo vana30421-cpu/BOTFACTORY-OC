@@ -2,26 +2,25 @@
 
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 1192
-- Найдено замечаний: 1
+- Проверено файлов: 10
+- Проверено строк: 98
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249734.md`
-- `ai/marketing/2026-12-25.md`
-- `ai/work/2026-12-22/executive/decision-office.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-24/sales/account-executive-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
-- `handbook/departments/data/organization.md`
-- `handbook/departments/post-launch/automation.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/marketing-daily.cjs`
+- `ai/agents/ai-engineering/rag-builder-w249773.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `plans/from-buffy/pending-casino-template.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: data/data-scientist-agent

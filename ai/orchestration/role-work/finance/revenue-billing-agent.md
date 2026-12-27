@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/finance/revenue-billing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 10
-- Проверено строк: 346
-- Найдено замечаний: 0
+- Проверено строк: 416
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/technical-writer-agent.md`
-- `ai/orchestration/README.md`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-26/engineering/README.md`
-- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/product/sops.md`
-- `runtime/tests/test_config.py`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-24/customer-success/faq-builder.md`
+- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-26/engineering/performance-engineer.md`
+- `ai/work/2026-12-27/executive/cycle-metric.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `scripts/ai_hr_cycle.py`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: finance/revenue-billing-agent

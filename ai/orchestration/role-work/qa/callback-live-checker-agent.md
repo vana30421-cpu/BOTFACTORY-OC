@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 10
-- Проверено строк: 108
+- Проверено строк: 110
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/README.md`
-- `ai/rules/speed-50.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/executive/MAIN-20.md`
-- `ai/work/2026-12-25/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-26/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/departments/security/roles.md`
-- `starter-kits/enterprise-b2b/getting-started.md`
+- `ai/rules/speed-plus-10-percent-hourly.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `ai/work/2026-12-25/hr/recruiting-agent.md`
+- `ai/work/2026-12-26/post-launch/README.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/departments/strategy/decision-frameworks.md`
+- `starter-kits/healthtech/getting-started.md`
 
 ## Замечания
 - нет

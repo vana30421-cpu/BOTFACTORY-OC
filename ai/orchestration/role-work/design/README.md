@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
-- Проверено файлов: 11
-- Проверено строк: 160
+- Проверено файлов: 10
+- Проверено строк: 98
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/marketing/README.md`
-- `ai/work/2026-12-22/executive/release-gate.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
-- `handbook/departments/data/principles.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `plans/from-buffy/casino-hub-spec.md`
-- `tools/next-fixes.cjs`
+- `ai/agents/ai-engineering/safety-tester-w249722.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/finance/README.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/maintenance.md`
+- `plans/from-buffy/pending-testbot-version.md`
 
 ## Замечания
 - нет

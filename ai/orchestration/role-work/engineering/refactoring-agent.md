@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 353
-- Найдено замечаний: 0
+- Проверено строк: 409
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/README.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-23/security/security-architect-agent.md`
-- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-26/data/data-governance-agent.md`
-- `ai/work/2026-12-27/devops/release-engineer-agent.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `runtime/companyos/orchestration/agent_map.py`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
+- `handbook/departments/documentation/agents.md`
+- `handbook/departments/product/automation.md`
+- `runtime/companyos/providers/mock.py`
 
 ## Замечания
-- нет
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/refactoring-agent

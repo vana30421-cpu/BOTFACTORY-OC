@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 10
-- Проверено строк: 190
+- Проверено строк: 272
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/frontend-engineer.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner.md`
-- `ai/work/2026-12-25/devops/button-smoke-agent.md`
-- `ai/work/2026-12-26/engineering/performance-engineer.md`
-- `ai/work/2026-12-27/executive/cycle-metric.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/research/automation.md`
-- `runtime/tests/test_request_ledger.py`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-22/sales/account-executive-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-25/devops/release-gate-agent.md`
+- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/research/principles.md`
+- `scripts/dept_real_work.py`
 
 ## Замечания
 - нет

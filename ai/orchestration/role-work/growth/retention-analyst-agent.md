@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 10
-- Проверено строк: 401
+- Проверено строк: 207
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/README.md`
-- `ai/orchestration/ai-operating-modes.md`
-- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `ai/work/2026-12-26/engineering/backend-engineer.md`
-- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/product/templates/README.md`
-- `runtime/tests/test_decomposer.py`
+- `ai/orchestration/approval-engine.md`
+- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-25/devops/button-smoke-agent.md`
+- `ai/work/2026-12-26/engineering/qa-engineer.md`
+- `ai/work/2026-12-27/executive/legal-links.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/research/ideation.md`
+- `scripts/button_smoke.py`
 
 ## Замечания
 - нет

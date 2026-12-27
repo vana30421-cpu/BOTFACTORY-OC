@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T04:55+03:00",
+ "at": "2026-12-27T11:18+03:00",
  "department": "design",
  "ok": true,
  "roles": 12,
@@ -28,7 +28,7 @@
    "owner": "design/accessibility-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/design/accessibility-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "design/menu-entry-guardian-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/design/menu-entry-guardian-agent.md"
   },
   {

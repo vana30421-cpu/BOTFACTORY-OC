@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 11
-- Проверено строк: 226
+- Проверено строк: 399
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/hr/culture-agent.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-25/sales/deal-desk-agent.md`
-- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
-- `handbook/departments/ai-engineering/vision.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/templates/department-template/principles.md`
-- `tasks/active/T-011-dohod-op-v-zarabotok.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/investor-relations/README.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/operations/dashboards.md`
+- `handbook/templates/documents/employment-agreement.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

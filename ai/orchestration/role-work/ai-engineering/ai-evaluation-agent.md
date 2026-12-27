@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 11
-- Проверено строк: 168
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/engineering/software-architect.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-27/strategy/README.md`
-- `handbook/departments/investor-relations/templates/README.md`
-- `handbook/governance/definition-of-done.md`
-- `starter-kits/saas/getting-started.md`
+- `ai/work/2026-12-22/customer-success/vip-care.md`
+- `ai/work/2026-12-23/executive/README.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-26/research/market-research-agent.md`
+- `handbook/company/README.md`
+- `handbook/departments/legal/metrics.md`
+- `handbook/guides/self-development.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

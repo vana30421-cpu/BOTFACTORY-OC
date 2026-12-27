@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 306
+- Проверено строк: 275
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-24/product/customer-journey-agent.md`
-- `ai/work/2026-12-25/security/README.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/marketing/standards.md`
-- `handbook/templates/department-template/roles.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/engineering/database-engineer.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/operations/metrics.md`
+- `handbook/templates/documents/offer-letter.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

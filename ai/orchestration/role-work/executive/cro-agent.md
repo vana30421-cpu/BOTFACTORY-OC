@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/cro-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 424
+- Проверено строк: 286
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cron-ops-agent.md`
-- `ai/memory/metrics/2026-12-27.md`
-- `ai/work/2026-12-22/product/earnings-report-worker.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/engineering/performance-engineer.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/product/discovery.md`
-- `runtime/companyos/registry/capabilities.py`
+- `ai/memory/metrics/README.md`
+- `ai/work/2026-12-22/product/mvp-planning-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-25/data/data-scientist-agent.md`
+- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/product/roles.md`
+- `runtime/tests/test_context.py`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 280
+- Проверено строк: 207
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249766.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/marketing/organization.md`
-- `handbook/templates/department-template/examples/README.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/marketing/workflows.md`
+- `handbook/templates/department-template/workflows.md`
+- `tools/check-earn-screens.cjs`
 
 ## Замечания
 - нет

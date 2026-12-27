@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `ai/rules/wake-turn-limity.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
-- `handbook/departments/hr/templates/README.md`
-- `handbook/departments/strategy/metrics.md`
-- `starter-kits/iot/agents.md`
+- `ai/rules/webhooks-creator.md`
+- `ai/work/2026-12-23/documentation/README.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-27/research/problem-discovery-agent.md`
+- `handbook/departments/investor-relations/metrics.md`
+- `handbook/departments/strategy/tools.md`
+- `starter-kits/robotics/agents.md`
 
 ## Замечания
 - нет

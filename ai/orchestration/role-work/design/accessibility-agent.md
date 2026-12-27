@@ -2,26 +2,25 @@
 
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 165
-- Найдено замечаний: 0
+- Проверено файлов: 10
+- Проверено строк: 123
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
-- `handbook/departments/data/quality-gates.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `plans/from-buffy/cloud-cycle.md`
-- `tools/preflight-all.sh`
+- `ai/agents/ai-engineering/safety-tester-w249729.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/finance/accounting-agent.md`
+- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/post-launch/metrics.md`
+- `plans/from-buffy/queue-1130.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/accessibility-agent

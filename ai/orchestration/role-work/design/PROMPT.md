@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/design/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 200
+- Проверено файлов: 10
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/executive/legal-links.md`
-- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester.md`
-- `handbook/departments/data/playbooks.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `tools/memory-update.cjs`
+- `ai/agents/ai-engineering/rag-builder.md`
+- `ai/memory/README.md`
+- `ai/work/2026-12-22/executive/stub-hunter.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-24/security/security-gate-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/design/README.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `plans/from-buffy/pending-creator-tasks.md`
 
 ## Замечания
 - нет

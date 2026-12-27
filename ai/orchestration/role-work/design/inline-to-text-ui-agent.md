@@ -2,26 +2,25 @@
 
 - Файл роли: `ai/agents/design/inline-to-text-ui-agent.md`
 - Строк в роли: 64
-- Проверено файлов: 11
-- Проверено строк: 233
+- Проверено файлов: 10
+- Проверено строк: 106
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/finance/README.md`
-- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `plans/from-buffy/creator-improvements.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/agents/ai-engineering/safety-tester-w249740.md`
+- `ai/memory/ai-task-queue.template.json`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-23/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/post-launch/monitoring.md`
+- `plans/from-buffy/rule-many-features.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/inline-to-text-ui-agent

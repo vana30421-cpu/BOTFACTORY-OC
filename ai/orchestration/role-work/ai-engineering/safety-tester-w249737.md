@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249737.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 209
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/devops/release-gate-agent.md`
-- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
-- `handbook/departments/ai-engineering/playbooks.md`
-- `handbook/departments/marketing/dashboards.md`
-- `handbook/templates/department-template/agents.md`
-- `tasks/active/T-001-all-departments-180-roles-cloud.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/devops/speed-agent.md`
+- `ai/work/2026-12-23/hardware/README.md`
+- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/templates/department-template/sops.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

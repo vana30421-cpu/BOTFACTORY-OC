@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/finance/invoice-expiry-watchdog-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 10
-- Проверено строк: 352
+- Проверено строк: 355
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/api-documentation-agent.md`
-- `ai/memory/session-memory.md`
-- `ai/work/2026-12-22/qa/health-verifier-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-25/design/interaction-designer-agent.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-27/executive/chief-designer-agent.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/product/roadmap.md`
-- `runtime/tests/test_agent_map.py`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-25/dev/README.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `ai/work/2026-12-27/executive/cro-agent.md`
+- `handbook/departments/engineering/documentation-requirements.md`
+- `handbook/departments/research/dashboards.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

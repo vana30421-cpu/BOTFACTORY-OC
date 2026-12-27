@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 11
-- Проверено строк: 243
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249745.md`
-- `ai/audits/2026-12-18-night-batch2.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tools/check-provider-sync.cjs`
+- `ai/agents/ai-engineering/data-labeler.md`
+- `ai/audits/2026-12-18-night-batch4.md`
+- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249722.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/operations/vision.md`
+- `handbook/workflows/sdlc.md`
+- `tools/log-deploy.sh`
 
 ## Замечания
 - нет

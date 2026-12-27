@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher.md`
 - Строк в роли: 10
 - Проверено файлов: 11
-- Проверено строк: 261
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
 - `ai/agents/qa/PROMPT.md`
-- `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/executive/cfo-agent.md`
-- `ai/work/2026-12-24/legal/README.md`
-- `ai/work/2026-12-25/post-launch/regression-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
-- `docs/INFRASTRUCTURE.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/governance/quality-gates.md`
-- `tasks/active/AUTO-customer-success.md`
+- `ai/work/2026-12-22/data/data-scientist-agent.md`
+- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-24/marketing/README.md`
+- `ai/work/2026-12-25/product/earnings-report-worker.md`
+- `ai/work/2026-12-26/sales/deal-desk-agent.md`
+- `handbook/company/vision.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `tasks/active/AUTO-operations.md`
 
 ## Замечания
 - нет

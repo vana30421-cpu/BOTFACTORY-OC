@@ -1,11 +1,11 @@
 {
- "at": "2026-12-27T04:55+03:00",
+ "at": "2026-12-27T11:18+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 35,
- "roles_ok": 35,
+ "roles": 36,
+ "roles_ok": 36,
  "found": 2,
- "files_changed": 35,
+ "files_changed": 36,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -238,6 +238,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder-w249741.md"
+  },
+  {
+   "title": "Роль ai-engineering/rag-builder-w249773: цикл выполнен",
+   "owner": "ai-engineering/rag-builder-w249773",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder-w249773.md"
   },
   {
    "title": "Роль ai-engineering/rag-builder: цикл выполнен",

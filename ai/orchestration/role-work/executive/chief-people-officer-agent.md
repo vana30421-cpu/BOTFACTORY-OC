@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/executive/chief-people-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 158
+- Проверено строк: 112
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/metrics/2026-12-18.md`
-- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-26/dev/README.md`
-- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/product/automation.md`
-- `runtime/companyos/providers/_http.py`
+- `ai/memory/metrics/2026-12-22.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-27/engineering/refactoring-agent.md`
+- `handbook/departments/documentation/roles.md`
+- `handbook/departments/product/playbooks.md`
+- `runtime/run_tests.py`
 
 ## Замечания
 - нет

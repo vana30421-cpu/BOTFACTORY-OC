@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/devops/README.md`
 - Строк в роли: 16
 - Проверено файлов: 10
-- Проверено строк: 121
+- Проверено строк: 144
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/company-memory.md`
-- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/from-buffy/queue-1130.md`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/context-management.md`
+- `ai/work/2026-12-22/hr/onboarding-agent.md`
+- `ai/work/2026-12-23/qa/README.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/data/data-scientist-agent.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `runtime/companyos/__init__.py`
 
 ## Замечания
 - нет

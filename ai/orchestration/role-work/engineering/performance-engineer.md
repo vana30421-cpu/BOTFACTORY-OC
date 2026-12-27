@@ -3,24 +3,24 @@
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 151
-- Найдено замечаний: 0
+- Проверено строк: 359
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-governance-agent.md`
-- `ai/memory/growth/README.md`
-- `ai/work/2026-12-22/operations/vendor-management-agent.md`
-- `ai/work/2026-12-23/security/README.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/data/README.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/post-launch/support.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/design/interaction-designer-agent.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/product/README.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/performance-engineer

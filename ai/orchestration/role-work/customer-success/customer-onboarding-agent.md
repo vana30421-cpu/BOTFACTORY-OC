@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 11
-- Проверено строк: 230
+- Проверено строк: 220
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/ai-engineering/dialog-designer.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/marketing/roles.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `tasks/active/T-012-tri-integracii-zarabotok.md`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/operations/decision-frameworks.md`
+- `handbook/templates/documents/incident-report.md`
+- `tools/cycle-check.sh`
 
 ## Замечания
 - нет

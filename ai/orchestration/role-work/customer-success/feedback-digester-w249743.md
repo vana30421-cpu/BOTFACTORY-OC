@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249743.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 232
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/templates/department-template/sops.md`
-- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-25/strategy/fundraising-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/customer-success/quality-gates.md`
+- `handbook/departments/operations/mission.md`
+- `handbook/templates/documents/okr.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

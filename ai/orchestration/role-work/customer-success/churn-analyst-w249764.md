@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 275
+- Проверено строк: 354
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-24/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249752.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/marketing/psychology.md`
-- `handbook/templates/department-template/organization.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249769.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/operations/automation.md`
+- `handbook/templates/documents/board-update.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет
