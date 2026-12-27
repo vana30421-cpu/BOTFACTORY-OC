@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T08:18:57.342853+00:00",
+  "checked_at": "2026-12-27T08:42:15.879214+00:00",
   "source": "ai/orchestration/dept-reports/cycles.jsonl",
   "goal_min": 30,
   "goal_max": 50,
