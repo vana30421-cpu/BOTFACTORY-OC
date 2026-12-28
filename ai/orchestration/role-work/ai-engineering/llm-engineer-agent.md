@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 75
 - Проверено файлов: 11
-- Проверено строк: 378
+- Проверено строк: 102
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/inline-text-audit-15min.yml`
 - `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/devops/README.md`
-- `ai/work/2026-12-23/growth/README.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-25/strategy/fundraising-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249766.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `runtime/companyos/cli.py`
+- `ai/work/2026-12-22/dev/README.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/post-launch/playbooks/security-breach.md`
+- `runtime/companyos/observability/__init__.py`
 
 ## Замечания
 - нет

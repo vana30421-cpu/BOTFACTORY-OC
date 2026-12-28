@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 223
-- Найдено замечаний: 0
+- Проверено строк: 207
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/casino-smoke-15min.yml`
+- `.github/workflows/creator-24-7-verification-15min.yml`
 - `ai/agents/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-23/finance/README.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-25/security/penetration-testing-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/full-bot-audit.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/design/automation.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `runtime/companyos/memory/__init__.py`
 
 ## Замечания
-- нет
+- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/data-labeler-w249752

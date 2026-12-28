@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 281
+- Проверено строк: 243
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/mechanical-engineer-agent.md`
-- `ai/rules/podpiski-tri-integracii.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
+- `ai/agents/hardware/hardware-test-agent.md`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/design/README.md`
 - `ai/work/2026-12-24/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-25/marketing/README.md`
-- `ai/work/2026-12-26/product/earnings-report-worker.md`
-- `ai/work/2026-12-27/sales/README.md`
-- `handbook/company/roles.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/templates/department-template/dashboards.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-26/product/product-manager.md`
+- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/marketing/decision-frameworks.md`
+- `handbook/templates/department-template/roles.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет

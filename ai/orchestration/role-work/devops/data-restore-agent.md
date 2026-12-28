@@ -9,16 +9,16 @@
 
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach-w249757.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/operations/README.md`
+- `ai/memory/deploys/2026-12-23.md`
+- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
 - `ai/work/2026-12-23/security/penetration-testing-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/engineering/qa-engineer.md`
-- `ai/work/2026-12-28/executive/legal-links.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/research/templates/README.md`
-- `starter-kits/ai-startup/workflows.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/executive/README.md`
+- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/sales/decision-frameworks.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

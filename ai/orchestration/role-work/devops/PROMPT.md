@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 11
-- Проверено строк: 137
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/nps-runner-w249734.md`
-- `ai/memory/deploy-log.md`
-- `ai/work/2026-12-22/marketing/README.md`
+- `ai/memory/department-memory.md`
+- `ai/work/2026-12-22/legal/ip-patent-agent.md`
 - `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-27/engineering/database-engineer.md`
-- `ai/work/2026-12-28/executive/cpo-agent.md`
-- `handbook/departments/engineering/performance-standards.md`
-- `handbook/departments/research/review-process.md`
-- `starter-kits/README.md`
+- `ai/work/2026-12-25/customer-success/nps-runner.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/engineering/refactoring-agent.md`
+- `ai/work/2026-12-28/executive/release-gate.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/sales/agents.md`
+- `starter-kits/consumer-app/README.md`
 
 ## Замечания
 - нет

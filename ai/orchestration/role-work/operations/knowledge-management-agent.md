@@ -8,17 +8,17 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cycle-metric.md`
-- `ai/rules/chek-list-pered-otvetom.md`
-- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
+- `ai/agents/executive/cto-agent.md`
+- `ai/rules/balance-check.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst.md`
 - `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-25/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-26/ops/cost-watch-agent.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `handbook/departments/investor-relations/vision.md`
-- `handbook/guides/onboarding-paths.md`
-- `tasks/active/AUTO-post-launch.md`
+- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/qa/full-suite-agent.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `tasks/active/T-004-duckydice-parity-casino28.md`
 
 ## Замечания
 - нет

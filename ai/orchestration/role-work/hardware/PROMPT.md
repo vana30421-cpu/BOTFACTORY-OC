@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/hardware/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 11
-- Проверено строк: 150
+- Проверено строк: 143
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/api-architect.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-22/security/security-architect-agent.md`
+- `ai/agents/engineering/README.md`
+- `ai/orchestration/creator2-base.md`
+- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
 - `ai/work/2026-12-24/design/design-system-agent.md`
-- `ai/work/2026-12-25/engineering/software-architect.md`
-- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-28/product/README.md`
-- `handbook/departments/hr/mission.md`
-- `handbook/departments/strategy/mission.md`
-- `starter-kits/research-lab/getting-started.md`
+- `ai/work/2026-12-25/executive/MAIN-20.md`
+- `ai/work/2026-12-26/hr/culture-agent.md`
+- `ai/work/2026-12-27/ops/README.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `starter-kits/saas/standards.md`
 
 ## Замечания
 - нет

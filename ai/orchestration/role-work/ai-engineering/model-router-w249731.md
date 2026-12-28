@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249731.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 172
+- Проверено строк: 393
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/metrics-snapshot.yml`
 - `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/devops/cron-ops-agent.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `runtime/companyos/ids.py`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/hardware/README.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-28/customer-success/support-agent.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания
 - нет

@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T07:55+03:00",
+ "at": "2026-12-28T15:46+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 40,
- "roles_ok": 40,
+ "roles": 41,
+ "roles_ok": 41,
  "found": 3,
- "files_changed": 40,
+ "files_changed": 41,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -28,7 +28,7 @@
    "owner": "ai-engineering/ai-architect-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/ai-architect-agent.md"
   },
   {
@@ -80,6 +80,14 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249783.md"
   },
   {
+   "title": "Роль ai-engineering/cost-watcher-w249787: цикл выполнен",
+   "owner": "ai-engineering/cost-watcher-w249787",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249787.md"
+  },
+  {
    "title": "Роль ai-engineering/cost-watcher: цикл выполнен",
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
@@ -100,7 +108,7 @@
    "owner": "ai-engineering/data-labeler-w249752",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler-w249752.md"
   },
   {
@@ -108,7 +116,7 @@
    "owner": "ai-engineering/data-labeler-w249776",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler-w249776.md"
   },
   {

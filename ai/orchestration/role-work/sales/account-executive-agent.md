@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 11
-- Проверено строк: 1093
+- Проверено файлов: 10
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
+- `ai/agents/post-launch/README.md`
+- `ai/work/2026-12-22/ai-engineering/README.md`
+- `ai/work/2026-12-23/engineering/mobile-engineer.md`
 - `ai/work/2026-12-24/legal/compliance-agent.md`
-- `ai/work/2026-12-25/product/product-manager.md`
-- `ai/work/2026-12-26/strategy/fundraising-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/operations/roles.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `tools/velocity.cjs`
+- `ai/work/2026-12-25/product/user-story-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/post-launch/agents.md`
+- `plans/from-buffy/global-redesign.md`
 
 ## Замечания
 - нет

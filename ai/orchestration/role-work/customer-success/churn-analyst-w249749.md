@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249749.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 370
+- Проверено строк: 313
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/PROMPTS-INDEX.md`
 - `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/engineering/performance-engineer.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-24/research/market-research-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-28/design/inline-to-text-ui-agent.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `runtime/companyos/providers/__init__.py`
+- `ai/work/2026-12-22/engineering/database-engineer.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-28/design/ui-designer-agent.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/product/agents.md`
+- `runtime/companyos/status.py`
 
 ## Замечания
 - нет

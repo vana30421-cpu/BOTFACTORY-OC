@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 140
+- Проверено строк: 179
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/coo-agent.md`
-- `ai/rules/balance-check.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `ai/agents/executive/cmo-agent.md`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
 - `ai/work/2026-12-24/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-28/research/problem-discovery-agent.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/guides/README.md`
-- `tasks/active/AUTO-legal.md`
+- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-26/ops/cost-watch-agent.md`
+- `ai/work/2026-12-27/qa/README.md`
+- `ai/work/2026-12-28/security/README.md`
+- `handbook/departments/legal/automation.md`
+- `handbook/playbooks/handling-a-customer-complaint.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 211
+- Проверено строк: 163
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/marketing-daily.yml`
 - `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/hardware/README.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-28/customer-success/renewal-expansion-agent.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/post-launch/playbooks/database-failure.md`
-- `runtime/companyos/errors.py`
+- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/principles.md`
+- `runtime/companyos/orchestration/__init__.py`
 
 ## Замечания
 - .github/workflows/marketing-daily.yml: нет перевода строки в конце

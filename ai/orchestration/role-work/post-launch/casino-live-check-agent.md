@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/casino-live-check-agent.md`
 - Строк в роли: 16
 - Проверено файлов: 11
-- Проверено строк: 193
+- Проверено строк: 224
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/freeze-manage-my-bots.md`
-- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
+- `ai/agents/growth/README.md`
+- `ai/rules/deploy-posle-chata.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
 - `ai/work/2026-12-24/executive/README.md`
-- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
-- `findings/README.md`
-- `handbook/departments/legal/quality-gates.md`
-- `handbook/standards/README.md`
-- `tasks/active/T-007-casino28-duckydice-batch2.md`
+- `ai/work/2026-12-25/legal/compliance-agent.md`
+- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-27/sales/README.md`
+- `handbook/company/roles.md`
+- `handbook/departments/legal/workflows.md`
+- `handbook/templates/department-template/mission.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

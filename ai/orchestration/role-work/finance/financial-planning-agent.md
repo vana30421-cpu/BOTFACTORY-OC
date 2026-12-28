@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 145
-- Найдено замечаний: 0
+- Проверено строк: 163
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/README.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/agents/documentation/PROMPT.md`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-22/sales/README.md`
 - `ai/work/2026-12-24/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-25/engineering/mobile-engineer.md`
-- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-28/post-launch/infrastructure-health-agent.md`
-- `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/departments/strategy/examples/business-model-example.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-26/hardware/README.md`
+- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-28/product/README.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/departments/strategy/principles.md`
+- `starter-kits/robotics/getting-started.md`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: finance/financial-planning-agent

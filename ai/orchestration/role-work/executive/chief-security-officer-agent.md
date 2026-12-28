@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 145
+- Проверено строк: 95
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/PROMPT.md`
-- `ai/memory/project-context-cache.md`
-- `ai/work/2026-12-22/qa/health-verifier-agent.md`
+- `ai/agents/dev/deploy-runner-agent.md`
+- `ai/memory/metrics/README.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
 - `ai/work/2026-12-24/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-25/devops/speed-agent.md`
-- `ai/work/2026-12-26/executive/coo-agent.md`
-- `ai/work/2026-12-27/hr/culture-agent.md`
-- `ai/work/2026-12-28/operations/project-management-agent.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/departments/security/review-process.md`
-- `starter-kits/gaming/agents.md`
+- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-26/executive/cycle-metric.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
+- `handbook/departments/hardware/templates/README.md`
+- `handbook/departments/strategy/automation.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
 - нет

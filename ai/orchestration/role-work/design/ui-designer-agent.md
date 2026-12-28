@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/design/ui-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 106
+- Проверено строк: 116
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/churn-analyst.md`
 - `ai/memory/constraints.md`
-- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-22/investor-relations/README.md`
 - `ai/work/2026-12-23/research/README.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/research/opportunity-scoring.md`
-- `scripts/rich_ui_scan.py`
+- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-26/design/ux-research-agent.md`
+- `ai/work/2026-12-27/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-28/executive/coo-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/research/standards.md`
+- `starter-kits/ai-startup/standards.md`
 
 ## Замечания
 - нет

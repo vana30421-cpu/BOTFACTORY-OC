@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 272
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `GLOSSARY.md`
 - `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `ai/work/2026-12-27/customer-success/nps-runner.md`
-- `ai/work/2026-12-28/data/data-engineer-agent.md`
-- `handbook/departments/design/ux-research.md`
-- `handbook/departments/post-launch/standards.md`
-- `runtime/companyos/orchestration/prompts.py`
+- `ai/work/2026-12-22/engineering/README.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-28/design/design-system-agent.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `runtime/companyos/purposes.py`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 189
+- Проверено строк: 500
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/chief-designer-agent.md`
-- `ai/rules/agents-md-v2-20261225.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/agents/executive/chief-data-officer-agent.md`
+- `ai/orchestration/workers-roster.md`
+- `ai/work/2026-12-23/ai-engineering/model-router.md`
 - `ai/work/2026-12-24/devops/site-reliability-agent.md`
-- `ai/work/2026-12-25/executive/release-gate.md`
-- `ai/work/2026-12-26/marketing/seo-agent.md`
-- `ai/work/2026-12-27/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/work/2026-12-25/executive/stub-hunter.md`
+- `ai/work/2026-12-26/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-27/product/earnings-report-worker.md`
+- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
+- `handbook/departments/investor-relations/standards.md`
+- `handbook/guides/okrs.md`
+- `tasks/active/AUTO-post-launch.md`
 
 ## Замечания
 - нет

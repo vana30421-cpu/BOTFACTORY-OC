@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 11
-- Проверено строк: 175
-- Найдено замечаний: 1
+- Проверено строк: 204
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/data-scientist-agent.md`
-- `ai/memory/growth/stub-trend.json`
-- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+- `ai/agents/data/data-governance-agent.md`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/post-launch/regression-agent.md`
 - `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-26/engineering/qa-engineer.md`
-- `ai/work/2026-12-27/executive/security-text-guard.md`
-- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/sales/templates/README.md`
-- `starter-kits/edtech/workflows.md`
+- `ai/work/2026-12-25/design/ux-research-agent.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `starter-kits/fintech/README.md`
 
 ## Замечания
-- ai/memory/growth/stub-trend.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/qa-buttons-agent

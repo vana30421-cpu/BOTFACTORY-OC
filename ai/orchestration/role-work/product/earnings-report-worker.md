@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 227
+- Проверено строк: 222
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/investor-relations/cap-table-agent.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `ai/agents/investor-relations/board-governance-agent.md`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
 - `ai/work/2026-12-24/executive/decision-office.md`
-- `ai/work/2026-12-25/operations/project-management-agent.md`
-- `ai/work/2026-12-26/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/templates/department-template/roles.md`
-- `tools/check-prompts.cjs`
+- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-28/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/marketing/roles.md`
+- `handbook/templates/documents/dpa.md`
+- `tools/dora.cjs`
 
 ## Замечания
 - нет

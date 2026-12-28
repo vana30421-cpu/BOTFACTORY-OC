@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/operations/project-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 162
+- Проверено строк: 119
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/legal-links.md`
-- `ai/rules/claude-code-mode.md`
-- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `ai/agents/executive/decision-office.md`
+- `ai/rules/ceo-cikl-15-min.md`
+- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
 - `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-26/post-launch/README.md`
-- `ai/work/2026-12-27/qa/README.md`
-- `ai/work/2026-12-28/security/README.md`
-- `handbook/departments/legal/README.md`
-- `handbook/playbooks/README.md`
-- `tasks/active/AUTO-qa.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-28/strategy/README.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет

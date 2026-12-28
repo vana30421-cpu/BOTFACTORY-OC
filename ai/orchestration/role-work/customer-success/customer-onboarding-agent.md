@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 11
-- Проверено строк: 209
+- Проверено строк: 212
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/ai-architect-agent.md`
 - `ai/audits/2026-12-18-day-hold-reminder.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/operations/project-management-agent.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-28/design/ui-designer-agent.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/post-launch/versioning.md`
-- `runtime/companyos/purposes.py`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/operations/process-optimization-agent.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage.md`
+- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
+- `handbook/departments/devops/sops.md`
+- `handbook/departments/product/customer-journey.md`
+- `runtime/run_tests.py`
 
 ## Замечания
 - нет

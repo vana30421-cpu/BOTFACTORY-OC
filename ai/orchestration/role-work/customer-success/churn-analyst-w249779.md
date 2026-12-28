@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249779.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 329
+- Проверено строк: 462
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/agent-template.md`
 - `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/engineering/qa-engineer.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-28/design/menu-entry-guardian-agent.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/post-launch/technical-debt/tracking.md`
-- `runtime/companyos/providers/anthropic.py`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/sales/README.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
+- `handbook/departments/devops/quality-gates.md`
+- `handbook/departments/product/automation.md`
+- `runtime/companyos/tools/builtin.py`
 
 ## Замечания
 - нет

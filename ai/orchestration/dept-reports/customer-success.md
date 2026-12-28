@@ -1,12 +1,12 @@
 # Отчёт департамента customer-success
 
-- Время (МСК): 2026-12-28 07:55
-- Роль-файлов: 40
-- Ролей OK: 40/40
-- Проверено файлов: 440
-- Проверено строк: 12274
-- Замечаний: 0
-- Артефактов ролей: 40
+- Время (МСК): 2026-12-28 15:46
+- Роль-файлов: 41
+- Ролей OK: 41/41
+- Проверено файлов: 451
+- Проверено строк: 12835
+- Замечаний: 3
+- Артефактов ролей: 41
 
 ## Роли
 - PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/PROMPT.md`
@@ -32,6 +32,7 @@
 - onboarding-coach-w249760: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249760.md`
 - onboarding-coach-w249766: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249766.md`
 - onboarding-coach-w249783: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249783.md`
+- onboarding-coach-w249787: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249787.md`
 - onboarding-coach: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach.md`
 - renewal-expansion-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-expansion-agent.md`
 - renewal-hunter-w249722: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-hunter-w249722.md`
@@ -41,14 +42,14 @@
 - renewal-hunter: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-hunter.md`
 - support-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/support-agent.md`
 - ticket-triage-w249725: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249725.md`
-- ticket-triage-w249731: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249731.md`
+- ticket-triage-w249731: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/customer-success/ticket-triage-w249731.md`
 - ticket-triage-w249769: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249769.md`
 - ticket-triage-w249780: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249780.md`
 - ticket-triage: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage.md`
 - vip-care-w249745: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care-w249745.md`
 - vip-care-w249752: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care-w249752.md`
 - vip-care-w249776: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care-w249776.md`
-- vip-care: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care.md`
+- vip-care: OK, файлов 11, замечаний 2 — `ai/orchestration/role-work/customer-success/vip-care.md`
 
 ## Итог цикла
-Департамент customer-success: отработало ролей 40/40, проверено файлов 440, замечаний 0.
+Департамент customer-success: отработало ролей 41/41, проверено файлов 451, замечаний 3.

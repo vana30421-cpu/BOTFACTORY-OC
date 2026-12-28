@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 11
-- Проверено строк: 96
+- Проверено строк: 369
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249740.md`
-- `ai/memory/growth/2026-12-20-2200.md`
-- `ai/work/2026-12-22/ops/README.md`
+- `ai/agents/customer-success/renewal-hunter-w249737.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
 - `ai/work/2026-12-24/README.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/sales/dashboards.md`
-- `starter-kits/consumer-app/standards.md`
+- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
+- `handbook/departments/finance/examples/budget-variance-example.md`
+- `handbook/departments/sales/psychology.md`
+- `starter-kits/drone/workflows.md`
 
 ## Замечания
 - нет

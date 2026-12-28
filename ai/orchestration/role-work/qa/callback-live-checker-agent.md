@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 11
-- Проверено строк: 228
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/README.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/devops/release-engineer-agent.md`
+- `ai/agents/marketing/PROMPT.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
 - `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/templates/documents/board-update.md`
-- `tools/db-integrity.cjs`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/ai-engineering/templates/README.md`
+- `handbook/departments/operations/automation.md`
+- `handbook/templates/documents/release-checklist.md`
+- `tools/memory-update.cjs`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249740.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 233
+- Проверено строк: 284
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/model-router-w249731.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/executive/cto-agent.md`
 - `ai/work/2026-12-23/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- `ai/work/2026-12-28/documentation/README.md`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/product/playbooks.md`
-- `runtime/tests/test_graph.py`
+- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-28/engineering/backend-engineer.md`
+- `handbook/departments/documentation/roles.md`
+- `handbook/departments/product/tools.md`
+- `scripts/ai_hr_cycle.py`
 
 ## Замечания
 - нет
