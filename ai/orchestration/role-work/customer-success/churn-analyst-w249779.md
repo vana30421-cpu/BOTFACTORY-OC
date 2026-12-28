@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249779.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 462
+- Проверено строк: 182
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-24/sales/README.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
-- `handbook/departments/devops/quality-gates.md`
-- `handbook/departments/product/automation.md`
-- `runtime/companyos/tools/builtin.py`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/security/penetration-testing-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/data/data-governance-agent.md`
+- `ai/work/2026-12-28/devops/release-engineer-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/product/quality-gates.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
 - нет

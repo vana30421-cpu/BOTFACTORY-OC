@@ -9,15 +9,15 @@
 
 ## Проверенные файлы
 - `ai/agents/ops/README.md`
-- `ai/rules/visible-product-only.md`
-- `ai/work/2026-12-23/engineering/cloud-engineer.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-26/strategy/fundraising-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249722.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/operations/tools.md`
-- `plans/from-buffy/creator-miniapp-test.md`
+- `ai/rules/webhooks-creator.md`
+- `ai/work/2026-12-23/engineering/mobile-engineer.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249737.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/deprecation-policy.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
 
 ## Замечания
 - нет

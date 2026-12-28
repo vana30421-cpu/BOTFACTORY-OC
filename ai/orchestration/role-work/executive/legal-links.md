@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/legal-links.md`
 - Строк в роли: 10
 - Проверено файлов: 11
-- Проверено строк: 246
+- Проверено строк: 182
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/platform-engineer-agent.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-28/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/hr/dashboards.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `starter-kits/research-lab/README.md`
+- `ai/memory/self-improvement/latest.md`
+- `ai/work/2026-12-22/research/market-research-agent.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/engineering/qa-engineer.md`
+- `ai/work/2026-12-26/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-27/operations/vendor-management-agent.md`
+- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
+- `handbook/departments/hr/templates/README.md`
+- `handbook/departments/strategy/unit-economics.md`
+- `tasks/active/AUTO-data.md`
 
 ## Замечания
 - нет

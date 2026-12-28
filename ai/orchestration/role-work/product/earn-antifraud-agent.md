@@ -9,16 +9,16 @@
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/README.md`
-- `ai/rules/push-posle-rebase.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `ai/work/2026-12-26/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/mission.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/templates/documents/board-update.md`
-- `tools/deploy-staging.sh`
+- `ai/rules/real-work-not-ok.md`
+- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/operations/examples/cadence-example.md`
+- `handbook/workflows/README.md`
+- `tools/subs-report.cjs`
 
 ## Замечания
 - нет

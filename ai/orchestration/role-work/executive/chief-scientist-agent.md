@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/chief-scientist-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 101
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/metrics/2026-12-28.md`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-25/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-26/executive/cto-agent.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/ops/cost-watch-agent.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/departments/strategy/agents.md`
-- `starter-kits/iot/agents.md`
+- `ai/memory/project-context-cache.md`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-25/engineering/backend-engineer.md`
+- `ai/work/2026-12-26/finance/financial-planning-agent.md`
+- `ai/work/2026-12-27/marketing/seo-agent.md`
+- `ai/work/2026-12-28/post-launch/performance-monitoring-agent.md`
+- `handbook/departments/hr/mission.md`
+- `handbook/departments/strategy/principles.md`
+- `starter-kits/robotics/workflows.md`
 
 ## Замечания
 - нет

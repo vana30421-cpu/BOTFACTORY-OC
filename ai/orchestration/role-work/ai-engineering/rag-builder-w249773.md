@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 382
+- Проверено строк: 352
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/qa/health-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-27/customer-success/nps-runner.md`
-- `ai/work/2026-12-28/data/data-engineer-agent.md`
-- `handbook/departments/design/workflows.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `runtime/companyos/providers/__init__.py`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-28/design/ui-designer-agent.md`
+- `handbook/departments/devops/quality-gates.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249787.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 159
-- Найдено замечаний: 0
+- Проверено строк: 1327
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer.md`
-- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- `ai/work/2026-12-28/documentation/README.md`
-- `handbook/departments/documentation/mission.md`
-- `handbook/departments/product/review-process.md`
-- `runtime/tests/test_request_ledger.py`
+- `ai/agents/ai-engineering/eval-runner-w249768.md`
+- `ai/audits/2026-12-18-night-summary.md`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/post-launch/regression-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-27/devops/button-smoke-agent.md`
+- `ai/work/2026-12-28/engineering/frontend-engineer.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `scripts/dept_runner.py`
 
 ## Замечания
-- нет
+- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: customer-success/onboarding-coach-w249787

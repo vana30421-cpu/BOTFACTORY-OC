@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T15:46+03:00",
+ "at": "2026-12-28T16:57+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 41,
- "roles_ok": 41,
- "found": 3,
- "files_changed": 41,
+ "roles": 42,
+ "roles_ok": 42,
+ "found": 2,
+ "files_changed": 42,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -28,7 +28,7 @@
    "owner": "ai-engineering/ai-architect-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/ai-architect-agent.md"
   },
   {
@@ -206,6 +206,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249780.md"
+  },
+  {
+   "title": "Роль ai-engineering/model-router-w249787: цикл выполнен",
+   "owner": "ai-engineering/model-router-w249787",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249787.md"
   },
   {
    "title": "Роль ai-engineering/model-router: цикл выполнен",

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/support-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 11
-- Проверено строк: 156
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249780.md`
-- `ai/marketing/2026-12-22.md`
-- `ai/work/2026-12-22/executive/decision-office.md`
-- `ai/work/2026-12-23/product/README.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-28/engineering/cloud-engineer.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/product/vision.md`
-- `scripts/button_smoke.py`
+- `ai/agents/ai-engineering/model-router-w249787.md`
+- `ai/marketing/2026-12-23.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-26/customer-success/vip-care.md`
+- `ai/work/2026-12-27/devops/site-reliability-agent.md`
+- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
+- `handbook/departments/engineering/database-standards.md`
+- `handbook/departments/research/organization.md`
+- `scripts/self_improve_cycle.py`
 
 ## Замечания
 - нет

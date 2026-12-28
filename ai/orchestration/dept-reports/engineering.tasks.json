@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T15:46+03:00",
+ "at": "2026-12-28T16:57+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 17,
@@ -36,7 +36,7 @@
    "owner": "engineering/backend-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/backend-engineer.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "engineering/casino-text-guard-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/casino-text-guard-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "engineering/cloud-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/cloud-engineer.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "engineering/database-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/database-engineer.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "engineering/mobile-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/mobile-engineer.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "engineering/qa-buttons-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/qa-buttons-agent.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "engineering/qa-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/qa-engineer.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/refactoring-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/refactoring-agent.md"
   },
   {

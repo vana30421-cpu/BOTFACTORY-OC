@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
 - Проверено файлов: 11
-- Проверено строк: 104
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249722.md`
-- `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/operations/project-management-agent.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-28/hardware/README.md`
-- `handbook/departments/finance/dashboards.md`
-- `handbook/departments/sales/playbooks.md`
-- `starter-kits/drone/getting-started.md`
+- `ai/agents/customer-success/renewal-hunter-w249729.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/ops/README.md`
+- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-25/data/data-scientist-agent.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `ai/work/2026-12-27/executive/security-text-guard.md`
+- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/security/dashboards.md`
+- `starter-kits/fintech/README.md`
 
 ## Замечания
 - нет

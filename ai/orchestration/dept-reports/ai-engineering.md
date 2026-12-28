@@ -1,17 +1,17 @@
 # Отчёт департамента ai-engineering
 
-- Время (МСК): 2026-12-28 15:46
-- Роль-файлов: 41
-- Ролей OK: 41/41
-- Проверено файлов: 451
-- Проверено строк: 12652
-- Замечаний: 3
-- Артефактов ролей: 41
+- Время (МСК): 2026-12-28 16:57
+- Роль-файлов: 42
+- Ролей OK: 42/42
+- Проверено файлов: 462
+- Проверено строк: 13754
+- Замечаний: 2
+- Артефактов ролей: 42
 
 ## Роли
 - PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/PROMPT.md`
 - README: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/README.md`
-- ai-architect-agent: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/ai-engineering/ai-architect-agent.md`
+- ai-architect-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ai-architect-agent.md`
 - ai-evaluation-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ai-evaluation-agent.md`
 - cost-watcher-w249755: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249755.md`
 - cost-watcher-w249757: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249757.md`
@@ -34,6 +34,7 @@
 - model-router-w249731: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249731.md`
 - model-router-w249769: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249769.md`
 - model-router-w249780: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249780.md`
+- model-router-w249787: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249787.md`
 - model-router: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router.md`
 - prompt-optimizer-w249721: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md`
 - prompt-optimizer-w249722: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md`
@@ -52,4 +53,4 @@
 - safety-tester: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester.md`
 
 ## Итог цикла
-Департамент ai-engineering: отработало ролей 41/41, проверено файлов 451, замечаний 3.
+Департамент ai-engineering: отработало ролей 42/42, проверено файлов 462, замечаний 2.

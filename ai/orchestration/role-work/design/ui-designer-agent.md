@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/design/ui-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 116
+- Проверено строк: 213
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst.md`
-- `ai/memory/constraints.md`
-- `ai/work/2026-12-22/investor-relations/README.md`
-- `ai/work/2026-12-23/research/README.md`
-- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-28/executive/coo-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/research/standards.md`
-- `starter-kits/ai-startup/standards.md`
+- `ai/agents/customer-success/customer-health-agent.md`
+- `ai/memory/customer-memory.md`
+- `ai/work/2026-12-22/legal/README.md`
+- `ai/work/2026-12-23/sales/account-executive-agent.md`
+- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-27/executive/README.md`
+- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/sales/metrics.md`
+- `starter-kits/drone/agents.md`
 
 ## Замечания
 - нет

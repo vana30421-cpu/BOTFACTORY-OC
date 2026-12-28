@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/marketing/content-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 160
+- Проверено строк: 166
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/rules/anti-tupizm.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-24/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-26/operations/vendor-management-agent.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `handbook/departments/legal/README.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tasks/active/AUTO-security.md`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/templates/department-template/dashboards.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

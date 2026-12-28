@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ops/README.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 142
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/README.md`
-- `ai/rules/claude-code-standard.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/hr/performance-growth-agent.md`
-- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-27/qa/web-parity-auditor-agent.md`
-- `docs/INFRASTRUCTURE.md`
-- `handbook/departments/legal/review-process.md`
-- `handbook/templates/department-template/agents.md`
-- `tasks/active/T-012-tri-integracii-zarabotok.md`
+- `ai/rules/company-goals.md`
+- `ai/work/2026-12-23/customer-success/support-agent.md`
+- `ai/work/2026-12-24/executive/MAIN-20.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-27/security/README.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `handbook/templates/department-template/templates/README.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

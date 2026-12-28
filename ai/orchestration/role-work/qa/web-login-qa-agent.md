@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/qa/web-login-qa-agent.md`
 - Строк в роли: 24
-- Проверено файлов: 11
-- Проверено строк: 201
+- Проверено файлов: 10
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/telegram-input-and-joins.md`
-- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-26/security/penetration-testing-agent.md`
-- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/operations/principles.md`
-- `plans/from-buffy/autonomous-queue.md`
-- `tools/velocity.cjs`
+- `ai/rules/terms.md`
+- `ai/work/2026-12-23/engineering/api-architect.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `ai/work/2026-12-25/product/mvp-planning-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `plans/from-buffy/pending-casino-template.md`
 
 ## Замечания
 - нет

@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
-- Проверено файлов: 11
-- Проверено строк: 159
+- Проверено файлов: 10
+- Проверено строк: 130
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `ai/work/2026-12-23/devops/README.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/marketing/tools.md`
-- `handbook/templates/documents/offer-letter.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/rules/speed-3x-menus.md`
+- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/sales/prospecting-agent.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/operations/principles.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
 
 ## Замечания
 - нет

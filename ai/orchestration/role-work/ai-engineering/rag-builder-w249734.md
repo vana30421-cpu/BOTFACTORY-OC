@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 519
+- Проверено строк: 259
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-28/data/README.md`
-- `handbook/departments/design/ux-research.md`
-- `handbook/departments/post-launch/technical-debt/README.md`
-- `runtime/companyos/orchestration/spawner.py`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-28/design/miniapp-creator-agent.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/product/automation.md`
+- `runtime/docs/architecture-assessment.md`
 
 ## Замечания
 - нет

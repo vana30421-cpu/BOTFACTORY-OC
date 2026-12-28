@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249757.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 267
+- Проверено строк: 130
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249752.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/executive/chief-designer-agent.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester.md`
-- `ai/work/2026-12-27/design/README.md`
-- `ai/work/2026-12-28/devops/site-reliability-agent.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/product/playbooks.md`
-- `runtime/tests/test_memory.py`
+- `ai/agents/ai-engineering/data-labeler-w249776.md`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/research/agents.md`
+- `scripts/check_real_work.py`
 
 ## Замечания
 - нет

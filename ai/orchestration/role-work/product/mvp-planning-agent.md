@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 141
+- Проверено строк: 1073
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/PROMPT.md`
-- `ai/rules/screenshots-hide-keyboard.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/executive/security-text-guard.md`
-- `ai/work/2026-12-25/ops/cost-watch-agent.md`
-- `ai/work/2026-12-26/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/templates/documents/meeting-notes.md`
-- `tools/feature-log.cjs`
+- `ai/rules/self-learning-loop.md`
+- `ai/work/2026-12-23/devops/cron-ops-agent.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-26/sales/deal-desk-agent.md`
+- `ai/work/2026-12-28/ai-engineering/dialog-designer.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

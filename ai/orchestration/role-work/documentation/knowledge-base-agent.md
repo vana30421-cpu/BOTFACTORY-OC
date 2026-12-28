@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 259
+- Проверено строк: 145
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/support-agent.md`
-- `ai/memory/growth/2026-12-20.md`
-- `ai/work/2026-12-22/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-25/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-26/engineering/backend-engineer.md`
-- `ai/work/2026-12-27/executive/cpo-agent.md`
-- `ai/work/2026-12-28/hr/README.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/sales/roles.md`
-- `starter-kits/edtech/getting-started.md`
+- `ai/agents/customer-success/ticket-triage-w249725.md`
+- `ai/memory/growth/2026-12-22-postmortem.md`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-25/design/interaction-designer-agent.md`
+- `ai/work/2026-12-26/engineering/refactoring-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/legal/ip-patent-agent.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/security/organization.md`
+- `starter-kits/gaming/README.md`
 
 ## Замечания
 - нет

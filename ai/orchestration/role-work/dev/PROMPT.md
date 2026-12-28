@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/dev/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 11
-- Проверено строк: 115
+- Проверено строк: 111
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder-w249768.md`
-- `ai/memory/decision-memory.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-27/engineering/mobile-engineer.md`
-- `ai/work/2026-12-28/executive/cto-agent.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/research/tools.md`
-- `starter-kits/climate-tech/agents.md`
+- `ai/agents/customer-success/faq-builder.md`
+- `ai/memory/decisions/2026-12-28.md`
+- `ai/work/2026-12-22/legal/ip-patent-agent.md`
+- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/sales/playbooks.md`
+- `starter-kits/drone/workflows.md`
 
 ## Замечания
 - нет

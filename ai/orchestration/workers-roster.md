@@ -325,3 +325,5 @@
 - +28.12 07:55 наняты: ai-engineering/cost-watcher-w249783, customer-success/onboarding-coach-w249783; улучшены: ai-architect-agent, churn-analyst.
 
 - +28.12 15:46 наняты: ai-engineering/cost-watcher-w249787, customer-success/onboarding-coach-w249787; улучшены: prompt-optimizer, renewal-hunter.
+
+- +28.12 16:57 наняты: ai-engineering/model-router-w249787, customer-success/ticket-triage-w249787; улучшены: dialog-designer, nps-runner-w249734.

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
 - Проверено файлов: 11
-- Проверено строк: 434
+- Проверено строк: 266
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-28/customer-success/vip-care.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/post-launch/support.md`
-- `runtime/companyos/orchestration/selector.py`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-28/design/menu-entry-guardian-agent.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/product/analytics.md`
+- `runtime/companyos/tools/policy.py`
 
 ## Замечания
 - нет

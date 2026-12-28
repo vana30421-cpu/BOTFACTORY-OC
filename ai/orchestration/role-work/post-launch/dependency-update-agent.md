@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 164
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
-- `ai/rules/finish-tasks-yourself.md`
-- `ai/work/2026-12-23/data/data-engineer-agent.md`
-- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-27/sales/prospecting-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/marketing/automation.md`
-- `handbook/templates/department-template/principles.md`
-- `tools/check-earn-screens.cjs`
+- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/qa/full-suite-agent.md`
+- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
+- `handbook/departments/ai-engineering/mission.md`
+- `handbook/departments/marketing/sops.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 99
+- Проверено строк: 103
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/legal/README.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-27/engineering/performance-engineer.md`
-- `ai/work/2026-12-28/executive/cycle-metric.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/research/vision.md`
-- `starter-kits/climate-tech/getting-started.md`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/devops/site-reliability-agent.md`
+- `ai/work/2026-12-27/executive/chief-designer-agent.md`
+- `ai/work/2026-12-28/finance/revenue-billing-agent.md`
+- `handbook/departments/finance/checklists/monthly-close-checklist.md`
+- `handbook/departments/sales/principles.md`
+- `starter-kits/edtech/README.md`
 
 ## Замечания
 - нет

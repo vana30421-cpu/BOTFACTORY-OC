@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 11
-- Проверено строк: 160
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/ops/README.md`
-- `ai/work/2026-12-25/research/problem-discovery-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249769.md`
-- `ai/work/2026-12-28/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/full-bot-audit.md`
+- `ai/work/2026-12-22/data/README.md`
+- `ai/work/2026-12-23/executive/cro-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `runtime/companyos/memory/store.py`
 
 ## Замечания
 - нет

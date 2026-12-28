@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/api-compatibility-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 157
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/payments-reconciliation-agent.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/product/README.md`
-- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/templates/department-template/examples/README.md`
-- `tools/block-report.cjs`
+- `ai/rules/deploy-posle-chata.md`
+- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-26/product/user-story-agent.md`
+- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/marketing/principles.md`
+- `handbook/templates/documents/adr.md`
+- `tools/dora.cjs`
 
 ## Замечания
 - нет

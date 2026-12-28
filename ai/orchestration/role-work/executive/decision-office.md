@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
 - Проверено файлов: 11
-- Проверено строк: 118
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/miniapp-script-check-agent.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `ai/work/2026-12-26/finance/accounting-agent.md`
-- `ai/work/2026-12-27/marketing/README.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/departments/strategy/go-to-market.md`
-- `starter-kits/marketplace/workflows.md`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-24/customer-success/vip-care.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-28/product/earnings-report-worker.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/departments/strategy/tools.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

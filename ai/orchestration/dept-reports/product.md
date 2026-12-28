@@ -1,10 +1,10 @@
 # Отчёт департамента product
 
-- Время (МСК): 2026-12-28 15:46
+- Время (МСК): 2026-12-28 16:57
 - Роль-файлов: 12
 - Ролей OK: 12/12
-- Проверено файлов: 132
-- Проверено строк: 2338
+- Проверено файлов: 129
+- Проверено строк: 3261
 - Замечаний: 0
 - Артефактов ролей: 12
 
@@ -18,9 +18,9 @@
 - feature-prioritization-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/product/feature-prioritization-agent.md`
 - metrics-keeper-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/product/metrics-keeper-agent.md`
 - mvp-planning-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/product/mvp-planning-agent.md`
-- product-manager: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/product/product-manager.md`
-- requests-screen-designer-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/product/requests-screen-designer-agent.md`
-- user-story-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/product/user-story-agent.md`
+- product-manager: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/product/product-manager.md`
+- requests-screen-designer-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/product/requests-screen-designer-agent.md`
+- user-story-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/product/user-story-agent.md`
 
 ## Итог цикла
-Департамент product: отработало ролей 12/12, проверено файлов 132, замечаний 0.
+Департамент product: отработало ролей 12/12, проверено файлов 129, замечаний 0.
