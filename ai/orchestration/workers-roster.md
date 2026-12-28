@@ -2,6 +2,28 @@
 
 Правило Егора (18.12.2026): все 109+ ролей работают в каждом 15-минутном цикле; постоянный контроль качества, тестов и скорости от CEO. В конце каждого анализа — строка «сейчас: скорость X задач / час» и «рабочих Y шт.».
 
+## Порядок 28.12.2026 (решение фаундера)
+
+Активны только роли с измеримым результатом. Машиночитаемый список: `ai/orchestration/active-roles.json`.
+
+| Статус | Роли | Что даёт |
+|---|---|---|
+| Активна | devops/button-smoke-agent | smoke кнопок Creator, лог нажатий |
+| Активна | qa/casino-smoke-agent, post-launch/casino-live-check-agent | проверка казино #28 нажатиями |
+| Активна | qa/full-suite-agent | полный регресс тестов Creator |
+| Активна | qa/callback-live-checker-agent, devops/telegram-callback-doctor-agent | ни одно нажатие без ответа |
+| Активна | qa/screen-live-verifier-agent, qa/earn-screens-qa-agent, qa/web-login-qa-agent | живые экраны и веб-вход |
+| Активна | qa/health-verifier-agent, qa/selfcheck-watcher-agent | staging health и selfcheck |
+| Активна | devops/release-gate-agent, devops/site-reliability-agent, devops/webhook-delivery-auditor-agent, engineering/release-deploy-agent | деплой-проверка и вебхуки |
+| Активна | post-launch/bug-triage-agent, post-launch/regression-agent | разбор ошибок прода и регресс |
+| Активна | operations/project-management-agent, executive/decision-office | задачи kanopy по приоритету фаундера, журнал решений |
+| По запросу | все остальные роли из ai/agents/ | спецификации сохранены, запуск по задаче из kanopy |
+
+### Дубли сведены (одна роль — один владелец)
+- `ai/agents/dev/*` (backup-verifier-agent, deploy-runner-agent) → департамент `engineering`, владелец `engineering/release-deploy-agent.md`. Статус: по запросу. Спецификации сохранены.
+- `ai/agents/ops/*` (cost-watch-agent, growth-analyst-agent) → департамент `devops`, владелец `devops/site-reliability-agent.md`. Статус: по запросу. Спецификации сохранены.
+- Новые роли не нанимаются без записи в `ai/memory/decisions/` и согласия фаундера.
+
 ## Как работает
 - Каждый цикл — задание каждой роли: что проверить, что улучшить, какой артефакт сделать.
 - Результат каждой роли — конкретный вклад в BOTFACTORY-OC в тот же цикл.
