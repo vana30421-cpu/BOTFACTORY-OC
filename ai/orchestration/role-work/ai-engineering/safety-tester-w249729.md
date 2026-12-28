@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 325
+- Проверено строк: 357
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-24/research/market-research-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-28/dev/README.md`
-- `handbook/departments/devops/sops.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `runtime/tests/test_ai_mode_state.py`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/product/roadmap.md`
+- `runtime/tests/test_tools.py`
 
 ## Замечания
 - нет

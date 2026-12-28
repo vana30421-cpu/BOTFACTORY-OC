@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 11
-- Проверено строк: 168
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
+- `ai/agents/customer-success/onboarding-coach-w249755.md`
 - `ai/memory/deploys/2026-12-22.md`
-- `ai/work/2026-12-22/marketing/seo-agent.md`
-- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/sales/sops.md`
-- `starter-kits/embedded/README.md`
+- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-23/strategy/fundraising-agent.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-27/executive/security-text-guard.md`
+- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/security/mission.md`
+- `starter-kits/gaming/agents.md`
 
 ## Замечания
 - нет

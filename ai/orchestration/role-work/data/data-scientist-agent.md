@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 131
+- Проверено строк: 88
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
+- `ai/agents/ai-engineering/safety-tester.md`
 - `ai/memory/brain/facts.md`
-- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/engineering/frontend-engineer.md`
-- `ai/work/2026-12-28/executive/cro-agent.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/sales/README.md`
-- `starter-kits/consumer-app/agents.md`
+- `ai/work/2026-12-22/hr/culture-agent.md`
+- `ai/work/2026-12-23/research/README.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/executive/README.md`
+- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
+- `handbook/departments/finance/agents.md`
+- `handbook/departments/sales/principles.md`
+- `starter-kits/edtech/getting-started.md`
 
 ## Замечания
 - нет

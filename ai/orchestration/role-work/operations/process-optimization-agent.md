@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/operations/process-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 217
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cycle-metric.md`
 - `ai/rules/check-status-before-task.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/investor-relations/README.md`
-- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-27/research/problem-discovery-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/marketing/README.md`
-- `handbook/templates/department-template/principles.md`
-- `tools/check-prompts.cjs`
+- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-24/engineering/software-architect.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `ai/work/2026-12-26/product/mvp-planning-agent.md`
+- `ai/work/2026-12-27/security/security-gate-agent.md`
+- `handbook/departments/ai-engineering/dashboards.md`
+- `handbook/departments/marketing/psychology.md`
+- `handbook/templates/documents/employment-agreement.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

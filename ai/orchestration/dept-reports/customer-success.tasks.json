@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T16:57+03:00",
+ "at": "2026-12-29T02:41+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 42,
- "roles_ok": 42,
+ "roles": 43,
+ "roles_ok": 43,
  "found": 5,
- "files_changed": 42,
+ "files_changed": 43,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -20,7 +20,7 @@
    "owner": "customer-success/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/README.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "customer-success/customer-health-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/customer-health-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "customer-success/feedback-digester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/feedback-digester.md"
   },
   {
@@ -140,7 +140,7 @@
    "owner": "customer-success/nps-runner-w249773",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/nps-runner-w249773.md"
   },
   {
@@ -196,7 +196,7 @@
    "owner": "customer-success/onboarding-coach-w249787",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249787.md"
   },
   {
@@ -236,7 +236,7 @@
    "owner": "customer-success/renewal-hunter-w249737",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249737.md"
   },
   {
@@ -336,11 +336,19 @@
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249776.md"
   },
   {
+   "title": "Роль customer-success/vip-care-w249792: цикл выполнен",
+   "owner": "customer-success/vip-care-w249792",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249792.md"
+  },
+  {
    "title": "Роль customer-success/vip-care: цикл выполнен",
    "owner": "customer-success/vip-care",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care.md"
   }
  ]

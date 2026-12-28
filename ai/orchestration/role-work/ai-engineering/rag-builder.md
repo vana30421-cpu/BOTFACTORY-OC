@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 447
+- Проверено строк: 331
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/research/README.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `ai/work/2026-12-28/design/ux-research-agent.md`
-- `handbook/departments/devops/review-process.md`
-- `handbook/departments/product/customer-journey.md`
-- `runtime/tests/support.py`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/engineering/README.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/sales/README.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/data/README.md`
+- `ai/work/2026-12-28/devops/data-restore-agent.md`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/product/requirements.md`
+- `runtime/tests/test_selector.py`
 
 ## Замечания
 - нет

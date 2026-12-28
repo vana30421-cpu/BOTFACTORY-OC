@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249769.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 168
+- Проверено строк: 145
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/product/product-manager.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-26/data/data-engineer-agent.md`
-- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-28/executive/ai-cofounder-agent.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/research/quality-gates.md`
-- `starter-kits/README.md`
+- `ai/marketing/2026-12-27.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/qa/README.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/design/interaction-designer-agent.md`
+- `ai/work/2026-12-27/engineering/cloud-engineer.md`
+- `ai/work/2026-12-28/executive/cmo-agent.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/sales/agents.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
 - нет

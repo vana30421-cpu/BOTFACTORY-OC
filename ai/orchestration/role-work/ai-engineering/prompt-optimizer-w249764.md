@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 259
+- Проверено строк: 503
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/sales/README.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-28/design/inline-to-text-ui-agent.md`
-- `handbook/departments/devops/metrics.md`
-- `handbook/departments/product/README.md`
-- `runtime/companyos/tools/__init__.py`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-28/dev/backup-verifier-agent.md`
+- `handbook/departments/devops/tools.md`
+- `handbook/departments/product/metrics.md`
+- `runtime/tests/test_orchestrator.py`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 368
+- Проверено строк: 222
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/engineering/frontend-engineer.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `ai/work/2026-12-28/devops/cron-ops-agent.md`
-- `handbook/departments/documentation/README.md`
-- `handbook/departments/product/mission.md`
-- `runtime/tests/test_memory.py`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/operations/project-management-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
+- `handbook/departments/documentation/principles.md`
+- `handbook/departments/product/user-personas.md`
+- `scripts/check-links.py`
 
 ## Замечания
 - нет

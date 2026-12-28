@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/faq-builder-w249768.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 313
+- Проверено строк: 109
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249755.md`
-- `ai/audits/2026-12-18-day-submit-check.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/strategy/README.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester.md`
-- `ai/work/2026-12-27/design/design-system-agent.md`
-- `ai/work/2026-12-28/devops/telegram-callback-doctor-agent.md`
-- `handbook/departments/documentation/mission.md`
-- `handbook/departments/product/roles.md`
-- `runtime/tests/test_spawner.py`
+- `ai/agents/ai-engineering/cost-watcher-w249757.md`
+- `ai/audits/2026-12-18-day-testbot-boostly.md`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-25/ai-engineering/README.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
+- `handbook/departments/documentation/vision.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `scripts/main_syntax_check.py`
 
 ## Замечания
 - нет

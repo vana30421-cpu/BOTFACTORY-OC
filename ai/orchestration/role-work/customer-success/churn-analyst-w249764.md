@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 410
+- Проверено строк: 223
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/operations/project-management-agent.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/product/principles.md`
-- `runtime/tests/test_registry.py`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
+- `handbook/departments/documentation/roles.md`
+- `handbook/departments/research/README.md`
+- `scripts/cycle_watchdog.py`
 
 ## Замечания
 - нет

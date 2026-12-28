@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 352
+- Проверено строк: 475
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-28/design/ui-designer-agent.md`
-- `handbook/departments/devops/quality-gates.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `runtime/tests/__init__.py`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/research/problem-discovery-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/customer-success/vip-care.md`
+- `ai/work/2026-12-28/devops/cron-ops-agent.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/product/quality-gates.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249745.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 281
+- Проверено строк: 368
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `.github/workflows/casino-smoke-15min.yml`
 - `ai/agents/qa/callback-live-checker-agent.md`
 - `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/post-launch/review-process.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `runtime/companyos/registry/capabilities.py`
 
 ## Замечания
 - нет

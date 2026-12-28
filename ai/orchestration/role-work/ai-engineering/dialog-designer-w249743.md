@@ -1,24 +1,24 @@
 # Роль: ai-engineering/dialog-designer-w249743
 
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249743.md`
-- Строк в роли: 7
+- Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 390
+- Проверено строк: 271
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/cycle-watchdog-15min.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249769.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/post-launch/sops.md`
-- `runtime/companyos/orchestration/selector.py`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/hardware/README.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/customer-success/nps-runner.md`
+- `ai/work/2026-12-28/data/data-engineer-agent.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/post-launch/vision.md`
+- `runtime/companyos/tools/__init__.py`
 
 ## Замечания
 - нет

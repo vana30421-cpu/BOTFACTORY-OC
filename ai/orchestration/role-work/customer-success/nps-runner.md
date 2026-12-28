@@ -8,17 +8,17 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249745.md`
-- `ai/audits/2026-12-18-night-batch4.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-27/design/ux-research-agent.md`
-- `ai/work/2026-12-28/engineering/api-architect.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/product/workflows.md`
-- `scripts/check-links.py`
+- `ai/agents/ai-engineering/data-labeler-w249752.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/research/opportunity-scoring.md`
+- `scripts/speed_audit.py`
 
 ## Замечания
 - нет

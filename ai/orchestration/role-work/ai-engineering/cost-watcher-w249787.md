@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249787.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 357
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `.github/workflows/ai-mode-cycle.yml`
 - `ai/agents/qa/PROMPT.md`
 - `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/finance/README.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
-- `handbook/departments/design/organization.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `runtime/companyos/orchestration/decomposer.py`
+- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage.md`
+- `handbook/departments/design/usability-testing.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `runtime/companyos/purposes.py`
 
 ## Замечания
 - нет

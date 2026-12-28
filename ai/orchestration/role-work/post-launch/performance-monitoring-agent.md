@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 11
-- Проверено строк: 219
+- Проверено файлов: 10
+- Проверено строк: 244
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/mechanical-engineer-agent.md`
 - `ai/rules/night-shift.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/executive/cro-agent.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/marketing/vision.md`
-- `handbook/templates/documents/prd.md`
-- `tools/memory-update.cjs`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/executive/legal-links.md`
+- `ai/work/2026-12-25/post-launch/README.md`
+- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/from-buffy/casino-hub-spec.md`
 
 ## Замечания
 - нет

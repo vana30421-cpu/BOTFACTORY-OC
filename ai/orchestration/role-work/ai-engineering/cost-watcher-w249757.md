@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249757.md`
 - Строк в роли: 9
 - Проверено файлов: 11
-- Проверено строк: 167
+- Проверено строк: 221
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `.github/ISSUE_TEMPLATE/feature_request.md`
 - `ai/agents/product/mvp-planning-agent.md`
 - `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-25/strategy/README.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `runtime/companyos/orchestration/__init__.py`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249731.md`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/post-launch/support.md`
+- `runtime/companyos/providers/_http.py`
 
 ## Замечания
 - нет

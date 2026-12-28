@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 607
+- Проверено строк: 540
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `README.md`
-- `ai/agents/security/security-gate-agent.md`
-- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage.md`
-- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
-- `handbook/departments/devops/templates/README.md`
-- `handbook/departments/product/examples/README.md`
-- `runtime/tests/test_context.py`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- `ai/work/2026-12-27/data/data-scientist-agent.md`
+- `ai/work/2026-12-28/devops/release-gate-agent.md`
+- `handbook/departments/documentation/metrics.md`
+- `handbook/departments/product/sops.md`
+- `scripts/ai_mode_cycle.py`
 
 ## Замечания
 - нет

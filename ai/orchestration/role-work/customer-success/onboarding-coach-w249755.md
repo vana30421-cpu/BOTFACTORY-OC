@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249755.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 212
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249752.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-28/engineering/backend-engineer.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/research/README.md`
-- `scripts/check-structure.py`
+- `ai/agents/ai-engineering/data-labeler-w249776.md`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/customer-success/support-agent.md`
+- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-28/engineering/qa-engineer.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/research/organization.md`
+- `scripts/velocity_check.py`
 
 ## Замечания
 - нет

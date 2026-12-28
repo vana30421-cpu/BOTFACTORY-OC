@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249776.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 418
+- Проверено строк: 424
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `.github/workflows/creator2-check.yml`
 - `ai/agents/qa/earn-screens-qa-agent.md`
 - `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-24/product/customer-journey-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/post-launch/rollback.md`
-- `runtime/companyos/orchestration/reviewer.py`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-28/customer-success/vip-care.md`
+- `handbook/departments/devops/README.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `runtime/companyos/registry/parser.py`
 
 ## Замечания
 - нет

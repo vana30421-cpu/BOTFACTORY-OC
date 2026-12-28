@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 354
+- Проверено строк: 463
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/engineering/README.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/product/dashboards.md`
-- `runtime/tests/test_agent_map.py`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/sales/account-executive-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/product/review-process.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

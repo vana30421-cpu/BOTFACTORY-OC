@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/finance/payments-reconciliation-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 11
-- Проверено строк: 206
+- Проверено строк: 202
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/api-documentation-agent.md`
 - `ai/orchestration/continuous-improvement-engine.md`
-- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-24/design/interaction-designer-agent.md`
-- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/governance/failure-handling.md`
-- `tasks/active/AUTO-hardware.md`
+- `ai/work/2026-12-22/security/security-architect-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/product/customer-journey-agent.md`
+- `ai/work/2026-12-28/research/README.md`
+- `handbook/departments/investor-relations/templates/README.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
 - нет

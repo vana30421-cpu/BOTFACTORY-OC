@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 273
+- Проверено строк: 378
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/post-launch/tools.md`
-- `runtime/companyos/registry/definition.py`
+- `.github/workflows/self-improve-15min.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-28/design/ui-designer-agent.md`
+- `handbook/departments/devops/roles.md`
+- `handbook/departments/product/discovery.md`
+- `runtime/tests/test_decomposer.py`
 
 ## Замечания
 - нет

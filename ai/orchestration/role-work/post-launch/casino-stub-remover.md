@@ -10,15 +10,15 @@
 ## Проверенные файлы
 - `ai/agents/growth/retention-analyst-agent.md`
 - `ai/rules/finish-tasks-yourself.md`
-- `ai/work/2026-12-23/data/data-scientist-agent.md`
-- `ai/work/2026-12-24/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-25/operations/README.md`
-- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tools/feature-log.cjs`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/executive/coo-agent.md`
+- `ai/work/2026-12-25/operations/self-improvement-agent.md`
+- `ai/work/2026-12-26/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249783.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/operations/dashboards.md`
+- `handbook/workflows/README.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

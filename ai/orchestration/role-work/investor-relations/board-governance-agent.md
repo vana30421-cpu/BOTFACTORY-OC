@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 184
+- Проверено строк: 164
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/software-architect.md`
 - `ai/orchestration/reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/finance/README.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `handbook/departments/legal/automation.md`
-- `handbook/playbooks/international-expansion.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-28/strategy/business-strategy-agent.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/templates/department-template/examples/README.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
 - нет

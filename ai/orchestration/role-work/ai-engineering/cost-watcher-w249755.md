@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249755.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 304
+- Проверено строк: 338
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `.github/ISSUE_TEMPLATE/config.yml`
 - `ai/agents/product/metrics-keeper-agent.md`
 - `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249787.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/post-launch/playbooks/rollback.md`
-- `runtime/companyos/observability/trace.py`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-26/ai-engineering/README.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/post-launch/standards.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
 - нет

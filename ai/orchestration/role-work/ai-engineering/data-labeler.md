@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 368
+- Проверено строк: 276
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/design/ui-designer-agent.md`
-- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/design/roles.md`
-- `handbook/departments/post-launch/sla.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `.github/workflows/cycle-watchdog-15min.yml`
+- `ai/agents/qa/health-verifier-agent.md`
+- `ai/work/2026-12-22/design/ux-research-agent.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-28/data/analytics-engineer-agent.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/post-launch/versioning.md`
+- `runtime/companyos/status.py`
 
 ## Замечания
 - нет

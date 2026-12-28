@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
-- Проверено файлов: 11
-- Проверено строк: 213
+- Проверено файлов: 10
+- Проверено строк: 208
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
 - `ai/rules/pravila-v-skillah.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/executive/decision-office.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249766.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/operations/agents.md`
-- `handbook/templates/documents/research-report.md`
-- `tools/scan-placeholders.cjs`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/executive/stub-hunter.md`
+- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/sales/account-executive-agent.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/operations/review-process.md`
+- `plans/from-buffy/creator-improvements.md`
 
 ## Замечания
 - нет

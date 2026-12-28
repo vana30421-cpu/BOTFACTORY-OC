@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 122
+- Проверено строк: 93
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249783.md`
+- `ai/agents/customer-success/onboarding-coach-w249787.md`
 - `ai/memory/deploys/2026-12-27.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care.md`
-- `ai/work/2026-12-26/engineering/backend-engineer.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/hr/onboarding-agent.md`
-- `handbook/departments/finance/quality-gates.md`
-- `handbook/departments/sales/workflows.md`
-- `starter-kits/enterprise-b2b/README.md`
+- `ai/work/2026-12-22/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/legal/ip-patent-agent.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/departments/security/review-process.md`
+- `starter-kits/healthtech/agents.md`
 
 ## Замечания
 - нет

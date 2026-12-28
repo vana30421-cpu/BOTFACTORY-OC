@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 11
-- Проверено строк: 203
+- Проверено строк: 360
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/product/daily-metrics-reporter-agent.md`
 - `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249757.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-27/customer-success/README.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/post-launch/roles.md`
+- `runtime/companyos/orchestration/scheduler.py`
 
 ## Замечания
 - нет

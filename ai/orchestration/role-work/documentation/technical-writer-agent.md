@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/documentation/technical-writer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 361
+- Проверено строк: 376
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249731.md`
+- `ai/agents/customer-success/ticket-triage-w249769.md`
 - `ai/memory/growth/2026-12-22.md`
-- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-25/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
-- `handbook/departments/hardware/automation.md`
-- `handbook/departments/security/playbooks.md`
-- `starter-kits/gaming/agents.md`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-25/dev/README.md`
+- `ai/work/2026-12-26/executive/chief-designer-agent.md`
+- `ai/work/2026-12-27/hr/README.md`
+- `ai/work/2026-12-28/operations/process-optimization-agent.md`
+- `handbook/departments/hardware/roles.md`
+- `handbook/departments/strategy/business-model.md`
+- `starter-kits/marketplace/getting-started.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 194
+- Проверено строк: 184
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-engineer-agent.md`
 - `ai/memory/growth/stub-trend.json`
-- `ai/work/2026-12-22/product/README.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-27/hr/culture-agent.md`
-- `ai/work/2026-12-28/operations/project-management-agent.md`
-- `handbook/departments/hardware/review-process.md`
-- `handbook/departments/strategy/README.md`
-- `starter-kits/iot/getting-started.md`
+- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-25/devops/release-gate-agent.md`
+- `ai/work/2026-12-26/executive/cycle-metric.md`
+- `ai/work/2026-12-27/legal/contract-agent.md`
+- `ai/work/2026-12-28/post-launch/casino-live-check-agent.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/departments/strategy/organization.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
 - ai/memory/growth/stub-trend.json: нет перевода строки в конце

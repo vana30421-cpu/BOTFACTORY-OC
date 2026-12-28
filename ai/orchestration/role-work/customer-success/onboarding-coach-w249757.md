@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249757.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 130
+- Проверено строк: 159
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249776.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/research/agents.md`
-- `scripts/check_real_work.py`
+- `ai/agents/ai-engineering/data-labeler-w249792.md`
+- `ai/audits/2026-12-18-night-batch7-tests.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-28/engineering/refactoring-agent.md`
+- `handbook/departments/engineering/dashboards.md`
+- `handbook/departments/research/playbooks.md`
+- `starter-kits/README.md`
 
 ## Замечания
 - нет

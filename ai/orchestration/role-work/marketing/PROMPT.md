@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 11
-- Проверено строк: 113
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-legal-officer-agent.md`
 - `ai/rules/ai-hiring-every-cycle.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-24/engineering/README.md`
-- `ai/work/2026-12-25/hardware/README.md`
-- `ai/work/2026-12-26/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-27/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
-- `handbook/departments/legal/principles.md`
-- `handbook/templates/department-template/agents.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/work/2026-12-23/customer-success/README.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/hr/culture-agent.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `ai/work/2026-12-27/research/problem-discovery-agent.md`
+- `handbook/company/principles.md`
+- `handbook/departments/marketing/automation.md`
+- `handbook/templates/department-template/sops.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

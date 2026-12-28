@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249731.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 249
+- Проверено строк: 278
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-28/data/README.md`
-- `handbook/departments/design/workflows.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `runtime/companyos/providers/openai.py`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/devops/cron-ops-agent.md`
+- `ai/work/2026-12-23/hr/onboarding-agent.md`
+- `ai/work/2026-12-24/qa/full-suite-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-28/design/interaction-designer-agent.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/tests/test_agent_map.py`
 
 ## Замечания
 - нет

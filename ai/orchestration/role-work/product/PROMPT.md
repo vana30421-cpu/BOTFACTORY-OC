@@ -2,23 +2,22 @@
 
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 253
+- Проверено файлов: 10
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
 - `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/executive/legal-links.md`
-- `ai/work/2026-12-25/ops/cost-watch-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249783.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/templates/documents/rfc.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/work/2026-12-23/dev/README.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/sales/deal-desk-agent.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
+- `handbook/departments/customer-success/dashboards.md`
+- `handbook/departments/operations/roles.md`
+- `plans/from-buffy/creator-miniapp-test.md`
 
 ## Замечания
 - нет

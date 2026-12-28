@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 10
-- Проверено строк: 130
+- Проверено строк: 89
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
 - `ai/rules/speed-3x-menus.md`
-- `ai/work/2026-12-23/devops/data-restore-agent.md`
-- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-26/sales/prospecting-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/operations/principles.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
+- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-24/hardware/README.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-26/strategy/README.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/from-buffy/pending-casino-template.md`
 
 ## Замечания
 - нет
