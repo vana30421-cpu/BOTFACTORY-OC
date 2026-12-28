@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 209
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-23/finance/accounting-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/operations/playbooks.md`
-- `handbook/templates/documents/security-review.md`
-- `tools/next-fixes.cjs`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249757.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `runtime/companyos/__init__.py`
 
 ## Замечания
 - нет

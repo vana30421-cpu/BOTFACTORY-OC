@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 10
-- Проверено строк: 107
+- Проверено файлов: 11
+- Проверено строк: 137
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester.md`
-- `ai/memory/decisions/README.md`
-- `ai/work/2026-12-22/legal/contract-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `runtime/tests/__init__.py`
+- `ai/agents/customer-success/nps-runner-w249734.md`
+- `ai/memory/deploy-log.md`
+- `ai/work/2026-12-22/marketing/README.md`
+- `ai/work/2026-12-23/sales/deal-desk-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-27/engineering/database-engineer.md`
+- `ai/work/2026-12-28/executive/cpo-agent.md`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/research/review-process.md`
+- `starter-kits/README.md`
 
 ## Замечания
 - нет

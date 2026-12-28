@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249740.md`
 - Строк в роли: 8
-- Проверено файлов: 10
-- Проверено строк: 562
+- Проверено файлов: 11
+- Проверено строк: 233
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249725.md`
-- `ai/audits/2026-12-18-redesign-security.md`
-- `ai/work/2026-12-22/executive/cro-agent.md`
-- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-24/strategy/fundraising-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249776.md`
-- `handbook/departments/design/roles.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `runtime/companyos/models.py`
+- `ai/agents/ai-engineering/model-router-w249731.md`
+- `ai/audits/2026-12-18-redesign-ui.md`
+- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/work/2026-12-23/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/documentation/README.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/product/playbooks.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет

@@ -1,11 +1,11 @@
 {
- "at": "2026-12-28T02:54+03:00",
+ "at": "2026-12-28T07:55+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 39,
- "roles_ok": 39,
+ "roles": 40,
+ "roles_ok": 40,
  "found": 3,
- "files_changed": 39,
+ "files_changed": 40,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -72,6 +72,14 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249766.md"
   },
   {
+   "title": "Роль ai-engineering/cost-watcher-w249783: цикл выполнен",
+   "owner": "ai-engineering/cost-watcher-w249783",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249783.md"
+  },
+  {
    "title": "Роль ai-engineering/cost-watcher: цикл выполнен",
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
@@ -100,7 +108,7 @@
    "owner": "ai-engineering/data-labeler-w249776",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler-w249776.md"
   },
   {
@@ -108,7 +116,7 @@
    "owner": "ai-engineering/data-labeler",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler.md"
   },
   {
@@ -116,7 +124,7 @@
    "owner": "ai-engineering/dialog-designer-w249743",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md"
   },
   {
@@ -164,7 +172,7 @@
    "owner": "ai-engineering/model-router-w249725",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249725.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/model-router-w249731",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249731.md"
   },
   {

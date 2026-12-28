@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 173
+- Проверено файлов: 11
+- Проверено строк: 300
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `plans/from-buffy/morning-20261219.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/qa/full-suite-agent.md`
+- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/post-launch/review-process.md`
+- `runtime/companyos/orchestration/aggregator.py`
 
 ## Замечания
 - нет

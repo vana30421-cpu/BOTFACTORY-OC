@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 10
-- Проверено строк: 170
+- Проверено файлов: 11
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/electrical-engineer-agent.md`
-- `ai/rules/kanban-v-realnom-vremeni.md`
-- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-25/hr/recruiting-agent.md`
-- `ai/work/2026-12-26/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-27/qa/full-suite-agent.md`
-- `handbook/departments/investor-relations/README.md`
-- `handbook/departments/strategy/templates/README.md`
-- `starter-kits/saas/agents.md`
+- `ai/rules/kanopy-deploy.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `ai/work/2026-12-26/product/customer-journey-agent.md`
+- `ai/work/2026-12-27/research/market-research-agent.md`
+- `handbook/company/README.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/templates/department-template/agents.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

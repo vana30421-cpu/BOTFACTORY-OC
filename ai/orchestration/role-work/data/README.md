@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
-- Проверено файлов: 10
-- Проверено строк: 344
-- Найдено замечаний: 0
+- Проверено файлов: 11
+- Проверено строк: 308
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-23/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/agents/ai-engineering/rag-builder-w249773.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/growth/README.md`
+- `ai/work/2026-12-23/product/user-story-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/engineering/mobile-engineer.md`
+- `handbook/departments/documentation/tools.md`
+- `handbook/departments/product/vision.md`
+- `scripts/ai_hr_cycle.py`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: data/README

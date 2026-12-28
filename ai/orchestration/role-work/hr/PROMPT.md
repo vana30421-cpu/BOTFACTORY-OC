@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 10
-- Проверено строк: 167
+- Проверено файлов: 11
+- Проверено строк: 124
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/frontend-engineer.md`
-- `ai/orchestration/knowledge-manager.md`
-- `ai/work/2026-12-22/strategy/README.md`
-- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-25/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-27/marketing/growth-marketing-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/security/automation.md`
-- `starter-kits/embedded/standards.md`
+- `ai/orchestration/live-check-playbook.md`
+- `ai/work/2026-12-22/strategy/fundraising-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-26/hr/performance-growth-agent.md`
+- `ai/work/2026-12-27/ops/README.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `handbook/departments/hr/roles.md`
+- `handbook/departments/strategy/review-process.md`
+- `starter-kits/robotics/standards.md`
 
 ## Замечания
 - нет

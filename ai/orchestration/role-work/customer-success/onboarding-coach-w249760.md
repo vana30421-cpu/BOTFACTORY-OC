@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 157
+- Проверено файлов: 11
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/data-labeler.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/post-launch/README.md`
-- `ai/work/2026-12-24/security/penetration-testing-agent.md`
-- `ai/work/2026-12-26/customer-success/README.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `runtime/companyos/ids.py`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/customer-success/faq-builder.md`
+- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `runtime/run_tests.py`
 
 ## Замечания
 - нет

@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/copy-final-check-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 10
-- Проверено строк: 213
-- Найдено замечаний: 1
+- Проверено файлов: 11
+- Проверено строк: 104
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care.md`
-- `ai/memory/growth/creator-24-7-verify.json`
-- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-25/data/README.md`
-- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
-- `handbook/departments/engineering/dashboards.md`
-- `handbook/departments/research/examples/opportunity-score-example.md`
-- `scripts/check-structure.py`
+- `ai/memory/growth/creator2-check.json`
+- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-25/design/design-system-agent.md`
+- `ai/work/2026-12-26/engineering/database-engineer.md`
+- `ai/work/2026-12-27/executive/cto-agent.md`
+- `ai/work/2026-12-28/hr/onboarding-agent.md`
+- `handbook/departments/finance/mission.md`
+- `handbook/departments/sales/quality-gates.md`
+- `starter-kits/drone/workflows.md`
 
 ## Замечания
-- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/copy-final-check-agent

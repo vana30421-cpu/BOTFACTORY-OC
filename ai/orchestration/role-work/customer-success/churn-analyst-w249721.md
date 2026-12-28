@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249721.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 245
+- Проверено файлов: 11
+- Проверено строк: 576
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/from-buffy/rule-many-features.md`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/research/README.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-28/design/accessibility-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
-- Проверено файлов: 10
-- Проверено строк: 125
+- Проверено файлов: 11
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/rules/ai-hiring-every-cycle.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-25/executive/cro-agent.md`
-- `ai/work/2026-12-26/legal/contract-agent.md`
-- `ai/work/2026-12-27/post-launch/casino-live-check-agent.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/departments/security/vision.md`
-- `starter-kits/healthtech/README.md`
+- `ai/rules/anti-tupizm.md`
+- `ai/work/2026-12-23/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-25/executive/stub-hunter.md`
+- `ai/work/2026-12-26/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-27/product/README.md`
+- `ai/work/2026-12-28/qa/web-parity-live-agent.md`
+- `handbook/departments/investor-relations/playbooks.md`
+- `handbook/governance/founder-report-template.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

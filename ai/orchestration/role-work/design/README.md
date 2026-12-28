@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
-- Проверено файлов: 10
-- Проверено строк: 209
+- Проверено файлов: 11
+- Проверено строк: 157
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-23/qa/README.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-26/customer-success/support-agent.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `handbook/departments/devops/organization.md`
-- `handbook/departments/post-launch/tools.md`
-- `runtime/companyos/providers/anthropic.py`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-23/qa/health-verifier-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-26/data/data-engineer-agent.md`
+- `ai/work/2026-12-27/devops/release-gate-agent.md`
+- `ai/work/2026-12-28/engineering/software-architect.md`
+- `handbook/departments/engineering/automation.md`
+- `handbook/departments/research/dashboards.md`
+- `scripts/check-structure.py`
 
 ## Замечания
 - нет

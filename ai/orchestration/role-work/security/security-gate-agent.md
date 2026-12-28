@@ -3,21 +3,21 @@
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 10
-- Проверено строк: 150
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/executive/MAIN-20.md`
-- `ai/work/2026-12-24/marketing/README.md`
-- `ai/work/2026-12-25/product/user-story-agent.md`
-- `ai/work/2026-12-26/strategy/fundraising-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/marketing/organization.md`
-- `handbook/templates/department-template/roles.md`
-- `tools/check-earn-screens.cjs`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
+- `ai/work/2026-12-23/executive/cfo-agent.md`
+- `ai/work/2026-12-24/operations/README.md`
+- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/from-buffy/full-bot-audit.md`
 
 ## Замечания
 - нет

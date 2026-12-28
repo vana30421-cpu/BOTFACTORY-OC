@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher.md`
 - Строк в роли: 10
 - Проверено файлов: 11
-- Проверено строк: 158
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/SUPPORT.md`
-- `ai/agents/qa/PROMPT.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/executive/cycle-metric.md`
-- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
-- `handbook/templates/documents/one-pager.md`
-- `tools/feature-log.cjs`
+- `.github/workflows/ai-mode-cycle.yml`
+- `ai/agents/qa/README.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
+- `handbook/departments/data/sops.md`
+- `handbook/departments/post-launch/metrics.md`
+- `plans/from-buffy/sura-video-spec.md`
 
 ## Замечания
 - нет

@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 10
-- Проверено строк: 152
+- Проверено файлов: 11
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-24/engineering/frontend-engineer.md`
-- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-26/ops/cost-watch-agent.md`
-- `ai/work/2026-12-27/product/mvp-planning-agent.md`
-- `handbook/departments/hr/review-process.md`
-- `handbook/departments/strategy/playbooks.md`
-- `starter-kits/research-lab/standards.md`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/customer-success/support-agent.md`
+- `ai/work/2026-12-24/engineering/refactoring-agent.md`
+- `ai/work/2026-12-25/hr/performance-growth-agent.md`
+- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-27/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
+- `handbook/departments/legal/metrics.md`
+- `handbook/playbooks/launching-a-product.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
 - нет

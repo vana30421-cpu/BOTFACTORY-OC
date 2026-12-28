@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 174
+- Проверено файлов: 11
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/coo-agent.md`
-- `ai/rules/backup-rotation.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/executive/release-gate.md`
-- `ai/work/2026-12-26/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/iot/README.md`
+- `ai/rules/balance-check.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-26/operations/self-improvement-agent.md`
+- `ai/work/2026-12-27/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-28/research/problem-discovery-agent.md`
+- `handbook/departments/investor-relations/sops.md`
+- `handbook/guides/README.md`
+- `tasks/active/AUTO-legal.md`
 
 ## Замечания
 - нет

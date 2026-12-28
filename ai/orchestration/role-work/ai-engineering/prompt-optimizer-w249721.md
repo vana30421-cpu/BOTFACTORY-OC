@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 216
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/product/customer-journey-agent.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249773.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/operations/vision.md`
-- `plans/from-buffy/cloud-cycle.md`
-- `tools/web-login-check.cjs`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `runtime/companyos/memory/ledger.py`
 
 ## Замечания
 - нет

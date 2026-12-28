@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 286
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-gate-15min.yml`
-- `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/strategy/fundraising-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/operations/workflows.md`
-- `plans/from-buffy/creator-global-plan-20261218.md`
-- `tools/webhook-delivery-check.cjs`
+- `.github/workflows/self-improve-15min.yml`
+- `ai/agents/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-28/customer-success/support-agent.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `runtime/companyos/memory/scratch.py`
 
 ## Замечания
 - нет

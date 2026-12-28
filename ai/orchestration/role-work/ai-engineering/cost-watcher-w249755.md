@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249755.md`
 - Строк в роли: 8
 - Проверено файлов: 11
-- Проверено строк: 172
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/config.yml`
 - `ai/agents/product/mvp-planning-agent.md`
-- `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/ai-engineering/tools.md`
-- `handbook/departments/marketing/workflows.md`
-- `handbook/templates/documents/incident-report.md`
-- `tools/deploy-staging.sh`
+- `ai/work/2026-12-22/design/README.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/post-launch/README.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `plans/from-buffy/speed-brief.md`
 
 ## Замечания
 - нет

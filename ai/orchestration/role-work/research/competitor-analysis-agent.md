@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 10
-- Проверено строк: 193
+- Проверено файлов: 11
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/wake-turn-limity.md`
-- `ai/work/2026-12-23/engineering/api-architect.md`
-- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-26/research/problem-discovery-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/legal/sops.md`
-- `handbook/templates/README.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/rules/webhooks-creator.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-26/security/security-architect-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
+- `handbook/departments/customer-success/dashboards.md`
+- `handbook/departments/operations/mission.md`
+- `handbook/templates/documents/security-review.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

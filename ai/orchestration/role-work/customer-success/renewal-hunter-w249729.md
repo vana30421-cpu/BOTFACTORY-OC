@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249729.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 223
+- Проверено файлов: 11
+- Проверено строк: 305
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/llm-engineer-agent.md`
-- `ai/audits/2026-12-18-night-summary.md`
-- `ai/work/2026-12-22/executive/coo-agent.md`
-- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
-- `handbook/departments/design/quality-gates.md`
-- `handbook/departments/post-launch/playbooks/slow-api.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/agents/ai-engineering/ml-engineer-agent.md`
+- `ai/audits/2026-12-18-redesign-security.md`
+- `ai/work/2026-12-22/executive/cto-agent.md`
+- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-27/design/design-system-agent.md`
+- `ai/work/2026-12-28/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/product/mission.md`
+- `runtime/tests/test_context.py`
 
 ## Замечания
 - нет

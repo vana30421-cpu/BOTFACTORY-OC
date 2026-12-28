@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249722.md`
 - Строк в роли: 9
-- Проверено файлов: 10
-- Проверено строк: 221
+- Проверено файлов: 11
+- Проверено строк: 358
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/post-launch/hotfix-policy.md`
-- `plans/from-buffy/speed-brief.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-28/design/design-system-agent.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `runtime/companyos/orchestration/synthesizer.py`
 
 ## Замечания
 - нет

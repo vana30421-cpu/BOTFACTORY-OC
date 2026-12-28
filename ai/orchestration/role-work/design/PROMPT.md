@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/design/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 10
-- Проверено строк: 153
+- Проверено файлов: 11
+- Проверено строк: 142
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-23/product/user-story-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `runtime/companyos/providers/_http.py`
+- `ai/agents/ai-engineering/safety-tester-w249740.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-23/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-27/devops/release-engineer-agent.md`
+- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `scripts/check-links.py`
 
 ## Замечания
 - нет

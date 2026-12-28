@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
-- Проверено файлов: 10
-- Проверено строк: 231
+- Проверено файлов: 11
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
-- `ai/memory/deploys/2026-12-21.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-23/sales/account-executive-agent.md`
-- `ai/work/2026-12-25/customer-success/faq-builder.md`
-- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/product/organization.md`
-- `runtime/tests/test_config.py`
+- `ai/agents/customer-success/onboarding-coach-w249755.md`
+- `ai/memory/deploys/2026-12-23.md`
+- `ai/work/2026-12-22/marketing/seo-agent.md`
+- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-25/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-28/executive/decision-office.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/research/technology-readiness.md`
+- `starter-kits/ai-startup/standards.md`
 
 ## Замечания
 - нет

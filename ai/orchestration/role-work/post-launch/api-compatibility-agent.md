@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/post-launch/api-compatibility-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 10
-- Проверено строк: 145
+- Проверено файлов: 11
+- Проверено строк: 178
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/rules/dva-sposoba-skorosti.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-27/product/user-story-agent.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/departments/strategy/review-process.md`
-- `starter-kits/robotics/agents.md`
+- `ai/rules/even-projects.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-25/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
 - нет

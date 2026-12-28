@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 126
+- Проверено файлов: 11
+- Проверено строк: 207
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/engineering/mobile-engineer.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/templates/department-template/examples/README.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/legal/contract-agent.md`
+- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-26/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/operations/sops.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

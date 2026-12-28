@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
-- Проверено файлов: 10
-- Проверено строк: 126
+- Проверено файлов: 11
+- Проверено строк: 192
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/memory/user-memory.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-26/executive/cto-agent.md`
-- `ai/work/2026-12-27/hr/onboarding-agent.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/sales/organization.md`
-- `starter-kits/developer-tools/standards.md`
+- `ai/orchestration/README.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage.md`
+- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
+- `handbook/departments/hr/README.md`
+- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
+- `starter-kits/iot/standards.md`
 
 ## Замечания
 - нет

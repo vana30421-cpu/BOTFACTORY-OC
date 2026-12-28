@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner-w249741.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 155
+- Проверено файлов: 11
+- Проверено строк: 238
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249766.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `runtime/companyos/__init__.py`
+- `ai/agents/ai-engineering/cost-watcher-w249783.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-28/devops/README.md`
+- `handbook/departments/devops/roles.md`
+- `handbook/departments/product/automation.md`
+- `runtime/companyos/status.py`
 
 ## Замечания
 - нет

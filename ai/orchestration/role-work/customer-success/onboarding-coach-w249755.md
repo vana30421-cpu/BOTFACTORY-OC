@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249755.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 327
+- Проверено файлов: 11
+- Проверено строк: 207
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/data-labeler-w249752.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/work/2026-12-22/executive/chief-designer-agent.md`
-- `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `runtime/companyos/config.py`
+- `ai/audits/2026-12-18-night-batch4.md`
+- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care.md`
+- `ai/work/2026-12-28/devops/cron-ops-agent.md`
+- `handbook/departments/devops/templates/README.md`
+- `handbook/departments/product/customer-journey.md`
+- `runtime/companyos/tools/policy.py`
 
 ## Замечания
 - нет

@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 10
-- Проверено строк: 137
+- Проверено файлов: 11
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/PROMPT.md`
-- `ai/audits/2026-12-18-casino-template.md`
-- `ai/work/2026-12-22/engineering/qa-engineer.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-24/research/README.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-27/customer-success/nps-runner.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/from-buffy/sura-video-spec.md`
+- `ai/agents/ai-engineering/README.md`
+- `ai/audits/2026-12-18-day-adapters.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-23/operations/process-optimization-agent.md`
+- `ai/work/2026-12-24/sales/account-executive-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
+- `handbook/departments/devops/metrics.md`
+- `handbook/departments/post-launch/tools.md`
+- `runtime/companyos/providers/openai.py`
 
 ## Замечания
 - нет

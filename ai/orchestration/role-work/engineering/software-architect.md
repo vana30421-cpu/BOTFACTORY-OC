@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
-- Проверено файлов: 10
-- Проверено строк: 584
-- Найдено замечаний: 1
+- Проверено файлов: 11
+- Проверено строк: 172
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/design-system-agent.md`
-- `ai/memory/lessons-learned.md`
-- `ai/work/2026-12-22/product/README.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-25/design/interaction-designer-agent.md`
-- `ai/work/2026-12-26/engineering/database-engineer.md`
-- `ai/work/2026-12-27/executive/cpo-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/research/principles.md`
-- `scripts/role_cycle.py`
+- `ai/memory/meeting-memory.md`
+- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-25/dev/README.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-28/legal/contract-agent.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/security/README.md`
+- `starter-kits/embedded/standards.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: engineering/software-architect

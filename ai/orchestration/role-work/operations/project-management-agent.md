@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/operations/project-management-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 107
+- Проверено файлов: 11
+- Проверено строк: 162
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/legal-links.md`
-- `ai/rules/chistka-gotovyh.md`
-- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-24/engineering/README.md`
-- `ai/work/2026-12-25/finance/financial-planning-agent.md`
-- `ai/work/2026-12-26/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `handbook/departments/hr/examples/scorecard-example.md`
-- `handbook/departments/strategy/go-to-market.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-26/post-launch/README.md`
+- `ai/work/2026-12-27/qa/README.md`
+- `ai/work/2026-12-28/security/README.md`
+- `handbook/departments/legal/README.md`
+- `handbook/playbooks/README.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
 - Проверено файлов: 11
-- Проверено строк: 184
+- Проверено строк: 340
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-25/security/penetration-testing-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
-- `handbook/departments/customer-success/principles.md`
-- `handbook/departments/operations/review-process.md`
-- `handbook/workflows/sdlc.md`
-- `tools/seed-earn-tasks.cjs`
+- `.github/workflows/main-syntax-15min.yml`
+- `ai/agents/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `runtime/companyos/config.py`
 
 ## Замечания
 - нет

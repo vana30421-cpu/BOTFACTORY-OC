@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
 - Строк в роли: 10
-- Проверено файлов: 10
-- Проверено строк: 194
+- Проверено файлов: 11
+- Проверено строк: 145
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249731.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
-- `ai/work/2026-12-22/executive/cto-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/agents/ai-engineering/model-router-w249769.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/executive/legal-links.md`
+- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-28/documentation/api-documentation-agent.md`
+- `handbook/departments/documentation/metrics.md`
+- `handbook/departments/product/principles.md`
+- `runtime/tests/test_improvement_journal.py`
 
 ## Замечания
 - нет

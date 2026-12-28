@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 9
-- Проверено файлов: 10
-- Проверено строк: 149
+- Проверено файлов: 11
+- Проверено строк: 329
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/sales/README.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/hr/culture-agent.md`
-- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249740.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/post-launch/automation.md`
-- `plans/from-buffy/creator-test-analysis.md`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-23/investor-relations/README.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-27/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249780.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `runtime/companyos/observability/trace.py`
 
 ## Замечания
 - нет

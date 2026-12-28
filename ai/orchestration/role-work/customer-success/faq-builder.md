@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
-- Проверено файлов: 10
-- Проверено строк: 199
-- Найдено замечаний: 1
+- Проверено файлов: 11
+- Проверено строк: 381
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-evaluation-agent.md`
-- `ai/audits/2026-12-18-day-smart-pick.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/post-launch/organization.md`
-- `plans/queue-1920.md`
+- `ai/agents/ai-engineering/cost-watcher-w249755.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/post-launch/workflows.md`
+- `runtime/companyos/registry/capabilities.py`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: customer-success/faq-builder

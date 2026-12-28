@@ -1,10 +1,10 @@
 {
- "at": "2026-12-28T02:54+03:00",
+ "at": "2026-12-28T07:55+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 17,
  "roles_ok": 17,
- "found": 10,
+ "found": 7,
  "files_changed": 17,
  "tasks": [
   {
@@ -60,7 +60,7 @@
    "owner": "engineering/copy-final-check-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/copy-final-check-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "engineering/database-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/database-engineer.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "engineering/performance-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/performance-engineer.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "engineering/qa-buttons-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/qa-buttons-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/refactoring-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/refactoring-agent.md"
   },
   {
@@ -132,7 +132,7 @@
    "owner": "engineering/software-architect",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/software-architect.md"
   },
   {

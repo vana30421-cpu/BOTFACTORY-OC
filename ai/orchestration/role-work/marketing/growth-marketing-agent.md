@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 152
+- Проверено файлов: 11
+- Проверено строк: 145
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-24/devops/speed-agent.md`
-- `ai/work/2026-12-25/executive/legal-links.md`
-- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/strategy/automation.md`
-- `starter-kits/healthtech/workflows.md`
+- `ai/rules/backup-rotation.md`
+- `ai/work/2026-12-23/customer-success/README.md`
+- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-25/finance/financial-planning-agent.md`
+- `ai/work/2026-12-26/operations/project-management-agent.md`
+- `ai/work/2026-12-27/product/earnings-report-worker.md`
+- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
+- `handbook/departments/investor-relations/roles.md`
+- `handbook/governance/universal-output-format.md`
+- `tasks/active/AUTO-investor-relations.md`
 
 ## Замечания
 - нет

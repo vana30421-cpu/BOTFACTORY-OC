@@ -1,20 +1,20 @@
 # Отчёт департамента marketing
 
-- Время (МСК): 2026-12-28 02:54
+- Время (МСК): 2026-12-28 07:55
 - Роль-файлов: 6
 - Ролей OK: 6/6
-- Проверено файлов: 60
-- Проверено строк: 1018
+- Проверено файлов: 66
+- Проверено строк: 1136
 - Замечаний: 0
 - Артефактов ролей: 6
 
 ## Роли
-- PROMPT: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/marketing/PROMPT.md`
-- README: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/marketing/README.md`
-- brand-communications-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/marketing/brand-communications-agent.md`
-- content-marketing-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/marketing/content-marketing-agent.md`
-- growth-marketing-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/marketing/growth-marketing-agent.md`
-- seo-agent: OK, файлов 10, замечаний 0 — `ai/orchestration/role-work/marketing/seo-agent.md`
+- PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/marketing/PROMPT.md`
+- README: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/marketing/README.md`
+- brand-communications-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/marketing/brand-communications-agent.md`
+- content-marketing-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/marketing/content-marketing-agent.md`
+- growth-marketing-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/marketing/growth-marketing-agent.md`
+- seo-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/marketing/seo-agent.md`
 
 ## Итог цикла
-Департамент marketing: отработало ролей 6/6, проверено файлов 60, замечаний 0.
+Департамент marketing: отработало ролей 6/6, проверено файлов 66, замечаний 0.

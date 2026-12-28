@@ -2,26 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/performance-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 10
-- Проверено строк: 1388
-- Найдено замечаний: 2
+- Проверено файлов: 11
+- Проверено строк: 162
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-governance-agent.md`
-- `ai/memory/growth/speed-history.json`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-25/data/data-scientist-agent.md`
-- `ai/work/2026-12-26/engineering/api-architect.md`
-- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/research/metrics.md`
-- `scripts/dept_runner.py`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-27/executive/release-gate.md`
+- `ai/work/2026-12-28/investor-relations/board-governance-agent.md`
+- `handbook/departments/finance/quality-gates.md`
+- `handbook/departments/sales/standards.md`
+- `starter-kits/edtech/standards.md`
 
 ## Замечания
-- ai/memory/growth/speed-history.json: нет перевода строки в конце
-- scripts/dept_runner.py: строка 611: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: engineering/performance-engineer

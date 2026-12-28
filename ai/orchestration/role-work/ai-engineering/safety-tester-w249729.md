@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
-- Проверено файлов: 10
-- Проверено строк: 247
+- Проверено файлов: 11
+- Проверено строк: 655
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `plans/from-buffy/night-20261219.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `ai/work/2026-12-23/legal/contract-agent.md`
+- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-28/data/README.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/post-launch/sla.md`
+- `runtime/companyos/orchestration/orchestrator.py`
 
 ## Замечания
 - нет

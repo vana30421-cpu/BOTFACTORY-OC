@@ -1,30 +1,30 @@
-# AUTO product — задачи на 28.12.2026 02:54 МСК
+# AUTO product — задачи на 28.12.2026 07:55 МСК
 
 - [ ] customer-journey-agent: Фича (28.12): раздел «Проекты» в Sura с целями и подзадачами. Действие customer-journey-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/customer-journey-agent.md`
-- [ ] daily-metrics-reporter-agent: Фича (28.12): единый экран «Заработок» без лишних строк. Действие daily-metrics-reporter-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] daily-metrics-reporter-agent: Фича (28.12): раздел «Проекты» в Sura с целями и подзадачами. Действие daily-metrics-reporter-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
-- [ ] earn-antifraud-agent: Фича (28.12): единый экран «Заработок» без лишних строк. Действие earn-antifraud-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] earn-antifraud-agent: Фича (28.12): казино #28: 27 игр с рабочими ставками. Действие earn-antifraud-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/earn-antifraud-agent.md`
-- [ ] earnings-report-worker: Фича (28.12): единый экран «Заработок» без лишних строк. Действие earnings-report-worker: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] earnings-report-worker: Фича (28.12): тепловая карта Sura по расписанию. Действие earnings-report-worker: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/earnings-report-worker.md`
-- [ ] feature-prioritization-agent: Фича (28.12): автозапуск заданий @Exchange_BotFactoryBot по расписанию. Действие feature-prioritization-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] feature-prioritization-agent: Фича (28.12): раздел «Проекты» в Sura с целями и подзадачами. Действие feature-prioritization-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/feature-prioritization-agent.md`
-- [ ] metrics-keeper-agent: Фича (28.12): раздел «Проекты» в Sura с целями и подзадачами. Действие metrics-keeper-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] metrics-keeper-agent: Фича (28.12): тепловая карта Sura по расписанию. Действие metrics-keeper-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/metrics-keeper-agent.md`
-- [ ] mvp-planning-agent: Фича (28.12): раздел «Проекты» в Sura с целями и подзадачами. Действие mvp-planning-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] mvp-planning-agent: Фича (28.12): единый экран «Заработок» без лишних строк. Действие mvp-planning-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/mvp-planning-agent.md`
-- [ ] product-manager: Фича (28.12): единый экран «Заработок» без лишних строк. Действие product-manager: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] product-manager: Фича (28.12): тепловая карта Sura по расписанию. Действие product-manager: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/product-manager.md`
-- [ ] requests-screen-designer-agent: Фича (28.12): тепловая карта Sura по расписанию. Действие requests-screen-designer-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
+- [ ] requests-screen-designer-agent: Фича (28.12): единый экран «Заработок» без лишних строк. Действие requests-screen-designer-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (product)
   - файл: `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
 - [ ] user-story-agent: Фича (28.12): раздел «Проекты» в Sura с целями и подзадачами. Действие user-story-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.

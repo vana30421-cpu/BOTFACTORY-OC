@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
-- Проверено файлов: 10
-- Проверено строк: 219
+- Проверено файлов: 11
+- Проверено строк: 443
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/customer-success/README.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `plans/from-buffy/global-redesign.md`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/customer-success/faq-builder.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249745.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/post-launch/release-management.md`
+- `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания
 - нет
