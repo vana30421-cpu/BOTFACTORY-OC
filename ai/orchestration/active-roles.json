@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-12-28",
+  "rule": "Активны только роли с измеримым результатом: QA и smoke Creator-ботов, деплой-проверка, разбор ошибок прода, задачи из kanopy по приоритету фаундера. Остальные роли — статус «по запросу», их файлы не удаляются.",
+  "active": [
+    "devops/button-smoke-agent.md",
+    "qa/casino-smoke-agent.md",
+    "qa/full-suite-agent.md",
+    "qa/callback-live-checker-agent.md",
+    "qa/screen-live-verifier-agent.md",
+    "qa/earn-screens-qa-agent.md",
+    "qa/health-verifier-agent.md",
+    "qa/selfcheck-watcher-agent.md",
+    "qa/web-login-qa-agent.md",
+    "devops/release-gate-agent.md",
+    "devops/site-reliability-agent.md",
+    "devops/telegram-callback-doctor-agent.md",
+    "devops/webhook-delivery-auditor-agent.md",
+    "engineering/release-deploy-agent.md",
+    "post-launch/bug-triage-agent.md",
+    "post-launch/casino-live-check-agent.md",
+    "post-launch/regression-agent.md",
+    "operations/project-management-agent.md",
+    "executive/decision-office.md"
+  ],
+  "merged": {
+    "dev": {
+      "into": "engineering",
+      "owner": "engineering/release-deploy-agent.md",
+      "roles": ["dev/backup-verifier-agent.md", "dev/deploy-runner-agent.md"],
+      "status": "по запросу"
+    },
+    "ops": {
+      "into": "devops",
+      "owner": "devops/site-reliability-agent.md",
+      "roles": ["ops/cost-watch-agent.md", "ops/growth-analyst-agent.md"],
+      "status": "по запросу"
+    }
+  }
+}

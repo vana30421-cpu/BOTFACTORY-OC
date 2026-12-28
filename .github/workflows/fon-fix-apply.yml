@@ -1,0 +1,65 @@
+name: fon-fix-apply (one-shot, удалить после применения)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Patch dept_runner.py and workers-roster.md
+        run: |
+          python3 - <<'PY'
+          p = "scripts/dept_runner.py"
+          s = open(p, encoding="utf-8").read()
+          if "import urllib.request" not in s:
+              s = s.replace("import subprocess\nimport sys\n", "import subprocess\nimport sys\nimport urllib.request\n", 1)
+              open(p, "w", encoding="utf-8").write(s)
+              print("dept_runner patched")
+          p = "ai/orchestration/workers-roster.md"
+          s = open(p, encoding="utf-8").read()
+          marker = "## Порядок 28.12.2026 (решение фаундера)"
+          if marker not in s:
+              block = """## Порядок 28.12.2026 (решение фаундера)
+
+Активны только роли с измеримым результатом. Машиночитаемый список: `ai/orchestration/active-roles.json`.
+
+| Статус | Роли | Что даёт |
+|---|---|---|
+| Активна | devops/button-smoke-agent | smoke кнопок Creator, лог нажатий |
+| Активна | qa/casino-smoke-agent, post-launch/casino-live-check-agent | проверка казино #28 нажатиями |
+| Активна | qa/full-suite-agent | полный регресс тестов Creator |
+| Активна | qa/callback-live-checker-agent, devops/telegram-callback-doctor-agent | ни одно нажатие без ответа |
+| Активна | qa/screen-live-verifier-agent, qa/earn-screens-qa-agent, qa/web-login-qa-agent | живые экраны и веб-вход |
+| Активна | qa/health-verifier-agent, qa/selfcheck-watcher-agent | staging health и selfcheck |
+| Активна | devops/release-gate-agent, devops/site-reliability-agent, devops/webhook-delivery-auditor-agent, engineering/release-deploy-agent | деплой-проверка и вебхуки |
+| Активна | post-launch/bug-triage-agent, post-launch/regression-agent | разбор ошибок прода и регресс |
+| Активна | operations/project-management-agent, executive/decision-office | задачи kanopy по приоритету фаундера, журнал решений |
+| По запросу | все остальные роли из ai/agents/ | спецификации сохранены, запуск по задаче из kanopy |
+
+### Дубли сведены (одна роль — один владелец)
+- `ai/agents/dev/*` (backup-verifier-agent, deploy-runner-agent) → департамент `engineering`, владелец `engineering/release-deploy-agent.md`. Статус: по запросу. Спецификации сохранены.
+- `ai/agents/ops/*` (cost-watch-agent, growth-analyst-agent) → департамент `devops`, владелец `devops/site-reliability-agent.md`. Статус: по запросу. Спецификации сохранены.
+- Новые роли не нанимаются без записи в `ai/memory/decisions/` и согласия фаундера.
+
+## Как работает"""
+              s = s.replace("## Как работает", block, 1)
+              open(p, "w", encoding="utf-8").write(s)
+              print("roster patched")
+          PY
+      - name: Commit
+        run: |
+          git config user.name "BOTFACTORY fix"
+          git config user.email "botfactory-fix@users.noreply.github.com"
+          git add scripts/dept_runner.py ai/orchestration/workers-roster.md
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git commit -m "fix: import urllib.request in dept_runner; roster status 28.12"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 3
+          done
+          exit 1
