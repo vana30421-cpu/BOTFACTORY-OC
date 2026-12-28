@@ -319,32 +319,45 @@ def main():
                 inbox.append(f"- [{dept}/{r['role']}] замечаний {len(r['issues'])}: "
                              f"{r['issues'][0][:140]}")
 
+    # Активные роли: только с измеримым результатом (ai/orchestration/active-roles.json).
+    active_list = []
+    try:
+        active_list = json.load(open(os.path.join(ROOT, "ai", "orchestration", "active-roles.json"),
+                                     encoding="utf-8")).get("active", [])
+    except Exception:
+        active_list = []
+    active_status = {}
+    for res in results:
+        rel_role = f"{res['dept']}/{os.path.basename(res['role'])}.md"
+        if rel_role in active_list:
+            active_status[rel_role] = (res["status"] == "OK")
+    active_total = len(active_list)
+    active_ok = sum(1 for v in active_status.values() if v)
+
     # Скорость: задачи по логам циклов за последние 60 минут (включая этот).
     tasks_hour_before, _ = tasks_last_hour(now)
     speed_tasks = tasks_hour_before + total_tasks
 
     cycle_file = os.path.join(CYCLES_DIR, now.strftime("%Y-%m-%d-%H%M.md"))
+    stalled = [s.lstrip("- ") for s in inbox[:2]] if inbox else ["ничего не застряло"]
     report_lines = [
-        f"# Цикл департаментов и ролей — {now.strftime('%Y-%m-%d %H:%M')} МСК",
+        "Фон компании Creator",
         "",
-        f"- Департаментов отработало: {ok_depts}/{total_depts}",
-        f"- Роль-файлов отработало: {ok_roles}/{total_roles}",
-        f"- Выполнено задач (роль-шагов): {total_tasks}",
-        f"- Найдено замечаний: {total_findings}",
-        f"- Проверено файлов: {total_files_checked}",
-        f"- Проверено строк: {total_lines_checked}",
-        f"- Создано/обновлено артефактов ролей: {artifacts_written}",
-        f"- Скорость по логам за 60 мин: {speed_tasks} задач/час (цель 30–50)",
+        f"Цикл {now.strftime('%Y-%m-%d %H:%M')} МСК. Файл: `ai/memory/cycles/{os.path.basename(cycle_file)}`",
         "",
-        "## Департаменты",
-    ] + dept_rows + [
+        "1) Сделано за цикл:",
+        f"- Отработало департаментов {ok_depts}/{total_depts}, активных ролей {active_ok}/{active_total}; "
+        f"проверено файлов {total_files_checked}, строк {total_lines_checked}, замечаний {total_findings}.",
+        f"- Доказательство: отчёты `ai/orchestration/dept-reports/*.md`, артефакты ролей "
+        f"`ai/orchestration/role-work/` ({artifacts_written} обновлено), лог `ai/orchestration/dept-reports/cycles.jsonl`, "
+        f"сводка `ai/orchestration/dept-reports/CEO-SUMMARY.md`.",
         "",
-        "## Артефакты цикла",
-        f"- Отчёт цикла: `{os.path.relpath(cycle_file, ROOT)}`",
-        f"- Артефакты ролей: `ai/orchestration/role-work/<департамент>/<роль>.md` ({total_roles})",
-        f"- Отчёты департаментов: `ai/orchestration/dept-reports/*.md` ({total_depts})",
-        "- Журнал: `ai/memory/brain/journal.md`",
-        "- Лог циклов: `ai/orchestration/dept-reports/cycles.jsonl`",
+        "2) Застряло и почему:",
+    ] + [f"- {s}" for s in stalled] + [
+        "",
+        "3) Решение от фаундера: не нужно",
+        "",
+        f"4) сейчас: скорость {speed_tasks} задач / час; рабочих {active_ok} шт.",
         "",
     ]
     os.makedirs(CYCLES_DIR, exist_ok=True)
