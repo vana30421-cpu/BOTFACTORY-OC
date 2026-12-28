@@ -58,11 +58,13 @@ jobs:
           if [ -f tools/creator-24-7-verify.cjs ] && [ -d "$BOTFACTORY_DIR" ]; then
             node tools/creator-24-7-verify.cjs --botfactory "$BOTFACTORY_DIR" || true
           fi
+      - name: Watchdog check (отчёт цикла не старше 30 мин)
+        run: python3 scripts/cycle_watchdog.py || true
       - name: Commit reports once
         run: |
           git config user.name "BOTFACTORY dept runner"
           git config user.email "botfactory-dept@users.noreply.github.com"
-          git add ai/orchestration/dept-reports ai/orchestration/role-work ai/orchestration/data-digest.md ai/agents ai/orchestration/workers-roster.md ai/work tasks/active ai/memory/cycles ai/memory/brain/journal.md ai/orchestration/metrics-report.md ai/memory/deploys ai/memory/growth/creator-24-7-verify.json ai/memory/growth/speed-audit.json ai/memory/growth/speed-history.json || true
+          git add ai/orchestration/dept-reports ai/orchestration/role-work ai/orchestration/data-digest.md ai/agents ai/orchestration/workers-roster.md ai/work tasks/active ai/memory/cycles ai/memory/alerts ai/memory/brain/journal.md ai/orchestration/metrics-report.md ai/memory/deploys ai/memory/growth/creator-24-7-verify.json ai/memory/growth/speed-audit.json ai/memory/growth/speed-history.json || true
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
           git commit -m "dept cycle: 25 departments + all roles ($(date -u +%H:%MZ))"
           for i in 1 2 3 4 5 6 7 8; do
