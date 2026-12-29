@@ -91,3 +91,7 @@ reviews one-way-door decisions.
 ## Master Directive (обязательно)
 
 Полная мастер-директива автономной AI-корпорации: https://github.com/vana30421-cpu/BOTFACTORY-OC/blob/main/ai/rules/master-directive-autonomous-ai-corporation.md
+
+## Отчётность каждые 24 часа (обязательно)
+
+Отчёты Founder/CEO/AI Co-Founder — каждые 24 часа в PDF по шаблону Executive Business Performance Report. Без запроса Founder.
