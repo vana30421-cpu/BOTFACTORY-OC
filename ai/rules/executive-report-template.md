@@ -198,3 +198,7 @@ Executive Business Performance Report · Версия 1.0 · Внутренни�
 ## Отчётность каждые 24 часа (обязательно)
 
 Отчёты Founder/CEO/AI Co-Founder — каждые 24 часа в PDF по шаблону Executive Business Performance Report. Без запроса Founder.
+
+## Система отчётности Founder (обязательно)
+
+25 видов отчётности, стандарт и Management by Exception: https://github.com/vana30421-cpu/BOTFACTORY-OC/blob/main/ai/rules/management-reporting-system.md
