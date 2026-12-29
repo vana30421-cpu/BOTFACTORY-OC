@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 126
+- Проверено файлов: 11
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach.md`
-- `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `ai/work/2026-12-26/executive/cmo-agent.md`
-- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-29/sales/account-executive-agent.md`
-- `handbook/departments/legal/principles.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `tools/endpoint-check.cjs`
+- `ai/agents/customer-success/renewal-expansion-agent.md`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/marketing/seo-agent.md`
+- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/finance/accounting-agent.md`
+- `ai/work/2026-12-27/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
+- `handbook/departments/marketing/metrics.md`
+- `handbook/templates/documents/qbr.md`
 
 ## Замечания
 - нет

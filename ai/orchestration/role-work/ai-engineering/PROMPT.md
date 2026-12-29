@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 12
-- Проверено строк: 165
+- Проверено строк: 162
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,15 @@
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/product/earn-antifraud-agent.md`
 - `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-28/dev/README.md`
-- `ai/work/2026-12-29/engineering/mobile-engineer.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/sales/README.md`
-- `starter-kits/drone/getting-started.md`
+- `ai/work/2026-12-23/executive/coo-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-29/executive/chief-designer-agent.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/sales/review-process.md`
+- `starter-kits/fintech/getting-started.md`
 
 ## Замечания
 - нет

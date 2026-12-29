@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/strategy/business-strategy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 121
+- Проверено строк: 120
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/product/README.md`
 - `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-28/design/ui-designer-agent.md`
-- `ai/work/2026-12-29/engineering/copy-final-check-agent.md`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/research/tools.md`
-- `starter-kits/developer-tools/workflows.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-28/devops/site-reliability-agent.md`
+- `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
+- `handbook/departments/engineering/review-process.md`
+- `handbook/departments/sales/principles.md`
+- `starter-kits/enterprise-b2b/workflows.md`
 
 ## Замечания
 - нет

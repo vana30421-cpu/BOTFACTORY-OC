@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 199
+- Проверено строк: 391
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/sales/README.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester.md`
-- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-28/engineering/software-architect.md`
-- `ai/work/2026-12-29/finance/invoice-expiry-watchdog-agent.md`
-- `handbook/departments/finance/principles.md`
-- `handbook/departments/security/organization.md`
-- `starter-kits/iot/agents.md`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/legal/contract-agent.md`
+- `ai/work/2026-12-24/security/penetration-testing-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-28/executive/cro-agent.md`
+- `ai/work/2026-12-29/hr/performance-growth-agent.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/strategy/decision-frameworks.md`
+- `starter-kits/saas/getting-started.md`
 
 ## Замечания
 - нет

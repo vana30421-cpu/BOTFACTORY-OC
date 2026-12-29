@@ -1,11 +1,11 @@
 # Отчёт департамента post-launch
 
-- Время (МСК): 2026-12-29 16:26
+- Время (МСК): 2026-12-29 23:55
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 165
-- Проверено строк: 3953
-- Замечаний: 0
+- Проверено строк: 4849
+- Замечаний: 2
 - Артефактов ролей: 15
 
 ## Роли
@@ -15,15 +15,15 @@
 - bug-triage-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/bug-triage-agent.md`
 - casino-live-check-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-live-check-agent.md`
 - casino-stub-remover: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-stub-remover.md`
-- database-maintenance-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/database-maintenance-agent.md`
+- database-maintenance-agent: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/post-launch/database-maintenance-agent.md`
 - dependency-update-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/dependency-update-agent.md`
 - documentation-maintenance-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
 - infrastructure-health-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/infrastructure-health-agent.md`
 - maintenance-manager: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/maintenance-manager.md`
 - performance-monitoring-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/performance-monitoring-agent.md`
 - regression-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/regression-agent.md`
-- security-patch-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
+- security-patch-agent: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
 - technical-debt-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
 
 ## Итог цикла
-Департамент post-launch: отработало ролей 15/15, проверено файлов 165, замечаний 0.
+Департамент post-launch: отработало ролей 15/15, проверено файлов 165, замечаний 2.

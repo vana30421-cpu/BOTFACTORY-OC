@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T16:26+03:00",
+ "at": "2026-12-29T23:55+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 45,
- "roles_ok": 45,
+ "roles": 46,
+ "roles_ok": 46,
  "found": 2,
- "files_changed": 45,
+ "files_changed": 46,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -96,11 +96,19 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249795.md"
   },
   {
+   "title": "Роль ai-engineering/cost-watcher-w249803: цикл выполнен",
+   "owner": "ai-engineering/cost-watcher-w249803",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249803.md"
+  },
+  {
    "title": "Роль ai-engineering/cost-watcher: цикл выполнен",
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher.md"
   },
   {
@@ -108,7 +116,7 @@
    "owner": "ai-engineering/data-labeler-w249745",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler-w249745.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/eval-runner-w249768",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner-w249768.md"
   },
   {
@@ -180,7 +188,7 @@
    "owner": "ai-engineering/eval-runner",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner.md"
   },
   {

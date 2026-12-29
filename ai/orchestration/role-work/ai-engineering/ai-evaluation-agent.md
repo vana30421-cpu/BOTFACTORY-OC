@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 12
-- Проверено строк: 248
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,15 @@
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `ai/agents/product/metrics-keeper-agent.md`
 - `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-28/devops/README.md`
-- `ai/work/2026-12-29/engineering/qa-engineer.md`
-- `handbook/departments/engineering/metrics.md`
-- `handbook/departments/sales/channels.md`
-- `starter-kits/edtech/README.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-27/customer-success/vip-care.md`
+- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
+- `handbook/departments/engineering/templates/README.md`
+- `handbook/departments/sales/standards.md`
+- `starter-kits/gaming/README.md`
 
 ## Замечания
 - нет

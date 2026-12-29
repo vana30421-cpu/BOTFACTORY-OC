@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 331
+- Проверено строк: 510
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/orchestration/task-routing.md`
-- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-24/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-25/hr/performance-growth-agent.md`
-- `ai/work/2026-12-26/product/product-manager.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-29/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `runtime/companyos/observability/trace.py`
+- `ai/orchestration/workers-roster.md`
+- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-25/legal/ip-patent-agent.md`
+- `ai/work/2026-12-26/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-28/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/faq-builder-w249768.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/post-launch/release-management.md`
+- `runtime/companyos/registry/__init__.py`
 
 ## Замечания
 - нет

@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 8
 - Проверено файлов: 12
-- Проверено строк: 144
+- Проверено строк: 111
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249729.md`
+- `ai/agents/ai-engineering/safety-tester-w249737.md`
 - `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-27/executive/stub-hunter.md`
-- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-29/product/README.md`
-- `handbook/departments/investor-relations/automation.md`
-- `handbook/guides/example-company.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `ai/work/2026-12-22/finance/accounting-agent.md`
+- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-28/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-29/qa/earn-screens-qa-agent.md`
+- `handbook/departments/investor-relations/tools.md`
+- `handbook/templates/department-template/agents.md`
+- `tools/cycle-check.sh`
 
 ## Замечания
 - нет

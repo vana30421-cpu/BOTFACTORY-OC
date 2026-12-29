@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 179
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,15 @@
 - `.github/SECURITY.md`
 - `ai/agents/product/user-story-agent.md`
 - `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/executive/cycle-metric.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `ai/work/2026-12-28/devops/data-restore-agent.md`
-- `ai/work/2026-12-29/engineering/webhook-integrations-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `starter-kits/edtech/workflows.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-27/data/data-governance-agent.md`
+- `ai/work/2026-12-28/engineering/backend-engineer.md`
+- `ai/work/2026-12-29/executive/coo-agent.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/sales/workflows.md`
+- `starter-kits/gaming/workflows.md`
 
 ## Замечания
 - нет

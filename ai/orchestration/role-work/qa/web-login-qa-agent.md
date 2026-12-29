@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/qa/web-login-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 11
-- Проверено строк: 302
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
 - `ai/rules/speed-self-acceleration-log.md`
-- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249773.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-29/dev/README.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/research/README.md`
-- `scripts/scaffold.py`
+- `ai/work/2026-12-23/engineering/README.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
+- `ai/work/2026-12-28/data/data-governance-agent.md`
+- `ai/work/2026-12-29/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/documentation/vision.md`
+- `handbook/departments/research/research-ethics.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
 - нет

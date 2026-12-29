@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 252
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-check.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/finance/README.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-28/devops/speed-agent.md`
-- `ai/work/2026-12-29/executive/chief-designer-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/sales/playbooks.md`
-- `starter-kits/enterprise-b2b/README.md`
+- `.github/workflows/creator2-hourly-summary.yml`
+- `ai/agents/qa/health-verifier-agent.md`
+- `ai/work/2026-12-22/customer-success/ticket-triage.md`
+- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/qa/full-suite-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-28/engineering/performance-engineer.md`
+- `ai/work/2026-12-29/executive/release-gate.md`
+- `handbook/departments/finance/examples/budget-variance-example.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `starter-kits/iot/agents.md`
 
 ## Замечания
 - нет

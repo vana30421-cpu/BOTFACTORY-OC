@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 12
-- Проверено строк: 128
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249779.md`
-- `ai/memory/company-memory.md`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-25/customer-success/support-agent.md`
-- `ai/work/2026-12-26/engineering/frontend-engineer.md`
-- `ai/work/2026-12-27/hardware/README.md`
-- `ai/work/2026-12-28/operations/vendor-management-agent.md`
-- `ai/work/2026-12-29/product/user-story-agent.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/playbooks/international-expansion.md`
-- `tasks/active/T-016-moi-podpiski-pustye.md`
+- `ai/agents/customer-success/customer-health-agent.md`
+- `ai/memory/constraints.md`
+- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-25/data/data-engineer-agent.md`
+- `ai/work/2026-12-26/executive/cfo-agent.md`
+- `ai/work/2026-12-27/legal/compliance-agent.md`
+- `ai/work/2026-12-28/product/README.md`
+- `ai/work/2026-12-29/research/README.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/templates/department-template/quality-gates.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

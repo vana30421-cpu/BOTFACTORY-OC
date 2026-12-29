@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 126
+- Проверено строк: 300
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-25/executive/cfo-agent.md`
-- `ai/work/2026-12-26/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/operations/playbooks.md`
-- `plans/from-buffy/morning-20261219.md`
+- `ai/memory/request-ledger.schema.json`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/data/data-governance-agent.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/ops/cost-watch-agent.md`
+- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-29/ai-engineering/dialog-designer-w249799.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `rules/BUFFY-EGOR.md`
 
 ## Замечания
 - нет

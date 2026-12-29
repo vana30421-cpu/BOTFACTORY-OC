@@ -2,27 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 12
-- Проверено строк: 147
+- Проверено файлов: 11
+- Проверено строк: 211
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage.md`
-- `ai/memory/growth/button-smoke.json`
-- `ai/work/2026-12-22/ops/README.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-27/ops/README.md`
-- `ai/work/2026-12-28/qa/full-suite-agent.md`
-- `ai/work/2026-12-29/strategy/fundraising-agent.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tools/speed-log.cjs`
+- `ai/agents/customer-success/vip-care-w249745.md`
+- `ai/memory/growth/creator-24-7-verify.json`
+- `ai/work/2026-12-22/post-launch/README.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-26/hr/README.md`
+- `ai/work/2026-12-27/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/marketing/vision.md`
+- `plans/from-buffy/casino-hub-spec.md`
 
 ## Замечания
-- ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/PROMPT

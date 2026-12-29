@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 126
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
 - `ai/rules/quiet-mode.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-25/product/user-story-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-29/data/analytics-engineer-agent.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/product/organization.md`
-- `scripts/button_smoke.py`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/hr/performance-growth-agent.md`
+- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-29/dev/README.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/research/automation.md`
+- `starter-kits/README.md`
 
 ## Замечания
 - нет

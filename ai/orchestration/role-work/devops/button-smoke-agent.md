@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 12
-- Проверено строк: 118
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249760.md`
-- `ai/memory/deploys/2026-12-25.md`
-- `ai/work/2026-12-22/legal/compliance-agent.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-27/legal/compliance-agent.md`
-- `ai/work/2026-12-28/post-launch/regression-agent.md`
-- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
-- `handbook/departments/legal/examples/contract-risk-summary-example.md`
-- `handbook/templates/department-template/metrics.md`
-- `tools/cycle-proof.cjs`
+- `ai/agents/customer-success/onboarding-coach-w249783.md`
+- `ai/memory/deploys/2026-12-26.md`
+- `ai/work/2026-12-22/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-25/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-26/executive/legal-links.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `ai/work/2026-12-28/qa/full-suite-agent.md`
+- `ai/work/2026-12-29/security/vulnerability-management-agent.md`
+- `handbook/departments/marketing/automation.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

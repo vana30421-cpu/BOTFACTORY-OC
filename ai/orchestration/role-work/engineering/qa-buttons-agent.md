@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 11
-- Проверено строк: 190
+- Проверено строк: 152
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/meetings/2026-12-19-company-meeting.md`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `ai/work/2026-12-26/hr/README.md`
-- `ai/work/2026-12-27/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/marketing/roles.md`
-- `handbook/templates/documents/security-review.md`
+- `ai/memory/meetings/2026-12-21-1732.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-25/engineering/qa-engineer.md`
+- `ai/work/2026-12-26/legal/ip-patent-agent.md`
+- `ai/work/2026-12-27/product/user-story-agent.md`
+- `ai/work/2026-12-29/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/from-buffy/night-20261219.md`
 
 ## Замечания
 - нет

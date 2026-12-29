@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 213
+- Проверено строк: 178
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-29/finance/financial-planning-agent.md`
-- `handbook/departments/finance/playbooks.md`
-- `handbook/departments/security/mission.md`
-- `starter-kits/iot/README.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-28/executive/cpo-agent.md`
+- `ai/work/2026-12-29/hr/onboarding-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/strategy/dashboards.md`
+- `starter-kits/saas/agents.md`
 
 ## Замечания
 - нет

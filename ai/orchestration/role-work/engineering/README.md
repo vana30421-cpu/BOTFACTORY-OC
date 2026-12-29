@@ -1,28 +1,27 @@
 # Роль: engineering/README
 
 - Файл роли: `ai/agents/engineering/README.md`
-- Строк в роли: 22
-- Проверено файлов: 12
-- Проверено строк: 191
-- Найдено замечаний: 1
+- Строк в роли: 49
+- Проверено файлов: 11
+- Проверено строк: 108
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care-w249745.md`
-- `ai/memory/growth/creator-24-7-verify.json`
-- `ai/work/2026-12-22/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/devops/release-gate-agent.md`
-- `ai/work/2026-12-26/finance/financial-planning-agent.md`
-- `ai/work/2026-12-27/ops/cost-watch-agent.md`
-- `ai/work/2026-12-28/qa/health-verifier-agent.md`
-- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
-- `handbook/departments/marketing/dashboards.md`
-- `handbook/templates/documents/incident-report.md`
-- `tools/stub-trend.cjs`
+- `ai/agents/customer-success/vip-care-w249752.md`
+- `ai/memory/growth/creator2-check.json`
+- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-25/engineering/README.md`
+- `ai/work/2026-12-26/hr/culture-agent.md`
+- `ai/work/2026-12-27/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-28/security/README.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/marketing/workflows.md`
+- `plans/from-buffy/cloud-cycle.md`
 
 ## Замечания
-- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/README

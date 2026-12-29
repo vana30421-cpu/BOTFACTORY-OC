@@ -1,25 +1,25 @@
 # Роль: ai-engineering/rag-builder-w249773
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
-- Строк в роли: 7
+- Строк в роли: 8
 - Проверено файлов: 12
-- Проверено строк: 283
+- Проверено строк: 372
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
-- `ai/work/2026-12-22/devops/cron-ops-agent.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-27/devops/cron-ops-agent.md`
-- `ai/work/2026-12-28/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/security/review-process.md`
-- `starter-kits/marketplace/README.md`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-28/executive/legal-links.md`
+- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
+- `handbook/departments/hardware/organization.md`
+- `handbook/departments/strategy/idea-validation.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

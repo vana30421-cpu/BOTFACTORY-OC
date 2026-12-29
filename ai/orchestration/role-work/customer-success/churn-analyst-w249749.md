@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249749.md`
 - Строк в роли: 8
 - Проверено файлов: 12
-- Проверено строк: 164
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/README.md`
-- `ai/audits/2026-12-18-day-adapters.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/customer-success/support-agent.md`
-- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-28/executive/cpo-agent.md`
-- `ai/work/2026-12-29/investor-relations/README.md`
-- `handbook/departments/hardware/decision-frameworks.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/robotics/agents.md`
+- `ai/agents/ai-engineering/ai-architect-agent.md`
+- `ai/audits/2026-12-18-day-hold-reminder.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-26/data/data-governance-agent.md`
+- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/marketing/seo-agent.md`
+- `handbook/departments/hardware/workflows.md`
+- `handbook/departments/strategy/sops.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

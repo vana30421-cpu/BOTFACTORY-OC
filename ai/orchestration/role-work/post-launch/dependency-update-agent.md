@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 222
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
 - `ai/rules/kanban-v-realnom-vremeni.md`
-- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-26/strategy/fundraising-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/post-launch/vision.md`
-- `runtime/tests/test_config.py`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-28/customer-success/feedback-digester.md`
+- `ai/work/2026-12-29/data/README.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/product/organization.md`
+- `scripts/check-links.py`
 
 ## Замечания
 - нет

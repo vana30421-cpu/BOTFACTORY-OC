@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/design/inline-to-text-ui-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 12
-- Проверено строк: 103
+- Проверено строк: 212
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst.md`
-- `ai/memory/constraints.md`
-- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-26/engineering/mobile-engineer.md`
-- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-28/ops/README.md`
-- `ai/work/2026-12-29/qa/README.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/playbooks/launching-a-product.md`
-- `tools/block-report.cjs`
+- `ai/agents/customer-success/customer-onboarding-agent.md`
+- `ai/memory/context-management.md`
+- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/data/data-governance-agent.md`
+- `ai/work/2026-12-26/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-27/legal/contract-agent.md`
+- `ai/work/2026-12-28/product/customer-journey-agent.md`
+- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/templates/department-template/review-process.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 11
-- Проверено строк: 206
+- Проверено строк: 145
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/design-system-agent.md`
-- `ai/memory/metrics/2026-12-18.md`
-- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-24/customer-success/faq-builder.md`
-- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-28/sales/account-executive-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/workflows/sdlc.md`
+- `ai/memory/metrics/2026-12-22.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249755.md`
+- `handbook/departments/ai-engineering/quality-gates.md`
+- `handbook/departments/operations/review-process.md`
+- `plans/from-buffy/pending-testbot-version.md`
 
 ## Замечания
 - нет
