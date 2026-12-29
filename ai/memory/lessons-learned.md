@@ -19,3 +19,8 @@ Written by the [Continuous Improvement Engine](../orchestration/continuous-impro
 - **Observed:** a ChatGPT connector request is not a CompanyOS runtime run and cannot truthfully be inserted into the runtime retrospective as if the orchestrator executed it.
 - **Preventive action:** record external project requests in the project request ledger with their source; reserve runtime ledger/improvement journal for actual orchestrator runs.
 - **Metric:** audit events whose execution surface and provenance are explicit.
+
+## Самосовершенствование и саморазвитие (обязательно)
+
+- После каждого ответа обязателен разбор самосовершенствования и саморазвития.
+- Обязательно внедрять исправления по итогам разбора.
