@@ -1,3 +1,51 @@
+# Оргструктура BOTFACTORY — все роли из MAIN-20
+
+```
+Human Founder                      one-way doors, money, legal, people — always human
+│
+└── AI Co-Founder                  direction & judgment: the thesis, the hard calls, the dissent
+    │
+    └── CEO Agent (kernel)         orchestration: objective → plan → routed work → review → ship
+        │
+        ├── Chief of Staff         the decision log and the follow-through
+        │
+        ├── CTO                    Engineering · DevOps · AI · Hardware · Post-Launch
+        ├── CPO                    Product · Documentation
+        ├── Chief Designer         Design
+        ├── Chief Scientist        Research
+        ├── COO                    Operations
+        ├── CFO                    Finance · Investor Relations
+        ├── CRO                    Sales · Customer Success
+        ├── CMO                    Marketing
+        ├── CDO                    Data
+        ├── CSO                    Security
+        ├── CLO                    Legal
+        └── CPeO                   HR / People
+```
+
+## Все 20 ролей из MAIN-20 в схеме
+
+- Под CEO / Chief of Staff: CCO (customer-success — в связке с CRO), CSO Strategy (strategy), Decision Office, Release Gate Keeper, Stub Hunter, Security Text Guard, Cycle Metric Keeper, Legal Links Guard, Callback Ack Guard, Button Gate, Live Check Runner, Stub Closer, Gate Speed Runner.
+- Под CTO: CTO (engineering), CAIO (ai-engineering), CTO DevOps (devops), CTO Post-Launch (post-launch), CTO Hardware (hardware), Earn Provider Router.
+- Под CPO: CPO (product), CPO Docs (documentation).
+- Под Chief Designer: Chief Designer (design).
+- Под Chief Scientist: Chief Scientist (research).
+- Под COO: COO (operations).
+- Под CFO: CFO (finance), CIRO (investor-relations).
+- Под CRO: CRO (sales), CCO (customer-success).
+- Под CMO: CMO (marketing).
+- Под CDO: CDO (data).
+- Под CSO: CSO (security).
+- Под CLO: CLO (legal).
+- Под CPeO: CPeO (hr).
+
+## Ответственность за улучшения
+
+- CTO отвечает за улучшения каждые 15 минут и отчитывается перед CEO.
+- Ответственный за инженерный отдел — CTO.
+
+---
+
 # Основные роли BOTFACTORY (20 департаментов)
 
 Решение Егора 21.12.2026: 20 департаментов считаются основными ролями наравне с C-level. Каждая роль отвечает за свой департамент целиком и отчитывается в каждом 15-минутном цикле.
