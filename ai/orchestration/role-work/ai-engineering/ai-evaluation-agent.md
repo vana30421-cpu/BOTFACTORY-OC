@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 11
-- Проверено строк: 283
+- Проверено файлов: 12
+- Проверено строк: 487
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `ai/agents/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-22/data/data-engineer-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-28/customer-success/support-agent.md`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/post-launch/sops.md`
-- `runtime/companyos/orchestration/synthesizer.py`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-27/customer-success/faq-builder.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
+- `ai/work/2026-12-29/devops/cicd-engineer-agent.md`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/product/roadmap.md`
+- `scripts/ai_mode_cycle.py`
 
 ## Замечания
 - нет

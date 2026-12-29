@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/operations/self-improvement-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 11
-- Проверено строк: 118
+- Проверено строк: 116
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/legal-links.md`
-- `ai/rules/chistka-gotovyh.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-24/executive/MAIN-20.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-27/strategy/README.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/templates/documents/meeting-notes.md`
-- `tools/log-deploy.sh`
+- `ai/rules/chek-list-pered-otvetom.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/executive/cfo-agent.md`
+- `ai/work/2026-12-25/marketing/seo-agent.md`
+- `ai/work/2026-12-26/qa/health-verifier-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249749.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/post-launch/continuous-improvement.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
 
 ## Замечания
 - нет

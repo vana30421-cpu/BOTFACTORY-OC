@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 360
+- Проверено файлов: 12
+- Проверено строк: 391
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/executive/cto-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-27/customer-success/README.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/post-launch/roles.md`
-- `runtime/companyos/orchestration/scheduler.py`
+- `ai/work/2026-12-22/customer-success/ticket-triage.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage.md`
+- `ai/work/2026-12-29/dev/deploy-runner-agent.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/product/quality-gates.md`
+- `runtime/tests/test_spawner.py`
 
 ## Замечания
 - нет

@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
-- Проверено файлов: 11
-- Проверено строк: 283
+- Проверено файлов: 12
+- Проверено строк: 289
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter-w249737.md`
 - `ai/memory/growth/2026-12-19.md`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-25/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/security/tools.md`
-- `starter-kits/iot/agents.md`
+- `ai/work/2026-12-22/post-launch/README.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-27/hr/performance-growth-agent.md`
+- `ai/work/2026-12-28/ops/README.md`
+- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
+- `handbook/departments/investor-relations/agents.md`
+- `handbook/governance/failure-handling.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

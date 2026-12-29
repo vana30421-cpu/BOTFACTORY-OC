@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 88
+- Проверено файлов: 12
+- Проверено строк: 119
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/facts.md`
-- `ai/work/2026-12-22/hr/culture-agent.md`
-- `ai/work/2026-12-23/research/README.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/executive/README.md`
-- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
-- `handbook/departments/finance/agents.md`
-- `handbook/departments/sales/principles.md`
-- `starter-kits/edtech/getting-started.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/memory/brain/ideas.md`
+- `ai/work/2026-12-22/hr/onboarding-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-26/devops/speed-agent.md`
+- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-28/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/strategy/decision-frameworks.md`
+- `starter-kits/research-lab/getting-started.md`
 
 ## Замечания
 - нет

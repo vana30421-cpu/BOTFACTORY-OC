@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/devops/data-restore-agent.md`
 - Строк в роли: 58
-- Проверено файлов: 11
-- Проверено строк: 105
+- Проверено файлов: 12
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249766.md`
-- `ai/memory/deploys/2026-12-25.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/ai-engineering/README.md`
-- `ai/work/2026-12-25/data/data-governance-agent.md`
-- `ai/work/2026-12-26/engineering/mobile-engineer.md`
-- `ai/work/2026-12-27/finance/accounting-agent.md`
-- `ai/work/2026-12-28/legal/compliance-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/security/principles.md`
-- `starter-kits/gaming/workflows.md`
+- `ai/agents/customer-success/onboarding-coach-w249783.md`
+- `ai/memory/deploys/2026-12-26.md`
+- `ai/work/2026-12-22/operations/project-management-agent.md`
+- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-28/operations/batch-composer-agent.md`
+- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/departments/strategy/workflows.md`
+- `tasks/active/AUTO-executive.md`
 
 ## Замечания
 - нет

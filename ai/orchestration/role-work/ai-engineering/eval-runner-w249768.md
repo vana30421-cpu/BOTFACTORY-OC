@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 11
+- Проверено файлов: 12
 - Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
 - `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/product/README.md`
-- `runtime/companyos/tools/policy.py`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-28/design/ux-research-agent.md`
+- `ai/work/2026-12-29/engineering/api-architect.md`
+- `handbook/departments/documentation/vision.md`
+- `handbook/departments/research/first-principles.md`
+- `scripts/scaffold.py`
 
 ## Замечания
 - нет

@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 296
+- Проверено файлов: 12
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/sales/README.md`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/account-executive-agent.md`
 - `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-28/dev/README.md`
-- `handbook/departments/devops/templates/README.md`
-- `handbook/departments/product/examples/user-story-example.md`
-- `runtime/tests/test_memory.py`
+- `ai/work/2026-12-23/legal/contract-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-28/devops/release-engineer-agent.md`
+- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
+- `handbook/departments/engineering/definition-of-ready.md`
+- `handbook/departments/research/review-process.md`
+- `starter-kits/climate-tech/agents.md`
 
 ## Замечания
 - нет

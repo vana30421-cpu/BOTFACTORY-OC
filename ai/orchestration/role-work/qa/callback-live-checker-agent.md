@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
-- Проверено файлов: 10
-- Проверено строк: 118
+- Проверено файлов: 11
+- Проверено строк: 385
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/PROMPT.md`
-- `ai/rules/speed-x1-5-cloud.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/product/earnings-report-worker.md`
-- `ai/work/2026-12-27/ai-engineering/README.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/post-launch/continuous-improvement.md`
-- `plans/from-buffy/rule-many-features.md`
+- `ai/rules/speed-self-acceleration-log.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/hr/performance-growth-agent.md`
+- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/post-launch/review-process.md`
+- `runtime/companyos/orchestration/selector.py`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/operations/vendor-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 143
+- Проверено строк: 108
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/security-text-guard.md`
-- `ai/rules/claude-code-standard.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/qa/README.md`
-- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/templates/documents/okr.md`
-- `tools/memory-update.cjs`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/from-buffy/sura-offline-db.md`
 
 ## Замечания
 - нет

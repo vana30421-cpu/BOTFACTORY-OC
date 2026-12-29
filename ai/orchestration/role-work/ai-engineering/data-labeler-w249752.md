@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 324
+- Проверено файлов: 12
+- Проверено строк: 1354
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator-24-7-verification-15min.yml`
-- `ai/agents/qa/casino-smoke-agent.md`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/earn-screens-qa-agent.md`
 - `ai/work/2026-12-22/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/product/earnings-report-worker.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
-- `handbook/departments/design/workflows.md`
-- `handbook/departments/post-launch/technical-debt/tracking.md`
-- `runtime/companyos/registry/definition.py`
+- `ai/work/2026-12-23/growth/README.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-28/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-29/devops/webhook-delivery-auditor-agent.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/research/agents.md`
+- `scripts/dept_runner.py`
 
 ## Замечания
-- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: ai-engineering/data-labeler-w249752

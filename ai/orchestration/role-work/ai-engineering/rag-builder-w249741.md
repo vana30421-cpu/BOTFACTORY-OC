@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
-- Проверено файлов: 11
-- Проверено строк: 557
+- Проверено файлов: 12
+- Проверено строк: 271
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
 - `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/product/principles.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- `ai/work/2026-12-27/design/accessibility-agent.md`
+- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/research/templates/README.md`
+- `starter-kits/consumer-app/agents.md`
 
 ## Замечания
 - нет

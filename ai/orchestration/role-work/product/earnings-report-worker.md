@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
-- Проверено файлов: 10
-- Проверено строк: 181
+- Проверено файлов: 11
+- Проверено строк: 400
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/board-governance-agent.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-26/security/penetration-testing-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249769.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/operations/vision.md`
-- `plans/from-buffy/morning-20261219.md`
+- `ai/rules/real-work-not-ok.md`
+- `ai/work/2026-12-23/devops/cron-ops-agent.md`
+- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `ai/work/2026-12-26/strategy/fundraising-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-29/customer-success/nps-runner-w249741.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `runtime/companyos/orchestration/agent_map.py`
 
 ## Замечания
 - нет

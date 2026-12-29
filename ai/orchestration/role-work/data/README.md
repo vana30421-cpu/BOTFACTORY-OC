@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
-- Проверено файлов: 11
-- Проверено строк: 101
+- Проверено файлов: 12
+- Проверено строк: 108
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/memory/alerts/2026-12-29-0201.md`
-- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-27/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-28/executive/security-text-guard.md`
-- `handbook/departments/engineering/tools.md`
-- `handbook/departments/sales/metrics.md`
-- `starter-kits/drone/standards.md`
+- `ai/agents/ai-engineering/safety-tester-w249729.md`
+- `ai/memory/architecture-memory.md`
+- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-27/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-28/hardware/README.md`
+- `ai/work/2026-12-29/marketing/seo-agent.md`
+- `handbook/departments/hardware/principles.md`
+- `handbook/departments/strategy/automation.md`
+- `starter-kits/marketplace/standards.md`
 
 ## Замечания
 - нет

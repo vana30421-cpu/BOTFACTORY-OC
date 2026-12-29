@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 11
-- Проверено строк: 113
+- Проверено файлов: 12
+- Проверено строк: 216
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst.md`
-- `ai/memory/constraints.md`
-- `ai/work/2026-12-22/legal/README.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/sales/tools.md`
-- `starter-kits/enterprise-b2b/README.md`
+- `ai/agents/customer-success/customer-health-agent.md`
+- `ai/memory/context-management.md`
+- `ai/work/2026-12-22/legal/compliance-agent.md`
+- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-26/engineering/api-architect.md`
+- `ai/work/2026-12-27/executive/legal-links.md`
+- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
+- `handbook/departments/hr/automation.md`
+- `handbook/departments/strategy/organization.md`
+- `starter-kits/saas/README.md`
 
 ## Замечания
 - нет

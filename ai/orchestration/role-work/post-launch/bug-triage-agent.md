@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/bug-triage-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 210
+- Проверено строк: 541
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/rules/dva-sposoba-skorosti.md`
-- `ai/work/2026-12-23/data/data-scientist-agent.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/operations/automation.md`
-- `handbook/templates/documents/security-review.md`
-- `tools/subs-report.cjs`
+- `ai/rules/deploy-posle-chata.md`
+- `ai/work/2026-12-23/design/README.md`
+- `ai/work/2026-12-24/executive/cpo-agent.md`
+- `ai/work/2026-12-25/ops/README.md`
+- `ai/work/2026-12-26/research/market-research-agent.md`
+- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `runtime/README.md`
 
 ## Замечания
 - нет

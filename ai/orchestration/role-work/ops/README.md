@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/ops/README.md`
 - Строк в роли: 7
 - Проверено файлов: 11
-- Проверено строк: 193
+- Проверено строк: 144
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/README.md`
-- `ai/rules/company-goals.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage.md`
-- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/mission.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/templates/documents/prd.md`
-- `tools/preflight-all.sh`
+- `ai/rules/cofounder-standard.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-26/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/post-launch/deprecation-policy.md`
+- `plans/from-buffy/sura-video-spec.md`
 
 ## Замечания
 - нет

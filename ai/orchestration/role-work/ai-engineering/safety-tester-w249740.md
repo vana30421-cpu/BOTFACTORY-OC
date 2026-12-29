@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 540
+- Проверено файлов: 12
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
 - `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/devops/release-gate-agent.md`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/product/sops.md`
-- `scripts/ai_mode_cycle.py`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-28/engineering/api-architect.md`
+- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
+- `handbook/departments/engineering/quality-gates.md`
+- `handbook/departments/sales/automation.md`
+- `starter-kits/developer-tools/getting-started.md`
 
 ## Замечания
 - нет

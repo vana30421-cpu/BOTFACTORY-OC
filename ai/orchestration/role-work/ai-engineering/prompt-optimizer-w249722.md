@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 8
-- Проверено файлов: 11
-- Проверено строк: 211
+- Проверено файлов: 12
+- Проверено строк: 172
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit.yml`
-- `ai/agents/sales/PROMPT.md`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/sales/README.md`
 - `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
-- `handbook/departments/devops/standards.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `runtime/tests/test_improvement_journal.py`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-27/data/README.md`
+- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-29/engineering/refactoring-agent.md`
+- `handbook/departments/engineering/decision-frameworks.md`
+- `handbook/departments/research/research-framework.md`
+- `starter-kits/climate-tech/README.md`
 
 ## Замечания
 - нет

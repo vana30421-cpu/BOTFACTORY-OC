@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/devops/release-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 92
+- Проверено файлов: 12
+- Проверено строк: 181
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach.md`
-- `ai/memory/deploys/2026-12-28.md`
-- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `ai/work/2026-12-26/engineering/qa-engineer.md`
-- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
-- `handbook/departments/hardware/dashboards.md`
-- `handbook/departments/security/roles.md`
-- `starter-kits/healthtech/getting-started.md`
+- `ai/memory/deploys/2026-12-29.md`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-28/operations/project-management-agent.md`
+- `ai/work/2026-12-29/product/daily-metrics-reporter-agent.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/governance/communication-rules.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

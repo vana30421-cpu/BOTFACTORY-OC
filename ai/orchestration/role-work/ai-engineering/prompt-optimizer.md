@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
-- Проверено файлов: 11
-- Проверено строк: 373
+- Проверено файлов: 12
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/prospecting-agent.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
 - `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-28/devops/README.md`
-- `handbook/departments/devops/workflows.md`
-- `handbook/departments/product/organization.md`
-- `runtime/tests/test_registry.py`
+- `ai/work/2026-12-23/marketing/README.md`
+- `ai/work/2026-12-24/sales/README.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/data/data-scientist-agent.md`
+- `ai/work/2026-12-28/devops/speed-agent.md`
+- `ai/work/2026-12-29/executive/MAIN-20.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/research/standards.md`
+- `starter-kits/climate-tech/workflows.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-29T02:41+03:00",
+ "at": "2026-12-29T07:59+03:00",
  "department": "post-launch",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 0,
+ "found": 1,
  "files_changed": 15,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "post-launch/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/PROMPT.md"
   },
   {

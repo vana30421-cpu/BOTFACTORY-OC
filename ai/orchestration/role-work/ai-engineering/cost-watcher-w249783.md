@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 246
+- Проверено файлов: 12
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
 - `ai/agents/product/user-story-agent.md`
-- `ai/work/2026-12-22/design/design-system-agent.md`
-- `ai/work/2026-12-23/finance/accounting-agent.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249787.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `runtime/companyos/providers/openai.py`
+- `ai/work/2026-12-22/design/accessibility-agent.md`
+- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-28/data/data-governance-agent.md`
+- `ai/work/2026-12-29/devops/release-engineer-agent.md`
+- `handbook/departments/documentation/mission.md`
+- `handbook/departments/product/tools.md`
+- `scripts/check-structure.py`
 
 ## Замечания
 - нет

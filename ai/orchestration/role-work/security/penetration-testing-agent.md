@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 263
+- Проверено файлов: 11
+- Проверено строк: 257
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/executive/chief-designer-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-25/sales/deal-desk-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249755.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
-- `runtime/companyos/observability/trace.py`
+- `ai/work/2026-12-22/ai-engineering/model-router.md`
+- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-29/design/inline-to-text-ui-agent.md`
+- `handbook/departments/devops/principles.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `runtime/tests/test_graph.py`
 
 ## Замечания
 - нет

@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/qa/label-collision-checker-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 10
-- Проверено строк: 204
+- Проверено файлов: 11
+- Проверено строк: 252
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
-- `ai/rules/task-priority-order.md`
-- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-24/investor-relations/README.md`
-- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249722.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/from-buffy/sura-video-spec-2.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/engineering/README.md`
+- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249740.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/post-launch/standards.md`
+- `runtime/companyos/providers/anthropic.py`
 
 ## Замечания
 - нет

@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 503
+- Проверено файлов: 12
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/deal-desk-agent.md`
 - `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/legal/compliance-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-28/dev/backup-verifier-agent.md`
-- `handbook/departments/devops/tools.md`
-- `handbook/departments/product/metrics.md`
-- `runtime/tests/test_orchestrator.py`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `ai/work/2026-12-28/devops/release-gate-agent.md`
+- `ai/work/2026-12-29/engineering/software-architect.md`
+- `handbook/departments/engineering/documentation-requirements.md`
+- `handbook/departments/research/roles.md`
+- `starter-kits/climate-tech/getting-started.md`
 
 ## Замечания
 - нет

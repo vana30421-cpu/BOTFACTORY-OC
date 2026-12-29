@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249769.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 145
+- Проверено файлов: 12
+- Проверено строк: 102
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/marketing/2026-12-27.md`
-- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-23/qa/README.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/engineering/cloud-engineer.md`
-- `ai/work/2026-12-28/executive/cmo-agent.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/sales/agents.md`
-- `starter-kits/consumer-app/workflows.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-26/dev/README.md`
+- `ai/work/2026-12-27/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-28/finance/README.md`
+- `ai/work/2026-12-29/legal/README.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/security/roles.md`
+- `starter-kits/healthtech/workflows.md`
 
 ## Замечания
 - нет

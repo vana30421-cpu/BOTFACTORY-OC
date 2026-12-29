@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 169
+- Проверено файлов: 12
+- Проверено строк: 133
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/product/user-story-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/sales/README.md`
-- `starter-kits/consumer-app/standards.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/marketing/2026-12-28.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-25/customer-success/README.md`
+- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-27/engineering/refactoring-agent.md`
+- `ai/work/2026-12-28/executive/stub-hunter.md`
+- `ai/work/2026-12-29/investor-relations/investor-reporting-agent.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/security/review-process.md`
+- `starter-kits/healthtech/standards.md`
 
 ## Замечания
 - нет

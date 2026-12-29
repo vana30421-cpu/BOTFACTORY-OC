@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
+- Проверено файлов: 12
 - Проверено строк: 93
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249787.md`
-- `ai/memory/deploys/2026-12-27.md`
-- `ai/work/2026-12-22/operations/self-improvement-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-25/design/README.md`
-- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-27/finance/financial-planning-agent.md`
-- `ai/work/2026-12-28/legal/ip-patent-agent.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/security/review-process.md`
-- `starter-kits/healthtech/agents.md`
+- `ai/agents/customer-success/onboarding-coach-w249795.md`
+- `ai/memory/deploys/2026-12-28.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-25/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-26/executive/README.md`
+- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-28/operations/process-optimization-agent.md`
+- `ai/work/2026-12-29/product/customer-journey-agent.md`
+- `handbook/departments/hr/templates/README.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `tasks/active/AUTO-growth.md`
 
 ## Замечания
 - нет

@@ -9,16 +9,16 @@
 
 ## Проверенные файлы
 - `ai/agents/executive/stub-hunter.md`
-- `ai/rules/cofounder-standard.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/executive/cfo-agent.md`
-- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-27/strategy/fundraising-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/marketing/standards.md`
-- `handbook/templates/documents/one-pager.md`
-- `tools/next-fixes.cjs`
+- `ai/rules/claude-code-standard.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage.md`
+- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249783.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/from-buffy/sura-video-spec-2.md`
 
 ## Замечания
 - нет

@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
-- Проверено файлов: 11
-- Проверено строк: 357
+- Проверено файлов: 12
+- Проверено строк: 534
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
 - `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/product/roadmap.md`
-- `runtime/tests/test_tools.py`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-28/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-29/executive/chief-legal-officer-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/sales/README.md`
+- `starter-kits/developer-tools/README.md`
 
 ## Замечания
 - нет

@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
-- Проверено файлов: 11
-- Проверено строк: 226
+- Проверено файлов: 12
+- Проверено строк: 163
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-governance-agent.md`
 - `ai/memory/growth/velocity.json`
-- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-25/devops/site-reliability-agent.md`
-- `ai/work/2026-12-26/executive/decision-office.md`
-- `ai/work/2026-12-27/legal/ip-patent-agent.md`
-- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/departments/strategy/pitching.md`
-- `starter-kits/robotics/workflows.md`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `ai/work/2026-12-24/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-27/operations/batch-composer-agent.md`
+- `ai/work/2026-12-28/product/customer-journey-agent.md`
+- `ai/work/2026-12-29/research/README.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/playbooks/international-expansion.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - ai/memory/growth/velocity.json: нет перевода строки в конце

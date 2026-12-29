@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 235
+- Проверено файлов: 12
+- Проверено строк: 221
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
 - `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-27/design/accessibility-agent.md`
-- `ai/work/2026-12-28/devops/speed-agent.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/product/templates/README.md`
-- `scripts/casino_smoke.py`
+- `ai/work/2026-12-23/operations/project-management-agent.md`
+- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-29/executive/chief-security-officer-agent.md`
+- `handbook/departments/engineering/review-process.md`
+- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
+- `starter-kits/developer-tools/workflows.md`
 
 ## Замечания
 - нет

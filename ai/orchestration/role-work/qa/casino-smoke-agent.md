@@ -2,22 +2,23 @@
 
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 10
-- Проверено строк: 119
+- Проверено файлов: 11
+- Проверено строк: 449
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/README.md`
-- `ai/rules/speed-x2-and-understanding.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/hr/culture-agent.md`
-- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-28/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `plans/from-buffy/speed-brief.md`
+- `ai/rules/speed-x1-5-cloud.md`
+- `ai/work/2026-12-23/documentation/README.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/product/user-story-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-28/customer-success/README.md`
+- `ai/work/2026-12-29/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/post-launch/roles.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

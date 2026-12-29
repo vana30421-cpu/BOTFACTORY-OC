@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 8
-- Проверено файлов: 11
-- Проверено строк: 223
+- Проверено файлов: 12
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/PROMPT.md`
-- `ai/audits/2026-12-18-casino-template.md`
+- `ai/agents/ai-engineering/README.md`
+- `ai/audits/2026-12-18-day-adapters.md`
 - `ai/work/2026-12-22/engineering/qa-engineer.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `ai/work/2026-12-24/strategy/README.md`
-- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
-- `handbook/departments/documentation/roles.md`
-- `handbook/departments/research/README.md`
-- `scripts/cycle_watchdog.py`
+- `ai/work/2026-12-23/ops/cost-watch-agent.md`
+- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-27/devops/README.md`
+- `ai/work/2026-12-28/engineering/mobile-engineer.md`
+- `ai/work/2026-12-29/executive/cto-agent.md`
+- `handbook/departments/engineering/technical-debt-policy.md`
+- `handbook/departments/sales/methodology.md`
+- `starter-kits/drone/workflows.md`
 
 ## Замечания
 - нет

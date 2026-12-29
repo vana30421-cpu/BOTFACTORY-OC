@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 184
+- Проверено файлов: 12
+- Проверено строк: 105
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-25/customer-success/faq-builder.md`
-- `ai/work/2026-12-26/devops/button-smoke-agent.md`
-- `ai/work/2026-12-27/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-28/finance/README.md`
-- `handbook/departments/engineering/workflows.md`
-- `handbook/departments/sales/organization.md`
-- `starter-kits/edtech/README.md`
+- `ai/agents/ai-engineering/safety-tester-w249740.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/hr/README.md`
+- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-29/operations/ad-window-watchdog-agent.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
 - нет

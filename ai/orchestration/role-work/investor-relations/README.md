@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
 - Проверено файлов: 11
-- Проверено строк: 131
+- Проверено строк: 1118
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/orchestration/qa-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-27/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
-- `handbook/departments/legal/review-process.md`
-- `handbook/templates/department-template/decision-frameworks.md`
-- `tools/check-casino-games.cjs`
+- `ai/orchestration/planner.md`
+- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-24/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-26/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/operations/examples/cadence-example.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
 
 ## Замечания
 - нет

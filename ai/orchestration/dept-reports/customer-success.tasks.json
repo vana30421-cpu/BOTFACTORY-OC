@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T02:41+03:00",
+ "at": "2026-12-29T07:59+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 43,
- "roles_ok": 43,
- "found": 5,
- "files_changed": 43,
+ "roles": 44,
+ "roles_ok": 44,
+ "found": 2,
+ "files_changed": 44,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -20,7 +20,7 @@
    "owner": "customer-success/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/README.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "customer-success/customer-health-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/customer-health-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "customer-success/feedback-digester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/feedback-digester.md"
   },
   {
@@ -198,6 +198,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249787.md"
+  },
+  {
+   "title": "Роль customer-success/onboarding-coach-w249795: цикл выполнен",
+   "owner": "customer-success/onboarding-coach-w249795",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249795.md"
   },
   {
    "title": "Роль customer-success/onboarding-coach: цикл выполнен",
@@ -308,7 +316,7 @@
    "owner": "customer-success/ticket-triage",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage.md"
   },
   {
@@ -340,7 +348,7 @@
    "owner": "customer-success/vip-care-w249792",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249792.md"
   },
   {

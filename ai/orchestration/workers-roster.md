@@ -329,3 +329,5 @@
 - +28.12 16:57 наняты: ai-engineering/model-router-w249787, customer-success/ticket-triage-w249787; улучшены: dialog-designer, nps-runner-w249734.
 
 - +29.12 02:41 наняты: ai-engineering/data-labeler-w249792, customer-success/vip-care-w249792; улучшены: dialog-designer-w249743, nps-runner-w249741.
+
+- +29.12 07:59 наняты: ai-engineering/cost-watcher-w249795, customer-success/onboarding-coach-w249795; улучшены: dialog-designer-w249743, nps-runner-w249773.
