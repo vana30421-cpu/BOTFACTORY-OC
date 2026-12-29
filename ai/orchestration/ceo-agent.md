@@ -87,3 +87,7 @@ reviews one-way-door decisions.
 4. AI Co-Founder проверяет сводку и только потом отчитывается Егору.
 5. Если больше 1 департамента не работало за последние 15 минут — сразу разобраться и запустить.
 6. Перед началом работы сверяться с целями компании: https://github.com/vana30421-cpu/BOTFACTORY-OC/blob/main/ai/rules/company-goals.md
+
+## Master Directive (обязательно)
+
+Полная мастер-директива автономной AI-корпорации: https://github.com/vana30421-cpu/BOTFACTORY-OC/blob/main/ai/rules/master-directive-autonomous-ai-corporation.md
