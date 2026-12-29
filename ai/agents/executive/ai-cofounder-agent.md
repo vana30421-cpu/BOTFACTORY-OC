@@ -34,3 +34,7 @@ Decision reversal rate · time from signal to decision · share of decisions wit
 
 ## 11. Review requirements
 The human founder reviews every one-way-door decision. The relevant executives review any decision touching their domain before it is committed; [strategy](../strategy/business-strategy-agent.md) pressure-tests the thesis each planning cycle.
+
+## Master Directive (обязательно)
+
+Полная мастер-директива автономной AI-корпорации: https://github.com/vana30421-cpu/BOTFACTORY-OC/blob/main/ai/rules/master-directive-autonomous-ai-corporation.md
