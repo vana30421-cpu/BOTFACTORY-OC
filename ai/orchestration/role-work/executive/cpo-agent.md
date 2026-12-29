@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/executive/cpo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 236
+- Проверено файлов: 11
+- Проверено строк: 176
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/button-smoke-agent.md`
-- `ai/memory/project-registry.json`
-- `ai/work/2026-12-22/research/README.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/executive/README.md`
-- `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-27/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `tools/cycle-fast-check.cjs`
+- `ai/agents/devops/cron-ops-agent.md`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-26/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-27/qa/full-suite-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/operations/review-process.md`
+- `plans/from-buffy/night-20261219.md`
 
 ## Замечания
 - нет

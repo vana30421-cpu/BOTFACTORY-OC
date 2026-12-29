@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/bug-triage-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 541
+- Проверено строк: 87
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/finance/revenue-billing-agent.md`
-- `ai/rules/deploy-posle-chata.md`
-- `ai/work/2026-12-23/design/README.md`
-- `ai/work/2026-12-24/executive/cpo-agent.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-26/research/market-research-agent.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/post-launch/incident-response.md`
-- `runtime/README.md`
+- `ai/agents/growth/README.md`
+- `ai/rules/even-projects.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/executive/coo-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249795.md`
+- `handbook/departments/design/review-process.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `runtime/tests/__init__.py`
 
 ## Замечания
 - нет

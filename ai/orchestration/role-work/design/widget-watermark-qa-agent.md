@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
 - Проверено файлов: 12
-- Проверено строк: 132
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester-w249743.md`
-- `ai/memory/decisions/2026-12-28.md`
-- `ai/work/2026-12-22/marketing/README.md`
-- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-27/finance/README.md`
-- `ai/work/2026-12-28/legal/contract-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/departments/strategy/quality-gates.md`
-- `starter-kits/saas/workflows.md`
+- `ai/agents/customer-success/feedback-digester.md`
+- `ai/memory/department-memory.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-25/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-27/hr/performance-growth-agent.md`
+- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
+- `handbook/departments/investor-relations/workflows.md`
+- `handbook/templates/department-template/README.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

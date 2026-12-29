@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 180
+- Проверено строк: 213
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/devops/release-gate-agent.md`
-- `ai/work/2026-12-29/engineering/software-architect.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/research/roles.md`
-- `starter-kits/climate-tech/getting-started.md`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-24/research/problem-discovery-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-29/finance/financial-planning-agent.md`
+- `handbook/departments/finance/playbooks.md`
+- `handbook/departments/security/mission.md`
+- `starter-kits/iot/README.md`
 
 ## Замечания
 - нет

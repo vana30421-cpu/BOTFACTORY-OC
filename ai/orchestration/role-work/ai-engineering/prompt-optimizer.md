@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
 - Проверено файлов: 12
-- Проверено строк: 196
+- Проверено строк: 396
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-24/sales/README.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/devops/speed-agent.md`
-- `ai/work/2026-12-29/executive/MAIN-20.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/research/standards.md`
-- `starter-kits/climate-tech/workflows.md`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/sales/account-executive-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-27/devops/README.md`
+- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
+- `handbook/departments/finance/quality-gates.md`
+- `handbook/departments/security/playbooks.md`
+- `starter-kits/iot/getting-started.md`
 
 ## Замечания
 - нет

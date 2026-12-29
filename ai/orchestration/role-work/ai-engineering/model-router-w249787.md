@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249787.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 205
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-28/devops/cron-ops-agent.md`
-- `ai/work/2026-12-29/engineering/performance-engineer.md`
-- `handbook/departments/engineering/checklists/pr-checklist.md`
-- `handbook/departments/research/principles.md`
-- `starter-kits/ai-startup/getting-started.md`
+- `.github/workflows/speed-audit-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-28/engineering/mobile-engineer.md`
+- `ai/work/2026-12-29/executive/security-text-guard.md`
+- `handbook/departments/finance/examples/budget-variance-example.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `starter-kits/healthtech/README.md`
 
 ## Замечания
 - нет

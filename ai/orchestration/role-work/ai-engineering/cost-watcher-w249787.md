@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249787.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 174
+- Проверено строк: 207
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/ai-mode-cycle.yml`
-- `ai/agents/qa/PROMPT.md`
-- `ai/work/2026-12-22/design/design-system-agent.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/agents/qa/README.md`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
 - `ai/work/2026-12-24/product/earnings-report-worker.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-27/customer-success/nps-runner.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `ai/work/2026-12-29/devops/release-gate-agent.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/product/user-personas.md`
-- `scripts/check_real_work.py`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-29/executive/README.md`
+- `handbook/departments/engineering/quality-gates.md`
+- `handbook/departments/sales/methodology.md`
+- `starter-kits/embedded/agents.md`
 
 ## Замечания
 - нет

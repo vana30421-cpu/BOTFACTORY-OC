@@ -2,27 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/database-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 133
+- Проверено файлов: 11
+- Проверено строк: 177
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/product/README.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-25/devops/speed-agent.md`
-- `ai/work/2026-12-26/executive/security-text-guard.md`
-- `ai/work/2026-12-27/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-28/post-launch/regression-agent.md`
-- `ai/work/2026-12-29/qa/selfcheck-watcher-agent.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `ai/agents/data/d1-reads-reducer.md`
+- `ai/memory/growth/velocity.json`
+- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-28/qa/web-parity-live-agent.md`
+- `handbook/company/principles.md`
+- `handbook/departments/marketing/principles.md`
+- `handbook/templates/documents/release-checklist.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- ai/memory/growth/velocity.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/database-engineer

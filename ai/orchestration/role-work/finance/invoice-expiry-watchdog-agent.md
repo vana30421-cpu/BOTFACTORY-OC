@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/finance/invoice-expiry-watchdog-agent.md`
 - Строк в роли: 15
-- Проверено файлов: 12
-- Проверено строк: 192
+- Проверено файлов: 11
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/README.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/security/security-architect-agent.md`
-- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-25/executive/cro-agent.md`
-- `ai/work/2026-12-26/operations/batch-composer-agent.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-28/security/README.md`
-- `handbook/departments/ai-engineering/agents.md`
-- `handbook/departments/marketing/playbooks.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `tools/log-deploy.sh`
+- `ai/agents/documentation/api-documentation-agent.md`
+- `ai/orchestration/creator2-base.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/executive/release-gate.md`
+- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/research/problem-discovery-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
 
 ## Замечания
 - нет

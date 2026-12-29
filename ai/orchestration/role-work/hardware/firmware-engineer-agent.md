@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/hardware/firmware-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 186
+- Проверено файлов: 11
+- Проверено строк: 457
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/casino-text-guard-agent.md`
-- `ai/orchestration/execution-lifecycle.md`
-- `ai/work/2026-12-23/README.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `ai/work/2026-12-25/finance/README.md`
-- `ai/work/2026-12-26/ops/cost-watch-agent.md`
-- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-28/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/marketing/templates/README.md`
-- `handbook/templates/documents/release-checklist.md`
-- `tools/stub-trend.cjs`
+- `ai/agents/engineering/company-requisites-agent.md`
+- `ai/orchestration/mars-workbench.md`
+- `ai/work/2026-12-22/security/security-architect-agent.md`
+- `ai/work/2026-12-24/devops/cron-ops-agent.md`
+- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `ai/work/2026-12-27/security/security-architect-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249769.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `runtime/companyos/config.py`
 
 ## Замечания
 - нет

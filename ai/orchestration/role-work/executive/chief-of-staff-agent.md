@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 122
+- Проверено файлов: 11
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/dev/PROMPT.md`
-- `ai/memory/metrics/2026-12-28.md`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/engineering/qa-engineer.md`
-- `ai/work/2026-12-26/hr/onboarding-agent.md`
-- `ai/work/2026-12-27/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-28/qa/full-suite-agent.md`
-- `ai/work/2026-12-29/security/security-gate-agent.md`
-- `handbook/departments/legal/quality-gates.md`
-- `handbook/templates/department-template/examples/README.md`
-- `tools/check-mini-script.cjs`
+- `ai/agents/dev/backup-verifier-agent.md`
+- `ai/memory/project-memory-template.md`
+- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-25/executive/MAIN-20.md`
+- `ai/work/2026-12-26/marketing/README.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/operations/metrics.md`
+- `plans/from-buffy/creator-test-analysis.md`
 
 ## Замечания
 - нет

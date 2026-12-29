@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 12
-- Проверено строк: 161
+- Проверено файлов: 11
+- Проверено строк: 577
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/PROMPT.md`
-- `ai/orchestration/creator2-base.md`
-- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/executive/legal-links.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-28/security/security-gate-agent.md`
-- `handbook/departments/ai-engineering/dashboards.md`
-- `handbook/departments/marketing/review-process.md`
-- `handbook/templates/documents/okr.md`
-- `tools/preflight-all.sh`
+- `ai/agents/engineering/api-architect.md`
+- `ai/orchestration/fon-15min.md`
+- `ai/work/2026-12-22/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-25/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/quality-gates.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `runtime/README.md`
 
 ## Замечания
 - нет

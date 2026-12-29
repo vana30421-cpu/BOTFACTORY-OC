@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/executive/chief-data-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 170
+- Проверено файлов: 11
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/ui-designer-agent.md`
-- `ai/memory/metrics/2026-12-25.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-25/engineering/mobile-engineer.md`
-- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `tools/check-casino-games.cjs`
+- `ai/agents/design/widget-watermark-qa-agent.md`
+- `ai/memory/metrics/2026-12-29.md`
+- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-25/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-26/legal/contract-agent.md`
+- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `handbook/departments/ai-engineering/metrics.md`
+- `handbook/departments/operations/dashboards.md`
+- `plans/from-buffy/creator-improvements.md`
 
 ## Замечания
 - нет

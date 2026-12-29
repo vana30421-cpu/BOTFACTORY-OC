@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer.md`
 - Строк в роли: 11
 - Проверено файлов: 12
-- Проверено строк: 561
-- Найдено замечаний: 1
+- Проверено строк: 130
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/dev/README.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-28/design/ui-designer-agent.md`
-- `ai/work/2026-12-29/engineering/README.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/research/examples/opportunity-score-example.md`
-- `scripts/role_cycle.py`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/data/data-governance-agent.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/data/data-governance-agent.md`
+- `ai/work/2026-12-28/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-29/executive/cmo-agent.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/sales/sops.md`
+- `starter-kits/fintech/agents.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/dialog-designer

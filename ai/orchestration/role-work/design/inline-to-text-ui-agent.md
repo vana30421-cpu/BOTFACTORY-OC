@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/design/inline-to-text-ui-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 12
-- Проверено строк: 130
+- Проверено строк: 103
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249764.md`
-- `ai/memory/brain/retro.md`
-- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/hr/recruiting-agent.md`
-- `ai/work/2026-12-29/operations/vendor-management-agent.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/departments/strategy/market-analysis.md`
-- `starter-kits/robotics/getting-started.md`
+- `ai/agents/customer-success/churn-analyst.md`
+- `ai/memory/constraints.md`
+- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-28/ops/README.md`
+- `ai/work/2026-12-29/qa/README.md`
+- `handbook/departments/investor-relations/review-process.md`
+- `handbook/playbooks/launching-a-product.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

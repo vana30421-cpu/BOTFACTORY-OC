@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 166
+- Проверено файлов: 11
+- Проверено строк: 190
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/rich-ui-auditor-agent.md`
-- `ai/memory/metrics/2026-12-24.md`
-- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-25/engineering/frontend-engineer.md`
-- `ai/work/2026-12-26/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-27/post-launch/README.md`
-- `ai/work/2026-12-28/qa/README.md`
-- `ai/work/2026-12-29/security/README.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/templates/department-template/automation.md`
-- `tools/ceo-gate.cjs`
+- `ai/agents/design/ux-research-agent.md`
+- `ai/memory/metrics/2026-12-28.md`
+- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-25/engineering/refactoring-agent.md`
+- `ai/work/2026-12-26/legal/compliance-agent.md`
+- `ai/work/2026-12-27/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-28/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/examples/model-card-example.md`
+- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
+- `plans/from-buffy/creator-global-plan-20261218.md`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 178
+- Проверено строк: 129
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `ai/agents/post-launch/maintenance-manager.md`
+- `ai/rules/visible-product-only.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
 - `ai/work/2026-12-24/post-launch/README.md`
-- `ai/work/2026-12-25/security/security-architect-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-29/design/interaction-designer-agent.md`
-- `handbook/departments/devops/quality-gates.md`
-- `handbook/departments/product/discovery.md`
-- `runtime/tests/test_improvement_journal.py`
+- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester.md`
+- `ai/work/2026-12-28/design/design-system-agent.md`
+- `ai/work/2026-12-29/documentation/technical-writer-agent.md`
+- `handbook/departments/engineering/automation.md`
+- `handbook/departments/research/review-process.md`
+- `starter-kits/consumer-app/standards.md`
 
 ## Замечания
 - нет

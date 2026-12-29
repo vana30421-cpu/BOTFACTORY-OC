@@ -1,15 +1,15 @@
 # Отчёт департамента post-launch
 
-- Время (МСК): 2026-12-29 07:59
+- Время (МСК): 2026-12-29 16:26
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 165
-- Проверено строк: 3652
-- Замечаний: 1
+- Проверено строк: 3953
+- Замечаний: 0
 - Артефактов ролей: 15
 
 ## Роли
-- PROMPT: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/post-launch/PROMPT.md`
+- PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/PROMPT.md`
 - README: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/README.md`
 - api-compatibility-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/api-compatibility-agent.md`
 - bug-triage-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/bug-triage-agent.md`
@@ -26,4 +26,4 @@
 - technical-debt-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
 
 ## Итог цикла
-Департамент post-launch: отработало ролей 15/15, проверено файлов 165, замечаний 1.
+Департамент post-launch: отработало ролей 15/15, проверено файлов 165, замечаний 0.

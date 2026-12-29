@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T07:59+03:00",
+ "at": "2026-12-29T16:26+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 44,
- "roles_ok": 44,
- "found": 5,
- "files_changed": 44,
+ "roles": 45,
+ "roles_ok": 45,
+ "found": 2,
+ "files_changed": 45,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -60,7 +60,7 @@
    "owner": "ai-engineering/cost-watcher-w249760",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249760.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "ai-engineering/data-labeler-w249752",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler-w249752.md"
   },
   {
@@ -152,11 +152,19 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md"
   },
   {
+   "title": "Роль ai-engineering/dialog-designer-w249799: цикл выполнен",
+   "owner": "ai-engineering/dialog-designer-w249799",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer-w249799.md"
+  },
+  {
    "title": "Роль ai-engineering/dialog-designer: цикл выполнен",
    "owner": "ai-engineering/dialog-designer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/eval-runner",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner.md"
   },
   {
@@ -180,7 +188,7 @@
    "owner": "ai-engineering/llm-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/llm-engineer-agent.md"
   },
   {

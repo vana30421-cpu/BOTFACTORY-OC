@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
 - Проверено файлов: 12
-- Проверено строк: 271
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst.md`
-- `ai/work/2026-12-27/design/accessibility-agent.md`
-- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
-- `handbook/departments/engineering/metrics.md`
-- `handbook/departments/research/templates/README.md`
-- `starter-kits/consumer-app/agents.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/executive/README.md`
+- `ai/work/2026-12-29/growth/README.md`
+- `handbook/departments/finance/roles.md`
+- `handbook/departments/security/quality-gates.md`
+- `starter-kits/iot/workflows.md`
 
 ## Замечания
 - нет

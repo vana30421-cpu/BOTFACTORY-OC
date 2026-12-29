@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 280
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/security/security-architect-agent.md`
-- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-28/engineering/api-architect.md`
-- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/sales/automation.md`
-- `starter-kits/developer-tools/getting-started.md`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/devops/release-gate-agent.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/security/security-gate-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-27/devops/release-gate-agent.md`
+- `ai/work/2026-12-28/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/departments/security/tools.md`
+- `starter-kits/research-lab/README.md`
 
 ## Замечания
 - нет

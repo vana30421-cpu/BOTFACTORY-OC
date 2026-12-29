@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249769.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 215
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage.md`
-- `ai/work/2026-12-28/devops/button-smoke-agent.md`
-- `ai/work/2026-12-29/engineering/frontend-engineer.md`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/research/organization.md`
-- `starter-kits/ai-startup/README.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-28/engineering/database-engineer.md`
+- `ai/work/2026-12-29/executive/legal-links.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/security/agents.md`
+- `starter-kits/gaming/standards.md`
 
 ## Замечания
 - нет

@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/executive/README.md`
 - Строк в роли: 83
-- Проверено файлов: 12
-- Проверено строк: 180
+- Проверено файлов: 11
+- Проверено строк: 224
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/menu-entry-guardian-agent.md`
-- `ai/memory/metrics/2026-12-22.md`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-27/ops/cost-watch-agent.md`
-- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-29/sales/prospecting-agent.md`
-- `handbook/departments/legal/examples/contract-risk-summary-example.md`
-- `handbook/templates/department-template/README.md`
-- `tools/block-report.cjs`
+- `ai/agents/design/rich-ui-auditor-agent.md`
+- `ai/memory/metrics/2026-12-26.md`
+- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-28/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/operations/agents.md`
+- `plans/from-buffy/casino-hub-spec.md`
 
 ## Замечания
 - нет

@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
-- Проверено файлов: 12
-- Проверено строк: 237
+- Проверено файлов: 11
+- Проверено строк: 166
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/miniapp-script-check-agent.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/design/accessibility-agent.md`
-- `ai/work/2026-12-25/executive/chief-designer-agent.md`
-- `ai/work/2026-12-26/legal/ip-patent-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `ai/work/2026-12-28/research/competitor-analysis-agent.md`
-- `handbook/README.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/templates/department-template/standards.md`
-- `tools/db-integrity.cjs`
+- `ai/agents/devops/platform-engineer-agent.md`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-24/data/data-scientist-agent.md`
+- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-26/operations/project-management-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249766.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/operations/templates/README.md`
+- `plans/from-buffy/queue-1130.md`
 
 ## Замечания
 - нет

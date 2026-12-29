@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 156
+- Проверено строк: 410
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/chief-data-officer-agent.md`
-- `ai/rules/README.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-25/hr/recruiting-agent.md`
-- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-29/ai-engineering/dialog-designer-w249743.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/operations/roles.md`
-- `plans/from-buffy/creator-test-analysis.md`
+- `ai/agents/executive/chief-designer-agent.md`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/legal/compliance-agent.md`
+- `ai/work/2026-12-26/qa/full-suite-agent.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `runtime/companyos/orchestration/planner.py`
 
 ## Замечания
 - нет

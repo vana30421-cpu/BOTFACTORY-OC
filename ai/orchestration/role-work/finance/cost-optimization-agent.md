@@ -2,27 +2,26 @@
 
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 252
-- Найдено замечаний: 1
+- Проверено файлов: 11
+- Проверено строк: 198
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/webhook-delivery-auditor-agent.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-24/design/ui-designer-agent.md`
-- `ai/work/2026-12-25/executive/coo-agent.md`
-- `ai/work/2026-12-26/operations/README.md`
-- `ai/work/2026-12-27/product/mvp-planning-agent.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/marketing/mission.md`
-- `handbook/templates/documents/board-update.md`
-- `tools/leak-scan.cjs`
+- `ai/agents/documentation/PROMPT.md`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `ai/work/2026-12-22/research/market-research-agent.md`
+- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-25/executive/decision-office.md`
+- `ai/work/2026-12-26/post-launch/README.md`
+- `ai/work/2026-12-27/research/market-research-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249776.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/post-launch/automation.md`
+- `plans/from-buffy/sura-video-spec-2.md`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: finance/cost-optimization-agent

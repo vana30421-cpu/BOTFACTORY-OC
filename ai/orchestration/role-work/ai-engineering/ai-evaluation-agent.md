@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 12
-- Проверено строк: 487
+- Проверено строк: 248
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/bug_report.md`
-- `ai/agents/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/agents/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-23/executive/coo-agent.md`
 - `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-29/devops/cicd-engineer-agent.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/product/roadmap.md`
-- `scripts/ai_mode_cycle.py`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-28/devops/README.md`
+- `ai/work/2026-12-29/engineering/qa-engineer.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/sales/channels.md`
+- `starter-kits/edtech/README.md`
 
 ## Замечания
 - нет

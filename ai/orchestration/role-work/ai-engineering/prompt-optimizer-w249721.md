@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
 - Проверено файлов: 12
-- Проверено строк: 168
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit.yml`
-- `ai/agents/sales/PROMPT.md`
-- `ai/work/2026-12-22/devops/release-gate-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-24/research/README.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-29/engineering/qa-engineer.md`
-- `handbook/departments/engineering/database-standards.md`
-- `handbook/departments/research/research-ethics.md`
-- `starter-kits/ai-startup/workflows.md`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/sales/README.md`
+- `ai/work/2026-12-22/design/ux-research-agent.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-29/finance/README.md`
+- `handbook/departments/finance/metrics.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `starter-kits/healthtech/getting-started.md`
 
 ## Замечания
 - нет

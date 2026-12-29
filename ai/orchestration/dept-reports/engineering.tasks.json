@@ -1,18 +1,18 @@
 {
- "at": "2026-12-29T07:59+03:00",
+ "at": "2026-12-29T16:26+03:00",
  "department": "engineering",
  "ok": true,
- "roles": 17,
- "roles_ok": 17,
+ "roles": 18,
+ "roles_ok": 18,
  "found": 7,
- "files_changed": 17,
+ "files_changed": 18,
  "tasks": [
   {
    "title": "Роль engineering/PROMPT: цикл выполнен",
    "owner": "engineering/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "engineering/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/README.md"
   },
   {
@@ -52,8 +52,16 @@
    "owner": "engineering/cloud-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/cloud-engineer.md"
+  },
+  {
+   "title": "Роль engineering/company-requisites-agent: цикл выполнен",
+   "owner": "engineering/company-requisites-agent",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/engineering/company-requisites-agent.md"
   },
   {
    "title": "Роль engineering/copy-final-check-agent: цикл выполнен",
@@ -76,7 +84,7 @@
    "owner": "engineering/frontend-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/frontend-engineer.md"
   },
   {
@@ -92,7 +100,7 @@
    "owner": "engineering/performance-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/performance-engineer.md"
   },
   {
@@ -100,7 +108,7 @@
    "owner": "engineering/qa-buttons-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/qa-buttons-agent.md"
   },
   {

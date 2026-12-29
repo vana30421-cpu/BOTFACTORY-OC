@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
 - Проверено файлов: 11
-- Проверено строк: 203
+- Проверено строк: 389
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
-- `ai/rules/posle-pravki-bf-main.md`
-- `ai/work/2026-12-23/dev/README.md`
-- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-25/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-26/security/security-architect-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/data/standards.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `runtime/companyos/memory/scratch.py`
+- `ai/rules/podpiski-tri-integracii.md`
+- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-24/finance/accounting-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249769.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `runtime/tests/test_providers.py`
 
 ## Замечания
 - нет

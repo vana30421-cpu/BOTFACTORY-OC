@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
-- Проверено файлов: 12
-- Проверено строк: 316
+- Проверено файлов: 11
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/speed-agent.md`
-- `ai/orchestration/README.md`
-- `ai/work/2026-12-22/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-26/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-27/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-28/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/templates/documents/README.md`
-- `tools/feature-log.cjs`
+- `ai/agents/devops/telegram-callback-doctor-agent.md`
+- `ai/orchestration/approval-engine.md`
+- `ai/work/2026-12-22/research/README.md`
+- `ai/work/2026-12-24/design/interaction-designer-agent.md`
+- `ai/work/2026-12-25/executive/cto-agent.md`
+- `ai/work/2026-12-26/ops/cost-watch-agent.md`
+- `ai/work/2026-12-27/research/README.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/post-launch/agents.md`
+- `plans/from-buffy/sura-app.md`
 
 ## Замечания
 - нет

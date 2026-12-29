@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/finance/accounting-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 178
+- Проверено файлов: 11
+- Проверено строк: 188
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/orchestration/active-roles.json`
-- `ai/work/2026-12-22/security/README.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/executive/cmo-agent.md`
-- `ai/work/2026-12-26/marketing/seo-agent.md`
-- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-28/sales/deal-desk-agent.md`
-- `handbook/company/vision.md`
-- `handbook/departments/marketing/metrics.md`
-- `handbook/templates/documents/adr.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/agents/devops/webhook-delivery-auditor-agent.md`
+- `ai/orchestration/ceo-agent.md`
+- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `ai/work/2026-12-26/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/customer-success/dashboards.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/from-buffy/sura-offline-db.md`
 
 ## Замечания
 - нет

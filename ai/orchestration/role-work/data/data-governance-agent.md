@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/data/data-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 12
-- Проверено строк: 101
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/facts.md`
-- `ai/work/2026-12-22/hr/culture-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-26/devops/site-reliability-agent.md`
-- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-29/operations/batch-composer-agent.md`
-- `handbook/departments/hardware/roles.md`
-- `handbook/departments/strategy/dashboards.md`
-- `starter-kits/research-lab/agents.md`
+- `ai/agents/customer-success/README.md`
+- `ai/memory/brain/index.json`
+- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-26/engineering/backend-engineer.md`
+- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-28/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-29/product/feature-prioritization-agent.md`
+- `handbook/departments/investor-relations/metrics.md`
+- `handbook/playbooks/brainstorming-ideas.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

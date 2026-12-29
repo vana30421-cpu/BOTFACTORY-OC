@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/product/customer-journey-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 141
+- Проверено строк: 364
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/recruiting-agent.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/devops/README.md`
-- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-25/post-launch/regression-agent.md`
-- `ai/work/2026-12-26/strategy/README.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-29/customer-success/feedback-digester-w249743.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/rules/pravila-v-skillah.md`
+- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-28/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `runtime/tests/test_reviewer.py`
 
 ## Замечания
 - нет

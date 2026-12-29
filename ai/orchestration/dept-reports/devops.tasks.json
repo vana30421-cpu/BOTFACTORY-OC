@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T07:59+03:00",
+ "at": "2026-12-29T16:26+03:00",
  "department": "devops",
  "ok": true,
- "roles": 14,
- "roles_ok": 14,
- "found": 0,
- "files_changed": 14,
+ "roles": 15,
+ "roles_ok": 15,
+ "found": 1,
+ "files_changed": 15,
  "tasks": [
   {
    "title": "Роль devops/PROMPT: цикл выполнен",
@@ -54,6 +54,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/data-restore-agent.md"
+  },
+  {
+   "title": "Роль devops/kanopy-export-guard: цикл выполнен",
+   "owner": "devops/kanopy-export-guard",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/devops/kanopy-export-guard.md"
   },
   {
    "title": "Роль devops/miniapp-script-check-agent: цикл выполнен",
@@ -116,7 +124,7 @@
    "owner": "devops/webhook-delivery-auditor-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md"
   }
  ]

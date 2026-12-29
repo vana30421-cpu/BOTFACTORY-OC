@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 187
+- Проверено файлов: 11
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/release-engineer-agent.md`
-- `ai/memory/self-improvement/latest.md`
-- `ai/work/2026-12-22/sales/account-executive-agent.md`
-- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-26/marketing/README.md`
-- `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `handbook/templates/department-template/tools.md`
-- `tools/dora.cjs`
+- `ai/agents/devops/release-gate-agent.md`
+- `ai/orchestration/active-roles.json`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-24/design/accessibility-agent.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/operations/vision.md`
+- `plans/from-buffy/rule-many-features.md`
 
 ## Замечания
 - нет

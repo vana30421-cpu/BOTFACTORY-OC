@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 272
-- Найдено замечаний: 0
+- Проверено строк: 251
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/contract-agent.md`
-- `ai/rules/speed-50.md`
-- `ai/work/2026-12-23/devops/site-reliability-agent.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249766.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `runtime/companyos/orchestration/prompts.py`
+- `ai/rules/real-work-not-ok.md`
+- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner.md`
+- `ai/work/2026-12-29/data/data-governance-agent.md`
+- `handbook/departments/devops/review-process.md`
+- `handbook/departments/product/principles.md`
+- `scripts/check-conventions.py`
 
 ## Замечания
-- нет
+- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: product/user-story-agent

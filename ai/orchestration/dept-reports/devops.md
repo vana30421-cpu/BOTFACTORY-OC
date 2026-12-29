@@ -1,12 +1,12 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-29 07:59
-- Роль-файлов: 14
-- Ролей OK: 14/14
-- Проверено файлов: 168
-- Проверено строк: 2492
-- Замечаний: 0
-- Артефактов ролей: 14
+- Время (МСК): 2026-12-29 16:26
+- Роль-файлов: 15
+- Ролей OK: 15/15
+- Проверено файлов: 180
+- Проверено строк: 2965
+- Замечаний: 1
+- Артефактов ролей: 15
 
 ## Роли
 - PROMPT: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/PROMPT.md`
@@ -15,6 +15,7 @@
 - cicd-engineer-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/cicd-engineer-agent.md`
 - cron-ops-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
 - data-restore-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/data-restore-agent.md`
+- kanopy-export-guard: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/kanopy-export-guard.md`
 - miniapp-script-check-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
 - platform-engineer-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/platform-engineer-agent.md`
 - release-engineer-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/release-engineer-agent.md`
@@ -22,7 +23,7 @@
 - site-reliability-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/site-reliability-agent.md`
 - speed-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/speed-agent.md`
 - telegram-callback-doctor-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md`
-- webhook-delivery-auditor-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
+- webhook-delivery-auditor-agent: OK, файлов 12, замечаний 1 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
 
 ## Итог цикла
-Департамент devops: отработало ролей 14/14, проверено файлов 168, замечаний 0.
+Департамент devops: отработало ролей 15/15, проверено файлов 180, замечаний 1.

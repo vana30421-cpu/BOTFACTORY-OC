@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
 - Проверено файлов: 11
-- Проверено строк: 266
+- Проверено строк: 354
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/PROMPT.md`
-- `ai/rules/push-posle-rebase.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-29/customer-success/feedback-digester.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
-- `runtime/companyos/observability/trace.py`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/product/earnings-report-worker.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-28/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249745.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/product/discovery.md`
+- `runtime/tests/test_scheduler.py`
 
 ## Замечания
 - нет

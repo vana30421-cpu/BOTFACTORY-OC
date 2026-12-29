@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 12
-- Проверено строк: 157
+- Проверено строк: 127
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/research/PROMPT.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-29/engineering/copy-final-check-agent.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/research/mission.md`
-- `scripts/velocity_check.py`
+- `.github/workflows/rich-ui-audit-15min.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/engineering/cloud-engineer.md`
+- `ai/work/2026-12-29/executive/cycle-metric.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/sales/workflows.md`
+- `starter-kits/gaming/agents.md`
 
 ## Замечания
 - нет

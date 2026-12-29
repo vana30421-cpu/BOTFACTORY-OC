@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 184
+- Проверено строк: 331
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cmo-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/engineering/refactoring-agent.md`
-- `ai/work/2026-12-25/legal/contract-agent.md`
-- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249731.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/post-launch/README.md`
-- `plans/from-buffy/pending-casino-template.md`
+- `ai/agents/executive/coo-agent.md`
+- `ai/rules/big-files-and-tg-buttons.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-24/engineering/qa-engineer.md`
+- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/post-launch/principles.md`
+- `runtime/companyos/providers/__init__.py`
 
 ## Замечания
 - нет

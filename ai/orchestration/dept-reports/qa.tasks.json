@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T07:59+03:00",
+ "at": "2026-12-29T16:26+03:00",
  "department": "qa",
  "ok": true,
- "roles": 14,
- "roles_ok": 14,
- "found": 0,
- "files_changed": 14,
+ "roles": 15,
+ "roles_ok": 15,
+ "found": 2,
+ "files_changed": 15,
  "tasks": [
   {
    "title": "Роль qa/PROMPT: цикл выполнен",
@@ -60,8 +60,16 @@
    "owner": "qa/health-verifier-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/health-verifier-agent.md"
+  },
+  {
+   "title": "Роль qa/info-screen-verifier: цикл выполнен",
+   "owner": "qa/info-screen-verifier",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/qa/info-screen-verifier.md"
   },
   {
    "title": "Роль qa/label-collision-checker-agent: цикл выполнен",
@@ -92,7 +100,7 @@
    "owner": "qa/selfcheck-watcher-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/selfcheck-watcher-agent.md"
   },
   {

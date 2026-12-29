@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 219
+- Проверено строк: 283
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-27/design/design-system-agent.md`
-- `ai/work/2026-12-28/documentation/README.md`
-- `ai/work/2026-12-29/executive/cfo-agent.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/research/tools.md`
-- `starter-kits/consumer-app/getting-started.md`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/devops/cron-ops-agent.md`
+- `ai/work/2026-12-23/legal/contract-agent.md`
+- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-27/devops/cron-ops-agent.md`
+- `ai/work/2026-12-28/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
+- `handbook/departments/finance/sops.md`
+- `handbook/departments/security/review-process.md`
+- `starter-kits/marketplace/README.md`
 
 ## Замечания
 - нет

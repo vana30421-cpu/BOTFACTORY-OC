@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T07:59+03:00",
+ "at": "2026-12-29T16:26+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 44,
- "roles_ok": 44,
+ "roles": 45,
+ "roles_ok": 45,
  "found": 2,
- "files_changed": 44,
+ "files_changed": 45,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -110,6 +110,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/feedback-digester-w249743.md"
+  },
+  {
+   "title": "Роль customer-success/feedback-digester-w249799: цикл выполнен",
+   "owner": "customer-success/feedback-digester-w249799",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/feedback-digester-w249799.md"
   },
   {
    "title": "Роль customer-success/feedback-digester: цикл выполнен",
@@ -300,7 +308,7 @@
    "owner": "customer-success/ticket-triage-w249780",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249780.md"
   },
   {
@@ -332,7 +340,7 @@
    "owner": "customer-success/vip-care-w249752",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249752.md"
   },
   {

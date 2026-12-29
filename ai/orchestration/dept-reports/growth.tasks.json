@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T07:59+03:00",
+ "at": "2026-12-29T16:26+03:00",
  "department": "growth",
  "ok": true,
- "roles": 2,
- "roles_ok": 2,
+ "roles": 3,
+ "roles_ok": 3,
  "found": 0,
- "files_changed": 2,
+ "files_changed": 3,
  "tasks": [
   {
    "title": "Роль growth/README: цикл выполнен",
@@ -14,6 +14,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/growth/README.md"
+  },
+  {
+   "title": "Роль growth/earnings-tasks-hunter: цикл выполнен",
+   "owner": "growth/earnings-tasks-hunter",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/growth/earnings-tasks-hunter.md"
   },
   {
    "title": "Роль growth/retention-analyst-agent: цикл выполнен",

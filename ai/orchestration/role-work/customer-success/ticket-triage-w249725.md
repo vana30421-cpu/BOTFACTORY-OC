@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249725.md`
 - Строк в роли: 9
 - Проверено файлов: 12
-- Проверено строк: 158
+- Проверено строк: 136
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/marketing/2026-12-27.md`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/engineering/qa-engineer.md`
-- `ai/work/2026-12-28/executive/security-text-guard.md`
-- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/security/quality-gates.md`
-- `starter-kits/healthtech/getting-started.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/executive/cmo-agent.md`
+- `ai/work/2026-12-23/product/mvp-planning-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-26/devops/data-restore-agent.md`
+- `ai/work/2026-12-27/executive/cmo-agent.md`
+- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-29/post-launch/casino-stub-remover.md`
+- `handbook/departments/hr/review-process.md`
+- `handbook/governance/definition-of-done.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

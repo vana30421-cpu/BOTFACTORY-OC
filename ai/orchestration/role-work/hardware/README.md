@@ -2,24 +2,23 @@
 
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
-- Проверено файлов: 12
-- Проверено строк: 260
+- Проверено файлов: 11
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/api-architect.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-25/executive/security-text-guard.md`
-- `ai/work/2026-12-26/operations/vendor-management-agent.md`
-- `ai/work/2026-12-27/qa/full-suite-agent.md`
-- `ai/work/2026-12-28/strategy/README.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/marketing/sops.md`
-- `handbook/templates/documents/prd.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/agents/engineering/casino-text-guard-agent.md`
+- `ai/orchestration/knowledge-manager.md`
+- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-24/devops/button-smoke-agent.md`
+- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249725.md`
+- `handbook/departments/customer-success/roles.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `runtime/companyos/__main__.py`
 
 ## Замечания
 - нет

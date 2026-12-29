@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 11
-- Проверено строк: 154
-- Найдено замечаний: 0
+- Проверено строк: 618
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/batch-composer-agent.md`
-- `ai/rules/telegram-input-and-joins.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
+- `ai/agents/operations/knowledge-management-agent.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/documentation/README.md`
 - `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-28/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `runtime/companyos/purposes.py`
+- `ai/work/2026-12-25/research/README.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-29/design/widget-watermark-qa-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/product/workflows.md`
+- `scripts/role_cycle.py`
 
 ## Замечания
-- нет
+- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: qa/selfcheck-watcher-agent

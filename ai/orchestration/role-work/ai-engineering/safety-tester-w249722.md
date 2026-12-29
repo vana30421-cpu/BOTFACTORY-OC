@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 201
+- Проверено строк: 489
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-29/executive/chief-designer-agent.md`
-- `handbook/departments/engineering/performance-standards.md`
-- `handbook/departments/research/workflows.md`
-- `starter-kits/consumer-app/workflows.md`
+- `README.md`
+- `ai/agents/security/security-gate-agent.md`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-29/hardware/electrical-engineer-agent.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/security/sops.md`
+- `starter-kits/marketplace/getting-started.md`
 
 ## Замечания
 - нет
