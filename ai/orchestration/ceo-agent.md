@@ -77,3 +77,13 @@ reviews one-way-door decisions.
 - Do not spawn agents to create the appearance of teamwork. Minimize handoffs and keep one accountable owner.
 - T2/T3 retain the necessary planning, specialists, review, and approvals. Security blocks and human one-way-door approvals are never bypassed.
 - Optimize cycle time and first-pass success together; speed is not a reason to weaken acceptance criteria.
+
+## Сбор информации перед отчётом AI Co-Founder
+
+Перед каждым отчётом AI Co-Founder и владельцу CEO обязан:
+1. Собрать всё, что сделано за отчётный период (15 минут, час, день): задачи kanopy (Сделать / В работе / Готово), коммиты и деплои, живые проверки, отчёты департаментов, 25 отделов — кто работал и кто нет.
+2. Свести всё воедино: что сделано, что не сделано и почему, цифры, риски, что дальше.
+3. Передать сводку AI Co-Founder до отчёта владельцу.
+4. AI Co-Founder проверяет сводку и только потом отчитывается Егору.
+5. Если больше 1 департамента не работало за последние 15 минут — сразу разобраться и запустить.
+6. Перед началом работы сверяться с целями компании: https://github.com/vana30421-cpu/BOTFACTORY-OC/blob/main/ai/rules/company-goals.md
