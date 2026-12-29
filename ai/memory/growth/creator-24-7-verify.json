@@ -1,7 +1,7 @@
 {
-  "ts": "2026-12-29T13:26:58.791Z",
+  "ts": "2026-12-29T16:46:52.759Z",
   "status": "FAIL",
-  "sha": "0f9b5a0",
+  "sha": "b948bb3",
   "total": 11,
   "failedBlocking": 4,
   "failedAll": 4,
@@ -13,7 +13,7 @@
     },
     "test:ui.test.cjs": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/botfactory/tests/creator2/ui.test.cjs\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/ui.test.cjs\"",
       "blocking": true
     },
     "test:empty-data.test.cjs": {
@@ -23,12 +23,12 @@
     },
     "test:live-press.test.cjs": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/botfactory/tests/creator2/live-press.test.cjs\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/live-press.test.cjs\"",
       "blocking": true
     },
     "test:full-walk.test.cjs": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/botfactory/tests/creator2/full-walk.test.cjs\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/full-walk.test.cjs\"",
       "blocking": true
     },
     "test:block17-45.test.cjs": {
