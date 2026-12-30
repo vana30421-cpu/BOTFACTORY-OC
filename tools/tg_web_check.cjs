@@ -41,15 +41,24 @@ const { chromium } = require('playwright');
       await page.keyboard.type(text, { delay: 30 });
       await page.keyboard.press('Enter');
     };
+    const waitReply = async (ms) => {
+      try {
+        await page.waitForFunction(() => {
+          const b = [...document.querySelectorAll('.bubble')];
+          const l = b[b.length - 1];
+          return !!(l && l.querySelectorAll('.reply-markup button').length);
+        }, null, { timeout: ms });
+      } catch (e) {}
+      return read();
+    };
     const start = async () => {
       for (let attempt = 0; attempt < 2; attempt++) {
         const before = await count();
         try { await type('/start'); } catch (e) {}
-        await page.waitForTimeout(5000);
-        if (await count() > before) break;
-        await page.waitForTimeout(2000);
+        await page.waitForTimeout(2500);
+        if (await count() > before) { const r = await waitReply(12000); if (r.buttons.length) return r; }
       }
-      return read();
+      return await waitReply(8000);
     };
     const click = async (t) => {
       const pos = await page.evaluate((tt) => {
@@ -62,7 +71,8 @@ const { chromium } = require('playwright');
       }, t);
       if (!pos) return null;
       await page.mouse.click(pos.x, pos.y);
-      await page.waitForTimeout(4000);
+      await page.waitForTimeout(2500);
+      await waitReply(12000);
       return read();
     };
     const queue = labels.length ? labels.slice() : ['Заработок'];
