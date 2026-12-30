@@ -47,14 +47,18 @@ const { chromium } = require('playwright');
         buttons: last ? [...last.querySelectorAll('.reply-markup button')].map(x => x.innerText.trim()) : [],
       };
     });
-    const waitMore = async (n0, ms) => {
+    const sig = (r) => (r.screen || '').slice(0, 400) + '|' + (r.buttons || []).length;
+    const waitChange = async (prev, ms) => {
+      const p0 = sig(prev);
       const t0 = Date.now();
+      let r = await read();
       while (Date.now() - t0 < ms) {
-        if ((await read()).n > n0) break;
-        await page.waitForTimeout(400);
+        if (sig(r) !== p0) break;
+        await page.waitForTimeout(500);
+        r = await read();
       }
-      await page.waitForTimeout(1500);
-      return read();
+      await page.waitForTimeout(1200);
+      return await read();
     };
     const type = async (text) => {
       const input = page.locator('.input-message-input').first();
@@ -73,8 +77,8 @@ const { chromium } = require('playwright');
       for (let attempt = 0; attempt < 2; attempt++) {
         const before = await read();
         const foc = await type('/start');
-        const r = await waitMore(before.n, 14000);
-        if (r.n > before.n && r.screen) { out.debug.push('start ok n=' + r.n + ' foc=' + foc); return r; }
+        const r = await waitChange(before, 14000);
+        if (sig(r) !== sig(before) && r.screen) { out.debug.push('start ok n=' + r.n + ' foc=' + foc); return r; }
         out.debug.push('start try' + attempt + ' n0=' + before.n + ' n1=' + r.n + ' foc=' + foc);
         await page.waitForTimeout(1500);
       }
@@ -93,14 +97,14 @@ const { chromium } = require('playwright');
         return { found: true, x: r.x + r.width / 2, y: r.y + r.height / 2 };
       }, t);
       if (!res.found) { out.debug.push('click not found: ' + t); return null; }
-      let r = await waitMore(before.n, 9000);
-      if (r.n === before.n) {
+      let r = await waitChange(before, 9000);
+      if (sig(r) === sig(before)) {
         // повтор настоящей мышью по координатам кнопки
         await page.mouse.click(res.x, res.y);
-        r = await waitMore(before.n, 11000);
+        r = await waitChange(before, 11000);
       }
-      out.debug.push('click ' + t + ' n ' + before.n + '->' + r.n);
-      if (r.n === before.n) return null;
+      out.debug.push('click ' + t + ' n ' + before.n + '->' + r.n + ' changed=' + (sig(r) !== sig(before)));
+      if (sig(r) === sig(before)) return null;
       return r;
     };
 
