@@ -36,3 +36,6 @@ EXECUTIVE DIRECTIVE: 5X–10X PRODUCTIVITY EXPANSION (30.12.2026, приказ F
 
 
 DEPARTMENT ORCHESTRATOR (30.12.2026, приказ Founder): центральная система автоуправления 25 департаментами и 262 сотрудниками — 14 модулей (Goal Engine, Task Generator, Task Decomposer, Department Router, Employee Matcher, Workload Manager, Priority Engine P0–P4, Dependency Manager, Parallel Execution Engine, Deadline Manager, QA Coordinator, Bottleneck Detector, Resource Optimizer, Reporting Engine), авто-распределение по компетенциям и загрузке, защита от дублей, авто-QA с возвратом на доработку, панель CEO, ежедневный отчёт. Исполнять каждый 15-минутный цикл. Полный текст: ai/rules/department-orchestrator.md
+
+
+ПРАВИЛО 💥 (30.12.2026, приказ Founder): если в отчёте стоит 💥 (применила не всё), Buffy обязана сама, сразу в этом же цикле, исправить причину: доделать дело, проверить живым нажатием или тестом и прислать новый отчёт с 👍. Спрашивать разрешения и ждать напоминания нельзя. 💥 без исправления = нарушение. Правило действует в каждом 15-минутном цикле, днём и ночью.
