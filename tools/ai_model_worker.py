@@ -8,6 +8,7 @@ No paid keys. Model set by env MODEL (default openai/gpt-4o-mini).
 import json
 import os
 import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -39,12 +40,17 @@ def ask(token, model, prompt):
         "Content-Type": "application/json",
         "Accept": "application/vnd.github+json",
     })
-    with urllib.request.urlopen(req, timeout=90) as r:
-        ctype = r.headers.get("Content-Type", "")
-        raw = r.read().decode("utf-8", "ignore").strip()
+    try:
+        with urllib.request.urlopen(req, timeout=90) as r:
+            ctype = r.headers.get("Content-Type", "")
+            raw = r.read().decode("utf-8", "ignore").strip()
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "ignore")[:300]
+        raise RuntimeError(f"HTTP {e.code}: {body}")
     if "json" not in ctype:
-        # sandbox proxy may return plain text instead of JSON
-        raise RuntimeError(f"non-json response ({ctype[:30]}): {raw[:120]}")
+        if len(raw) < 40:
+            raise RuntimeError(f"non-json short response ({ctype[:30]}): {raw[:120]}")
+        return raw
     d = json.loads(raw)
     return d["choices"][0]["message"]["content"].strip()
 
@@ -71,10 +77,18 @@ def main():
         "\n\nДай ровно 3 следующих действия для компании: что сделать, где (файл/сервис), как проверить живьём. "
         "Без общих слов. Если работают меньше 13 департаментов или меньше 126 ролей — первые действия про это."
     )
-    try:
-        text = ask(token, model, prompt)
-    except Exception as e:
-        print("FAIL model call:", repr(e)[:200])
+    text = None
+    last_err = None
+    for m in [model, "gpt-4o-mini", "openai/gpt-4.1"]:
+        try:
+            text = ask(token, m, prompt)
+            model = m
+            break
+        except Exception as e:
+            last_err = e
+            print("model attempt failed:", m, repr(e)[:300])
+    if text is None:
+        print("FAIL model call:", repr(last_err)[:300])
         return 1
 
     now = datetime.now(MSK).strftime("%Y-%m-%d %H:%M")
