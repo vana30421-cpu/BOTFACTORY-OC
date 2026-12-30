@@ -1,0 +1,35 @@
+name: Pre-deploy live gate (15 min)
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+jobs:
+  live-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Live gate (health, version, mini, API)
+        run: python tools/predeploy_live_check.py
+
+      - name: Live button press via Telegram user session (if authorized)
+        continue-on-error: true
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION_MAIN: ${{ secrets.TG_SESSION_MAIN }}
+          TG_BOT: TestCreatorBotf_bot
+        run: |
+          if [ -z "$TG_SESSION_MAIN" ]; then echo "no TG session secret, skipping"; exit 0; fi
+          pip install --quiet telethon
+          python tools/tg_live_check.py
