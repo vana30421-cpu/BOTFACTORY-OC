@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 583
+- Проверено строк: 478
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/documentation/PROMPT.md`
 - `ai/orchestration/coordinator.md`
 - `ai/work/2026-12-22/sales/README.md`
-- `ai/work/2026-12-24/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-27/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249749.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/post-launch/mission.md`
-- `runtime/companyos/models.py`
+- `ai/work/2026-12-24/devops/README.md`
+- `ai/work/2026-12-25/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-26/product/earnings-report-worker.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `runtime/companyos/orchestration/spawner.py`
 
 ## Замечания
 - нет

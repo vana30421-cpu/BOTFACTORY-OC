@@ -9,16 +9,16 @@
 
 ## Проверенные файлы
 - `ai/agents/post-launch/api-compatibility-agent.md`
-- `ai/rules/test-progon-creator2.md`
+- `ai/rules/telegram-web-clicks.md`
 - `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/ops/cost-watch-agent.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `ai/work/2026-12-27/customer-success/nps-runner.md`
-- `ai/work/2026-12-28/design/ux-research-agent.md`
-- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/sales/README.md`
-- `starter-kits/edtech/README.md`
+- `ai/work/2026-12-24/post-launch/README.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-28/devops/cron-ops-agent.md`
+- `ai/work/2026-12-29/engineering/refactoring-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/sales/organization.md`
+- `starter-kits/enterprise-b2b/workflows.md`
 
 ## Замечания
 - нет

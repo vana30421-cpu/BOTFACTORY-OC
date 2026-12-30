@@ -9,16 +9,16 @@
 
 ## Проверенные файлы
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
 - `ai/work/2026-12-23/executive/cmo-agent.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage.md`
-- `ai/work/2026-12-28/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-29/executive/chief-data-officer-agent.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/sales/quality-gates.md`
-- `starter-kits/fintech/agents.md`
+- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-28/engineering/backend-engineer.md`
+- `ai/work/2026-12-29/executive/coo-agent.md`
+- `handbook/departments/finance/agents.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `starter-kits/iot/README.md`
 
 ## Замечания
 - нет

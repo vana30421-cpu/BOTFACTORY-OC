@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 11
-- Проверено строк: 185
+- Проверено строк: 172
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/ponytail-minimalnaya-pravka.md`
+- `ai/rules/no-secrets-in-repo.md`
 - `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-25/product/user-story-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-29/design/design-system-agent.md`
-- `handbook/departments/devops/standards.md`
-- `handbook/departments/product/sops.md`
-- `scripts/main_syntax_check.py`
+- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-29/design/widget-watermark-qa-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `starter-kits/ai-startup/workflows.md`
 
 ## Замечания
 - нет

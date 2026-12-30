@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T23:55+03:00",
+ "at": "2026-12-30T04:47+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 46,
- "roles_ok": 46,
- "found": 2,
- "files_changed": 46,
+ "roles": 47,
+ "roles_ok": 47,
+ "found": 3,
+ "files_changed": 47,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -300,7 +300,7 @@
    "owner": "customer-success/ticket-triage-w249731",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249731.md"
   },
   {
@@ -308,7 +308,7 @@
    "owner": "customer-success/ticket-triage-w249769",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249769.md"
   },
   {
@@ -316,7 +316,7 @@
    "owner": "customer-success/ticket-triage-w249780",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249780.md"
   },
   {
@@ -324,8 +324,16 @@
    "owner": "customer-success/ticket-triage-w249787",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249787.md"
+  },
+  {
+   "title": "Роль customer-success/ticket-triage-w249805: цикл выполнен",
+   "owner": "customer-success/ticket-triage-w249805",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249805.md"
   },
   {
    "title": "Роль customer-success/ticket-triage: цикл выполнен",
@@ -364,7 +372,7 @@
    "owner": "customer-success/vip-care-w249792",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249792.md"
   },
   {

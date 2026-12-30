@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 11
-- Проверено строк: 496
+- Проверено строк: 342
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/executive/MAIN-20.md`
 - `ai/rules/README.md`
 - `ai/work/2026-12-23/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-24/engineering/cloud-engineer.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-26/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/post-launch/review-process.md`
-- `runtime/companyos/registry/capabilities.py`
+- `ai/work/2026-12-24/engineering/database-engineer.md`
+- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249757.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

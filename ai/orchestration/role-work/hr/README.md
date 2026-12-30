@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/hr/README.md`
 - Строк в роли: 16
 - Проверено файлов: 11
-- Проверено строк: 330
+- Проверено строк: 436
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/engineering/mobile-engineer.md`
 - `ai/orchestration/planner.md`
 - `ai/work/2026-12-22/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-24/documentation/README.md`
-- `ai/work/2026-12-25/investor-relations/README.md`
-- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249722.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `runtime/companyos/orchestration/synthesizer.py`
+- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-25/legal/README.md`
+- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester-w249743.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/post-launch/sops.md`
+- `runtime/companyos/tools/builtin.py`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 11
-- Проверено строк: 195
+- Проверено строк: 190
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/project-management-agent.md`
-- `ai/rules/speed-x1-5-cloud.md`
+- `ai/rules/speed-plus10-every-15min.md`
 - `ai/work/2026-12-23/engineering/api-architect.md`
-- `ai/work/2026-12-24/operations/README.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `ai/work/2026-12-29/devops/webhook-delivery-auditor-agent.md`
-- `handbook/departments/documentation/workflows.md`
-- `handbook/departments/research/research-framework.md`
-- `starter-kits/developer-tools/README.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester.md`
+- `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-29/engineering/casino-text-guard-agent.md`
+- `handbook/departments/engineering/decision-frameworks.md`
+- `handbook/departments/sales/automation.md`
+- `starter-kits/edtech/workflows.md`
 
 ## Замечания
 - нет

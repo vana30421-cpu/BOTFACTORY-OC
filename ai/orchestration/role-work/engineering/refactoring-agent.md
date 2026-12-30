@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 161
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/accessibility-agent.md`
-- `ai/memory/metrics/2026-12-18.md`
+- `ai/memory/metrics/2026-12-22.md`
 - `ai/work/2026-12-22/product/README.md`
-- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-25/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-26/marketing/README.md`
-- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/operations/quality-gates.md`
-- `plans/from-buffy/pending-creator-tasks.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-25/executive/README.md`
+- `ai/work/2026-12-26/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/post-launch/automation.md`
+- `plans/self-improvement.md`
 
 ## Замечания
 - нет

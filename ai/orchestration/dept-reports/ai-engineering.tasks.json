@@ -1,11 +1,11 @@
 {
- "at": "2026-12-29T23:55+03:00",
+ "at": "2026-12-30T04:47+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 46,
- "roles_ok": 46,
+ "roles": 47,
+ "roles_ok": 47,
  "found": 2,
- "files_changed": 46,
+ "files_changed": 47,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -246,6 +246,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249787.md"
+  },
+  {
+   "title": "Роль ai-engineering/model-router-w249805: цикл выполнен",
+   "owner": "ai-engineering/model-router-w249805",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249805.md"
   },
   {
    "title": "Роль ai-engineering/model-router: цикл выполнен",

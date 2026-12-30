@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
 - Проверено файлов: 12
-- Проверено строк: 197
+- Проверено строк: 142
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249787.md`
-- `ai/audits/2026-12-18-night-batch2.md`
-- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-27/executive/README.md`
-- `ai/work/2026-12-28/hr/README.md`
-- `ai/work/2026-12-29/operations/self-improvement-agent.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/departments/strategy/workflows.md`
-- `tasks/active/AUTO-post-launch.md`
+- `ai/agents/ai-engineering/cost-watcher-w249795.md`
+- `ai/audits/2026-12-18-night-batch3.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-28/legal/README.md`
+- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
+- `handbook/departments/hr/standards.md`
+- `handbook/guides/README.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - нет

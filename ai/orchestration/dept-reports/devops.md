@@ -1,19 +1,19 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-29 23:55
+- Время (МСК): 2026-12-30 04:47
 - Роль-файлов: 15
 - Ролей OK: 15/15
-- Проверено файлов: 170
-- Проверено строк: 3317
+- Проверено файлов: 165
+- Проверено строк: 4504
 - Замечаний: 0
 - Артефактов ролей: 15
 
 ## Роли
-- PROMPT: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/PROMPT.md`
-- README: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/README.md`
-- button-smoke-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
-- cicd-engineer-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/cicd-engineer-agent.md`
-- cron-ops-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
+- PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/PROMPT.md`
+- README: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/README.md`
+- button-smoke-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
+- cicd-engineer-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/cicd-engineer-agent.md`
+- cron-ops-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
 - data-restore-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/data-restore-agent.md`
 - kanopy-export-guard: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/kanopy-export-guard.md`
 - miniapp-script-check-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
@@ -26,4 +26,4 @@
 - webhook-delivery-auditor-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
 
 ## Итог цикла
-Департамент devops: отработало ролей 15/15, проверено файлов 170, замечаний 0.
+Департамент devops: отработало ролей 15/15, проверено файлов 165, замечаний 0.

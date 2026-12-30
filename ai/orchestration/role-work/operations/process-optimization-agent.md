@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/operations/process-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 163
+- Проверено строк: 135
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/executive/decision-office.md`
 - `ai/rules/claude-code-standard.md`
 - `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-25/post-launch/README.md`
-- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/post-launch/workflows.md`
-- `runtime/tests/test_improvement_journal.py`
+- `ai/work/2026-12-24/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249780.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `scripts/casino_smoke.py`
 
 ## Замечания
 - нет

@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
 - Проверено файлов: 11
-- Проверено строк: 273
+- Проверено строк: 360
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/engineering/casino-text-guard-agent.md`
 - `ai/orchestration/live-check-playbook.md`
 - `ai/work/2026-12-22/security/security-gate-agent.md`
-- `ai/work/2026-12-24/devops/release-engineer-agent.md`
-- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-26/product/mvp-planning-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249729.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/post-launch/playbooks/critical-outage.md`
-- `runtime/companyos/orchestration/planner.py`
+- `ai/work/2026-12-24/devops/site-reliability-agent.md`
+- `ai/work/2026-12-25/hr/performance-growth-agent.md`
+- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249779.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `runtime/companyos/registry/capabilities.py`
 
 ## Замечания
 - нет

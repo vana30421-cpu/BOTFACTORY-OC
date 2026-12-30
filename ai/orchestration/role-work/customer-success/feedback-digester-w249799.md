@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249799.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 169
+- Проверено строк: 159
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249803.md`
-- `ai/audits/2026-12-18-night-batch4.md`
-- `ai/work/2026-12-22/engineering/frontend-engineer.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-27/executive/cfo-agent.md`
-- `ai/work/2026-12-28/hr/onboarding-agent.md`
-- `ai/work/2026-12-29/operations/vendor-management-agent.md`
-- `handbook/departments/hr/metrics.md`
-- `handbook/governance/autonomous-performance-standard.md`
-- `tasks/active/AUTO-qa.md`
+- `ai/agents/ai-engineering/cost-watcher.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/work/2026-12-22/engineering/database-engineer.md`
+- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-28/legal/contract-agent.md`
+- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/guides/example-company.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

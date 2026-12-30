@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/data/data-scientist-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 12
-- Проверено строк: 106
+- Проверено строк: 124
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249749.md`
-- `ai/memory/brain/mistakes.md`
+- `ai/agents/customer-success/churn-analyst-w249764.md`
+- `ai/memory/brain/promises.md`
 - `ai/work/2026-12-22/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-23/sales/README.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-29/qa/selfcheck-watcher-agent.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/templates/department-template/mission.md`
-- `tools/dora.cjs`
+- `ai/work/2026-12-23/sales/deal-desk-agent.md`
+- `ai/work/2026-12-25/data/data-engineer-agent.md`
+- `ai/work/2026-12-26/executive/chief-designer-agent.md`
+- `ai/work/2026-12-27/marketing/README.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-29/sales/account-executive-agent.md`
+- `handbook/departments/legal/standards.md`
+- `handbook/templates/documents/adr.md`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

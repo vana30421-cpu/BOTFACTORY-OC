@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249729.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 166
+- Проверено строк: 141
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249780.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/product/mvp-planning-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst.md`
-- `ai/work/2026-12-26/devops/speed-agent.md`
-- `ai/work/2026-12-27/executive/security-text-guard.md`
-- `ai/work/2026-12-28/operations/README.md`
-- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/playbooks/README.md`
-- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
+- `ai/agents/ai-engineering/model-router-w249787.md`
+- `ai/marketing/2026-12-27.md`
+- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-23/product/product-manager.md`
+- `ai/work/2026-12-25/customer-success/faq-builder.md`
+- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-27/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-28/ops/README.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `handbook/departments/investor-relations/roles.md`
+- `handbook/templates/README.md`
+- `tools/cycle-check.sh`
 
 ## Замечания
 - нет

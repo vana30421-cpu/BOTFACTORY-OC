@@ -1,65 +1,65 @@
-# AUTO executive — задачи на 29.12.2026 23:55 МСК
+# AUTO executive — задачи на 30.12.2026 04:47 МСК
 
-- [ ] MAIN-20: Действие (29.12, 23:55) MAIN-20: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+- [ ] MAIN-20: Действие (30.12, 04:47) MAIN-20: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/MAIN-20.md`
-- [ ] ai-cofounder-agent: Действие (29.12, 23:55) ai-cofounder-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/MAIN-20.md`
+- [ ] ai-cofounder-agent: Действие (30.12, 04:47) ai-cofounder-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
-- [ ] cfo-agent: Действие (29.12, 23:55) cfo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/ai-cofounder-agent.md`
+- [ ] cfo-agent: Действие (30.12, 04:47) cfo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/cfo-agent.md`
-- [ ] chief-data-officer-agent: Действие (29.12, 23:55) chief-data-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/cfo-agent.md`
+- [ ] chief-data-officer-agent: Действие (30.12, 04:47) chief-data-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/chief-data-officer-agent.md`
-- [ ] chief-designer-agent: Действие (29.12, 23:55) chief-designer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/chief-data-officer-agent.md`
+- [ ] chief-designer-agent: Действие (30.12, 04:47) chief-designer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/chief-designer-agent.md`
-- [ ] chief-legal-officer-agent: Действие (29.12, 23:55) chief-legal-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/chief-designer-agent.md`
+- [ ] chief-legal-officer-agent: Действие (30.12, 04:47) chief-legal-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/chief-legal-officer-agent.md`
-- [ ] chief-of-staff-agent: Действие (29.12, 23:55) chief-of-staff-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/chief-legal-officer-agent.md`
+- [ ] chief-of-staff-agent: Действие (30.12, 04:47) chief-of-staff-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/chief-of-staff-agent.md`
-- [ ] chief-people-officer-agent: Действие (29.12, 23:55) chief-people-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/chief-of-staff-agent.md`
+- [ ] chief-people-officer-agent: Действие (30.12, 04:47) chief-people-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
-- [ ] chief-scientist-agent: Действие (29.12, 23:55) chief-scientist-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/chief-people-officer-agent.md`
+- [ ] chief-scientist-agent: Действие (30.12, 04:47) chief-scientist-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/chief-scientist-agent.md`
-- [ ] chief-security-officer-agent: Действие (29.12, 23:55) chief-security-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/chief-scientist-agent.md`
+- [ ] chief-security-officer-agent: Действие (30.12, 04:47) chief-security-officer-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/chief-security-officer-agent.md`
-- [ ] cmo-agent: Действие (29.12, 23:55) cmo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/chief-security-officer-agent.md`
+- [ ] cmo-agent: Действие (30.12, 04:47) cmo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/cmo-agent.md`
-- [ ] coo-agent: Действие (29.12, 23:55) coo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/cmo-agent.md`
+- [ ] coo-agent: Действие (30.12, 04:47) coo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/coo-agent.md`
-- [ ] cpo-agent: Действие (29.12, 23:55) cpo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/coo-agent.md`
+- [ ] cpo-agent: Действие (30.12, 04:47) cpo-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/cpo-agent.md`
-- [ ] cro-agent: Действие (29.12, 23:55) cro-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/cpo-agent.md`
+- [ ] cro-agent: Действие (30.12, 04:47) cro-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/cro-agent.md`
-- [ ] cto-agent: Действие (29.12, 23:55) cto-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/cro-agent.md`
+- [ ] cto-agent: Действие (30.12, 04:47) cto-agent: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/cto-agent.md`
-- [ ] cycle-metric: Действие (29.12, 23:55) cycle-metric: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/cto-agent.md`
+- [ ] cycle-metric: Действие (30.12, 04:47) cycle-metric: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/cycle-metric.md`
-- [ ] decision-office: Действие (29.12, 23:55) decision-office: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/cycle-metric.md`
+- [ ] decision-office: Действие (30.12, 04:47) decision-office: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/decision-office.md`
-- [ ] legal-links: Действие (29.12, 23:55) legal-links: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/decision-office.md`
+- [ ] legal-links: Действие (30.12, 04:47) legal-links: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/legal-links.md`
-- [ ] release-gate: Действие (29.12, 23:55) release-gate: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/legal-links.md`
+- [ ] release-gate: Действие (30.12, 04:47) release-gate: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/release-gate.md`
-- [ ] security-text-guard: Действие (29.12, 23:55) security-text-guard: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/release-gate.md`
+- [ ] security-text-guard: Действие (30.12, 04:47) security-text-guard: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/security-text-guard.md`
-- [ ] stub-hunter: Действие (29.12, 23:55) stub-hunter: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
+  - файл: `ai/work/2026-12-30/executive/security-text-guard.md`
+- [ ] stub-hunter: Действие (30.12, 04:47) stub-hunter: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.
   - срок: следующий цикл (executive)
-  - файл: `ai/work/2026-12-29/executive/stub-hunter.md`
+  - файл: `ai/work/2026-12-30/executive/stub-hunter.md`

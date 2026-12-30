@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 169
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/dev/PROMPT.md`
 - `ai/memory/project-context-cache.md`
 - `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage.md`
-- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-26/operations/project-management-agent.md`
-- `ai/work/2026-12-27/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/post-launch/agents.md`
-- `plans/from-buffy/sura-video-spec.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/executive/cmo-agent.md`
+- `ai/work/2026-12-26/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/sales/account-executive-agent.md`
+- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/post-launch/examples/README.md`
+- `runtime/companyos/memory/filestore.py`
 
 ## Замечания
 - нет

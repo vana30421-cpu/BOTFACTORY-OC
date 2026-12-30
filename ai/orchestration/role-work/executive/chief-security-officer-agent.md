@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 300
+- Проверено строк: 717
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/devops/README.md`
 - `ai/memory/request-ledger.schema.json`
 - `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/data/data-governance-agent.md`
-- `ai/work/2026-12-25/executive/coo-agent.md`
-- `ai/work/2026-12-26/ops/cost-watch-agent.md`
-- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-29/ai-engineering/dialog-designer-w249799.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `rules/BUFFY-EGOR.md`
+- `ai/work/2026-12-24/design/README.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/maintenance.md`
+- `runtime/companyos/models.py`
 
 ## Замечания
 - нет

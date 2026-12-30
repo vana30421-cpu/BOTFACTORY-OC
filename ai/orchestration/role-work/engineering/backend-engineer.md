@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/engineering/backend-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 164
+- Проверено строк: 147
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249792.md`
-- `ai/memory/growth/speed-audit.json`
+- `ai/memory/growth/speed-history.json`
 - `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-24/customer-success/README.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/product/customer-journey-agent.md`
-- `ai/work/2026-12-28/security/penetration-testing-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/operations/agents.md`
-- `plans/from-buffy/creator-improvements.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-25/engineering/database-engineer.md`
+- `ai/work/2026-12-26/legal/README.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ai-architect-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/operations/review-process.md`
+- `plans/from-buffy/quiet-mode.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- ai/memory/growth/speed-history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/backend-engineer

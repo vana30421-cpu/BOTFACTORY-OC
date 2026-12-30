@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
 - Проверено файлов: 11
-- Проверено строк: 497
+- Проверено строк: 135
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/support-agent.md`
-- `ai/memory/growth/2026-12-21.md`
+- `ai/agents/customer-success/ticket-triage-w249725.md`
+- `ai/memory/growth/2026-12-22-postmortem.md`
 - `ai/work/2026-12-22/operations/project-management-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-25/devops/site-reliability-agent.md`
-- `ai/work/2026-12-26/growth/README.md`
-- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-28/research/market-research-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `handbook/templates/documents/status-report.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-25/documentation/README.md`
+- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-27/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-28/security/penetration-testing-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
+- `plans/from-buffy/full-bot-audit.md`
 
 ## Замечания
 - нет

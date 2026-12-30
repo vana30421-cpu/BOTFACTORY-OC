@@ -2,27 +2,26 @@
 
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 12
-- Проверено строк: 191
-- Найдено замечаний: 1
+- Проверено файлов: 11
+- Проверено строк: 112
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester-w249743.md`
-- `ai/memory/decisions/2026-12-21.md`
+- `ai/agents/customer-success/feedback-digester-w249799.md`
+- `ai/memory/decisions/2026-12-28.md`
 - `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `ai/work/2026-12-23/security/security-architect-agent.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-27/marketing/README.md`
-- `ai/work/2026-12-28/product/earnings-report-worker.md`
-- `ai/work/2026-12-29/research/problem-discovery-agent.md`
-- `handbook/departments/legal/quality-gates.md`
-- `handbook/templates/department-template/standards.md`
-- `tools/marketing-daily.cjs`
+- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-25/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-26/executive/cpo-agent.md`
+- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-29/security/security-gate-agent.md`
+- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
+- `handbook/templates/documents/one-pager.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: design/miniapp-creator-agent

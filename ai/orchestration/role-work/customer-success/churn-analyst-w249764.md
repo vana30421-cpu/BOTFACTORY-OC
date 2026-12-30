@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 8
 - Проверено файлов: 12
-- Проверено строк: 202
+- Проверено строк: 138
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-evaluation-agent.md`
-- `ai/audits/2026-12-18-day-smart-pick.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-26/data/data-scientist-agent.md`
-- `ai/work/2026-12-27/engineering/qa-engineer.md`
-- `ai/work/2026-12-28/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-29/operations/README.md`
-- `handbook/departments/hr/README.md`
-- `handbook/departments/strategy/standards.md`
-- `tasks/active/AUTO-hr.md`
+- `ai/agents/ai-engineering/cost-watcher-w249755.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/ops/README.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/design/interaction-designer-agent.md`
+- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-28/hr/performance-growth-agent.md`
+- `ai/work/2026-12-29/ops/README.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/governance/failure-handling.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
 - нет

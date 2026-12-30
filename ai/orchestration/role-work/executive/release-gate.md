@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
 - Проверено файлов: 11
-- Проверено строк: 423
+- Проверено строк: 361
 - Найдено замечаний: 1
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/devops/release-gate-agent.md`
 - `ai/orchestration/ai-modes.config.json`
 - `ai/work/2026-12-22/research/README.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/executive/stub-hunter.md`
-- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-27/security/penetration-testing-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `runtime/companyos/memory/filestore.py`
+- `ai/work/2026-12-24/design/ux-research-agent.md`
+- `ai/work/2026-12-25/finance/financial-planning-agent.md`
+- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `runtime/companyos/orchestration/planner.py`
 
 ## Замечания
 - ai/orchestration/ai-modes.config.json: нет перевода строки в конце

@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 131
+- Проверено строк: 275
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/documentation/README.md`
 - `ai/orchestration/creator2-base.md`
 - `ai/work/2026-12-22/sales/account-executive-agent.md`
-- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-25/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249764.md`
-- `handbook/departments/customer-success/workflows.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/work/2026-12-24/devops/button-smoke-agent.md`
+- `ai/work/2026-12-25/hardware/README.md`
+- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
+- `handbook/departments/data/organization.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `runtime/companyos/orchestration/synthesizer.py`
 
 ## Замечания
 - нет

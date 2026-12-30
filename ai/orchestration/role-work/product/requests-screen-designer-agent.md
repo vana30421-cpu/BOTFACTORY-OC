@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 11
-- Проверено строк: 173
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/compliance-agent.md`
-- `ai/rules/rabotat-parallelno-vsegda.md`
+- `ai/rules/push-posle-rebase.md`
 - `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-28/customer-success/support-agent.md`
-- `ai/work/2026-12-29/dev/backup-verifier-agent.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `starter-kits/ai-startup/README.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/research/README.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-29/devops/miniapp-script-check-agent.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/research/principles.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
 - нет

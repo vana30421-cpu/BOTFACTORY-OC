@@ -1,10 +1,10 @@
 {
- "at": "2026-12-29T23:55+03:00",
+ "at": "2026-12-30T04:47+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 2,
+ "found": 1,
  "files_changed": 23,
  "tasks": [
   {
@@ -84,7 +84,7 @@
    "owner": "executive/chief-people-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-people-officer-agent.md"
   },
   {

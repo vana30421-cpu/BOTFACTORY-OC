@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 195
+- Проверено строк: 182
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-27/devops/speed-agent.md`
-- `ai/work/2026-12-28/executive/coo-agent.md`
-- `ai/work/2026-12-29/hr/culture-agent.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `starter-kits/saas/README.md`
+- `.github/workflows/velocity-15min.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/dev/README.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-27/engineering/README.md`
+- `ai/work/2026-12-28/executive/stub-hunter.md`
+- `ai/work/2026-12-29/legal/compliance-agent.md`
+- `handbook/departments/hardware/roles.md`
+- `handbook/departments/strategy/principles.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

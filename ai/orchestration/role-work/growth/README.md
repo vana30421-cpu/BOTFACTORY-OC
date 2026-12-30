@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/growth/README.md`
 - Строк в роли: 5
 - Проверено файлов: 11
-- Проверено строк: 282
+- Проверено строк: 468
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/engineering/PROMPT.md`
 - `ai/orchestration/execution-lifecycle.md`
 - `ai/work/2026-12-22/security/README.md`
-- `ai/work/2026-12-24/devops/cron-ops-agent.md`
-- `ai/work/2026-12-25/hardware/README.md`
-- `ai/work/2026-12-26/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-28/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-29/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `runtime/companyos/orchestration/aggregator.py`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/post-launch/playbooks/security-breach.md`
+- `runtime/companyos/providers/mock.py`
 
 ## Замечания
 - нет

@@ -1,11 +1,11 @@
 # Отчёт департамента executive
 
-- Время (МСК): 2026-12-29 23:55
+- Время (МСК): 2026-12-30 04:47
 - Роль-файлов: 23
 - Ролей OK: 23/23
 - Проверено файлов: 253
-- Проверено строк: 5612
-- Замечаний: 2
+- Проверено строк: 7366
+- Замечаний: 1
 - Артефактов ролей: 23
 
 ## Роли
@@ -18,7 +18,7 @@
 - chief-designer-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/chief-designer-agent.md`
 - chief-legal-officer-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/chief-legal-officer-agent.md`
 - chief-of-staff-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/chief-of-staff-agent.md`
-- chief-people-officer-agent: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/executive/chief-people-officer-agent.md`
+- chief-people-officer-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/chief-people-officer-agent.md`
 - chief-scientist-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/chief-scientist-agent.md`
 - chief-security-officer-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/chief-security-officer-agent.md`
 - cmo-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/cmo-agent.md`
@@ -34,4 +34,4 @@
 - stub-hunter: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/executive/stub-hunter.md`
 
 ## Итог цикла
-Департамент executive: отработало ролей 23/23, проверено файлов 253, замечаний 2.
+Департамент executive: отработало ролей 23/23, проверено файлов 253, замечаний 1.

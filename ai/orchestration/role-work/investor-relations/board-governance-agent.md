@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 11
-- Проверено строк: 510
+- Проверено строк: 541
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/engineering/webhook-integrations-agent.md`
 - `ai/orchestration/workers-roster.md`
 - `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-25/legal/ip-patent-agent.md`
-- `ai/work/2026-12-26/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-28/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder-w249768.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/release-management.md`
-- `runtime/companyos/registry/__init__.py`
+- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-26/research/market-research-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249755.md`
+- `handbook/departments/design/interaction-design.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `runtime/tests/test_ai_mode_state.py`
 
 ## Замечания
 - нет

@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 11
-- Проверено строк: 130
+- Проверено строк: 122
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/subscriptions-every-cycle.md`
+- `ai/rules/speed-x3-cloud.md`
 - `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/operations/process-optimization-agent.md`
-- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-29/documentation/technical-writer-agent.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/research/standards.md`
-- `starter-kits/developer-tools/workflows.md`
+- `ai/work/2026-12-24/operations/self-improvement-agent.md`
+- `ai/work/2026-12-25/strategy/fundraising-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner.md`
+- `ai/work/2026-12-28/dev/README.md`
+- `ai/work/2026-12-29/engineering/database-engineer.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/sales/decision-frameworks.md`
+- `starter-kits/embedded/standards.md`
 
 ## Замечания
 - нет

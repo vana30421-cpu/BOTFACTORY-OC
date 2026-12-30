@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249743.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 178
+- Проверено строк: 349
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249795.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-28/hr/culture-agent.md`
-- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
-- `handbook/departments/hr/examples/scorecard-example.md`
-- `handbook/governance/README.md`
-- `tasks/active/AUTO-product.md`
+- `ai/agents/ai-engineering/cost-watcher-w249803.md`
+- `ai/audits/2026-12-18-night-batch4.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-26/dev/README.md`
+- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-28/legal/compliance-agent.md`
+- `ai/work/2026-12-29/post-launch/casino-stub-remover.md`
+- `handbook/departments/hr/templates/README.md`
+- `handbook/guides/company-building-guide.md`
+- `tasks/active/T-010-casino-28-1to1.md`
 
 ## Замечания
 - нет

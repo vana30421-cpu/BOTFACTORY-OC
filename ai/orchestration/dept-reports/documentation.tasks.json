@@ -1,10 +1,10 @@
 {
- "at": "2026-12-29T23:55+03:00",
+ "at": "2026-12-30T04:47+03:00",
  "department": "documentation",
  "ok": true,
  "roles": 5,
  "roles_ok": 5,
- "found": 1,
+ "found": 2,
  "files_changed": 5,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "documentation/knowledge-base-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/documentation/knowledge-base-agent.md"
   },
   {

@@ -1,19 +1,19 @@
 # Отчёт департамента documentation
 
-- Время (МСК): 2026-12-29 23:55
+- Время (МСК): 2026-12-30 04:47
 - Роль-файлов: 5
 - Ролей OK: 5/5
 - Проверено файлов: 55
-- Проверено строк: 2220
-- Замечаний: 1
+- Проверено строк: 793
+- Замечаний: 2
 - Артефактов ролей: 5
 
 ## Роли
 - PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/documentation/PROMPT.md`
 - README: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/documentation/README.md`
 - api-documentation-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/documentation/api-documentation-agent.md`
-- knowledge-base-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/documentation/knowledge-base-agent.md`
+- knowledge-base-agent: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/documentation/knowledge-base-agent.md`
 - technical-writer-agent: OK, файлов 11, замечаний 1 — `ai/orchestration/role-work/documentation/technical-writer-agent.md`
 
 ## Итог цикла
-Департамент documentation: отработало ролей 5/5, проверено файлов 55, замечаний 1.
+Департамент documentation: отработало ролей 5/5, проверено файлов 55, замечаний 2.

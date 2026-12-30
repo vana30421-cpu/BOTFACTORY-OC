@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/data/data-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 12
-- Проверено строк: 209
+- Проверено строк: 123
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249722.md`
-- `ai/memory/brain/journal.md`
+- `ai/agents/customer-success/churn-analyst-w249749.md`
+- `ai/memory/brain/mistakes.md`
 - `ai/work/2026-12-22/growth/README.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-26/engineering/software-architect.md`
-- `ai/work/2026-12-27/investor-relations/README.md`
-- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-29/qa/screen-smoke-agent.md`
-- `handbook/departments/legal/checklists/contract-review-checklist.md`
-- `handbook/templates/department-template/metrics.md`
-- `tools/deploy-staging.sh`
+- `ai/work/2026-12-23/sales/account-executive-agent.md`
+- `ai/work/2026-12-25/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-26/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-29/sales/README.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/templates/documents/README.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

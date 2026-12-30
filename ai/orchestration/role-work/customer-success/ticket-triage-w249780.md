@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249780.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 108
-- Найдено замечаний: 0
+- Проверено строк: 150
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/prompt-optimizer.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/qa/full-suite-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner.md`
-- `ai/work/2026-12-26/engineering/api-architect.md`
-- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-28/operations/vendor-management-agent.md`
-- `ai/work/2026-12-29/product/mvp-planning-agent.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/playbooks/pitching-to-investors.md`
-- `tools/check-casino-texts.cjs`
+- `ai/memory/ai-task-queue.template.json`
+- `ai/work/2026-12-22/executive/cto-agent.md`
+- `ai/work/2026-12-23/qa/health-verifier-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-26/engineering/database-engineer.md`
+- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-29/qa/health-verifier-agent.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/templates/department-template/metrics.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage-w249780

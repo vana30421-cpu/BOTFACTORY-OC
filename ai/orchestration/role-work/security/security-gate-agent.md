@@ -3,22 +3,22 @@
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 11
-- Проверено строк: 212
+- Проверено строк: 125
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/rules/wake-turn-limity.md`
+- `ai/rules/verify-before-report.md`
 - `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-28/devops/data-restore-agent.md`
-- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
-- `handbook/departments/engineering/performance-standards.md`
-- `handbook/departments/sales/methodology.md`
-- `starter-kits/embedded/workflows.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-29/executive/chief-designer-agent.md`
+- `handbook/departments/engineering/technical-debt-policy.md`
+- `handbook/departments/sales/templates/README.md`
+- `starter-kits/gaming/standards.md`
 
 ## Замечания
 - нет

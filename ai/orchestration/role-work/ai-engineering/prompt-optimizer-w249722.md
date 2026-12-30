@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 9
 - Проверено файлов: 12
-- Проверено строк: 210
+- Проверено строк: 240
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/dev/README.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-27/devops/site-reliability-agent.md`
-- `ai/work/2026-12-28/executive/cmo-agent.md`
-- `ai/work/2026-12-29/hr/README.md`
-- `handbook/departments/hardware/automation.md`
-- `handbook/departments/strategy/business-model.md`
-- `starter-kits/robotics/workflows.md`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-24/security/penetration-testing-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-28/executive/security-text-guard.md`
+- `ai/work/2026-12-29/legal/README.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/departments/strategy/playbooks.md`
+- `tasks/active/AUTO-executive.md`
 
 ## Замечания
 - нет

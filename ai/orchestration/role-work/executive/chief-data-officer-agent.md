@@ -3,7 +3,7 @@
 - Файл роли: `ai/agents/executive/chief-data-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 11
-- Проверено строк: 199
+- Проверено строк: 132
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,14 +11,14 @@
 - `ai/agents/design/widget-watermark-qa-agent.md`
 - `ai/memory/metrics/README.md`
 - `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-25/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-26/operations/process-optimization-agent.md`
-- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/post-launch/README.md`
-- `plans/from-buffy/sura-video-spec-2.md`
+- `ai/work/2026-12-24/customer-success/vip-care.md`
+- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-26/ops/cost-watch-agent.md`
+- `ai/work/2026-12-27/sales/README.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `runtime/companyos/memory/__init__.py`
 
 ## Замечания
 - нет
