@@ -1,0 +1,34 @@
+name: probe live 2
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Auto-verify all kanopy "doing" tasks
+        env:
+          KANOPY_URL: ${{ secrets.KANOPY_URL }}
+          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
+          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
+          TG_WEB_STATE: ${{ secrets.TG_WEB_STATE }}
+        run: |
+          npm init -y >/dev/null 2>&1 || true
+          npm i playwright@1.49.1 --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          python3 tools/actions_live_close.py
+
+      - name: Commit report
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY actions verify"
+          git add plans/actions-live-report.json || true
+          git diff --cached --quiet || git commit -m "live-check report"
+          git push || true
