@@ -29,7 +29,7 @@ jobs:
           LABELS: "Мой кабинет,Мой профиль"
           TASK_IDS: "auto"
         run: |
-          git clone --depth 1 https://x-access-token:$TOKEN@github.com/vana30421-cpu/botfactory.git /tmp/bf 2>/dev/null || true
+          for i in 1 2 3; do git clone --depth 1 https://x-access-token:$TOKEN@github.com/vana30421-cpu/botfactory.git /tmp/bf && break; sleep 5; done
           export TG_WEB_STATE_FILE=/tmp/bf/secrets/tg_web_state.json
           npm init -y >/dev/null 2>&1 || true
           npm i playwright@1.49.1 --no-audit --no-fund
