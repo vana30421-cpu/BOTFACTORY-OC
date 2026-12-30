@@ -1,0 +1,202 @@
+{
+ "date": "2026-12-30T21:05",
+ "seconds": 70.3,
+ "tasks": 28,
+ "errors": 13,
+ "done": [
+  {
+   "id": 107,
+   "gw": "apisfreellm",
+   "sec": 8.1
+  },
+  {
+   "id": 88,
+   "gw": "pollinations",
+   "sec": 11.4
+  },
+  {
+   "id": 85,
+   "gw": "apisfreellm",
+   "sec": 12.6
+  },
+  {
+   "id": 92,
+   "gw": "kilo",
+   "sec": 13.3
+  },
+  {
+   "id": 91,
+   "gw": "kilo",
+   "sec": 14.6
+  },
+  {
+   "id": 500,
+   "gw": "apisfreellm",
+   "sec": 14.7
+  },
+  {
+   "id": 75,
+   "gw": "kilo",
+   "sec": 15.1
+  },
+  {
+   "id": 503,
+   "gw": "apisfreellm",
+   "sec": 25.5
+  },
+  {
+   "id": 531,
+   "gw": "kilo",
+   "sec": 27.1
+  },
+  {
+   "id": 532,
+   "gw": "kilo",
+   "sec": 30.7
+  },
+  {
+   "id": 535,
+   "gw": "apisfreellm",
+   "sec": 32.8
+  },
+  {
+   "id": 505,
+   "gw": "apisfreellm",
+   "sec": 33.1
+  },
+  {
+   "id": 538,
+   "gw": "kilo",
+   "sec": 35.2
+  },
+  {
+   "id": 536,
+   "gw": "kilo",
+   "sec": 39.4
+  },
+  {
+   "id": 542,
+   "gw": "apisfreellm",
+   "sec": 39.9
+  },
+  {
+   "id": 540,
+   "gw": "kilo",
+   "sec": 40.8
+  },
+  {
+   "id": 543,
+   "gw": "apisfreellm",
+   "sec": 41.6
+  },
+  {
+   "id": 541,
+   "gw": "kilo",
+   "sec": 45.7
+  },
+  {
+   "id": 544,
+   "gw": "apisfreellm",
+   "sec": 47.5
+  },
+  {
+   "id": 549,
+   "gw": "apisfreellm",
+   "sec": 50.1
+  },
+  {
+   "id": 546,
+   "gw": "kilo",
+   "sec": 54.1
+  },
+  {
+   "id": 547,
+   "gw": "kilo",
+   "sec": 54.7
+  },
+  {
+   "id": 552,
+   "gw": "apisfreellm",
+   "sec": 58.1
+  },
+  {
+   "id": 551,
+   "gw": "apisfreellm",
+   "sec": 60.3
+  },
+  {
+   "id": 559,
+   "gw": "apisfreellm",
+   "sec": 63.9
+  },
+  {
+   "id": 558,
+   "gw": "kilo",
+   "sec": 68.8
+  },
+  {
+   "id": 562,
+   "gw": "apisfreellm",
+   "sec": 70.0
+  },
+  {
+   "id": 561,
+   "gw": "apisfreellm",
+   "sec": 70.3
+  }
+ ],
+ "fails": [
+  {
+   "id": 501,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 504,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 506,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 508,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 534,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 533,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 545,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 550,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 553,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 554,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 555,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 556,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  },
+  {
+   "id": 557,
+   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
+  }
+ ]
+}
