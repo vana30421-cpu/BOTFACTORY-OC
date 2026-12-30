@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-30T21:05:05+03:00",
- "cycle": "2026-12-30T210505",
+ "updated_at": "2026-12-31T02:35:59+03:00",
+ "cycle": "2026-12-31T023559",
  "registry": {
   "departments": 25,
-  "roles": 254
+  "roles": 256
  },
  "totals": {
-  "planned": 76,
-  "done": 91,
-  "qa_pass": 91,
+  "planned": 24,
+  "done": 39,
+  "qa_pass": 39,
   "returned": 0,
   "blocked": 1,
-  "depts_worked": 24,
-  "roles_worked": 70,
+  "depts_worked": 23,
+  "roles_worked": 23,
   "parallel": 8,
-  "skipped_dups": 466
+  "skipped_dups": 518
  },
  "worked_departments": [
   "ai-engineering",
@@ -37,59 +37,12 @@
   "post-launch",
   "product",
   "qa",
-  "research",
   "sales",
   "security",
   "strategy"
  ],
  "worked_roles": [
   "ai-engineering/ai-architect-agent",
-  "ai-engineering/ai-evaluation-agent",
-  "ai-engineering/cost-watcher",
-  "ai-engineering/cost-watcher-w249755",
-  "ai-engineering/cost-watcher-w249757",
-  "ai-engineering/cost-watcher-w249760",
-  "ai-engineering/cost-watcher-w249766",
-  "ai-engineering/cost-watcher-w249783",
-  "ai-engineering/cost-watcher-w249787",
-  "ai-engineering/cost-watcher-w249795",
-  "ai-engineering/cost-watcher-w249803",
-  "ai-engineering/cost-watcher-w249809",
-  "ai-engineering/cost-watcher-w249813",
-  "ai-engineering/data-labeler",
-  "ai-engineering/data-labeler-w249745",
-  "ai-engineering/data-labeler-w249752",
-  "ai-engineering/data-labeler-w249776",
-  "ai-engineering/data-labeler-w249792",
-  "ai-engineering/dialog-designer",
-  "ai-engineering/dialog-designer-w249743",
-  "ai-engineering/dialog-designer-w249799",
-  "ai-engineering/eval-runner",
-  "ai-engineering/eval-runner-w249768",
-  "ai-engineering/llm-engineer-agent",
-  "ai-engineering/ml-engineer-agent",
-  "ai-engineering/model-router",
-  "ai-engineering/model-router-w249725",
-  "ai-engineering/model-router-w249731",
-  "ai-engineering/model-router-w249769",
-  "ai-engineering/model-router-w249780",
-  "ai-engineering/model-router-w249787",
-  "ai-engineering/model-router-w249805",
-  "ai-engineering/prompt-optimizer",
-  "ai-engineering/prompt-optimizer-w249721",
-  "ai-engineering/prompt-optimizer-w249722",
-  "ai-engineering/prompt-optimizer-w249749",
-  "ai-engineering/prompt-optimizer-w249764",
-  "ai-engineering/prompt-optimizer-w249779",
-  "ai-engineering/rag-builder",
-  "ai-engineering/rag-builder-w249734",
-  "ai-engineering/rag-builder-w249741",
-  "ai-engineering/rag-builder-w249773",
-  "ai-engineering/safety-tester",
-  "ai-engineering/safety-tester-w249722",
-  "ai-engineering/safety-tester-w249729",
-  "ai-engineering/safety-tester-w249737",
-  "ai-engineering/safety-tester-w249740",
   "customer-success/churn-analyst-w249721",
   "data/analytics-engineer-agent",
   "design/accessibility-agent",
@@ -108,8 +61,7 @@
   "ops/cost-watch-agent",
   "post-launch/api-compatibility-agent",
   "product/customer-journey-agent",
-  "qa/earn-screens-qa-agent",
-  "research/competitor-analysis-agent",
+  "qa/callback-live-checker-agent",
   "sales/account-executive-agent",
   "security/compliance-privacy-agent",
   "strategy/business-model-pricing-agent"
@@ -10889,1014 +10841,928 @@
    "result_artifacts": [
     "state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md"
    ]
+  },
+  {
+   "assignment_id": "A-023559-001",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "20ab88ea36b827f0",
+   "task": "Действие (31.12, 01:41) api-documentation-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation; срок: следующий цикл; проверка: документ доступен в репозитории.",
+   "source": "tasks/active/AUTO-documentation.md",
+   "department": "documentation",
+   "role": "api-documentation-agent",
+   "priority": "P0",
+   "steps": [
+    "Действие (31.12, 01:41) api-documentation-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation",
+    "срок: следующий цикл проверка: документ доступен в репозитории."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-001-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-002",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "513667b6edc28e85",
+   "task": "Действие (31.12, 01:41) compliance-privacy-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.",
+   "source": "tasks/active/AUTO-security.md",
+   "department": "security",
+   "role": "compliance-privacy-agent",
+   "priority": "P0",
+   "steps": [
+    "Действие (31.12, 01:41) compliance-privacy-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security срок: следующий цикл",
+    "проверка: риск закрыт или задача с файлом."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-002-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-002-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-003",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "c2fb0f0f4ab7fb3f",
+   "task": "Действие (31.12, 01:41) button-smoke-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops; срок: следующий цикл; проверка: /health и лог деплоя.",
+   "source": "tasks/active/AUTO-devops.md",
+   "department": "devops",
+   "role": "button-smoke-agent",
+   "priority": "P1",
+   "steps": [
+    "Действие (31.12, 01:41) button-smoke-agent: облако, деплой, аптайм. Результат: команда деплоя/мониторинга и порог алерта. Проверка: владелец: devops срок: следующий цикл",
+    "проверка: /health и лог деплоя."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-003-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-003-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-004",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "03a5d5e32ebd3b3f",
+   "task": "MAIN-20: Действие (31.12, 01:41) MAIN-20: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive; срок: следующий цикл; проверка: запись в decisions/.",
+   "source": "tasks/active/AUTO-executive.md",
+   "department": "executive",
+   "role": "MAIN-20",
+   "priority": "P1",
+   "steps": [
+    "MAIN-20: Действие (31.12, 01:41) MAIN-20: решения CEO и контроль качества. Результат: решение по приоритету и брак в работу. Проверка: владелец: executive срок: следующий цикл",
+    "проверка: запись в decisions/."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-004-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-004-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-005",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "34b98149f76e9f7c",
+   "task": "Расчёт (31.12, 01:41): доход с заданий 0 ₽ (сессий нет), балансы MGRAM 140,78 ₽, PiarFlow 57,39 ₽, Trafsly 38,04 ₽. Вывод: включить сессии @Exchange_BotFactoryBot, иначе доход 0. Срок: 23.12 10:00 МСК.",
+   "source": "tasks/active/AUTO-finance.md",
+   "department": "finance",
+   "role": "accounting-agent",
+   "priority": "P1",
+   "steps": [
+    "Расчёт (31.12, 01:41): доход с заданий 0 ₽ (сессий нет), балансы MGRAM 140,78 ₽, PiarFlow 57,39 ₽, Trafsly 38,04 ₽. Вывод: включить сессии @Exchange_BotFactoryBot, иначе доход 0.",
+    "Срок: 23.12 10:00 МСК."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-005-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-006",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "5b3d1008cec96032",
+   "task": "Действие (31.12, 01:41) ai-architect-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering; срок: следующий цикл; проверка: новая роль в ai/agents и работа в role-work.",
+   "source": "tasks/active/AUTO-ai-engineering.md",
+   "department": "ai-engineering",
+   "role": "ai-architect-agent",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12, 01:41) ai-architect-agent: новые ИИ-работники и улучшение старых. Результат: opисание новой роли + тест-кейс для неё. Проверка: владелец: ai-engineering",
+    "срок: следующий цикл проверка: новая роль в ai/agents и работа в role-work."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-007",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "37736a87de4e4277",
+   "task": "Экран (31.12): «Заработок»: таблица Показатель/Значение без дублей. Действие accessibility-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК.",
+   "source": "tasks/active/AUTO-design.md",
+   "department": "design",
+   "role": "accessibility-agent",
+   "priority": "P2",
+   "steps": [
+    "Экран (31.12): «Заработок»: таблица Показатель/Значение без дублей. Действие accessibility-agent: правка текстов и кнопок, скриншот в staging. Срок: 23.12 06:00 МСК."
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-007-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-008",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "cd36f1ff9fe12d89",
+   "task": "Задача разработки (31.12): починить зачёт рекламы @Exchange_BotFactoryBot в Telegram Web. Действие backup-verifier-agent: правка в botfactory + зелёный тест. Срок: 23.12 06:00 МСК.",
+   "source": "tasks/active/AUTO-dev.md",
+   "department": "dev",
+   "role": "backup-verifier-agent",
+   "priority": "P2",
+   "steps": [
+    "Задача разработки (31.12): починить зачёт рекламы @Exchange_BotFactoryBot в Telegram Web. Действие backup-verifier-agent: правка в botfactory + зелёный тест. Срок: 23.12 06:00 МСК."
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-008-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-009",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "ae76f0cb86403b9c",
+   "task": "Действие (31.12, 01:41) api-compatibility-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch; срок: следующий цикл; проверка: запись в support/.",
+   "source": "tasks/active/AUTO-post-launch.md",
+   "department": "post-launch",
+   "role": "api-compatibility-agent",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12, 01:41) api-compatibility-agent: поддержка после запуска. Результат: ответ пользователю/баг-репорт. Проверка: владелец: post-launch срок: следующий цикл",
+    "проверка: запись в support/."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-009-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-009-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-010",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "92dadcc346172abb",
+   "task": "Фича (31.12): автозапуск заданий @Exchange_BotFactoryBot по расписанию. Действие customer-journey-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК.",
+   "source": "tasks/active/AUTO-product.md",
+   "department": "product",
+   "role": "customer-journey-agent",
+   "priority": "P2",
+   "steps": [
+    "Фича (31.12): автозапуск заданий @Exchange_BotFactoryBot по расписанию. Действие customer-journey-agent: критерий готовности, проверка нажатиями в staging. Срок: 23.12 06:00 МСК."
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-011",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "c7f8ada592baa352",
+   "task": "Тест-кейс (31.12): казино #28: ставка 10 очков, спин, баланс меняется по правилам. Действие callback-live-checker-agent: выполнить и записать результат. Срок: следующий цикл.",
+   "source": "tasks/active/AUTO-qa.md",
+   "department": "qa",
+   "role": "callback-live-checker-agent",
+   "priority": "P2",
+   "steps": [
+    "Тест-кейс (31.12): казино #28: ставка 10 очков, спин, баланс меняется по правилам. Действие callback-live-checker-agent: выполнить и записать результат. Срок: следующий цикл."
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-011-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-012",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "483c3aa101f23aab",
+   "task": "Действие (31.12, 01:41) churn-analyst-w249721: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success; срок: следующий цикл; проверка: запись в FAQ и шаг в onboarding.",
+   "source": "tasks/active/AUTO-customer-success.md",
+   "department": "customer-success",
+   "role": "churn-analyst-w249721",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) churn-analyst-w249721: онбординг, отток, частые вопросы клиентов. Результат: ответ в базу FAQ + шаг онбординга. Проверка: владелец: customer-success",
+    "срок: следующий цикл проверка: запись в FAQ и шаг в onboarding."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-012-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-012-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-013",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "28b3273f8f9498b9",
+   "task": "Действие (31.12, 01:41) analytics-engineer-agent: данные для всех департаментов. Результат: срез метрик + вывод для департамента. Проверка: владелец: data; срок: следующий цикл; проверка: цифры в data-digest.md.",
+   "source": "tasks/active/AUTO-data.md",
+   "department": "data",
+   "role": "analytics-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) analytics-engineer-agent: данные для всех департаментов. Результат: срез метрик + вывод для департамента. Проверка: владелец: data срок: следующий цикл",
+    "проверка: цифры в data-digest.md."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-013-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-013-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-014",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "6540176bc8803782",
+   "task": "Действие (31.12, 01:41) api-architect: архитектура и качество кода. Результат: разбор узкого места + предложение. Проверка: владелец: engineering; срок: следующий цикл; проверка: задача с файлом и строкой.",
+   "source": "tasks/active/AUTO-engineering.md",
+   "department": "engineering",
+   "role": "api-architect",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) api-architect: архитектура и качество кода. Результат: разбор узкого места + предложение. Проверка: владелец: engineering срок: следующий цикл",
+    "проверка: задача с файлом и строкой."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-014-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-014-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-015",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "7f5308fb29910fd6",
+   "task": "Действие (31.12, 01:41) electrical-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware; срок: следующий цикл; проверка: лог проверки.",
+   "source": "tasks/active/AUTO-hardware.md",
+   "department": "hardware",
+   "role": "electrical-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) electrical-engineer-agent: устройства и LTE. Результат: проверка/настройка устройства. Проверка: владелец: hardware срок: следующий цикл",
+    "проверка: лог проверки."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-015-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-015-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-016",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "ccda68ebc4e39c66",
+   "task": "Действие (31.12, 01:41) culture-agent: найм и роли. Результат: новая роль или правило работы. Проверка: владелец: hr; срок: следующий цикл; проверка: роль в ai/agents.",
+   "source": "tasks/active/AUTO-hr.md",
+   "department": "hr",
+   "role": "culture-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) culture-agent: найм и роли. Результат: новая роль или правило работы. Проверка: владелец: hr срок: следующий цикл проверка: роль в ai/agents."
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-017",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "bf333202048603a1",
+   "task": "Действие (31.12, 01:41) board-governance-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations; срок: следующий цикл; проверка: файл в ir/.",
+   "source": "tasks/active/AUTO-investor-relations.md",
+   "department": "investor-relations",
+   "role": "board-governance-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) board-governance-agent: материалы для инвесторов. Результат: абзац питча/метрики. Проверка: владелец: investor-relations срок: следующий цикл",
+    "проверка: файл в ir/."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-017-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-017-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-018",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "346ecfcb72050ec2",
+   "task": "Действие (31.12, 01:41) compliance-agent: документы и законность. Результат: пункт правил/оферты. Проверка: владелец: legal; срок: следующий цикл; проверка: файл в legal/.",
+   "source": "tasks/active/AUTO-legal.md",
+   "department": "legal",
+   "role": "compliance-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) compliance-agent: документы и законность. Результат: пункт правил/оферты. Проверка: владелец: legal срок: следующий цикл проверка: файл в legal/."
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-019",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "032f66927874e5bc",
+   "task": "Пост для @BotFactoryCRnew (31.12, 01:41):",
+   "source": "tasks/active/AUTO-marketing.md",
+   "department": "marketing",
+   "role": "brand-communications-agent",
+   "priority": "P3",
+   "steps": [
+    "Пост для @BotFactoryCRnew (31.12, 01:41):"
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "blocked",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "blocked_reason": "прод/канал @BotFactoryCRnew не трогаем"
+  },
+  {
+   "assignment_id": "A-023559-020",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "b57c350c0f45d2b2",
+   "task": "Действие (31.12, 01:41) ad-window-watchdog-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations; срок: следующий цикл; проверка: цифра до/после.",
+   "source": "tasks/active/AUTO-operations.md",
+   "department": "operations",
+   "role": "ad-window-watchdog-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) ad-window-watchdog-agent: процессы и задержки. Результат: устранённая задержка + замер. Проверка: владелец: operations срок: следующий цикл",
+    "проверка: цифра до/после."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-020-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-021",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "76b3f3c2e66bded9",
+   "task": "Действие (31.12, 01:41) cost-watch-agent: инфраструктура цикла. Результат: правка скрипта/воркфлоу. Проверка: владелец: ops; срок: следующий цикл; проверка: зелёный запуск Actions.",
+   "source": "tasks/active/AUTO-ops.md",
+   "department": "ops",
+   "role": "cost-watch-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12, 01:41) cost-watch-agent: инфраструктура цикла. Результат: правка скрипта/воркфлоу. Проверка: владелец: ops срок: следующий цикл проверка: зелёный запуск Actions."
+   ],
+   "deadline": "2026-12-31T02:38:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-021-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-022",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "17b39ad019b90b4c",
+   "task": "Оффер партнёру (31.12): «BotFACTORY Creator сам выполняет задания в Telegram и платит в рублях. Подключение за 2 минуты, отчёт в боте». Действие account-executive-agent: отправить 5 контактам, записать ответы. Срок: 23.12 14:00 МСК.",
+   "source": "tasks/active/AUTO-sales.md",
+   "department": "sales",
+   "role": "account-executive-agent",
+   "priority": "P3",
+   "steps": [
+    "Оффер партнёру (31.12): «BotFACTORY Creator сам выполняет задания в Telegram и платит в рублях. Подключение за 2 минуты, отчёт в боте».",
+    "Действие account-executive-agent: отправить 5 контактам, записать ответы. Срок: 23.12 14:00 МСК."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-022-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-023",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "48af8a10f770cfe6",
+   "task": "Действие (31.12, 01:41) earnings-tasks-hunter: рост пользователей и воронка. Результат: гипотеза роста + метрика. Проверка: владелец: growth; срок: следующий цикл; проверка: гипотеза в experiments.",
+   "source": "tasks/active/AUTO-growth.md",
+   "department": "growth",
+   "role": "earnings-tasks-hunter",
+   "priority": "P4",
+   "steps": [
+    "Действие (31.12, 01:41) earnings-tasks-hunter: рост пользователей и воронка. Результат: гипотеза роста + метрика. Проверка: владелец: growth срок: следующий цикл",
+    "проверка: гипотеза в experiments."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md"
+   ]
+  },
+  {
+   "assignment_id": "A-023559-024",
+   "cycle": "2026-12-31T023559",
+   "task_hash": "014c868b3d34db0e",
+   "task": "Действие (31.12, 01:41) business-model-pricing-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.",
+   "source": "tasks/active/AUTO-strategy.md",
+   "department": "strategy",
+   "role": "business-model-pricing-agent",
+   "priority": "P4",
+   "steps": [
+    "Действие (31.12, 01:41) business-model-pricing-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy срок: следующий цикл",
+    "проверка: запись в strategy/."
+   ],
+   "deadline": "2026-12-31T02:41:59+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T02:35:59+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md",
+    "state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md"
+   ]
   }
  ],
  "results": [
   {
-   "step_id": "A-210505-001-S1",
-   "task_hash": "b996f70b9ef3682a",
+   "step_id": "A-023559-001-S1",
+   "task_hash": "20ab88ea36b827f0",
    "dept": "documentation",
    "role": "api-documentation-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-001-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-001-S2",
-   "task_hash": "b996f70b9ef3682a",
+   "step_id": "A-023559-001-S2",
+   "task_hash": "20ab88ea36b827f0",
    "dept": "documentation",
    "role": "api-documentation-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-001-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-002-S1",
-   "task_hash": "b13c4fef2371391c",
+   "step_id": "A-023559-002-S1",
+   "task_hash": "513667b6edc28e85",
    "dept": "security",
    "role": "compliance-privacy-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-002-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-002-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-002-S2",
-   "task_hash": "b13c4fef2371391c",
+   "step_id": "A-023559-002-S2",
+   "task_hash": "513667b6edc28e85",
    "dept": "security",
    "role": "compliance-privacy-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-002-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-002-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-003-S1",
-   "task_hash": "9a0b4666379e8a08",
+   "step_id": "A-023559-003-S1",
+   "task_hash": "c2fb0f0f4ab7fb3f",
    "dept": "devops",
    "role": "button-smoke-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-003-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-003-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-003-S2",
-   "task_hash": "9a0b4666379e8a08",
+   "step_id": "A-023559-003-S2",
+   "task_hash": "c2fb0f0f4ab7fb3f",
    "dept": "devops",
    "role": "button-smoke-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-003-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-003-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-004-S1",
-   "task_hash": "780b9634d684016d",
+   "step_id": "A-023559-004-S1",
+   "task_hash": "03a5d5e32ebd3b3f",
    "dept": "executive",
    "role": "MAIN-20",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-004-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-004-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-004-S2",
-   "task_hash": "780b9634d684016d",
+   "step_id": "A-023559-004-S2",
+   "task_hash": "03a5d5e32ebd3b3f",
    "dept": "executive",
    "role": "MAIN-20",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-004-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-004-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-005-S1",
-   "task_hash": "6bbc929aec15686b",
+   "step_id": "A-023559-005-S1",
+   "task_hash": "34b98149f76e9f7c",
    "dept": "finance",
    "role": "accounting-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-005-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-005-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-005-S2",
-   "task_hash": "6bbc929aec15686b",
+   "step_id": "A-023559-005-S2",
+   "task_hash": "34b98149f76e9f7c",
    "dept": "finance",
    "role": "accounting-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-005-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-006-S1",
-   "task_hash": "07ec2d67cc23a38d",
+   "step_id": "A-023559-006-S1",
+   "task_hash": "5b3d1008cec96032",
    "dept": "ai-engineering",
    "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-006-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-006-S2",
-   "task_hash": "07ec2d67cc23a38d",
+   "step_id": "A-023559-006-S2",
+   "task_hash": "5b3d1008cec96032",
    "dept": "ai-engineering",
    "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-006-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-007-S1",
-   "task_hash": "325b7c978a77e22c",
+   "step_id": "A-023559-007-S1",
+   "task_hash": "37736a87de4e4277",
    "dept": "design",
    "role": "accessibility-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-007-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-007-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-008-S1",
-   "task_hash": "1b9a22e9d248c6ee",
+   "step_id": "A-023559-008-S1",
+   "task_hash": "cd36f1ff9fe12d89",
    "dept": "dev",
    "role": "backup-verifier-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-008-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-008-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-009-S1",
-   "task_hash": "a8894834ec698ddc",
+   "step_id": "A-023559-009-S1",
+   "task_hash": "ae76f0cb86403b9c",
    "dept": "post-launch",
    "role": "api-compatibility-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-009-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-009-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-009-S2",
-   "task_hash": "a8894834ec698ddc",
+   "step_id": "A-023559-009-S2",
+   "task_hash": "ae76f0cb86403b9c",
    "dept": "post-launch",
    "role": "api-compatibility-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-009-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-009-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-010-S1",
-   "task_hash": "3e1ba96decf6fba4",
+   "step_id": "A-023559-010-S1",
+   "task_hash": "92dadcc346172abb",
    "dept": "product",
    "role": "customer-journey-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-010-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-011-S1",
-   "task_hash": "ef796045b792a0b6",
+   "step_id": "A-023559-011-S1",
+   "task_hash": "c7f8ada592baa352",
+   "dept": "qa",
+   "role": "callback-live-checker-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-011-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
+  },
+  {
+   "step_id": "A-023559-012-S1",
+   "task_hash": "483c3aa101f23aab",
    "dept": "customer-success",
    "role": "churn-analyst-w249721",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-011-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-012-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-011-S2",
-   "task_hash": "ef796045b792a0b6",
+   "step_id": "A-023559-012-S2",
+   "task_hash": "483c3aa101f23aab",
    "dept": "customer-success",
    "role": "churn-analyst-w249721",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-011-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-012-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-012-S1",
-   "task_hash": "a5c82f8b37950e53",
+   "step_id": "A-023559-013-S1",
+   "task_hash": "28b3273f8f9498b9",
    "dept": "data",
    "role": "analytics-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-012-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-013-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-012-S2",
-   "task_hash": "a5c82f8b37950e53",
+   "step_id": "A-023559-013-S2",
+   "task_hash": "28b3273f8f9498b9",
    "dept": "data",
    "role": "analytics-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-012-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-013-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-013-S1",
-   "task_hash": "4a6cad44f5e1e872",
+   "step_id": "A-023559-014-S1",
+   "task_hash": "6540176bc8803782",
    "dept": "engineering",
    "role": "api-architect",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-013-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-014-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-013-S2",
-   "task_hash": "4a6cad44f5e1e872",
+   "step_id": "A-023559-014-S2",
+   "task_hash": "6540176bc8803782",
    "dept": "engineering",
    "role": "api-architect",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-013-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-014-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-014-S1",
-   "task_hash": "a6385e0e0446cd9e",
+   "step_id": "A-023559-015-S1",
+   "task_hash": "7f5308fb29910fd6",
    "dept": "hardware",
    "role": "electrical-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-014-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-015-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-014-S2",
-   "task_hash": "a6385e0e0446cd9e",
+   "step_id": "A-023559-015-S2",
+   "task_hash": "7f5308fb29910fd6",
    "dept": "hardware",
    "role": "electrical-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-015-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-015-S1",
-   "task_hash": "2a0e8bd371f79304",
+   "step_id": "A-023559-016-S1",
+   "task_hash": "ccda68ebc4e39c66",
    "dept": "hr",
    "role": "culture-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-015-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-016-S1",
-   "task_hash": "a7e774a2034ab3ec",
+   "step_id": "A-023559-017-S1",
+   "task_hash": "bf333202048603a1",
    "dept": "investor-relations",
    "role": "board-governance-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-016-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-017-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-016-S2",
-   "task_hash": "a7e774a2034ab3ec",
+   "step_id": "A-023559-017-S2",
+   "task_hash": "bf333202048603a1",
    "dept": "investor-relations",
    "role": "board-governance-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-016-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-017-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-017-S1",
-   "task_hash": "dbae722982f3bc57",
+   "step_id": "A-023559-018-S1",
+   "task_hash": "346ecfcb72050ec2",
    "dept": "legal",
    "role": "compliance-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-017-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-019-S1",
-   "task_hash": "60101289229dc219",
+   "step_id": "A-023559-020-S1",
+   "task_hash": "b57c350c0f45d2b2",
    "dept": "operations",
    "role": "ad-window-watchdog-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-019-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-019-S2",
-   "task_hash": "60101289229dc219",
+   "step_id": "A-023559-020-S2",
+   "task_hash": "b57c350c0f45d2b2",
    "dept": "operations",
    "role": "ad-window-watchdog-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-019-S2.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-020-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-020-S1",
-   "task_hash": "e81168cbce1e1c10",
+   "step_id": "A-023559-021-S1",
+   "task_hash": "76b3f3c2e66bded9",
    "dept": "ops",
    "role": "cost-watch-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-020-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-021-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-021-S1",
-   "task_hash": "24a564402efff6ab",
-   "dept": "growth",
-   "role": "earnings-tasks-hunter",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-021-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-021-S2",
-   "task_hash": "24a564402efff6ab",
-   "dept": "growth",
-   "role": "earnings-tasks-hunter",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-021-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-022-S1",
-   "task_hash": "2161f61818c8606a",
-   "dept": "research",
-   "role": "competitor-analysis-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-022-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-022-S2",
-   "task_hash": "2161f61818c8606a",
-   "dept": "research",
-   "role": "competitor-analysis-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-022-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-023-S1",
-   "task_hash": "befd65f01137c374",
-   "dept": "strategy",
-   "role": "business-model-pricing-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-023-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-023-S2",
-   "task_hash": "befd65f01137c374",
-   "dept": "strategy",
-   "role": "business-model-pricing-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-023-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-024-S1",
-   "task_hash": "52dd53c5fd541d59",
-   "dept": "qa",
-   "role": "earn-screens-qa-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-024-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-025-S1",
-   "task_hash": "4a5621f582142ad8",
+   "step_id": "A-023559-022-S1",
+   "task_hash": "17b39ad019b90b4c",
    "dept": "sales",
    "role": "account-executive-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-025-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-022-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-026-S1",
-   "task_hash": "656c6759d3b60bc7",
-   "dept": "ai-engineering",
-   "role": "ai-evaluation-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-026-S1.md",
+   "step_id": "A-023559-022-S2",
+   "task_hash": "17b39ad019b90b4c",
+   "dept": "sales",
+   "role": "account-executive-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-027-S1",
-   "task_hash": "0f76a4b32170ec7c",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249755",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md",
+   "step_id": "A-023559-023-S1",
+   "task_hash": "48af8a10f770cfe6",
+   "dept": "growth",
+   "role": "earnings-tasks-hunter",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-028-S1",
-   "task_hash": "92e91d36835756d6",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249757",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-028-S1.md",
+   "step_id": "A-023559-023-S2",
+   "task_hash": "48af8a10f770cfe6",
+   "dept": "growth",
+   "role": "earnings-tasks-hunter",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-029-S1",
-   "task_hash": "0c02e8b18748664e",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249760",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-029-S1.md",
+   "step_id": "A-023559-024-S1",
+   "task_hash": "014c868b3d34db0e",
+   "dept": "strategy",
+   "role": "business-model-pricing-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   },
   {
-   "step_id": "A-210505-030-S1",
-   "task_hash": "48de2b0b32d58162",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249766",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-030-S1.md",
+   "step_id": "A-023559-024-S2",
+   "task_hash": "014c868b3d34db0e",
+   "dept": "strategy",
+   "role": "business-model-pricing-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-031-S1",
-   "task_hash": "b435b089f12af256",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249783",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-031-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-032-S1",
-   "task_hash": "f8b5a227012b7ca5",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249787",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-032-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-033-S1",
-   "task_hash": "9776a526042d1c71",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249795",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-033-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-034-S1",
-   "task_hash": "727aca9e94f0f6a4",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249803",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-034-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-035-S1",
-   "task_hash": "74a105f6ec59ec34",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249809",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-035-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-036-S1",
-   "task_hash": "c751f865420c3a7c",
-   "dept": "ai-engineering",
-   "role": "cost-watcher-w249813",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-036-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-037-S1",
-   "task_hash": "c1bde7a3d2896873",
-   "dept": "ai-engineering",
-   "role": "cost-watcher",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-037-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-038-S1",
-   "task_hash": "91ca946782ba01aa",
-   "dept": "ai-engineering",
-   "role": "data-labeler-w249745",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-038-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-039-S1",
-   "task_hash": "c749d0671c8149a7",
-   "dept": "ai-engineering",
-   "role": "data-labeler-w249752",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-039-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-040-S1",
-   "task_hash": "c575aa44113c445e",
-   "dept": "ai-engineering",
-   "role": "data-labeler-w249776",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-040-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-041-S1",
-   "task_hash": "3b217d6b8f822d48",
-   "dept": "ai-engineering",
-   "role": "data-labeler-w249792",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-041-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-042-S1",
-   "task_hash": "6649607bb877319c",
-   "dept": "ai-engineering",
-   "role": "data-labeler",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-042-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-043-S1",
-   "task_hash": "fa0668cc334001e3",
-   "dept": "ai-engineering",
-   "role": "dialog-designer-w249743",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-043-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-044-S1",
-   "task_hash": "3b583b432842c849",
-   "dept": "ai-engineering",
-   "role": "dialog-designer-w249799",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-044-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-045-S1",
-   "task_hash": "aa88a6c1735bf7f8",
-   "dept": "ai-engineering",
-   "role": "dialog-designer",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-045-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-046-S1",
-   "task_hash": "b55a892e798c44bb",
-   "dept": "ai-engineering",
-   "role": "eval-runner-w249768",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-046-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-047-S1",
-   "task_hash": "2fd6ef08e764cdab",
-   "dept": "ai-engineering",
-   "role": "eval-runner",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-047-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-048-S1",
-   "task_hash": "7ad19142a091a071",
-   "dept": "ai-engineering",
-   "role": "model-router-w249725",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-048-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-049-S1",
-   "task_hash": "0c9081479dc7f8c5",
-   "dept": "ai-engineering",
-   "role": "llm-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-049-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-050-S1",
-   "task_hash": "bf8f48010a71269e",
-   "dept": "ai-engineering",
-   "role": "ml-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-050-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-051-S1",
-   "task_hash": "1d91e548fb8c9967",
-   "dept": "ai-engineering",
-   "role": "model-router-w249731",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-051-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-052-S1",
-   "task_hash": "241251457e754117",
-   "dept": "ai-engineering",
-   "role": "model-router-w249769",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-053-S1",
-   "task_hash": "6ffe205acf08530e",
-   "dept": "ai-engineering",
-   "role": "model-router-w249780",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-053-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-054-S1",
-   "task_hash": "b2bf7ac238197a09",
-   "dept": "ai-engineering",
-   "role": "model-router-w249787",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-054-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-055-S1",
-   "task_hash": "1050d08e704e5326",
-   "dept": "ai-engineering",
-   "role": "model-router-w249805",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-055-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-056-S1",
-   "task_hash": "b027f3cced1494b8",
-   "dept": "ai-engineering",
-   "role": "model-router",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-056-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-057-S1",
-   "task_hash": "1e545c2fd060b650",
-   "dept": "ai-engineering",
-   "role": "prompt-optimizer-w249721",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-057-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-058-S1",
-   "task_hash": "3a4d7715ae740d50",
-   "dept": "ai-engineering",
-   "role": "prompt-optimizer-w249722",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-058-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-059-S1",
-   "task_hash": "748cb44be896f297",
-   "dept": "ai-engineering",
-   "role": "prompt-optimizer-w249749",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-059-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-060-S1",
-   "task_hash": "d1a7e2a11856df43",
-   "dept": "ai-engineering",
-   "role": "prompt-optimizer-w249764",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-060-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-061-S1",
-   "task_hash": "8d0ab193fe53048c",
-   "dept": "ai-engineering",
-   "role": "prompt-optimizer-w249779",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-061-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-062-S1",
-   "task_hash": "37ad3dbda746beee",
-   "dept": "ai-engineering",
-   "role": "prompt-optimizer",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-062-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-063-S1",
-   "task_hash": "fea5964ebe80acbc",
-   "dept": "ai-engineering",
-   "role": "rag-builder-w249734",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-063-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-064-S1",
-   "task_hash": "fe7ec2f5eaca5856",
-   "dept": "ai-engineering",
-   "role": "rag-builder-w249741",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-064-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-065-S1",
-   "task_hash": "8a57d18fd47841a9",
-   "dept": "ai-engineering",
-   "role": "rag-builder-w249773",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-065-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-066-S1",
-   "task_hash": "c0e2f55ecb9e0a48",
-   "dept": "ai-engineering",
-   "role": "rag-builder",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-066-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-067-S1",
-   "task_hash": "9c979c664024fbf1",
-   "dept": "ai-engineering",
-   "role": "safety-tester-w249722",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-067-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-068-S1",
-   "task_hash": "6670c117b412f6e1",
-   "dept": "ai-engineering",
-   "role": "safety-tester-w249729",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-068-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-069-S1",
-   "task_hash": "c7f3d5727da95a56",
-   "dept": "ai-engineering",
-   "role": "safety-tester-w249737",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-069-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-070-S1",
-   "task_hash": "f3edfa1d3a0c5f7d",
-   "dept": "ai-engineering",
-   "role": "safety-tester-w249740",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-070-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-071-S1",
-   "task_hash": "9f08e7a469b449fb",
-   "dept": "ai-engineering",
-   "role": "safety-tester",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-071-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-072-S1",
-   "task_hash": "1e9d23fa822b864c",
-   "dept": "ai-engineering",
-   "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-072-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-073-S1",
-   "task_hash": "241e28d4083dd919",
-   "dept": "ai-engineering",
-   "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-073-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-074-S1",
-   "task_hash": "febcc80873746d4d",
-   "dept": "ai-engineering",
-   "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-074-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-075-S1",
-   "task_hash": "6565aa8a0b1c4ff7",
-   "dept": "ai-engineering",
-   "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-075-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
-  },
-  {
-   "step_id": "A-210505-076-S1",
-   "task_hash": "83479a2bcef98c86",
-   "dept": "ai-engineering",
-   "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-30T21:05:05+03:00",
-   "finished": "2026-12-30T21:05:05+03:00"
+   "started": "2026-12-31T02:35:59+03:00",
+   "finished": "2026-12-31T02:35:59+03:00"
   }
  ],
  "decisions": [
-  "Назначено 76 задач в 25 департаментов; заблокировано 1.",
-  "Потоки: 8 параллельно; QA принял 91, вернул 0.",
-  "Реально работали: 24/25 департаментов, 70/254 ролей."
+  "Назначено 24 задач в 24 департаментов; заблокировано 1.",
+  "Потоки: 8 параллельно; QA принял 39, вернул 0.",
+  "Реально работали: 23/25 департаментов, 23/256 ролей."
  ]
 }
