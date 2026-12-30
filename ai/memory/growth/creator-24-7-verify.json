@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-30T22:42:05.916Z",
+  "ts": "2026-12-30T22:57:14.657Z",
   "status": "FAIL",
   "sha": "57c69dd",
   "total": 11,
@@ -43,7 +43,7 @@
     },
     "design-earn": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
       "blocking": true
     },
     "security": {
