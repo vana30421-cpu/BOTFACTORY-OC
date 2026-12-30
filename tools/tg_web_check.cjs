@@ -15,8 +15,8 @@ const { chromium } = require('playwright');
     browser = await chromium.launch({ args: ['--no-sandbox'] });
     const ctx = await browser.newContext({ storageState: state, viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
-    await page.goto('https://web.telegram.org/k/#@TestCreatorBotf_bot', { waitUntil: 'domcontentloaded', timeout: 20000 });
-    await page.waitForSelector('.bubble', { timeout: 20000 });
+    await page.goto('https://web.telegram.org/k/#@TestCreatorBotf_bot', { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.waitForSelector('.bubble', { timeout: 30000 });
     const read = async () => page.evaluate(() => {
       const b = [...document.querySelectorAll('.bubble')];
       const last = b[b.length - 1];
@@ -31,7 +31,7 @@ const { chromium } = require('playwright');
         await input.click();
         await page.keyboard.type('/start', { delay: 20 });
         await page.keyboard.press('Enter');
-        await page.waitForTimeout(2500);
+        await page.waitForTimeout(4000);
       }
       return read();
     };
@@ -46,7 +46,7 @@ const { chromium } = require('playwright');
       }, t);
       if (!pos) return null;
       await page.mouse.click(pos.x, pos.y);
-      await page.waitForTimeout(2500);
+      await page.waitForTimeout(4000);
       return read();
     };
     const queue = labels.length ? labels.slice() : ['Заработок'];
