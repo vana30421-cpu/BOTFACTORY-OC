@@ -1,13 +1,9 @@
-## 2026-12-30 11:40 UTC
-Прогонов: 60, упало: 18
-- FAIL Workforce activity watch (15 min) #1 (2026-12-30T11:33:55Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52741388348)
-- FAIL Docs check #812 (2026-12-30T11:15:15Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52738443778)
-- FAIL Docs check #811 (2026-12-30T11:01:55Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52736267647)
-- FAIL Docs check #810 (2026-12-30T10:46:17Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52733804337)
-- FAIL Docs check #809 (2026-12-30T10:41:52Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52733091241)
-- FAIL Docs check #808 (2026-12-30T10:40:07Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52732808625)
-- FAIL Docs check #807 (2026-12-30T10:38:20Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52732534021)
-- FAIL Docs check #806 (2026-12-30T10:36:42Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52732277238)
-- FAIL Docs check #805 (2026-12-30T10:35:38Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52732110420)
-- FAIL creator-24-7-verification-15min #36 (2026-12-30T10:00:25Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52726400310)
+## 2026-12-30 18:45 UTC
+Прогонов: 60, упало: 6
+- FAIL Workforce activity watch (15 min) #2 (2026-12-30T18:41:50Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52815549415)
+- FAIL telegram-live-check #6 (2026-12-30T18:05:41Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52809179396)
+- FAIL telegram-live-check #5 (2026-12-30T18:04:30Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52808963726)
+- FAIL probe live 6 #1 (2026-12-30T18:02:55Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52808683186)
+- FAIL probe live 4 #1 (2026-12-30T17:58:48Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52807946020)
+- FAIL probe live 1 #1 (2026-12-30T17:53:27Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52807032475)
 WARN: issue не обновлён — HTTP 410 (Issues выключены в репозитории)
