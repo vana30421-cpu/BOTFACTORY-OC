@@ -1,4 +1,4 @@
-name: actions-live-check
+name: telegram-live-check
 
 on:
   workflow_dispatch: {}
