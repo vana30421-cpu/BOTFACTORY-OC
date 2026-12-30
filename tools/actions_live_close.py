@@ -50,6 +50,31 @@ def main():
     report["checks"] = res.get("checks", [])[:12]
     if res.get("error"):
         report["errors"].append(res["error"])
+    if report["ok"] and task_ids == ["auto"]:
+        try:
+            k = av.Kanopy(); k.login()
+            d = k.req("GET", "/api/export")
+            all_tasks = d.get("tasks") if isinstance(d, dict) else d
+            words = [w.strip().lower() for w in labels.split(",") if w.strip()]
+            seen = set()
+            for w in words:
+                stem = w[:6]
+                for t in all_tasks or []:
+                    tid = str(t.get("id"))
+                    st = str(t.get("status"))
+                    title = str(t.get("title", "")).lower()
+                    if st not in ("doing", "do") or tid in seen:
+                        continue
+                    if stem and stem in title:
+                        seen.add(tid); task_ids.append(tid)
+                    if len(task_ids) >= 10:
+                        break
+                if len(task_ids) >= 10:
+                    break
+            if not task_ids:
+                report["errors"].append("нет подходящих задач в работе")
+        except Exception as e:
+            report["errors"].append("kanopy auto: " + str(e)[:200])
     if report["ok"] and task_ids:
         fact = "; ".join("«%s» → %s" % (c.get("label"), (c.get("after") or "").replace("\n", " ")[:90]) for c in report["checks"] if c.get("after"))
         try:
