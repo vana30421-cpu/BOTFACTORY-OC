@@ -1,16 +1,7 @@
-name: Actions live-check
+name: actions-live-check
 
 on:
-  workflow_dispatch:
-    inputs:
-      label:
-        description: "кнопка"
-        required: false
-        default: ""
-      task_id:
-        description: "id задачи kanopy"
-        required: false
-        default: ""
+  workflow_dispatch: {}
 
 permissions:
   contents: write
@@ -18,34 +9,33 @@ permissions:
 jobs:
   live:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Playwright
+
+      - name: Live check Telegram Web
+        env:
+          TG_WEB_STATE: ${{ secrets.TG_WEB_STATE }}
+          KANOPY_URL: ${{ secrets.KANOPY_URL }}
+          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
+          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
+          LABEL: "💰 Заработок"
+          TASK_ID: "39"
         run: |
           npm init -y >/dev/null 2>&1 || true
           npm i playwright@1.49.1 --no-audit --no-fund
           npx playwright install --with-deps chromium
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
-      - name: Live check
-        env:
-          TG_WEB_STATE: ${{ secrets.TG_WEB_STATE }}
-          LABEL: ${{ github.event.inputs.label }}
-          TASK_ID: ${{ github.event.inputs.task_id }}
-          KANOPY_URL: ${{ secrets.KANOPY_URL }}
-          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
-          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
-        run: python3 tools/actions_live_close.py
+          python3 tools/actions_live_close.py
+
       - name: Commit report
         if: always()
         run: |
-          git config user.name "actions"
-          git config user.email "actions@users.noreply.github.com"
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY actions"
           git add plans/actions-live-report.json || true
           git diff --cached --quiet || git commit -m "live-check report"
           git push || true
