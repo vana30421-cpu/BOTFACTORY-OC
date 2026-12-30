@@ -2,6 +2,15 @@ name: Actions live-check
 
 on:
   workflow_dispatch:
+    inputs:
+      label:
+        description: "кнопка"
+        required: false
+        default: ""
+      task_id:
+        description: "id задачи kanopy"
+        required: false
+        default: ""
 
 permissions:
   contents: write
