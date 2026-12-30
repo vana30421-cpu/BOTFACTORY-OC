@@ -29,17 +29,22 @@ import actions_verify as av  # noqa: E402
 
 def main():
     raw = os.environ.get("TG_WEB_STATE", "").strip()
+    state_path = os.environ.get("TG_WEB_STATE_FILE", "").strip()
     label = os.environ.get("LABEL", "").strip() or "\U0001f4b0 \u0417\u0430\u0440\u0430\u0431\u043e\u0442\u043e\u043a"
     task_id = os.environ.get("TASK_ID", "").strip() or "39"
     report = {"at": int(__import__("time").time()), "ok": False, "pressed": "", "closed": None}
-    if not raw:
-        report["error"] = "нет секрета TG_WEB_STATE"
+    state_file = os.path.join(tempfile.gettempdir(), "tg_web_state.json")
+    if raw:
+        with open(state_file, "wb") as f:
+            f.write(gzip.decompress(base64.b64decode(raw)))
+    elif state_path and os.path.exists(state_path):
+        with open(state_path, "rb") as src, open(state_file, "wb") as dst:
+            dst.write(src.read())
+    else:
+        report["error"] = "нет сессии Telegram Web (TG_WEB_STATE или TG_WEB_STATE_FILE)"
         json.dump(report, open(REPORT, "w"), ensure_ascii=False, indent=1)
         print(json.dumps(report, ensure_ascii=False))
         return 1
-    state_file = os.path.join(tempfile.gettempdir(), "tg_web_state.json")
-    with open(state_file, "wb") as f:
-        f.write(gzip.decompress(base64.b64decode(raw)))
     proc = subprocess.run(["node", os.path.join(ROOT, "tools", "tg_web_check.cjs"), state_file, label],
                           capture_output=True, text=True, timeout=180)
     line = (proc.stdout or "").strip().splitlines()[-1] if (proc.stdout or "").strip() else "{}"
