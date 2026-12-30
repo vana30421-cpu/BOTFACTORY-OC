@@ -58,8 +58,7 @@ def ask(token, model, prompt):
 def main():
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if not token:
-        print("FAIL no GITHUB_TOKEN")
-        return 1
+        print("no GITHUB_TOKEN: using free gateway only")
     model = os.environ.get("MODEL", "openai/gpt-4o-mini")
 
     hist = read("state/orchestrator/history.json", 1500)
@@ -79,7 +78,7 @@ def main():
     )
     text = None
     last_err = None
-    for m in [model, "gpt-4o-mini", "openai/gpt-4.1"]:
+    for m in ([model, "gpt-4o-mini", "openai/gpt-4.1"] if token else []):
         try:
             text = ask(token, m, prompt)
             model = m
@@ -88,8 +87,23 @@ def main():
             last_err = e
             print("model attempt failed:", m, repr(e)[:300])
     if text is None:
-        print("FAIL model call:", repr(last_err)[:300])
-        return 1
+        # fallback: free keyless gateways (tools/free_llm.py), they work in Actions
+        try:
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            from free_llm import chat as free_chat
+            res = free_chat([
+                {"role": "system", "content": "Ты AI-работник BotFACTORY. Отвечай по-русски, кратко, конкретные действия."},
+                {"role": "user", "content": prompt},
+            ], max_tokens=600)
+            if isinstance(res, tuple):
+                res = res[1]
+            text = res if isinstance(res, str) else str(res)
+            model = "free-gateway"
+            print("fallback to free gateway: ok")
+        except Exception as e:
+            print("FAIL free gateway:", repr(e)[:200])
+            print("FAIL model call:", repr(last_err)[:300])
+            return 1
 
     now = datetime.now(MSK).strftime("%Y-%m-%d %H:%M")
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
