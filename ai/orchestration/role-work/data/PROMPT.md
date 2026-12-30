@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/data/PROMPT.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 202
+- Проверено файлов: 15
+- Проверено строк: 142
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/rag-builder-w249773.md`
-- `ai/memory/alerts/2026-12-29-1608.md`
-- `ai/work/2026-12-22/executive/README.md`
-- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `ai/work/2026-12-26/engineering/cloud-engineer.md`
-- `ai/work/2026-12-27/hr/culture-agent.md`
-- `ai/work/2026-12-28/post-launch/regression-agent.md`
-- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/marketing/templates/README.md`
-- `plans/from-buffy/casino-hub-spec.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-015-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-044-S1.md`
+- `ai/memory/alerts/2026-12-29-2349.md`
+- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-25/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-26/engineering/qa-engineer.md`
+- `ai/work/2026-12-27/legal/compliance-agent.md`
+- `ai/work/2026-12-28/product/product-manager.md`
+- `ai/work/2026-12-29/security/security-gate-agent.md`
+- `handbook/departments/ai-engineering/dashboards.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/from-buffy/pending-testbot-version.md`
+- `starter-kits/embedded/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-031-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-048-S1.md`
 
 ## Замечания
 - нет

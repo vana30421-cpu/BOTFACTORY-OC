@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
 - Проверено файлов: 14
-- Проверено строк: 255
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/hardware-test-agent.md`
+- `ai/agents/hardware/firmware-engineer-agent.md`
 - `ai/rules/deploy-posle-chata.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-28/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-29/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-30/engineering/backend-engineer.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/sales/methodology.md`
-- `starter-kits/embedded/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-030-S1.md`
-- `tools/cycle-proof.cjs`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-24/executive/release-gate.md`
+- `ai/work/2026-12-25/product/mvp-planning-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-29/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-30/engineering/refactoring-agent.md`
+- `handbook/departments/engineering/roles.md`
+- `handbook/departments/sales/vision.md`
+- `plans/gw-out/69.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-021-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
 
 ## Замечания
 - нет

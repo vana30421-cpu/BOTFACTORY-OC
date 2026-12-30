@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 172
+- Проверено файлов: 15
+- Проверено строк: 488
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/product/customer-journey-agent.md`
-- `ai/rules/task-priority-order.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-28/engineering/backend-engineer.md`
-- `ai/work/2026-12-29/executive/cycle-metric.md`
-- `ai/work/2026-12-30/hr/performance-growth-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/departments/strategy/quality-gates.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `ai/agents/product/README.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/data/data-scientist-agent.md`
+- `ai/work/2026-12-28/engineering/qa-engineer.md`
+- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-30/marketing/README.md`
+- `handbook/departments/hr/automation.md`
+- `handbook/governance/decision-framework.md`
+- `runtime/companyos/orchestration/selector.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-006-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-108-S1.md`
 
 ## Замечания
 - нет

@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 14
-- Проверено строк: 227
+- Проверено файлов: 15
+- Проверено строк: 300
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249722.md`
+- `ai/agents/customer-success/renewal-expansion-agent.md`
 - `ai/memory/documentation-memory.md`
-- `ai/work/2026-12-22/hr/performance-growth-agent.md`
-- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-25/devops/README.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-28/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249743.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `runtime/companyos/errors.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-082-S1.md`
+- `ai/work/2026-12-22/hr/recruiting-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `plans/gw-out/506.md`
+- `starter-kits/robotics/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-070-S1.md`
+- `tasks/active/AUTO-executive.md`
 
 ## Замечания
 - нет

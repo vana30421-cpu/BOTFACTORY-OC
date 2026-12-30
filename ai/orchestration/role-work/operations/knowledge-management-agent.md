@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/operations/knowledge-management-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 14
-- Проверено строк: 212
+- Проверено файлов: 15
+- Проверено строк: 332
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/chief-people-officer-agent.md`
+- `ai/agents/executive/chief-of-staff-agent.md`
 - `ai/rules/ai-memory.md`
-- `ai/work/2026-12-23/ai-engineering/README.md`
-- `ai/work/2026-12-24/engineering/cloud-engineer.md`
-- `ai/work/2026-12-25/operations/README.md`
-- `ai/work/2026-12-26/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-29/customer-success/support-agent.md`
-- `ai/work/2026-12-30/design/miniapp-creator-agent.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/research/innovation-framework.md`
-- `starter-kits/climate-tech/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-002-S1.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-24/engineering/frontend-engineer.md`
+- `ai/work/2026-12-25/operations/project-management-agent.md`
+- `ai/work/2026-12-26/strategy/README.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst-w249779.md`
+- `ai/work/2026-12-29/customer-success/vip-care.md`
+- `ai/work/2026-12-30/devops/cron-ops-agent.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/research/technology-readiness.md`
+- `plans/gw-out/632.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-061-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-023-S1.md`
+- `tools/workforce_activity_watch.py`
 
 ## Замечания
 - нет

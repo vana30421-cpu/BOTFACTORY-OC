@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 14
-- Проверено строк: 164
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/decision-office.md`
+- `ai/agents/executive/cycle-metric.md`
 - `ai/rules/balances-refresh.md`
-- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-26/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-30/devops/button-smoke-agent.md`
-- `handbook/departments/documentation/roles.md`
-- `handbook/departments/research/research-framework.md`
-- `starter-kits/consumer-app/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-011-S1.md`
-- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
+- `ai/work/2026-12-23/ai-engineering/model-router.md`
+- `ai/work/2026-12-24/executive/MAIN-20.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-29/design/design-system-agent.md`
+- `ai/work/2026-12-30/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
+- `plans/gw-out/654.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-033-S1.md`
 
 ## Замечания
 - нет

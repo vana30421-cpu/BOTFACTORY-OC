@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/devops/webhook-delivery-auditor-agent.md`
 - Строк в роли: 27
-- Проверено файлов: 14
-- Проверено строк: 405
+- Проверено файлов: 15
+- Проверено строк: 193
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-expansion-agent.md`
+- `ai/agents/customer-success/onboarding-coach.md`
 - `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-26/finance/financial-planning-agent.md`
-- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-28/security/README.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `runtime/companyos/config.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-052-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-081-S1.md`
+- `ai/work/2026-12-22/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/devops/data-restore-agent.md`
+- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-29/ai-engineering/README.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `plans/gw-out/505.md`
+- `starter-kits/research-lab/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
+- `tasks/active/AUTO-engineering.md`
 
 ## Замечания
 - нет

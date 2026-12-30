@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/engineering/mobile-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 14
-- Проверено строк: 361
+- Проверено файлов: 15
+- Проверено строк: 165
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care-w249776.md`
+- `ai/agents/customer-success/vip-care-w249752.md`
 - `ai/memory/growth/main-syntax-check.json`
-- `ai/work/2026-12-22/marketing/seo-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-26/investor-relations/README.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249722.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `runtime/companyos/orchestration/decomposer.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-068-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-097-S1.md`
+- `ai/work/2026-12-22/operations/README.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-26/legal/ip-patent-agent.md`
+- `ai/work/2026-12-27/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/post-launch/release-management.md`
+- `plans/gw-out/546.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-085-S1.md`
+- `tasks/active/AUTO-security.md`
 
 ## Замечания
 - ai/memory/growth/main-syntax-check.json: нет перевода строки в конце

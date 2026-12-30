@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/strategy/fundraising-agent.md`
 - Строк в роли: 66
-- Проверено файлов: 13
-- Проверено строк: 253
-- Найдено замечаний: 1
+- Проверено файлов: 14
+- Проверено строк: 285
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/infrastructure-health-agent.md`
-- `ai/rules/speed-plus-10-percent-hourly.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-28/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-30/hardware/README.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `state/orchestrator/history.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-078-S1.md`
+- `ai/agents/post-launch/documentation-maintenance-agent.md`
+- `ai/rules/speed-50.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-29/executive/release-gate.md`
+- `ai/work/2026-12-30/investor-relations/board-governance-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/departments/strategy/templates/README.md`
+- `runtime/companyos/orchestration/aggregator.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-068-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-099-S1.md`
 
 ## Замечания
-- state/orchestrator/history.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: strategy/fundraising-agent

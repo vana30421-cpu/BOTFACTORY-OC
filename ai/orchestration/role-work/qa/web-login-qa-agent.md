@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/qa/web-login-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 14
-- Проверено строк: 349
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/brand-communications-agent.md`
+- `ai/agents/marketing/README.md`
 - `ai/rules/never-old-code.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/hr/culture-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-27/customer-success/README.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `ai/work/2026-12-29/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-30/executive/chief-legal-officer-agent.md`
-- `handbook/departments/engineering/workflows.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `starter-kits/healthtech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-051-S1.md`
-- `tools/orchestrator_report.py`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/research/problem-discovery-agent.md`
+- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-28/design/ui-designer-agent.md`
+- `ai/work/2026-12-29/engineering/performance-engineer.md`
+- `ai/work/2026-12-30/executive/decision-office.md`
+- `handbook/departments/finance/playbooks.md`
+- `handbook/departments/security/vision.md`
+- `plans/gw-out/98.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-042-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-073-S1.md`
 
 ## Замечания
 - нет

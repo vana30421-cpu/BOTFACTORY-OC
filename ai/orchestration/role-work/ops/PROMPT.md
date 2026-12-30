@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 14
-- Проверено строк: 173
-- Найдено замечаний: 0
+- Проверено строк: 181
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cro-agent.md`
+- `ai/agents/executive/cpo-agent.md`
 - `ai/rules/background-control.md`
-- `ai/work/2026-12-23/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage.md`
-- `ai/work/2026-12-30/dev/backup-verifier-agent.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/research/principles.md`
-- `starter-kits/consumer-app/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-008-S1.md`
-- `tasks/active/T-012-tri-integracii-zarabotok.md`
+- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-29/data/data-scientist-agent.md`
+- `ai/work/2026-12-30/devops/release-gate-agent.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/sales/agents.md`
+- `plans/gw-out/647.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-067-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/647.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ops/PROMPT

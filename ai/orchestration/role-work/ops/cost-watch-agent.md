@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/ops/cost-watch-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 14
-- Проверено строк: 127
+- Проверено строк: 238
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cycle-metric.md`
+- `ai/agents/executive/cto-agent.md`
 - `ai/rules/balance-check.md`
-- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-24/engineering/refactoring-agent.md`
-- `ai/work/2026-12-25/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-30/devops/README.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/research/research-ethics.md`
-- `starter-kits/consumer-app/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-25/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-29/design/accessibility-agent.md`
+- `ai/work/2026-12-30/devops/speed-agent.md`
+- `handbook/departments/engineering/checklists/README.md`
+- `handbook/departments/sales/channels.md`
+- `plans/gw-out/651.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-069-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-032-S1.md`
 
 ## Замечания
 - нет

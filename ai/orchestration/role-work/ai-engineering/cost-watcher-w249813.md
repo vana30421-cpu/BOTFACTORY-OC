@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249813.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 179
+- Проверено файлов: 15
+- Проверено строк: 425
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/product/product-manager.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/engineering/performance-engineer.md`
-- `ai/work/2026-12-29/finance/accounting-agent.md`
-- `ai/work/2026-12-30/legal/compliance-agent.md`
-- `handbook/departments/hardware/tools.md`
-- `handbook/departments/strategy/tools.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-008-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-093-S1.md`
+- `ai/agents/product/mvp-planning-agent.md`
+- `ai/rules/tg-bot-rate-limit.md`
+- `ai/work/2026-12-23/executive/cfo-agent.md`
+- `ai/work/2026-12-24/product/README.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-30/operations/batch-composer-agent.md`
+- `handbook/departments/hr/mission.md`
+- `handbook/governance/request-execution-standard.md`
+- `runtime/companyos/providers/openai.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-013-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-115-S1.md`
 
 ## Замечания
 - нет

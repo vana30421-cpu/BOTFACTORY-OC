@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 227
+- Проверено файлов: 15
+- Проверено строк: 251
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,17 +11,18 @@
 - `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - `ai/audits/2026-12-18-day-smart-pick.md`
 - `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/strategy/fundraising-agent.md`
-- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-27/engineering/software-architect.md`
-- `ai/work/2026-12-28/hr/performance-growth-agent.md`
-- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-30/qa/README.md`
-- `handbook/departments/legal/README.md`
-- `handbook/templates/department-template/playbooks.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-044-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
+- `ai/work/2026-12-23/marketing/README.md`
+- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-26/design/design-system-agent.md`
+- `ai/work/2026-12-27/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-auditor-agent.md`
+- `handbook/departments/legal/review-process.md`
+- `handbook/templates/documents/employment-agreement.md`
+- `scripts/rich_ui_scan.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-060-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-013-S2.md`
 
 ## Замечания
 - нет

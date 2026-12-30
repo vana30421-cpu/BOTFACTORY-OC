@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
-- Проверено файлов: 14
-- Проверено строк: 352
+- Проверено файлов: 15
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/data-restore-agent.md`
+- `ai/agents/devops/cron-ops-agent.md`
 - `ai/memory/retrieval.md`
-- `ai/work/2026-12-22/product/earnings-report-worker.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage.md`
-- `ai/work/2026-12-25/executive/cpo-agent.md`
-- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-27/strategy/README.md`
-- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-30/customer-success/nps-runner.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/post-launch/versioning.md`
-- `runtime/tests/test_context.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-029-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-130-S1.md`
+- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-25/executive/legal-links.md`
+- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-30/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/design/usability-testing.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `plans/gw-out/578.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

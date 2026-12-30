@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 159
+- Проверено файлов: 15
+- Проверено строк: 319
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
-- `ai/agents/product/earn-antifraud-agent.md`
-- `ai/rules/telegram-input-and-joins.md`
-- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `ai/work/2026-12-28/engineering/cloud-engineer.md`
-- `ai/work/2026-12-29/executive/legal-links.md`
-- `ai/work/2026-12-30/investor-relations/README.md`
-- `handbook/departments/hardware/review-process.md`
-- `handbook/departments/strategy/roles.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
+- `ai/agents/product/daily-metrics-reporter-agent.md`
+- `ai/rules/telegram-exchange-otpiska.md`
+- `ai/work/2026-12-23/engineering/software-architect.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-27/design/accessibility-agent.md`
+- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-29/growth/README.md`
+- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/governance/earn-sprint-2026-12-18.md`
+- `runtime/companyos/orchestration/synthesizer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-008-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-110-S1.md`
 
 ## Замечания
 - нет

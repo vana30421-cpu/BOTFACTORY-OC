@@ -2,30 +2,30 @@
 
 - Файл роли: `ai/agents/devops/data-restore-agent.md`
 - Строк в роли: 58
-- Проверено файлов: 14
-- Проверено строк: 145358
-- Найдено замечаний: 2
+- Проверено файлов: 15
+- Проверено строк: 230
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249760.md`
+- `ai/agents/customer-success/onboarding-coach-w249757.md`
 - `ai/memory/deploys/2026-12-22.md`
-- `ai/work/2026-12-22/growth/README.md`
-- `ai/work/2026-12-23/security/README.md`
-- `ai/work/2026-12-25/design/interaction-designer-agent.md`
-- `ai/work/2026-12-26/executive/cycle-metric.md`
-- `ai/work/2026-12-27/ops/cost-watch-agent.md`
-- `ai/work/2026-12-28/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249787.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/post-launch/automation.md`
-- `plans/kanopy-export.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-043-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-072-S1.md`
+- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/design/ux-research-agent.md`
+- `ai/work/2026-12-26/finance/accounting-agent.md`
+- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-28/security/penetration-testing-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `plans/gw-out/495.md`
+- `starter-kits/marketplace/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-059-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md`
 
 ## Замечания
-- plans/kanopy-export.json: нет перевода строки в конце
-- plans/kanopy-export.json: строка 149: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: devops/data-restore-agent

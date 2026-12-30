@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249795.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 190
+- Проверено файлов: 15
+- Проверено строк: 296
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/ai-memory-15min.yml`
-- `ai/agents/product/feature-prioritization-agent.md`
-- `ai/rules/terms.md`
-- `ai/work/2026-12-23/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-28/engineering/database-engineer.md`
-- `ai/work/2026-12-29/executive/security-text-guard.md`
-- `ai/work/2026-12-30/investor-relations/cap-table-agent.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/departments/strategy/standards.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-090-S1.md`
+- `ai/agents/product/earnings-report-worker.md`
+- `ai/rules/telegram-web-clicks.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-30/marketing/seo-agent.md`
+- `handbook/departments/hr/examples/interview-debrief-example.md`
+- `handbook/governance/founder-report-template.md`
+- `runtime/companyos/providers/_http.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-010-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-112-S1.md`
 
 ## Замечания
 - нет

@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249803.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 226
+- Проверено файлов: 15
+- Проверено строк: 268
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/ai-mode-cycle.yml`
-- `ai/agents/product/metrics-keeper-agent.md`
-- `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/executive/MAIN-20.md`
-- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/engineering/frontend-engineer.md`
-- `ai/work/2026-12-29/executive/stub-hunter.md`
-- `ai/work/2026-12-30/investor-relations/investor-reporting-agent.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/departments/strategy/startup-lifecycle.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
+- `ai/agents/product/feature-prioritization-agent.md`
+- `ai/rules/terms.md`
+- `ai/work/2026-12-23/executive/README.md`
+- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/executive/MAIN-20.md`
+- `ai/work/2026-12-29/hardware/README.md`
+- `ai/work/2026-12-30/operations/README.md`
+- `handbook/departments/hr/examples/scorecard-example.md`
+- `handbook/governance/many-features-rule.md`
+- `runtime/companyos/providers/anthropic.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-011-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-113-S1.md`
 
 ## Замечания
 - нет

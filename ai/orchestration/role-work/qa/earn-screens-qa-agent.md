@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 14
-- Проверено строк: 228
+- Проверено строк: 206
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/PROMPT.md`
+- `ai/agents/investor-relations/investor-reporting-agent.md`
 - `ai/rules/integrations-cycle-15min.md`
-- `ai/work/2026-12-23/design/README.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/qa/full-suite-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-29/devops/release-gate-agent.md`
-- `ai/work/2026-12-30/engineering/software-architect.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/sales/tools.md`
-- `starter-kits/gaming/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-043-S1.md`
-- `tools/kanopy_wip_limit.py`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-28/design/README.md`
+- `ai/work/2026-12-29/engineering/backend-engineer.md`
+- `ai/work/2026-12-30/executive/chief-scientist-agent.md`
+- `handbook/departments/finance/checklists/monthly-close-checklist.md`
+- `handbook/departments/security/principles.md`
+- `plans/gw-out/87.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-034-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-065-S1.md`
 
 ## Замечания
-- tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
+- plans/gw-out/87.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: qa/earn-screens-qa-agent

@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249813.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 166
+- Проверено файлов: 15
+- Проверено строк: 233
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer-w249799.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-26/devops/README.md`
-- `ai/work/2026-12-27/executive/cycle-metric.md`
-- `ai/work/2026-12-28/operations/batch-composer-agent.md`
-- `ai/work/2026-12-29/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-30/research/problem-discovery-agent.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/templates/documents/offer-letter.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-062-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-022-S1.md`
+- `ai/agents/ai-engineering/dialog-designer.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
+- `handbook/departments/marketing/principles.md`
+- `plans/autonomous-portfolio-2026-12-30.md`
+- `starter-kits/consumer-app/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
 
 ## Замечания
 - нет

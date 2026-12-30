@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
-- Проверено файлов: 14
-- Проверено строк: 149
+- Проверено файлов: 15
+- Проверено строк: 284
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249755.md`
-- `ai/audits/2026-12-18-day-submit-check.md`
-- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/data/data-engineer-agent.md`
-- `ai/work/2026-12-27/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-28/hr/recruiting-agent.md`
-- `ai/work/2026-12-29/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-30/qa/callback-live-checker-agent.md`
-- `handbook/departments/legal/agents.md`
-- `handbook/templates/department-template/principles.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-045-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249757.md`
+- `ai/audits/2026-12-18-day-testbot-boostly.md`
+- `ai/work/2026-12-22/dev/README.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-26/design/interaction-designer-agent.md`
+- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-28/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-29/product/customer-journey-agent.md`
+- `ai/work/2026-12-30/research/README.md`
+- `handbook/departments/legal/sops.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `scripts/scaffold.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-062-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
 
 ## Замечания
 - нет

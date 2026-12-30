@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249783.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 166
+- Проверено файлов: 15
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249752.md`
-- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `ai/work/2026-12-22/devops/release-gate-agent.md`
-- `ai/work/2026-12-23/operations/self-improvement-agent.md`
-- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/executive/cmo-agent.md`
-- `ai/work/2026-12-28/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-29/product/README.md`
-- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
-- `handbook/departments/legal/review-process.md`
-- `handbook/templates/documents/board-update.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-057-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-017-S1.md`
+- `ai/agents/ai-engineering/data-labeler-w249776.md`
+- `ai/audits/2026-12-18-night-summary.md`
+- `ai/work/2026-12-22/devops/site-reliability-agent.md`
+- `ai/work/2026-12-23/ops/README.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/executive/security-text-guard.md`
+- `ai/work/2026-12-28/operations/vendor-management-agent.md`
+- `ai/work/2026-12-29/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-30/security/penetration-testing-agent.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `handbook/workflows/README.md`
+- `starter-kits/climate-tech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-023-S1.md`
 
 ## Замечания
 - нет

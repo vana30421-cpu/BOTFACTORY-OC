@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 14
-- Проверено строк: 376
+- Проверено файлов: 15
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249740.md`
+- `ai/agents/customer-success/renewal-hunter-w249737.md`
 - `ai/memory/growth/2026-12-20-2200.md`
-- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-25/devops/cron-ops-agent.md`
-- `ai/work/2026-12-26/growth/README.md`
-- `ai/work/2026-12-27/post-launch/regression-agent.md`
-- `ai/work/2026-12-28/security/security-gate-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner-w249768.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/post-launch/hotfix-policy.md`
-- `runtime/companyos/memory/filestore.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-056-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-25/devops/release-gate-agent.md`
+- `ai/work/2026-12-26/hr/README.md`
+- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/data/README.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `plans/gw-out/532.md`
+- `starter-kits/robotics/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-073-S1.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

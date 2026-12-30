@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/engineering/README.md`
 - Строк в роли: 49
-- Проверено файлов: 14
-- Проверено строк: 497
+- Проверено файлов: 15
+- Проверено строк: 533
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249725.md`
+- `ai/agents/customer-success/support-agent.md`
 - `ai/memory/growth/2026-12-21.md`
-- `ai/work/2026-12-22/legal/README.md`
-- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-25/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-30/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/post-launch/metrics.md`
-- `runtime/companyos/memory/scratch.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-059-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
+- `ai/work/2026-12-22/legal/compliance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-25/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-26/hr/performance-growth-agent.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/gw-out/535.md`
+- `starter-kits/saas/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
+- `tasks/active/AUTO-legal.md`
 
 ## Замечания
 - нет

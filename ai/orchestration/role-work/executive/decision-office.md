@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
-- Проверено файлов: 14
-- Проверено строк: 192
+- Проверено файлов: 15
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/PROMPT.md`
+- `ai/agents/dev/deploy-runner-agent.md`
 - `ai/memory/project-registry.json`
-- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-25/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-26/post-launch/README.md`
-- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-30/customer-success/feedback-digester-w249799.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `runtime/tests/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-024-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-125-S1.md`
+- `ai/work/2026-12-22/product/README.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-25/executive/cpo-agent.md`
+- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249795.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/product/customer-journey.md`
+- `plans/gw-out/573.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-111-S1.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
 - нет

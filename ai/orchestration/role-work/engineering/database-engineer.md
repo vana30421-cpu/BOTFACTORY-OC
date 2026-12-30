@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/engineering/database-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 14
-- Проверено строк: 309
+- Проверено файлов: 15
+- Проверено строк: 240
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care-w249745.md`
+- `ai/agents/customer-success/ticket-triage.md`
 - `ai/memory/growth/creator-24-7-verify.json`
-- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router.md`
-- `ai/work/2026-12-25/documentation/README.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/product/mvp-planning-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-30/ai-engineering/model-router.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `runtime/companyos/orchestration/aggregator.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-066-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-095-S1.md`
+- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-25/engineering/api-architect.md`
+- `ai/work/2026-12-26/legal/compliance-agent.md`
+- `ai/work/2026-12-27/qa/health-verifier-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/gw-out/544.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-083-S1.md`
+- `tasks/active/AUTO-research.md`
 
 ## Замечания
 - ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце

@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 14
-- Проверено строк: 209
+- Проверено строк: 210
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/README.md`
+- `ai/agents/hardware/PROMPT.md`
 - `ai/rules/department-orchestrator.md`
-- `ai/work/2026-12-23/customer-success/feedback-digester.md`
-- `ai/work/2026-12-24/executive/cpo-agent.md`
-- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-27/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249783.md`
-- `ai/work/2026-12-29/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-30/documentation/technical-writer-agent.md`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/sales/decision-frameworks.md`
-- `starter-kits/embedded/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-027-S1.md`
-- `tools/cycle-check.sh`
+- `ai/work/2026-12-23/customer-success/nps-runner.md`
+- `ai/work/2026-12-24/executive/cycle-metric.md`
+- `ai/work/2026-12-25/product/earnings-report-worker.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-28/customer-success/support-agent.md`
+- `ai/work/2026-12-29/devops/data-restore-agent.md`
+- `ai/work/2026-12-30/engineering/performance-engineer.md`
+- `handbook/departments/engineering/quality-gates.md`
+- `handbook/departments/sales/standards.md`
+- `plans/gw-out/681.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-018-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-049-S1.md`
 
 ## Замечания
 - нет

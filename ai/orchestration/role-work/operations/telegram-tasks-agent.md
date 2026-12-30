@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 14
-- Проверено строк: 269
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/coo-agent.md`
+- `ai/agents/executive/cmo-agent.md`
 - `ai/rules/autonomous-development.md`
-- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `ai/work/2026-12-26/security/security-architect-agent.md`
-- `ai/work/2026-12-28/customer-success/README.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249780.md`
-- `ai/work/2026-12-30/design/widget-watermark-qa-agent.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/research/organization.md`
-- `starter-kits/climate-tech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-006-S1.md`
-- `tasks/active/T-010-casino-28-1to1.md`
+- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-24/engineering/qa-engineer.md`
+- `ai/work/2026-12-25/ops/README.md`
+- `ai/work/2026-12-26/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-28/customer-success/faq-builder-w249768.md`
+- `ai/work/2026-12-29/data/data-engineer-agent.md`
+- `ai/work/2026-12-30/devops/platform-engineer-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/research/workflows.md`
+- `plans/gw-out/64.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-065-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-027-S1.md`
 
 ## Замечания
 - нет

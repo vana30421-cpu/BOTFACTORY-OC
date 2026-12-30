@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249769.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 163
+- Проверено файлов: 15
+- Проверено строк: 262
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/predeploy-live-check.yml`
+- `.github/workflows/rich-ui-audit-15min.yml`
 - `ai/agents/qa/web-parity-auditor-agent.md`
 - `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
-- `handbook/departments/hr/quality-gates.md`
-- `handbook/guides/README.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-27/devops/site-reliability-agent.md`
+- `ai/work/2026-12-28/executive/release-gate.md`
+- `ai/work/2026-12-29/marketing/README.md`
+- `ai/work/2026-12-30/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/investor-relations/dashboards.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `runtime/tests/test_config.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-030-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
 
 ## Замечания
 - нет

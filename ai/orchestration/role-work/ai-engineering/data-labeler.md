@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 8
-- Проверено файлов: 14
-- Проверено строк: 293
+- Проверено файлов: 15
+- Проверено строк: 440
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/department-orchestrator-15min.yml`
-- `ai/agents/qa/casino-smoke-agent.md`
-- `ai/rules/visible-product-only.md`
-- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/growth/README.md`
-- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
-- `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/governance/communication-rules.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `ai/agents/qa/callback-live-checker-agent.md`
+- `ai/rules/verify-before-report.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-29/hr/performance-growth-agent.md`
+- `ai/work/2026-12-30/operations/vendor-management-agent.md`
+- `handbook/departments/hr/roles.md`
+- `handbook/guides/onboarding-paths.md`
+- `runtime/companyos/registry/registry.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-019-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-121-S1.md`
 
 ## Замечания
 - нет

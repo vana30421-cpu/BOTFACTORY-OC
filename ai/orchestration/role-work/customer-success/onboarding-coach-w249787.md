@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249787.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 183
+- Проверено файлов: 15
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249776.md`
-- `ai/audits/2026-12-18-night-summary.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-29/product/customer-journey-agent.md`
-- `ai/work/2026-12-30/research/README.md`
-- `handbook/departments/legal/roles.md`
-- `handbook/templates/documents/dpa.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-058-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
+- `ai/agents/ai-engineering/data-labeler-w249792.md`
+- `ai/audits/2026-12-18-redesign-audit.md`
+- `ai/work/2026-12-22/devops/speed-agent.md`
+- `ai/work/2026-12-23/ops/cost-watch-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/executive/stub-hunter.md`
+- `ai/work/2026-12-28/ops/README.md`
+- `ai/work/2026-12-29/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-30/security/security-architect-agent.md`
+- `handbook/departments/marketing/metrics.md`
+- `handbook/workflows/sdlc.md`
+- `starter-kits/climate-tech/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-006-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-023-S2.md`
 
 ## Замечания
 - нет

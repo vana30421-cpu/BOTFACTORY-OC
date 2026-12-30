@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner-w249734.md`
 - Строк в роли: 8
-- Проверено файлов: 14
-- Проверено строк: 151
+- Проверено файлов: 15
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249783.md`
-- `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `ai/work/2026-12-22/devops/README.md`
-- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/design/accessibility-agent.md`
-- `ai/work/2026-12-27/executive/cfo-agent.md`
-- `ai/work/2026-12-28/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-29/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-30/qa/health-verifier-agent.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/templates/department-template/sops.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-007-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249787.md`
+- `ai/audits/2026-12-18-night-batch2.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/design/ui-designer-agent.md`
+- `ai/work/2026-12-27/executive/coo-agent.md`
+- `ai/work/2026-12-28/operations/README.md`
+- `ai/work/2026-12-29/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-30/research/problem-discovery-agent.md`
+- `handbook/departments/legal/vision.md`
+- `handbook/templates/documents/prd.md`
+- `scripts/velocity_check.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-066-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-017-S1.md`
 
 ## Замечания
 - нет

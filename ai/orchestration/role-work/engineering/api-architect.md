@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/engineering/api-architect.md`
 - Строк в роли: 36
-- Проверено файлов: 14
-- Проверено строк: 301
+- Проверено файлов: 15
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249731.md`
+- `ai/agents/customer-success/ticket-triage-w249725.md`
 - `ai/memory/growth/2026-12-22-postmortem.md`
-- `ai/work/2026-12-22/legal/compliance-agent.md`
-- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-27/product/customer-journey-agent.md`
-- `ai/work/2026-12-28/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/post-launch/mission.md`
-- `runtime/companyos/memory/store.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-060-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-089-S1.md`
+- `ai/work/2026-12-22/legal/contract-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-26/hr/recruiting-agent.md`
+- `ai/work/2026-12-27/product/user-story-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `plans/gw-out/536.md`
+- `starter-kits/saas/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-077-S1.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

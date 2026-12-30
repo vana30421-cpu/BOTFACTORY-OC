@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
-- Проверено файлов: 14
-- Проверено строк: 204
+- Проверено файлов: 15
+- Проверено строк: 419
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
+- `.github/workflows/stale.yml`
 - `ai/agents/sales/account-executive-agent.md`
 - `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/customer-success/nps-runner.md`
-- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-28/executive/release-gate.md`
-- `ai/work/2026-12-29/legal/ip-patent-agent.md`
-- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
-- `handbook/departments/investor-relations/agents.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-120-S1.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-27/engineering/backend-engineer.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/operations/project-management-agent.md`
+- `ai/work/2026-12-30/product/earn-antifraud-agent.md`
+- `handbook/departments/investor-relations/roles.md`
+- `handbook/templates/department-template/decision-frameworks.md`
+- `runtime/tests/test_reviewer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-040-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S1.md`
 
 ## Замечания
 - нет

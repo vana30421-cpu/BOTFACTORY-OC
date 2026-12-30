@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 14
-- Проверено строк: 232
+- Проверено строк: 436
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/push-posle-rebase.md`
-- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester.md`
-- `ai/work/2026-12-28/dev/README.md`
-- `ai/work/2026-12-29/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-30/executive/legal-links.md`
-- `handbook/departments/finance/playbooks.md`
-- `handbook/departments/security/templates/README.md`
-- `starter-kits/research-lab/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
-- `tools/web-login-check.cjs`
+- `ai/agents/operations/telegram-tasks-agent.md`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/devops/release-engineer-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-29/executive/chief-designer-agent.md`
+- `ai/work/2026-12-30/growth/README.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/strategy/idea-validation.md`
+- `runtime/companyos/config.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-054-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
 
 ## Замечания
 - нет

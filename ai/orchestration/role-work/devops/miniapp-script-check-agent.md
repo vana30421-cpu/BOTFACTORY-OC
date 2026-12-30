@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 14
-- Проверено строк: 125
+- Проверено файлов: 15
+- Проверено строк: 283
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249783.md`
+- `ai/agents/customer-success/onboarding-coach-w249766.md`
 - `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-23/security/penetration-testing-agent.md`
-- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-26/executive/legal-links.md`
-- `ai/work/2026-12-27/post-launch/README.md`
-- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249803.md`
-- `handbook/departments/ai-engineering/vision.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `plans/queue-1920.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-045-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-074-S1.md`
+- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-25/dev/README.md`
+- `ai/work/2026-12-26/finance/financial-planning-agent.md`
+- `ai/work/2026-12-27/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/post-launch/metrics.md`
+- `plans/gw-out/497.md`
+- `starter-kits/marketplace/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-061-S1.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- plans/gw-out/497.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: devops/miniapp-script-check-agent

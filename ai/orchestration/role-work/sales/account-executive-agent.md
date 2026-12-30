@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 14
-- Проверено строк: 226
+- Проверено строк: 510
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/security/README.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-29/engineering/performance-engineer.md`
-- `ai/work/2026-12-30/executive/decision-office.md`
-- `handbook/departments/finance/organization.md`
-- `handbook/departments/security/standards.md`
-- `starter-kits/research-lab/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
-- `tools/velocity.cjs`
+- `ai/agents/operations/self-improvement-agent.md`
+- `ai/rules/push-main-cherez-skript.md`
+- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-29/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-30/finance/revenue-billing-agent.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/strategy/go-to-market.md`
+- `runtime/companyos/cli.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-084-S1.md`
 
 ## Замечания
 - нет

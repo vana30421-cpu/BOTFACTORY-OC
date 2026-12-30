@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249776.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 148
+- Проверено файлов: 15
+- Проверено строк: 310
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/README.md`
-- `ai/rules/uzkie-vyvody-poiska.md`
-- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-24/product/customer-journey-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-30/marketing/README.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/governance/README.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-097-S1.md`
+- `ai/agents/qa/PROMPT.md`
+- `ai/rules/ukladyvatsya-v-srok.md`
+- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/hr/culture-agent.md`
+- `ai/work/2026-12-30/operations/self-improvement-agent.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/guides/example-company.md`
+- `runtime/companyos/registry/definition.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-017-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-119-S1.md`
 
 ## Замечания
 - нет

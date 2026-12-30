@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/ai-architect-agent.md`
 - Строк в роли: 72
-- Проверено файлов: 14
-- Проверено строк: 191
+- Проверено файлов: 15
+- Проверено строк: 332
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/FUNDING.yml`
-- `ai/agents/post-launch/security-patch-agent.md`
-- `ai/rules/speed-x2-and-understanding.md`
-- `ai/work/2026-12-23/engineering/frontend-engineer.md`
-- `ai/work/2026-12-24/post-launch/README.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-29/executive/coo-agent.md`
-- `ai/work/2026-12-30/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/departments/strategy/organization.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
+- `ai/agents/post-launch/regression-agent.md`
+- `ai/rules/speed-x1-5-cloud.md`
+- `ai/work/2026-12-23/engineering/mobile-engineer.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-27/data/README.md`
+- `ai/work/2026-12-28/engineering/frontend-engineer.md`
+- `ai/work/2026-12-29/finance/accounting-agent.md`
+- `ai/work/2026-12-30/legal/compliance-agent.md`
+- `handbook/departments/hardware/vision.md`
+- `handbook/departments/strategy/workflows.md`
+- `runtime/companyos/orchestration/planner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-002-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
 
 ## Замечания
 - нет

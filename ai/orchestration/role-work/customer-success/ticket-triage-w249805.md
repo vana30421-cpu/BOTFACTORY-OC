@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249805.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 134
-- Найдено замечаний: 0
+- Проверено файлов: 15
+- Проверено строк: 255
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-30/strategy/business-strategy-agent.md`
-- `handbook/departments/marketing/principles.md`
-- `plans/ai-proposals.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-008-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-037-S1.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/customer-success/faq-builder.md`
+- `ai/work/2026-12-26/engineering/cloud-engineer.md`
+- `ai/work/2026-12-27/hr/performance-growth-agent.md`
+- `ai/work/2026-12-28/product/customer-journey-agent.md`
+- `ai/work/2026-12-29/sales/deal-desk-agent.md`
+- `handbook/company/vision.md`
+- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
+- `plans/from-buffy/global-redesign.md`
+- `starter-kits/edtech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-041-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage-w249805

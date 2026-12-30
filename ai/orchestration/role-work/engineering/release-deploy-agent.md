@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 14
-- Проверено строк: 394
+- Проверено файлов: 15
+- Проверено строк: 193
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/analytics-engineer-agent.md`
+- `ai/agents/data/README.md`
 - `ai/memory/growth/velocity.json`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-26/legal/compliance-agent.md`
-- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `runtime/companyos/orchestration/scheduler.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-003-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-102-S1.md`
+- `ai/work/2026-12-22/operations/project-management-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-25/engineering/mobile-engineer.md`
+- `ai/work/2026-12-26/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249749.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/post-launch/sops.md`
+- `plans/gw-out/551.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-090-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - ai/memory/growth/velocity.json: нет перевода строки в конце

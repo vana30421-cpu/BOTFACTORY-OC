@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/sales/README.md`
 - Строк в роли: 16
 - Проверено файлов: 14
-- Проверено строк: 310
-- Найдено замечаний: 0
+- Проверено строк: 235
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/self-improvement-agent.md`
-- `ai/rules/push-main-cherez-skript.md`
-- `ai/work/2026-12-23/devops/data-restore-agent.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/design/ux-research-agent.md`
-- `ai/work/2026-12-29/engineering/mobile-engineer.md`
-- `ai/work/2026-12-30/executive/cycle-metric.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/security/sops.md`
-- `starter-kits/marketplace/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-061-S1.md`
-- `tools/tg_live_check.py`
+- `ai/agents/operations/project-management-agent.md`
+- `ai/rules/prверка-тестов.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-24/marketing/README.md`
+- `ai/work/2026-12-25/security/security-gate-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-28/devops/data-restore-agent.md`
+- `ai/work/2026-12-29/executive/cfo-agent.md`
+- `ai/work/2026-12-30/finance/payments-reconciliation-agent.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `runtime/companyos/__main__.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-052-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-083-S1.md`
 
 ## Замечания
-- нет
+- ai/rules/prверка-тестов.md: пустой файл
 
 ## Задача роли
 - Владелец: sales/README

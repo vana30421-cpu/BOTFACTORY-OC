@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/hr/onboarding-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 14
-- Проверено строк: 282
-- Найдено замечаний: 0
+- Проверено файлов: 15
+- Проверено строк: 283
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/casino-text-guard-agent.md`
+- `ai/agents/engineering/backend-engineer.md`
 - `ai/orchestration/fon-15min.md`
-- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-24/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-26/product/user-story-agent.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-29/customer-success/faq-builder.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/product/playbooks.md`
-- `scripts/check-links.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-048-S1.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/work/2026-12-22/research/README.md`
+- `ai/work/2026-12-24/devops/button-smoke-agent.md`
+- `ai/work/2026-12-25/hr/culture-agent.md`
+- `ai/work/2026-12-26/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-30/data/README.md`
+- `handbook/departments/devops/sops.md`
+- `handbook/departments/research/README.md`
+- `plans/gw-out/60.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-038-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-138-S1.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/60.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: hr/onboarding-agent

@@ -3,25 +3,25 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 14
-- Проверено строк: 403
+- Проверено строк: 389
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/onboarding-agent.md`
+- `ai/agents/hr/culture-agent.md`
 - `ai/rules/executive-report-template.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/product/mvp-planning-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-29/devops/button-smoke-agent.md`
-- `ai/work/2026-12-30/engineering/database-engineer.md`
-- `handbook/departments/engineering/organization.md`
-- `handbook/departments/sales/principles.md`
-- `starter-kits/enterprise-b2b/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-035-S1.md`
-- `tools/dora.cjs`
+- `ai/work/2026-12-23/customer-success/ticket-triage.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-29/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-30/executive/README.md`
+- `handbook/departments/engineering/templates/README.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `plans/gw-out/75.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-026-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-057-S1.md`
 
 ## Замечания
 - нет

@@ -3,29 +3,28 @@
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
 - Проверено файлов: 14
-- Проверено строк: 263
-- Найдено замечаний: 2
+- Проверено строк: 234
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/project-management-agent.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/legal/compliance-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-28/design/ui-designer-agent.md`
-- `ai/work/2026-12-29/engineering/frontend-engineer.md`
-- `ai/work/2026-12-30/executive/cto-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/security/roles.md`
-- `starter-kits/marketplace/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-060-S1.md`
-- `tools/task_generator.py`
+- `ai/agents/operations/process-optimization-agent.md`
+- `ai/rules/proverka-knopok-s-webhook.md`
+- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner.md`
+- `ai/work/2026-12-28/devops/cron-ops-agent.md`
+- `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-30/finance/invoice-expiry-watchdog-agent.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `runtime/companyos/__init__.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-051-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-082-S1.md`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
-- tools/task_generator.py: строка 5: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: sales/PROMPT

@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249792.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 174
+- Проверено файлов: 15
+- Проверено строк: 433
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/cycle-watchdog-15min.yml`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/rules/verify-before-report.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- `ai/work/2026-12-28/engineering/software-architect.md`
-- `ai/work/2026-12-29/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-30/marketing/brand-communications-agent.md`
-- `handbook/departments/hr/automation.md`
-- `handbook/governance/autonomous-performance-standard.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-098-S1.md`
+- `ai/agents/qa/README.md`
+- `ai/rules/uzkie-vyvody-poiska.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `ai/work/2026-12-28/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-29/hr/onboarding-agent.md`
+- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
+- `handbook/departments/hr/review-process.md`
+- `handbook/guides/okrs.md`
+- `runtime/companyos/registry/parser.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-018-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
 
 ## Замечания
 - нет

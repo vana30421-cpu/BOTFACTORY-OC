@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249805.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 217
+- Проверено файлов: 15
+- Проверено строк: 300
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-audit.yml`
+- `.github/workflows/security-gate-15min.yml`
 - `ai/agents/research/README.md`
 - `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-23/executive/stub-hunter.md`
-- `ai/work/2026-12-24/qa/health-verifier-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `ai/work/2026-12-28/executive/coo-agent.md`
-- `ai/work/2026-12-29/investor-relations/README.md`
-- `ai/work/2026-12-30/ops/cost-watch-agent.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/guides/okrs.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-021-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-112-S1.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-28/finance/README.md`
+- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
+- `handbook/departments/investor-relations/metrics.md`
+- `handbook/standards/README.md`
+- `runtime/tests/test_graph.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-033-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-136-S1.md`
 
 ## Замечания
 - нет

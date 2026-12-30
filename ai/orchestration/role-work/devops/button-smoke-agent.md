@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/devops/button-smoke-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 14
-- Проверено строк: 194
-- Найдено замечаний: 0
+- Проверено файлов: 15
+- Проверено строк: 192
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
+- `ai/agents/customer-success/nps-runner-w249773.md`
 - `ai/memory/deploy-log.md`
-- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `ai/work/2026-12-26/executive/cpo-agent.md`
-- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-28/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/post-launch/README.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-040-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-069-S1.md`
+- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-26/executive/security-text-guard.md`
+- `ai/work/2026-12-27/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `plans/gw-out/38.md`
+- `starter-kits/iot/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-073-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/38.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: devops/button-smoke-agent

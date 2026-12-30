@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/security/compliance-privacy-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 13
-- Проверено строк: 164
+- Проверено файлов: 14
+- Проверено строк: 259
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/PROMPT.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/marketing/seo-agent.md`
-- `ai/work/2026-12-25/strategy/README.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-29/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-30/finance/accounting-agent.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/strategy/agents.md`
-- `starter-kits/robotics/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
+- `ai/agents/ops/growth-analyst-agent.md`
+- `ai/rules/render-deploy.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/README.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-28/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-29/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-30/hardware/firmware-engineer-agent.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/strategy/pitching.md`
+- `runtime/companyos/memory/improvement.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-059-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-090-S1.md`
 
 ## Замечания
 - нет

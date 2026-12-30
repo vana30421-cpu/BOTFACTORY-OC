@@ -1,11 +1,11 @@
 {
- "at": "2026-12-30T19:56+03:00",
+ "at": "2026-12-31T01:41+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 49,
- "roles_ok": 49,
- "found": 2,
- "files_changed": 49,
+ "roles": 50,
+ "roles_ok": 50,
+ "found": 3,
+ "files_changed": 50,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -200,11 +200,19 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner-w249768.md"
   },
   {
+   "title": "Роль ai-engineering/eval-runner-w249816: цикл выполнен",
+   "owner": "ai-engineering/eval-runner-w249816",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner-w249816.md"
+  },
+  {
    "title": "Роль ai-engineering/eval-runner: цикл выполнен",
    "owner": "ai-engineering/eval-runner",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner.md"
   },
   {
@@ -212,7 +220,7 @@
    "owner": "ai-engineering/llm-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/llm-engineer-agent.md"
   },
   {
@@ -396,7 +404,7 @@
    "owner": "ai-engineering/safety-tester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester.md"
   }
  ]

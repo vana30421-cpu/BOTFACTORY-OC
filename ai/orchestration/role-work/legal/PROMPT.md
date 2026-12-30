@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 14
-- Проверено строк: 241
-- Найдено замечаний: 0
+- Проверено файлов: 15
+- Проверено строк: 342
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/qa-buttons-agent.md`
+- `ai/agents/engineering/performance-engineer.md`
 - `ai/orchestration/owner-requirements.md`
-- `ai/work/2026-12-22/sales/deal-desk-agent.md`
-- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-25/hr/recruiting-agent.md`
-- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249769.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249776.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/product/standards.md`
-- `scripts/main_syntax_check.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-056-S1.md`
-- `tasks/active/AUTO-marketing.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `ai/work/2026-12-24/devops/site-reliability-agent.md`
+- `ai/work/2026-12-25/legal/README.md`
+- `ai/work/2026-12-26/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-30/design/design-system-agent.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/research/ideation.md`
+- `plans/gw-out/612.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-006-S1.md`
+- `tools/predeploy_live_check.py`
 
 ## Замечания
-- нет
+- plans/gw-out/612.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: legal/PROMPT

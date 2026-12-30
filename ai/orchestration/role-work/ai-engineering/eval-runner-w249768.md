@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 147
+- Проверено файлов: 15
+- Проверено строк: 254
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/info-screen-verifier.md`
-- `ai/rules/zadacha-15-minut-i-v-rabote.md`
-- `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/design/ux-research-agent.md`
-- `ai/work/2026-12-28/executive/cfo-agent.md`
-- `ai/work/2026-12-29/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-30/operations/ad-window-watchdog-agent.md`
-- `handbook/departments/hr/examples/scorecard-example.md`
-- `handbook/governance/failure-handling.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-103-S1.md`
+- `ai/agents/qa/health-verifier-agent.md`
+- `ai/rules/workforce-activity-control.md`
+- `ai/work/2026-12-23/executive/cpo-agent.md`
+- `ai/work/2026-12-24/product/user-story-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/executive/coo-agent.md`
+- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-30/post-launch/README.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `runtime/companyos/tools/policy.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-023-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-126-S1.md`
 
 ## Замечания
 - нет

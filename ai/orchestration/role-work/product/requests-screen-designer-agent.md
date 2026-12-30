@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 14
-- Проверено строк: 235
-- Найдено замечаний: 0
+- Проверено строк: 216
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/recruiting-agent.md`
+- `ai/agents/hr/performance-growth-agent.md`
 - `ai/rules/founder-directives-2026-12-30.md`
-- `ai/work/2026-12-23/customer-success/vip-care.md`
-- `ai/work/2026-12-24/finance/accounting-agent.md`
-- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-29/devops/cron-ops-agent.md`
-- `ai/work/2026-12-30/engineering/mobile-engineer.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/sales/quality-gates.md`
-- `starter-kits/fintech/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-037-S1.md`
-- `tools/errors-watch.cjs`
+- `ai/work/2026-12-23/data/README.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-28/customer-success/vip-care.md`
+- `ai/work/2026-12-29/documentation/README.md`
+- `ai/work/2026-12-30/executive/cfo-agent.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `plans/gw-out/79.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-028-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-059-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/79.md: строка 21: хвостовые пробелы
 
 ## Задача роли
 - Владелец: product/requests-screen-designer-agent

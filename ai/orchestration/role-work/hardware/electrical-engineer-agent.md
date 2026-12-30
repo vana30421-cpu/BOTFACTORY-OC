@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/hardware/electrical-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 14
-- Проверено строк: 578
+- Проверено файлов: 15
+- Проверено строк: 204
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/api-documentation-agent.md`
+- `ai/agents/documentation/README.md`
 - `ai/orchestration/continuous-improvement-engine.md`
-- `ai/work/2026-12-22/qa/health-verifier-agent.md`
-- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-25/finance/financial-planning-agent.md`
-- `ai/work/2026-12-26/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249783.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/product/discovery.md`
-- `runtime/tests/test_spawner.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-041-S1.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-26/product/user-story-agent.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-29/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249805.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/product/sops.md`
+- `plans/gw-out/590.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-032-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-131-S1.md`
+- `tools/errors-watch.cjs`
 
 ## Замечания
 - нет

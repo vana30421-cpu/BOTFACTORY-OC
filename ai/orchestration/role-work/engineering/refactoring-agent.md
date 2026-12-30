@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 14
-- Проверено строк: 394
+- Проверено файлов: 15
+- Проверено строк: 204
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/README.md`
+- `ai/agents/data/PROMPT.md`
 - `ai/memory/growth/stub-trend.json`
-- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `ai/work/2026-12-26/legal/README.md`
-- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
-- `runtime/companyos/orchestration/reviewer.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-002-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-101-S1.md`
+- `ai/work/2026-12-22/operations/process-optimization-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-25/engineering/frontend-engineer.md`
+- `ai/work/2026-12-26/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-27/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/gw-out/550.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
 - ai/memory/growth/stub-trend.json: нет перевода строки в конце

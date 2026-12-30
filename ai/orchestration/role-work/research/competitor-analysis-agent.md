@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 14
-- Проверено строк: 208
-- Найдено замечаний: 0
+- Проверено строк: 184
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/ad-window-watchdog-agent.md`
+- `ai/agents/operations/README.md`
 - `ai/rules/posle-pravki-bf-main.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/research/problem-discovery-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-28/design/interaction-designer-agent.md`
-- `ai/work/2026-12-29/engineering/cloud-engineer.md`
-- `ai/work/2026-12-30/executive/cmo-agent.md`
-- `handbook/departments/finance/dashboards.md`
-- `handbook/departments/security/playbooks.md`
-- `starter-kits/iot/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
-- `tools/speed-log.cjs`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester.md`
+- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-29/engineering/software-architect.md`
+- `ai/work/2026-12-30/finance/README.md`
+- `handbook/departments/finance/sops.md`
+- `handbook/departments/strategy/business-model.md`
+- `plans/queue-1920.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-078-S1.md`
 
 ## Замечания
-- нет
+- plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: research/competitor-analysis-agent

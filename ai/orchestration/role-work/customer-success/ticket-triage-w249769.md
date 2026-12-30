@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249769.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 161
+- Проверено файлов: 15
+- Проверено строк: 220
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/model-router-w249805.md`
-- `ai/marketing/2026-12-30.md`
-- `ai/work/2026-12-22/engineering/frontend-engineer.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-27/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-29/qa/health-verifier-agent.md`
-- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
-- `handbook/departments/marketing/mission.md`
-- `handbook/workflows/README.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-034-S1.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst.md`
+- `ai/work/2026-12-26/engineering/api-architect.md`
+- `ai/work/2026-12-27/hr/README.md`
+- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-29/research/problem-discovery-agent.md`
+- `handbook/company/principles.md`
+- `handbook/departments/operations/README.md`
+- `plans/from-buffy/creator-new-base.md`
+- `starter-kits/drone/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-021-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-038-S1.md`
 
 ## Замечания
 - нет

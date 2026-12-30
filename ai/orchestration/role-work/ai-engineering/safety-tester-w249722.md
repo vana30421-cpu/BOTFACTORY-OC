@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 14
-- Проверено строк: 286
+- Проверено файлов: 15
+- Проверено строк: 479
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,17 +11,18 @@
 - `CHANGELOG.md`
 - `ai/agents/security/README.md`
 - `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
-- `handbook/departments/investor-relations/examples/investor-update-example.md`
-- `handbook/playbooks/running-a-sprint.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-030-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-29/ops/cost-watch-agent.md`
+- `ai/work/2026-12-30/product/product-manager.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/templates/department-template/playbooks.md`
+- `scripts/ai_hr_cycle.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-045-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S2.md`
 
 ## Замечания
 - нет

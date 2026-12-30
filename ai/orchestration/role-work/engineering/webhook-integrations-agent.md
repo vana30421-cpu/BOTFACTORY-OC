@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/engineering/webhook-integrations-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 14
-- Проверено строк: 555
+- Проверено файлов: 15
+- Проверено строк: 236
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/data-engineer-agent.md`
+- `ai/agents/data/d1-reads-reducer.md`
 - `ai/memory/lessons-learned.md`
-- `ai/work/2026-12-22/operations/self-improvement-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-26/legal/ip-patent-agent.md`
-- `ai/work/2026-12-27/qa/health-verifier-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder-w249773.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `runtime/companyos/orchestration/spawner.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-005-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-104-S1.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/customer-success/README.md`
+- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-26/operations/README.md`
+- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249779.md`
+- `handbook/departments/data/vision.md`
+- `handbook/departments/post-launch/support.md`
+- `plans/gw-out/553.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-092-S1.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
 - нет
