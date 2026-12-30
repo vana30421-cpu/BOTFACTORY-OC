@@ -11,6 +11,30 @@
    "depts_worked": 24,
    "roles_worked": 60,
    "parallel": 8
+  },
+  {
+   "cycle": "2026-12-30T134043",
+   "at": "2026-12-30T13:40:44+03:00",
+   "planned": 0,
+   "done": 0,
+   "qa_pass": 0,
+   "returned": 0,
+   "blocked": 0,
+   "depts_worked": 0,
+   "roles_worked": 0,
+   "parallel": 0
+  },
+  {
+   "cycle": "2026-12-30T134123",
+   "at": "2026-12-30T13:41:25+03:00",
+   "planned": 70,
+   "done": 69,
+   "qa_pass": 69,
+   "returned": 0,
+   "blocked": 1,
+   "depts_worked": 7,
+   "roles_worked": 26,
+   "parallel": 8
   }
  ]
 }
