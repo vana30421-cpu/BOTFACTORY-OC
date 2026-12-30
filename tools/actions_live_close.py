@@ -3,13 +3,14 @@
 
 Вход (env):
   TG_WEB_STATE_FILE  путь к storageState Telegram Web (клонируется из приватного репо botfactory)
-  LABELS             метки кнопок через запятую (по умолчанию «Заработок»)
-  TASK_IDS           id задач kanopy через запятую, до 10; закрываются после успешной живой проверки
+  TASK_IDS           id задач через запятую, до 10; или "auto" — сам берёт до 10 задач «В работе»,
+                     заходит в их раздел и экран и закрывает только те, чей экран реально открылся.
 """
 import base64
 import gzip
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -20,27 +21,76 @@ REPORT = os.path.join(ROOT, "plans", "actions-live-report.json")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import actions_verify as av  # noqa: E402
 
+BUTTON = {"Кабинет": "Мой кабинет", "Боты": "Мои боты", "Мой кабинет": "Мой кабинет", "Мои боты": "Мои боты"}
+SECTIONS = ["Заработок", "Кабинет", "Продвижение", "Информация", "Боты", "Мой кабинет", "Мои боты"]
+
+
+def target_of(title):
+    """Задача -> цель проверки: (цель, раздел-кнопка, экран) или None."""
+    t = (title or "").strip()
+    m = re.match(r"^(Заработок|Кабинет|Продвижение|Информация|Боты|Мой кабинет|Мои боты)\s*:\s*(.*)$", t)
+    if not m:
+        return None
+    sec, rest = m.group(1), m.group(2)
+    sub = ""
+    q = re.match(r"^экран\s*«([^»]+)»", rest)
+    if q:
+        sub = q.group(1).strip()
+    return sec, sub
+
 
 def main():
     raw = os.environ.get("TG_WEB_STATE", "").strip()
     state_path = os.environ.get("TG_WEB_STATE_FILE", "").strip()
-    labels = os.environ.get("LABELS", "").strip() or "Заработок"
+    labels = os.environ.get("LABELS", "").strip()
     task_ids = [x.strip() for x in os.environ.get("TASK_IDS", "").split(",") if x.strip()][:10]
+    auto = task_ids == ["auto"]
     report = {"at": int(time.time()), "ok": False, "checks": [], "closed": [], "errors": []}
     state_file = os.path.join(tempfile.gettempdir(), "tg_web_state.json")
     if raw:
         with open(state_file, "wb") as f:
             f.write(gzip.decompress(base64.b64decode(raw)))
     elif state_path and os.path.exists(state_path):
-        with open(state_path, "rb") as src, open(state_file, "wb") as dst:
+        with open(state_file, "rb") as src, open(state_file, "wb") as dst:
             dst.write(src.read())
     else:
         report["errors"].append("нет сессии Telegram Web")
         json.dump(report, open(REPORT, "w"), ensure_ascii=False, indent=1)
         print(json.dumps(report, ensure_ascii=False))
         return 1
+
+    pairs = []  # цели проверки (section, sub), только уникальные экраны
+    auto_cand = []
+    if auto:
+        try:
+            k = av.Kanopy(); k.login()
+            tasks = k.req("GET", "/api/export").get("tasks", [])
+            auto_cand = [t for t in tasks if t.get("status") in ("doing", "do") and not t.get("archived")]
+            auto_cand.sort(key=lambda t: (t.get("priority") or 9, t.get("id")))
+            seen_screen = set()
+            for t in auto_cand:
+                tg = target_of(t.get("title", ""))
+                if not tg:
+                    continue
+                sec, sub = tg
+                if (sec, sub) in seen_screen:
+                    continue
+                seen_screen.add((sec, sub))
+                pairs.append(("", sec, sub))
+                if len(pairs) >= 10:
+                    break
+            targets = [(BUTTON.get(sec, sec) + ":" + sub) if sub else BUTTON.get(sec, sec) for _, sec, sub in pairs]
+            labels = ",".join(targets)
+            report["targets"] = targets
+        except Exception as e:
+            report["errors"].append("kanopy auto: " + str(e)[:200])
+    if not labels and not pairs:
+        labels = "Заработок"
+    if not pairs:
+        pairs = [("", l.split(":")[0], l.split(":")[1] if ":" in l else "") for l in labels.split(",")]
+
     proc = subprocess.run(["node", os.path.join(ROOT, "tools", "tg_web_check.cjs"), state_file, labels],
-                          capture_output=True, text=True, timeout=300)
+                          capture_output=True, text=True, timeout=480)
     line = (proc.stdout or "").strip().splitlines()[-1] if (proc.stdout or "").strip() else "{}"
     try:
         res = json.loads(line)
@@ -50,36 +100,43 @@ def main():
     report["checks"] = res.get("checks", [])[:12]
     if res.get("error"):
         report["errors"].append(res["error"])
-    if report["ok"] and task_ids == ["auto"]:
+
+    if auto:
+        good = {}
+        for c in res.get("checks", []):
+            if c.get("ok"):
+                good[c.get("label")] = c.get("after", "")
+        close = []
+        for t in auto_cand:
+            tg = target_of(t.get("title", ""))
+            if not tg:
+                continue
+            sec, sub = tg
+            tgt = (BUTTON.get(sec, sec) + ":" + sub) if sub else BUTTON.get(sec, sec)
+            if tgt in good:
+                close.append((str(t.get("id")), tgt, good[tgt]))
+            if len(close) >= 20:
+                break
+        if close:
+            fact = "; ".join("«%s» → %s" % (tgt, after.replace("\n", " ")[:90]) for _, tgt, after in close[:4])
+            try:
+                k = av.Kanopy(); k.login()
+                for tid, tgt, after in close:
+                    try:
+                        k.req("PATCH", "/api/tasks/%s" % tid, {"status": "done"})
+                        k.req("POST", "/api/tasks/%s/comments" % tid, {
+                            "body": "Actions live-check %s UTC: экран открыт живьём в Telegram Web (%s). Проверено: %s" % (
+                                time.strftime("%Y-%m-%d %H:%M", time.gmtime()), tgt, after.replace("\n", " ")[:300]),
+                        })
+                        report["closed"].append(tid)
+                    except Exception as e:
+                        report["errors"].append("kanopy %s: %s" % (tid, str(e)[:120]))
+            except Exception as e:
+                report["errors"].append("kanopy: " + str(e)[:200])
+    elif report["ok"] and task_ids:
+        fact = "; ".join("«%s» → %s" % (c.get("label"), (c.get("after") or "").replace("\n", " ")[:90]) for c in report["checks"] if c.get("ok"))
         try:
             k = av.Kanopy(); k.login()
-            d = k.req("GET", "/api/export")
-            all_tasks = d.get("tasks") if isinstance(d, dict) else d
-            words = [w.strip().lower() for w in labels.split(",") if w.strip()]
-            seen = set()
-            for w in words:
-                stem = w[:6]
-                for t in all_tasks or []:
-                    tid = str(t.get("id"))
-                    st = str(t.get("status"))
-                    title = str(t.get("title", "")).lower()
-                    if st not in ("doing", "do") or tid in seen:
-                        continue
-                    if stem and stem in title:
-                        seen.add(tid); task_ids.append(tid)
-                    if len(task_ids) >= 10:
-                        break
-                if len(task_ids) >= 10:
-                    break
-            if not task_ids:
-                report["errors"].append("нет подходящих задач в работе")
-        except Exception as e:
-            report["errors"].append("kanopy auto: " + str(e)[:200])
-    if report["ok"] and task_ids:
-        fact = "; ".join("«%s» → %s" % (c.get("label"), (c.get("after") or "").replace("\n", " ")[:90]) for c in report["checks"] if c.get("after"))
-        try:
-            k = av.Kanopy()
-            k.login()
             for tid in task_ids:
                 k.req("PATCH", "/api/tasks/%s" % tid, {"status": "done"})
                 k.req("POST", "/api/tasks/%s/comments" % tid, {
@@ -89,6 +146,7 @@ def main():
                 report["closed"].append(tid)
         except Exception as e:
             report["errors"].append("kanopy: " + str(e)[:200])
+
     json.dump(report, open(REPORT, "w"), ensure_ascii=False, indent=1)
     print(json.dumps({"ok": report["ok"], "checks": len(report["checks"]), "closed": report["closed"], "errors": report["errors"]}, ensure_ascii=False))
     return 0 if report["ok"] else 1

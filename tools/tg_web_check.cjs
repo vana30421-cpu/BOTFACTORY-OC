@@ -1,6 +1,7 @@
 // Живая проверка кнопок @TestCreatorBotf_bot в Telegram Web из GitHub Actions (пакет экранов).
-// Запуск: node tools/tg_web_check.cjs <state.json> [метки кнопок через запятую]
-// Печатает JSON: {ok, checks:[{label, screen, buttons, after}], error}.
+// Запуск: node tools/tg_web_check.cjs <state.json> [цели через запятую]
+// Цель: "Раздел" (проверить само меню раздела) или "Раздел:Экран" (зайти в раздел и нажать кнопку экрана).
+// Печатает JSON: {ok, checks:[{label, after, ok}], error}.
 const fs = require('fs');
 const { chromium } = require('playwright');
 
@@ -16,13 +17,6 @@ const { chromium } = require('playwright');
     const page = await ctx.newPage();
     await page.goto('https://web.telegram.org/k/#@TestCreatorBotf_bot', { waitUntil: 'domcontentloaded', timeout: 45000 });
     await page.waitForSelector('.bubble', { timeout: 30000 });
-    const input = await page.$('.input-message-input');
-    if (input) {
-      await input.click();
-      await page.keyboard.type('/start', { delay: 30 });
-      await page.keyboard.press('Enter');
-      await page.waitForTimeout(4000);
-    }
     const read = async () => page.evaluate(() => {
       const b = [...document.querySelectorAll('.bubble')];
       const last = b[b.length - 1];
@@ -31,27 +25,50 @@ const { chromium } = require('playwright');
         buttons: last ? [...last.querySelectorAll('.reply-markup button')].map(x => x.innerText.trim()) : [],
       };
     });
-    let st = await read();
-    if (!st.screen) throw new Error('экран не прочитан');
-    const queue = labels.length ? labels.slice() : ['Заработок'];
-    for (const target of queue) {
-      const pos = await page.evaluate((t) => {
-        const btns = [...document.querySelectorAll('.bubble .reply-markup button')];
-        const el = btns.filter(b => b.innerText.trim() === t).pop() || btns.filter(b => b.innerText.includes(t)).pop();
+    const start = async () => {
+      const input = await page.$('.input-message-input');
+      if (input) {
+        await input.click();
+        await page.keyboard.type('/start', { delay: 20 });
+        await page.keyboard.press('Enter');
+        await page.waitForTimeout(3500);
+      }
+      return read();
+    };
+    const click = async (t) => {
+      const pos = await page.evaluate((tt) => {
+        const btns = [...document.querySelectorAll('.bubble .reply-markup button')].slice(-12);
+        const el = btns.filter(b => b.innerText.trim() === tt).pop() || btns.filter(b => b.innerText.includes(tt)).pop();
         if (!el) return null;
         el.scrollIntoView({ block: 'center' });
         const r = el.getBoundingClientRect();
         return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
-      }, target);
-      if (!pos) { out.checks.push({ label: target, screen: st.screen.slice(0, 200), after: '', error: 'кнопка не найдена' }); continue; }
+      }, t);
+      if (!pos) return null;
       await page.mouse.click(pos.x, pos.y);
-      await page.waitForTimeout(4000);
-      const after = await read();
-      out.checks.push({ label: target, screen: st.screen.slice(0, 200), buttons: st.buttons, after: after.screen.slice(0, 300), afterButtons: after.buttons });
-      st = after;
+      await page.waitForTimeout(3500);
+      return read();
+    };
+    const queue = labels.length ? labels.slice() : ['Заработок'];
+    for (const target of queue) {
+      const [section, sub] = target.split(':').map(s => s.trim());
+      const m = await start();
+      if (!m.screen) { out.checks.push({ label: target, after: '', ok: false, error: 'экран не прочитан' }); continue; }
+      const s1 = await click(section);
+      if (!s1 || !s1.screen || s1.screen === m.screen) {
+        out.checks.push({ label: target, after: '', ok: false, error: 'раздел не открылся' });
+        continue;
+      }
+      if (!sub) {
+        out.checks.push({ label: target, after: s1.screen.slice(0, 300), buttons: s1.buttons, ok: true });
+        continue;
+      }
+      const s2 = await click(sub);
+      const ok = !!(s2 && s2.screen && s2.screen !== s1.screen);
+      out.checks.push({ label: target, after: (s2 ? s2.screen : '').slice(0, 300), buttons: s2 ? s2.buttons : [], ok, error: ok ? '' : 'экран не открылся' });
     }
-    out.ok = out.checks.some(c => c.after && c.after !== c.screen);
-    if (!out.ok) throw new Error('ни один экран не сменился');
+    out.ok = out.checks.some(c => c.ok && c.after);
+    if (!out.ok) throw new Error('ни один экран не открылся');
   } catch (e) {
     out.error = String(e && e.message || e).slice(0, 300);
   } finally {
