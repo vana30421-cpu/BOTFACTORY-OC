@@ -67,18 +67,40 @@ def main():
             tasks = k.req("GET", "/api/export").get("tasks", [])
             auto_cand = [t for t in tasks if t.get("status") in ("doing", "do") and not t.get("archived")]
             auto_cand.sort(key=lambda t: (t.get("priority") or 9, t.get("id")))
+            # карта экранов: какие кнопки реально есть в каждом разделе бота
+            screens = {}
+            try:
+                cp = subprocess.run(["node", os.path.join(ROOT, "tools", "tg_web_check.cjs"), state_file, "__crawl"],
+                                    capture_output=True, text=True, timeout=300)
+                cl = (cp.stdout or "").strip().splitlines()[-1] if (cp.stdout or "").strip() else "{}"
+                screens = json.loads(cl).get("map") or {}
+                json.dump(screens, open(os.path.join(ROOT, "plans", "bot-screens.json"), "w"), ensure_ascii=False, indent=1)
+            except Exception as e:
+                report["errors"].append("crawl: " + str(e)[:160])
+            report["screens_known"] = len(screens)
+            missing = []
             seen_screen = set()
             for t in auto_cand:
                 tg = target_of(t.get("title", ""))
                 if not tg:
                     continue
                 sec, sub = tg
+                key = BUTTON.get(sec, sec)
+                known = screens.get(key) if screens else None
+                if screens and known is None:
+                    continue
+                if sub and known is not None and sub not in (known.get("buttons") or []):
+                    if t.get("id") not in missing:
+                        missing.append(str(t.get("id")))
+                    continue
                 if (sec, sub) in seen_screen:
                     continue
                 seen_screen.add((sec, sub))
                 pairs.append(("", sec, sub))
                 if len(pairs) >= 6:
                     break
+            if missing:
+                report["missing_screens"] = len(missing)
             targets = [(BUTTON.get(sec, sec) + ":" + sub) if sub else BUTTON.get(sec, sec) for _, sec, sub in pairs]
             labels = ",".join(targets)
             report["targets"] = targets

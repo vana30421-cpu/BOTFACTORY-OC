@@ -109,6 +109,21 @@ const { chromium } = require('playwright');
     };
 
     const queue = labels.length ? labels.slice() : ['Заработок'];
+    if (queue[0] === '__crawl') {
+      // обход бота: главное меню → раздел → кнопки раздела. Пишем карту экранов.
+      const m0 = await start();
+      const map = {};
+      for (const section of (m0.buttons || [])) {
+        const s1 = await click(section);
+        map[section] = s1 ? { screen: (s1.screen || '').slice(0, 200), buttons: s1.buttons || [] } : null;
+      }
+      out.map = map;
+      out.ok = Object.keys(map).length > 0;
+      out.checks.push({ label: '__crawl', after: Object.keys(map).join(', ').slice(0, 300), ok: out.ok });
+      if (!out.ok) throw new Error('карта экранов пустая');
+      console.log(JSON.stringify(out));
+      process.exit(0);
+    }
     for (const target of queue) {
       const [section, sub] = target.split(':').map(s => s.trim());
       const m = await start();
