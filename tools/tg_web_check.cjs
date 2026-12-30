@@ -65,7 +65,7 @@ const { chromium } = require('playwright');
       }
       const s2 = await click(sub);
       const ok = !!(s2 && s2.screen && s2.screen !== s1.screen);
-      out.checks.push({ label: target, after: (s2 ? s2.screen : '').slice(0, 300), buttons: s2 ? s2.buttons : [], ok, error: ok ? '' : 'экран не открылся' });
+      out.checks.push({ label: target, after: (s2 ? s2.screen : '').slice(0, 300), buttons: s2 ? s2.buttons : [], sectionButtons: s1.buttons || [], ok, error: ok ? '' : 'экран не открылся' });
     }
     out.ok = out.checks.some(c => c.ok && c.after);
     if (!out.ok) throw new Error('ни один экран не открылся');
