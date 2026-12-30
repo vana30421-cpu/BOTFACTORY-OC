@@ -51,7 +51,7 @@ def main():
         with open(state_file, "wb") as f:
             f.write(gzip.decompress(base64.b64decode(raw)))
     elif state_path and os.path.exists(state_path):
-        with open(state_file, "rb") as src, open(state_file, "wb") as dst:
+        with open(state_path, "rb") as src, open(state_file, "wb") as dst:
             dst.write(src.read())
     else:
         report["errors"].append("нет сессии Telegram Web")
