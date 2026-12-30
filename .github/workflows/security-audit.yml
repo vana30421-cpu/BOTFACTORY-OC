@@ -1,0 +1,60 @@
+name: Security audit (15 min)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Secrets leak scan
+        run: |
+          python - <<'EOF'
+          import re, subprocess, sys
+          pats = [r"sk-[A-Za-z0-9]{20,}", r"ghp_[A-Za-z0-9]{20,}", r"github_pat_[A-Za-z0-9_]{20,}",
+                  r"-----BEGIN [A-Z ]*PRIVATE KEY-----", r"xox[baprs]-[A-Za-z0-9-]{10,}"]
+          files = subprocess.run(["git","ls-files"],capture_output=True,text=True).stdout.split()
+          hits = []
+          for f in files:
+              if f.startswith(("secrets/", "node_modules/")) or f.endswith((".png",".jpg",".pdf",".lock",".zip")):
+                  continue
+              try:
+                  t = open(f, encoding="utf-8", errors="ignore").read()
+              except Exception:
+                  continue
+              for p in pats:
+                  if re.search(p, t):
+                      hits.append(f"{f}: {p}")
+          print("FILES_SCANNED", len(files))
+          print("SECRET_HITS", len(hits))
+          for h in hits[:20]:
+              print(" ", h)
+          sys.exit(1 if hits else 0)
+          EOF
+
+      - name: Live health check (test and prod)
+        run: |
+          python - <<'EOF'
+          import json, urllib.request
+          for name, url in [("test","https://creatorbot-test.vana30421.workers.dev/health"),
+                            ("prod","https://creatorbot.vana30421.workers.dev/health")]:
+              try:
+                  r = urllib.request.urlopen(url, timeout=20)
+                  d = json.loads(r.read().decode())
+                  print(name, r.status, d.get("version"), d.get("ok", d.get("status")))
+              except Exception as e:
+                  print(name, "ERROR", e)
+          EOF
+
+      - name: D1 usage
+        run: bash tools/d1-usage.sh || true
