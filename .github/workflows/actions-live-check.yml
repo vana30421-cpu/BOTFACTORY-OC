@@ -1,16 +1,7 @@
-name: Actions live-check (Telegram Web) and close task
+name: Actions live-check
 
 on:
   workflow_dispatch:
-    inputs:
-      label:
-        description: "Текст кнопки для нажатия (пусто — первая кнопка меню)"
-        required: false
-        default: ""
-      task_id:
-        description: "id задачи kanopy в «В работе», закрыть после успешной проверки"
-        required: false
-        default: ""
 
 permissions:
   contents: write
@@ -18,7 +9,7 @@ permissions:
 jobs:
   live:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,8 +26,8 @@ jobs:
       - name: Live check
         env:
           TG_WEB_STATE: ${{ secrets.TG_WEB_STATE }}
-          LABEL: ${{ inputs.label }}
-          TASK_ID: ${{ inputs.task_id }}
+          LABEL: ${{ github.event.inputs.label }}
+          TASK_ID: ${{ github.event.inputs.task_id }}
           KANOPY_URL: ${{ secrets.KANOPY_URL }}
           KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
           KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
@@ -47,5 +38,5 @@ jobs:
           git config user.name "actions"
           git config user.email "actions@users.noreply.github.com"
           git add plans/actions-live-report.json || true
-          git commit -m "live-check report" || true
+          git diff --cached --quiet || git commit -m "live-check report"
           git push || true
