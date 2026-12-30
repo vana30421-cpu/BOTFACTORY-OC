@@ -1,0 +1,26 @@
+name: Memory guard (15 min)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync memory then check it is used
+        run: |
+          python tools/ai_memory.py sync
+          python tools/ai_memory.py brief
+          python tools/memory_guard.py

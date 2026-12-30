@@ -98,6 +98,24 @@ def search(q):
     return 0
 
 
+
+
+RULE_WORDS = ("не трогать", "нельзя", "запрещ", "никогда", "только после", "обязан", "должен")
+
+
+def rules(d):
+    return [f for f in d["facts"] if any(w in f["text"].lower() for w in RULE_WORDS)]
+
+
+def brief():
+    d = load()
+    r = rules(d)
+    print("facts", len(d["facts"]), "rules", len(r))
+    for f in r[-15:]:
+        print("-", f["text"][:200])
+    return 0
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "stats"
     if cmd == "sync":
@@ -110,8 +128,10 @@ def main():
         return 0
     if cmd == "search":
         return search(" ".join(sys.argv[2:]))
+    if cmd == "brief":
+        return brief()
     d = load()
-    print("facts", len(d["facts"]))
+    print("facts", len(d["facts"]), "rules", len(rules(d)))
     return 0
 
 
