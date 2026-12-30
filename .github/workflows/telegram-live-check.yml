@@ -38,4 +38,5 @@ jobs:
           git config user.name "BotFACTORY actions verify"
           git add plans/actions-live-report.json || true
           git diff --cached --quiet || git commit -m "live-check report"
+          git pull --rebase || true
           git push || true
