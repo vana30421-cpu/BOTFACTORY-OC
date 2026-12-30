@@ -15,6 +15,8 @@ jobs:
         run: python3 tools/department_orchestrator.py --max-seconds 420
       - name: Print cycle report
         run: python3 tools/orchestrator_report.py || true
+      - name: Keep kanopy "В работе" at 100
+        run: python3 tools/kanopy_wip_limit.py --limit 100 || true
       - name: Commit cycle state
         run: |
           git config user.email "bot@botfactory"

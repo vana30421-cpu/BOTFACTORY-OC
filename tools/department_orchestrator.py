@@ -24,6 +24,8 @@ import json
 import os
 import re
 import threading
+import subprocess
+import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
@@ -216,6 +218,22 @@ def pick_dept_role(title: str, hint_dept: str | None, hint_role: str | None,
         if score > best_score:
             best_role, best_score = r["role"], score
     return dept, best_role or roles[0]["role"]
+
+
+def kanopy_move_doing(source: str) -> bool:
+    """Переводит задачу kanopy в «В работе», чтобы очередь «Сделать» не крутилась по кругу."""
+    if not source.startswith("kanopy:") or not os.environ.get("KANOPY_URL"):
+        return False
+    task_id = source.split(":", 1)[1]
+    cli = os.path.join(os.path.dirname(ROOT), "kanopy", "kanopy-cli.py")
+    if not os.path.exists(cli):
+        return False
+    try:
+        out = subprocess.run([sys.executable, cli, "move", task_id, "doing"],
+                             capture_output=True, text=True, timeout=40)
+        return out.returncode == 0
+    except Exception:
+        return False
 
 
 def load_tasks(registry: dict) -> list[dict]:
@@ -489,7 +507,8 @@ def main() -> int:
                      dept=dept, role=role, priority=prio, reason=reason,
                      title=t["title"][:120], source=t["source"])
         else:
-            log_line(cycle_start, "PLAN", cycle=cycle_id, task=h, assignment=aid,
+            moved = kanopy_move_doing(t["source"])
+            log_line(cycle_start, "PLAN", cycle=cycle_id, task=h, assignment=aid, moved=moved,
                      dept=dept, role=role, priority=prio, steps=len(steps),
                      deadline=deadline.isoformat(timespec="minutes"),
                      title=t["title"][:120], source=t["source"])
