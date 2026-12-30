@@ -164,9 +164,20 @@ def main():
     with open(REPORT, "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=1)
 
-    print("AUTO-VERIFY %s doing=%d confirmed=%d needs_live=%d closed=%d auto_ok=%s" % (
-        report["at"], report["doing"], len(report["confirmed"]), len(report["needs_live"]),
-        len(report["closed"]), ok))
+    line = ("AUTO-VERIFY %s: проверил %d задач из «В работе», подтвердил %d, перенёс в «Готово» %d, "
+            "нужны живые нажатия %d. Проверки: health=%s miniapp=%s api=%s" % (
+                report["at"], report["doing"], len(report["confirmed"]), len(report["closed"]),
+                len(report["needs_live"]), ok["health"], ok["miniapp"], ok["api"]))
+    report["line"] = line
+    with open(REPORT, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=1)
+    print(line)
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as f:
+            f.write("## Авто-проверка задач\n\n" + line + "\n\n")
+            for c in report["closed"]:
+                f.write("- перенесено в «Готово»: #%s %s\n" % (c.get("id"), c.get("title", "")))
     return 0
 
 
