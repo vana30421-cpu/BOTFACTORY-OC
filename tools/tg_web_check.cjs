@@ -1,94 +1,109 @@
 // Живая проверка кнопок @TestCreatorBotf_bot в Telegram Web из GitHub Actions (пакет экранов).
 // Запуск: node tools/tg_web_check.cjs <state.json> [цели через запятую]
 // Цель: "Раздел" (проверить само меню раздела) или "Раздел:Экран" (зайти в раздел и нажать кнопку экрана).
-// Печатает JSON: {ok, checks:[{label, after, ok}], error}.
+// Печатает JSON: {ok, checks:[{label, after, ok}], error, debug}.
 const fs = require('fs');
 const { chromium } = require('playwright');
 
 (async () => {
   const statePath = process.argv[2];
   const labels = (process.argv[3] || '').split(',').map(s => s.trim()).filter(Boolean);
-  const out = { ok: false, checks: [], error: '' };
+  const out = { ok: false, checks: [], error: '', debug: [] };
   let browser;
   try {
     const state = JSON.parse(fs.readFileSync(statePath, 'utf8'));
     browser = await chromium.launch({ args: ['--no-sandbox'] });
     const ctx = await browser.newContext({ storageState: state, viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
+    page.setDefaultTimeout(15000);
     await page.goto('https://web.telegram.org/k/#@TestCreatorBotf_bot', { waitUntil: 'domcontentloaded', timeout: 30000 });
-    await page.keyboard.press('Escape').catch(() => {});
     await page.evaluate(() => {
       const b = [...document.querySelectorAll('button, .btn-primary, .popup button')]
         .find(x => /^(later|позже|not now|не сейчас)$/i.test((x.innerText || '').trim()));
       if (b) b.click();
     }).catch(() => {});
-    await page.waitForTimeout(1500);
-    try {
-      await page.waitForSelector('.bubble', { timeout: 15000 });
-    } catch (e) {
+    const hasBubbles = async () => !!(await page.$('.bubble'));
+    try { await page.waitForSelector('.bubble', { timeout: 20000 }); } catch (e) {}
+    if (!(await hasBubbles())) {
       await page.reload({ waitUntil: 'domcontentloaded' }).catch(() => {});
-      await page.waitForTimeout(8000);
-      try { await page.waitForSelector('.bubble', { timeout: 15000 }); } catch (e2) {}
+      try { await page.waitForSelector('.bubble', { timeout: 20000 }); } catch (e) {}
     }
-    if (!(await page.$('.bubble'))) {
+    if (!(await hasBubbles())) {
       const r = await page.evaluate(() => ({
         url: location.href,
-        login: !!document.querySelector('.auth-form, #auth-pages'),
-        text: document.body.innerText.slice(0, 120).replace(/\n/g, ' '),
+        text: document.body.innerText.slice(0, 150).replace(/\n/g, ' '),
       }));
       throw new Error('чат не открылся: ' + JSON.stringify(r));
     }
+    // ждём поле ввода (значит открыт именно чат)
+    try { await page.waitForSelector('.input-message-input', { timeout: 15000 }); } catch (e) {}
+
     const read = async () => page.evaluate(() => {
       const b = [...document.querySelectorAll('.bubble')];
       const last = b[b.length - 1];
       return {
+        n: b.length,
         screen: last ? last.innerText.slice(0, 800) : '',
         buttons: last ? [...last.querySelectorAll('.reply-markup button')].map(x => x.innerText.trim()) : [],
       };
     });
-    const count = async () => page.evaluate(() => document.querySelectorAll('.bubble').length);
-    const type = async (text) => {
-      await page.keyboard.press('Escape').catch(() => {});
-      const input = page.locator('.input-message-input').first();
-      try { await input.click({ timeout: 4000 }); }
-      catch (e) { await page.mouse.click(700, 760); }
-      await page.keyboard.type(text, { delay: 30 });
-      await page.keyboard.press('Enter');
-    };
-    const waitReply = async (ms) => {
-      try {
-        await page.waitForFunction(() => {
-          const b = [...document.querySelectorAll('.bubble')];
-          const l = b[b.length - 1];
-          return !!(l && l.querySelectorAll('.reply-markup button').length);
-        }, null, { timeout: ms });
-      } catch (e) {}
+    const waitMore = async (n0, ms) => {
+      const t0 = Date.now();
+      while (Date.now() - t0 < ms) {
+        if ((await read()).n > n0) break;
+        await page.waitForTimeout(400);
+      }
+      await page.waitForTimeout(1500);
       return read();
+    };
+    const type = async (text) => {
+      const input = page.locator('.input-message-input').first();
+      let focused = false;
+      try { await input.click({ timeout: 5000 }); focused = true; } catch (e) {}
+      if (!focused) {
+        // поле ввода может быть скрыто: пробуем кликнуть по низу чата
+        await page.mouse.click(760, 850);
+        await page.waitForTimeout(500);
+      }
+      await page.keyboard.type(text, { delay: 35 });
+      await page.keyboard.press('Enter');
+      return focused;
     };
     const start = async () => {
       for (let attempt = 0; attempt < 2; attempt++) {
-        const before = await count();
-        try { await type('/start'); } catch (e) {}
-        await page.waitForTimeout(2500);
-        if (await count() > before) { const r = await waitReply(12000); if (r.buttons.length) return r; }
+        const before = await read();
+        const foc = await type('/start');
+        const r = await waitMore(before.n, 14000);
+        if (r.n > before.n && r.screen) { out.debug.push('start ok n=' + r.n + ' foc=' + foc); return r; }
+        out.debug.push('start try' + attempt + ' n0=' + before.n + ' n1=' + r.n + ' foc=' + foc);
+        await page.waitForTimeout(1500);
       }
-      return await waitReply(8000);
+      return await read();
     };
     const click = async (t) => {
-      const pos = await page.evaluate((tt) => {
-        const btns = [...document.querySelectorAll('.bubble .reply-markup button')].slice(-12);
+      const before = await read();
+      const res = await page.evaluate(async (tt) => {
+        const btns = [...document.querySelectorAll('.bubble .reply-markup button')].slice(-15);
         const el = btns.filter(b => b.innerText.trim() === tt).pop() || btns.filter(b => b.innerText.includes(tt)).pop();
-        if (!el) return null;
+        if (!el) return { found: false };
         el.scrollIntoView({ block: 'center' });
+        await new Promise(r => setTimeout(r, 400));
         const r = el.getBoundingClientRect();
-        return { x: r.x + r.width / 2, y: r.y + r.height / 2 };
+        el.click();
+        return { found: true, x: r.x + r.width / 2, y: r.y + r.height / 2 };
       }, t);
-      if (!pos) return null;
-      await page.mouse.click(pos.x, pos.y);
-      await page.waitForTimeout(2500);
-      await waitReply(12000);
-      return read();
+      if (!res.found) { out.debug.push('click not found: ' + t); return null; }
+      let r = await waitMore(before.n, 9000);
+      if (r.n === before.n) {
+        // повтор настоящей мышью по координатам кнопки
+        await page.mouse.click(res.x, res.y);
+        r = await waitMore(before.n, 11000);
+      }
+      out.debug.push('click ' + t + ' n ' + before.n + '->' + r.n);
+      if (r.n === before.n) return null;
+      return r;
     };
+
     const queue = labels.length ? labels.slice() : ['Заработок'];
     for (const target of queue) {
       const [section, sub] = target.split(':').map(s => s.trim());
@@ -96,7 +111,7 @@ const { chromium } = require('playwright');
       if (!m.screen) { out.checks.push({ label: target, after: '', ok: false, error: 'экран не прочитан' }); continue; }
       const s1 = await click(section);
       if (!s1 || !s1.screen || s1.screen === m.screen) {
-        out.checks.push({ label: target, after: '', ok: false, error: 'раздел не открылся' });
+        out.checks.push({ label: target, after: '', ok: false, error: 'раздел не открылся', buttons: m.buttons });
         continue;
       }
       if (!sub) {

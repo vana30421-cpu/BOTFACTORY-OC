@@ -99,7 +99,9 @@ def main():
     report["ok"] = bool(res.get("ok"))
     report["checks"] = res.get("checks", [])[:12]
     if res.get("error"):
-        report["errors"].append(res["error"])
+        report["errors"].append(res["error"] + (" | debug: " + "; ".join(str(x) for x in res.get("debug", [])[:12]) if res.get("debug") else ""))
+    if res.get("debug"):
+        report["debug"] = res.get("debug")[:40]
 
     if auto:
         good = {}

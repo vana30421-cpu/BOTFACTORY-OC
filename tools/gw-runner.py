@@ -21,8 +21,7 @@ _load_env()
 D=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=os.path.join(D,'plans','gw-out'); os.makedirs(OUT,exist_ok=True)
 DUR=int(sys.argv[1]) if len(sys.argv)>1 else 120
-exp=json.loads(subprocess.check_output(['python3',os.path.join(D,'kanopy','kanopy-cli.py'),'export','/tmp/kanopy.json'],cwd=os.path.join(D,'kanopy')).decode() or 'null') if False else None
-subprocess.run(['python3',os.path.join(D,'kanopy','kanopy-cli.py'),'export','/tmp/kanopy.json'],cwd=os.path.join(D,'kanopy'),capture_output=True)
+subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py'),'export','/tmp/kanopy.json'],cwd=D,capture_output=True)
 if not os.path.exists('/tmp/kanopy.json'):
     print('ОШИБКА: kanopy export не создал /tmp/kanopy.json (kanopy-cli export упал или не залогинен)'); sys.exit(2)
 raw=json.load(open('/tmp/kanopy.json'))
@@ -53,10 +52,10 @@ def work(t):
     try:
         gw,txt=chat([{"role":"user","content":prompt}],max_tokens=450)
         open(os.path.join(OUT,f'{tid}.md'),'w').write(f"# Задача #{tid}: {title}\n\nШлюз: {gw}\n\n{txt}\n")
-        subprocess.run(['python3',os.path.join(D,'kanopy','kanopy-cli.py'),'comment',str(tid),f'Шлюз {gw}: подготовлено решение в plans/gw-out/{tid}.md, нужно применить и проверить.'],cwd=os.path.join(D,'kanopy'),capture_output=True)
+        subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py'),'comment',str(tid),f'Шлюз {gw}: подготовлено решение в plans/gw-out/{tid}.md, нужно применить и проверить.'],cwd=D,capture_output=True)
         with lock:
             if str(t.get('status','')).lower() in ('todo','сделать','to do') and moved<_budget:
-                subprocess.run(['python3',os.path.join(D,'kanopy','kanopy-cli.py'),'move',str(tid),'doing'],cwd=os.path.join(D,'kanopy'),capture_output=True)
+                subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py'),'move',str(tid),'doing'],cwd=D,capture_output=True)
                 moved+=1
             done.append({'id':tid,'gw':gw,'sec':round(time.time()-t0,1)})
     except Exception as ex:
