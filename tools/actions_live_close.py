@@ -1,17 +1,10 @@
 #!/usr/bin/env python3
-"""GitHub Actions: живая проверка кнопок @TestCreatorBotf_bot в Telegram Web и перенос задачи в «Готово».
+"""GitHub Actions: живая проверка кнопок @TestCreatorBotf_bot в Telegram Web и перенос задач в «Готово».
 
 Вход (env):
-  TG_WEB_STATE  base64(gzip(json storageState Telegram Web)) — секрет репозитория
-  LABEL         текст кнопки для нажатия (необязательно)
-  TASK_ID       id задачи kanopy в «В работе», которую закрыть после успешной проверки (необязательно)
-
-Шаги:
-  1. Разворачивает storageState во временный файл.
-  2. node tools/tg_web_check.cjs <state> [LABEL] — открывает Telegram Web, жмёт /start, читает экран,
-     нажимает кнопку, читает новый экран.
-  3. Если экран изменился и задан TASK_ID — PATCH /api/tasks/<id> status=done + комментарий с фактом.
-  4. Пишет plans/actions-live-report.json.
+  TG_WEB_STATE_FILE  путь к storageState Telegram Web (клонируется из приватного репо botfactory)
+  LABELS             метки кнопок через запятую (по умолчанию «Заработок»)
+  TASK_IDS           id задач kanopy через запятую, до 10; закрываются после успешной живой проверки
 """
 import base64
 import gzip
@@ -20,6 +13,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPORT = os.path.join(ROOT, "plans", "actions-live-report.json")
@@ -30,9 +24,9 @@ import actions_verify as av  # noqa: E402
 def main():
     raw = os.environ.get("TG_WEB_STATE", "").strip()
     state_path = os.environ.get("TG_WEB_STATE_FILE", "").strip()
-    label = os.environ.get("LABEL", "").strip() or "\u0417\u0430\u0440\u0430\u0431\u043e\u0442\u043e\u043a"
-    task_id = os.environ.get("TASK_ID", "").strip() or "39"
-    report = {"at": int(__import__("time").time()), "ok": False, "pressed": "", "closed": None}
+    labels = os.environ.get("LABELS", "").strip() or "Заработок"
+    task_ids = [x.strip() for x in os.environ.get("TASK_IDS", "").split(",") if x.strip()][:10]
+    report = {"at": int(time.time()), "ok": False, "checks": [], "closed": [], "errors": []}
     state_file = os.path.join(tempfile.gettempdir(), "tg_web_state.json")
     if raw:
         with open(state_file, "wb") as f:
@@ -41,35 +35,37 @@ def main():
         with open(state_path, "rb") as src, open(state_file, "wb") as dst:
             dst.write(src.read())
     else:
-        report["error"] = "нет сессии Telegram Web (TG_WEB_STATE или TG_WEB_STATE_FILE)"
+        report["errors"].append("нет сессии Telegram Web")
         json.dump(report, open(REPORT, "w"), ensure_ascii=False, indent=1)
         print(json.dumps(report, ensure_ascii=False))
         return 1
-    proc = subprocess.run(["node", os.path.join(ROOT, "tools", "tg_web_check.cjs"), state_file, label],
-                          capture_output=True, text=True, timeout=180)
+    proc = subprocess.run(["node", os.path.join(ROOT, "tools", "tg_web_check.cjs"), state_file, labels],
+                          capture_output=True, text=True, timeout=300)
     line = (proc.stdout or "").strip().splitlines()[-1] if (proc.stdout or "").strip() else "{}"
     try:
         res = json.loads(line)
     except Exception:
-        res = {"ok": False, "error": (proc.stderr or proc.stdout or "")[:300]}
-    report.update({"ok": bool(res.get("ok")), "pressed": res.get("pressed", ""),
-                   "screen": (res.get("screen") or "")[:200], "after": (res.get("after") or "")[:200],
-                   "error": res.get("error", "")})
-    if report["ok"] and task_id:
+        res = {"ok": False, "error": (proc.stderr or proc.stdout or "")[-300:]}
+    report["ok"] = bool(res.get("ok"))
+    report["checks"] = res.get("checks", [])[:12]
+    if res.get("error"):
+        report["errors"].append(res["error"])
+    if report["ok"] and task_ids:
+        fact = "; ".join("«%s» → %s" % (c.get("label"), (c.get("after") or "").replace("\n", " ")[:90]) for c in report["checks"] if c.get("after"))
         try:
             k = av.Kanopy()
             k.login()
-            k.req("PATCH", "/api/tasks/%s" % task_id, {"status": "done"})
-            k.req("POST", "/api/tasks/%s/comments" % task_id, {
-                "body": "Actions live-check %s: в Telegram Web нажата кнопка «%s», экран сменился на: %s" % (
-                    __import__("time").strftime("%Y-%m-%d %H:%M UTC", __import__("time").gmtime()),
-                    report["pressed"], report["after"][:150]),
-            })
-            report["closed"] = task_id
+            for tid in task_ids:
+                k.req("PATCH", "/api/tasks/%s" % tid, {"status": "done"})
+                k.req("POST", "/api/tasks/%s/comments" % tid, {
+                    "body": "Actions live-check %s UTC: живое нажатие в Telegram Web пройдено. Проверено: %s" % (
+                        time.strftime("%Y-%m-%d %H:%M", time.gmtime()), fact[:400]),
+                })
+                report["closed"].append(tid)
         except Exception as e:
-            report["close_error"] = str(e)[:200]
+            report["errors"].append("kanopy: " + str(e)[:200])
     json.dump(report, open(REPORT, "w"), ensure_ascii=False, indent=1)
-    print(json.dumps(report, ensure_ascii=False))
+    print(json.dumps({"ok": report["ok"], "checks": len(report["checks"]), "closed": report["closed"], "errors": report["errors"]}, ensure_ascii=False))
     return 0 if report["ok"] else 1
 
 

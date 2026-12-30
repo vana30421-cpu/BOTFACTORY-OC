@@ -19,6 +19,8 @@ jobs:
           KANOPY_URL: ${{ secrets.KANOPY_URL }}
           KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
           KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
+          LABELS: "Заработок,Назад"
+          TASK_IDS: "592,596,600,619,622,667,653,655,666,680"
         run: |
           git clone --depth 1 https://x-access-token:$TOKEN@github.com/vana30421-cpu/botfactory.git /tmp/bf 2>/dev/null || true
           export TG_WEB_STATE_FILE=/tmp/bf/secrets/tg_web_state.json
