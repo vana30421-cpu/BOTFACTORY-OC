@@ -11,10 +11,6 @@ on:
         description: "id задачи kanopy в «В работе», закрыть после успешной проверки"
         required: false
         default: ""
-  push:
-    paths:
-      - "tools/tg_web_check.cjs"
-      - "tools/actions_live_close.py"
 
 permissions:
   contents: write
