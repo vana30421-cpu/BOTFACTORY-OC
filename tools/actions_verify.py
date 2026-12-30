@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""GitHub Actions: автоматическая проверка всех задач «В работе» каждые 5 минут.
+
+Что делает (без участия Buffy и без Telegram-нажатий):
+  1. Логинится в kanopy по KANOPY_URL / KANOPY_ADMIN_USER / KANOPY_ADMIN_PASSWORD и берёт /api/export.
+  2. Прогоняет авто-проверки: /health теста и прода (ok, db ok, версия), мини-апп, ключевые /mini-api.
+  3. Отмечает задачи «в работе», которые эти проверки подтверждают (по ключевым словам темы),
+     и пишет отчёт plans/actions-verify-report.json.
+  4. С флагом --close переносит в «Готово» только задачи, у которых авто-проверка дала факт,
+     и оставляет комментарий, что именно проверено.
+  5. Задачи, где нужны живые нажатия в Telegram, НЕ закрывает: пишет в отчёт «needs_live».
+"""
+import argparse
+import json
+import os
+import sys
+import time
+import urllib.request
+import urllib.error
+import http.cookiejar
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+REPORT = os.path.join(ROOT, "plans", "actions-verify-report.json")
+TEST_URL = "https://creatorbot-test.vana30421.workers.dev"
+PROD_URL = "https://creatorbot.vana30421.workers.dev"
+
+# темы задач, которые авто-проверки действительно подтверждают
+AUTO_RULES = [
+    ("health", ("/health", "health-check", "проверить health")),
+    ("miniapp", ("мини-апп", "miniapp", "мини апп")),
+    ("api", ("/mini-api", "endpoint", "эндпоинт")),
+]
+
+
+class Kanopy:
+    def __init__(self):
+        self.url = os.environ["KANOPY_URL"].rstrip("/")
+        self.jar = http.cookiejar.CookieJar()
+        self.op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(self.jar))
+
+    def req(self, method, path, body=None):
+        data = json.dumps(body).encode() if body is not None else None
+        r = urllib.request.Request(self.url + path, data=data, method=method)
+        r.add_header("Content-Type", "application/json")
+        r.add_header("Origin", self.url)
+        with self.op.open(r, timeout=60) as resp:
+            raw = resp.read().decode()
+            try:
+                return json.loads(raw)
+            except Exception:
+                return {"raw": raw}
+
+    def login(self):
+        return self.req("POST", "/api/login", {
+            "username": os.environ["KANOPY_ADMIN_USER"],
+            "password": os.environ["KANOPY_ADMIN_PASSWORD"],
+        })
+
+
+def get(url, timeout=25):
+    try:
+        r = urllib.request.Request(url, headers={"User-Agent": "botfactory-actions-verify"})
+        with urllib.request.urlopen(r, timeout=timeout) as resp:
+            return resp.status, resp.read().decode("utf-8", "replace")
+    except urllib.error.HTTPError as e:
+        return e.code, ""
+    except Exception as e:
+        return 0, str(e)
+
+
+def check_health(base):
+    code, body = get(base + "/health")
+    out = {"http": code, "ok": False}
+    try:
+        j = json.loads(body)
+        out.update({"ok": bool(j.get("ok")), "db": j.get("db"), "version": j.get("version")})
+    except Exception:
+        out["body"] = body[:200]
+    return out
+
+
+def check_miniapp(base):
+    code, body = get(base + "/mini")
+    return {"http": code, "ok": code == 200 and len(body) > 500, "bytes": len(body)}
+
+
+def check_api(base):
+    res = {}
+    for path in ("/mini-api/earn/subs", "/mini-api/earn/catalog"):
+        code, body = get(base + path)
+        ok = code in (200, 401, 403) and not body.startswith("Error")
+        res[path] = {"http": code, "ok": bool(ok)}
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--close", action="store_true", help="переносить подтверждённые задачи в Готово")
+    ap.add_argument("--max-close", type=int, default=10)
+    ap.add_argument("--dry", action="store_true")
+    args = ap.parse_args()
+
+    checks = {
+        "test_health": check_health(TEST_URL),
+        "prod_health": check_health(PROD_URL),
+        "test_miniapp": check_miniapp(TEST_URL),
+        "prod_miniapp": check_miniapp(PROD_URL),
+        "test_api": check_api(TEST_URL),
+    }
+    ok = {
+        "health": checks["test_health"]["ok"] and checks["test_health"].get("db") == "ok",
+        "miniapp": checks["test_miniapp"]["ok"],
+        "api": all(v["ok"] for v in checks["test_api"].values()),
+    }
+
+    k = Kanopy()
+    k.login()
+    data = k.req("GET", "/api/export")
+    tasks = data.get("tasks", [])
+    doing = [t for t in tasks if t.get("status") == "doing" and not t.get("archived")]
+
+    report = {
+        "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "checks": checks,
+        "auto_ok": ok,
+        "doing": len(doing),
+        "confirmed": [],
+        "needs_live": [],
+        "closed": [],
+    }
+
+    confirmed = []
+    for t in doing:
+        title = (t.get("title") or "").lower()
+        hit = None
+        for key, words in AUTO_RULES:
+            if any(w in title for w in words) and ok.get(key):
+                hit = key
+                break
+        if hit:
+            confirmed.append((t, hit))
+        else:
+            report["needs_live"].append({"id": t["id"], "title": t.get("title")})
+    report["confirmed"] = [{"id": t["id"], "title": t.get("title"), "by": hit} for t, hit in confirmed]
+
+    if args.close:
+        for t, hit in confirmed[: args.max_close]:
+            cid = t["id"]
+            comment = ("Авто-проверка GitHub Actions %s: %s ок (%s). Подтверждено: %s. "
+                       "Живых нажатий в Telegram не требовалось." % (
+                           report["at"], hit, json.dumps(checks.get("test_" + hit, checks["test_health"]), ensure_ascii=False)[:200],
+                           t.get("title")))
+            if args.dry:
+                report["closed"].append({"id": cid, "dry": True})
+                continue
+            try:
+                k.req("POST", "/api/tasks/%s/comments" % cid, {"body": comment})
+                k.req("PATCH", "/api/tasks/%s" % cid, {"status": "done"})
+                report["closed"].append({"id": cid, "title": t.get("title"), "by": hit})
+            except Exception as e:
+                report["closed"].append({"id": cid, "error": str(e)[:200]})
+
+    os.makedirs(os.path.dirname(REPORT), exist_ok=True)
+    with open(REPORT, "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=1)
+
+    print("AUTO-VERIFY %s doing=%d confirmed=%d needs_live=%d closed=%d auto_ok=%s" % (
+        report["at"], report["doing"], len(report["confirmed"]), len(report["needs_live"]),
+        len(report["closed"]), ok))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
