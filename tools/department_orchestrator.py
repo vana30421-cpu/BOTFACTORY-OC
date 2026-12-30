@@ -40,7 +40,7 @@ SKIP_ROLE_NAMES = {"README", "PROMPT", "AGENT-TEMPLATE", "PROMPTS-INDEX"}
 STEP_MINUTES = 3
 MAX_DEADLINE_MINUTES = 20
 MAX_WORKERS = 8
-MAX_TASKS_PER_CYCLE = 70
+MAX_TASKS_PER_CYCLE = int(os.environ.get("MAX_TASKS_PER_CYCLE", "140"))
 LOG_LOCK = threading.Lock()
 
 # Ключевые слова компетенций по департаментам (маршрутизация задач).
@@ -195,6 +195,9 @@ def pick_dept_role(title: str, hint_dept: str | None, hint_role: str | None,
             # компетенции ролей департамента
             for r in registry[d][:60]:
                 score += len(tokens(title) & tokens(r["role"].replace("-", " "))) // 4
+            # выравнивание загрузки: департамент с меньшей загрузкой получает приоритет,
+            # чтобы каждый цикл работало большинство департаментов
+            score -= 3 * load.get(f"dept:{d}", 0)
             if score > best_score:
                 best, best_score = d, score
         dept = best or sorted(registry)[0]
@@ -209,7 +212,7 @@ def pick_dept_role(title: str, hint_dept: str | None, hint_role: str | None,
         name_tokens = tokens(r["role"].replace("-", " "))
         head = tokens(" ".join(r["text"].splitlines()[:25]))
         score = 12 * len(task_tokens & name_tokens) + len(task_tokens & head)
-        score -= 2 * load.get(r["role"], 0)
+        score -= 8 * load.get(r["role"], 0)
         if score > best_score:
             best_role, best_score = r["role"], score
     return dept, best_role or roles[0]["role"]
@@ -477,6 +480,7 @@ def main() -> int:
         }
         planned += 1
         load[role] = load.get(role, 0) + 1
+        load[f"dept:{dept}"] = load.get(f"dept:{dept}", 0) + 1
         if reason:
             rec["status"] = "blocked"
             rec["blocked_reason"] = reason
