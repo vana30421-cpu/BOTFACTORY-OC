@@ -16,6 +16,13 @@ const { chromium } = require('playwright');
     const ctx = await browser.newContext({ storageState: state, viewport: { width: 1280, height: 900 } });
     const page = await ctx.newPage();
     await page.goto('https://web.telegram.org/k/#@TestCreatorBotf_bot', { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await page.keyboard.press('Escape').catch(() => {});
+    await page.evaluate(() => {
+      const b = [...document.querySelectorAll('button, .btn-primary, .popup button')]
+        .find(x => /^(later|позже|not now|не сейчас)$/i.test((x.innerText || '').trim()));
+      if (b) b.click();
+    }).catch(() => {});
+    await page.waitForTimeout(1500);
     await page.waitForSelector('.bubble', { timeout: 30000 });
     const read = async () => page.evaluate(() => {
       const b = [...document.querySelectorAll('.bubble')];
@@ -25,13 +32,21 @@ const { chromium } = require('playwright');
         buttons: last ? [...last.querySelectorAll('.reply-markup button')].map(x => x.innerText.trim()) : [],
       };
     });
+    const count = async () => page.evaluate(() => document.querySelectorAll('.bubble').length);
     const start = async () => {
-      const input = await page.$('.input-message-input');
-      if (input) {
-        await input.click();
-        await page.keyboard.type('/start', { delay: 20 });
-        await page.keyboard.press('Enter');
-        await page.waitForTimeout(4000);
+      for (let attempt = 0; attempt < 2; attempt++) {
+        const before = await count();
+        const input = await page.$('.input-message-input');
+        if (input) {
+          await input.click();
+          await page.keyboard.press('Escape').catch(() => {});
+          await input.click();
+          await page.keyboard.type('/start', { delay: 30 });
+          await page.keyboard.press('Enter');
+          await page.waitForTimeout(5000);
+        }
+        if (await count() > before) break;
+        await page.waitForTimeout(2000);
       }
       return read();
     };
