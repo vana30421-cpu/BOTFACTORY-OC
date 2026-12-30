@@ -1,0 +1,42 @@
+name: AI model worker (15 min)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  models: read
+
+jobs:
+  ai-worker:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Ask GitHub Models for next 3 actions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MODEL: openai/gpt-4o-mini
+        run: python tools/ai_model_worker.py
+
+      - name: Commit proposals
+        run: |
+          git config user.name "buffy-ai-worker"
+          git config user.email "buffy@botfactory.local"
+          git add plans/ai-proposals.md
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "AI worker: next 3 actions proposal (GitHub Models)"
+            git fetch origin main -q
+            git rebase origin/main -q || git checkout --theirs plans/ai-proposals.md
+            git push origin HEAD:main
+          fi
