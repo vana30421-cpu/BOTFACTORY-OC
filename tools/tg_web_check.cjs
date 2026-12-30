@@ -23,7 +23,21 @@ const { chromium } = require('playwright');
       if (b) b.click();
     }).catch(() => {});
     await page.waitForTimeout(1500);
-    await page.waitForSelector('.bubble', { timeout: 30000 });
+    try {
+      await page.waitForSelector('.bubble', { timeout: 15000 });
+    } catch (e) {
+      await page.reload({ waitUntil: 'domcontentloaded' }).catch(() => {});
+      await page.waitForTimeout(8000);
+      try { await page.waitForSelector('.bubble', { timeout: 15000 }); } catch (e2) {}
+    }
+    if (!(await page.$('.bubble'))) {
+      const r = await page.evaluate(() => ({
+        url: location.href,
+        login: !!document.querySelector('.auth-form, #auth-pages'),
+        text: document.body.innerText.slice(0, 120).replace(/\n/g, ' '),
+      }));
+      throw new Error('чат не открылся: ' + JSON.stringify(r));
+    }
     const read = async () => page.evaluate(() => {
       const b = [...document.querySelectorAll('.bubble')];
       const last = b[b.length - 1];
