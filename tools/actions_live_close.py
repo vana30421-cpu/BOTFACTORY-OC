@@ -29,8 +29,8 @@ import actions_verify as av  # noqa: E402
 
 def main():
     raw = os.environ.get("TG_WEB_STATE", "").strip()
-    label = os.environ.get("LABEL", "").strip()
-    task_id = os.environ.get("TASK_ID", "").strip()
+    label = os.environ.get("LABEL", "").strip() or "\U0001f4b0 \u0417\u0430\u0440\u0430\u0431\u043e\u0442\u043e\u043a"
+    task_id = os.environ.get("TASK_ID", "").strip() or "39"
     report = {"at": int(__import__("time").time()), "ok": False, "pressed": "", "closed": None}
     if not raw:
         report["error"] = "нет секрета TG_WEB_STATE"
