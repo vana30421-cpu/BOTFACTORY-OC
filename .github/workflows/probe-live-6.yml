@@ -1,0 +1,30 @@
+name: probe live 6
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Auto-verify all kanopy "doing" tasks
+        env:
+          KANOPY_URL: ${{ secrets.KANOPY_URL }}
+          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
+          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
+          TG_WEB_STATE: ${{ secrets.TG_API_ID }}
+        run: python3 tools/actions_live_close.py
+
+      - name: Commit report
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY actions verify"
+          git add plans/actions-verify-report.json || true
+          git diff --cached --quiet || git commit -m "Auto-verify $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || true
