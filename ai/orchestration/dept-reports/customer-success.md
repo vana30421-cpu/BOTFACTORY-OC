@@ -1,30 +1,30 @@
 # Отчёт департамента customer-success
 
-- Время (МСК): 2026-12-30 04:47
-- Роль-файлов: 47
-- Ролей OK: 47/47
-- Проверено файлов: 564
-- Проверено строк: 8056
+- Время (МСК): 2026-12-30 11:59
+- Роль-файлов: 48
+- Ролей OK: 48/48
+- Проверено файлов: 592
+- Проверено строк: 8977
 - Замечаний: 3
-- Артефактов ролей: 47
+- Артефактов ролей: 48
 
 ## Роли
-- PROMPT: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/PROMPT.md`
-- README: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/README.md`
-- churn-analyst-w249721: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249721.md`
-- churn-analyst-w249722: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249722.md`
-- churn-analyst-w249749: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249749.md`
-- churn-analyst-w249764: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249764.md`
-- churn-analyst-w249779: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249779.md`
-- churn-analyst: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst.md`
-- customer-health-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-health-agent.md`
-- customer-onboarding-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-onboarding-agent.md`
-- faq-builder-w249768: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/faq-builder-w249768.md`
-- faq-builder: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/faq-builder.md`
-- feedback-digester-w249743: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester-w249743.md`
-- feedback-digester-w249799: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester-w249799.md`
-- feedback-digester: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester.md`
-- nps-runner-w249734: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/nps-runner-w249734.md`
+- PROMPT: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/PROMPT.md`
+- README: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/README.md`
+- churn-analyst-w249721: OK, файлов 13, замечаний 1 — `ai/orchestration/role-work/customer-success/churn-analyst-w249721.md`
+- churn-analyst-w249722: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249722.md`
+- churn-analyst-w249749: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249749.md`
+- churn-analyst-w249764: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249764.md`
+- churn-analyst-w249779: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst-w249779.md`
+- churn-analyst: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/churn-analyst.md`
+- customer-health-agent: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-health-agent.md`
+- customer-onboarding-agent: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/customer-onboarding-agent.md`
+- faq-builder-w249768: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/faq-builder-w249768.md`
+- faq-builder: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/faq-builder.md`
+- feedback-digester-w249743: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester-w249743.md`
+- feedback-digester-w249799: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester-w249799.md`
+- feedback-digester: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/feedback-digester.md`
+- nps-runner-w249734: OK, файлов 13, замечаний 0 — `ai/orchestration/role-work/customer-success/nps-runner-w249734.md`
 - nps-runner-w249741: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/nps-runner-w249741.md`
 - nps-runner-w249773: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/nps-runner-w249773.md`
 - nps-runner: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/nps-runner.md`
@@ -36,6 +36,7 @@
 - onboarding-coach-w249787: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249787.md`
 - onboarding-coach-w249795: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249795.md`
 - onboarding-coach-w249803: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249803.md`
+- onboarding-coach-w249809: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach-w249809.md`
 - onboarding-coach: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/onboarding-coach.md`
 - renewal-expansion-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-expansion-agent.md`
 - renewal-hunter-w249722: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-hunter-w249722.md`
@@ -43,19 +44,19 @@
 - renewal-hunter-w249737: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-hunter-w249737.md`
 - renewal-hunter-w249740: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-hunter-w249740.md`
 - renewal-hunter: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/renewal-hunter.md`
-- support-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/support-agent.md`
+- support-agent: OK, файлов 12, замечаний 1 — `ai/orchestration/role-work/customer-success/support-agent.md`
 - ticket-triage-w249725: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249725.md`
 - ticket-triage-w249731: OK, файлов 12, замечаний 1 — `ai/orchestration/role-work/customer-success/ticket-triage-w249731.md`
 - ticket-triage-w249769: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249769.md`
-- ticket-triage-w249780: OK, файлов 12, замечаний 1 — `ai/orchestration/role-work/customer-success/ticket-triage-w249780.md`
+- ticket-triage-w249780: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249780.md`
 - ticket-triage-w249787: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249787.md`
 - ticket-triage-w249805: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage-w249805.md`
 - ticket-triage: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/ticket-triage.md`
 - vip-care-w249745: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care-w249745.md`
 - vip-care-w249752: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care-w249752.md`
 - vip-care-w249776: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care-w249776.md`
-- vip-care-w249792: OK, файлов 12, замечаний 1 — `ai/orchestration/role-work/customer-success/vip-care-w249792.md`
+- vip-care-w249792: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care-w249792.md`
 - vip-care: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/customer-success/vip-care.md`
 
 ## Итог цикла
-Департамент customer-success: отработало ролей 47/47, проверено файлов 564, замечаний 3.
+Департамент customer-success: отработало ролей 48/48, проверено файлов 592, замечаний 3.

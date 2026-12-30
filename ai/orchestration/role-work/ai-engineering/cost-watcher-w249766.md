@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 157
+- Проверено файлов: 13
+- Проверено строк: 162
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,16 @@
 - `.github/SECURITY.md`
 - `ai/agents/product/user-story-agent.md`
 - `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/executive/release-gate.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-29/executive/security-text-guard.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/security/principles.md`
-- `starter-kits/marketplace/standards.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-29/hardware/README.md`
+- `ai/work/2026-12-30/operations/README.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `tasks/active/AUTO-strategy.md`
 
 ## Замечания
 - нет

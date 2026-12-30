@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/executive/cro-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 11
-- Проверено строк: 402
+- Проверено файлов: 12
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/data-restore-agent.md`
 - `ai/memory/self-improvement/latest.md`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/design/interaction-designer-agent.md`
-- `ai/work/2026-12-25/executive/security-text-guard.md`
-- `ai/work/2026-12-26/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249722.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/post-launch/observability.md`
-- `runtime/companyos/orchestration/agent_map.py`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/product/README.md`
+- `runtime/tests/test_request_ledger.py`
 
 ## Замечания
 - нет

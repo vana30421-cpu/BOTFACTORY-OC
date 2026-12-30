@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 11
-- Проверено строк: 1363
-- Найдено замечаний: 1
+- Проверено файлов: 12
+- Проверено строк: 191
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
 - `ai/rules/deploy-delayu-sama.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester.md`
-- `ai/work/2026-12-29/data/README.md`
-- `handbook/departments/devops/playbooks.md`
-- `handbook/departments/product/requirements.md`
-- `scripts/dept_runner.py`
+- `ai/work/2026-12-23/customer-success/ticket-triage.md`
+- `ai/work/2026-12-24/executive/security-text-guard.md`
+- `ai/work/2026-12-25/product/earnings-report-worker.md`
+- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-29/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-30/documentation/knowledge-base-agent.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/sales/agents.md`
+- `starter-kits/embedded/README.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: ops/growth-analyst-agent

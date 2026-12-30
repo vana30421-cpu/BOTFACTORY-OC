@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/legal/README.md`
 - Строк в роли: 16
-- Проверено файлов: 11
-- Проверено строк: 260
+- Проверено файлов: 12
+- Проверено строк: 142
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
 - `ai/rules/ai-hiring-every-cycle.md`
-- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-24/engineering/performance-engineer.md`
-- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-26/sales/account-executive-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249783.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/post-launch/tools.md`
-- `runtime/tests/test_graph.py`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-26/security/security-gate-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-30/design/rich-ui-auditor-agent.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `starter-kits/climate-tech/getting-started.md`
 
 ## Замечания
 - нет

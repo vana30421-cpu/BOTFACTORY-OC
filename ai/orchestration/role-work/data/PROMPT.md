@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/data/PROMPT.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 110
+- Проверено строк: 109
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/decisions.md`
-- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-28/product/README.md`
-- `ai/work/2026-12-29/research/README.md`
-- `handbook/departments/legal/playbooks.md`
-- `handbook/templates/department-template/standards.md`
-- `tools/next-fixes.cjs`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-23/sales/README.md`
+- `ai/work/2026-12-25/data/data-engineer-agent.md`
+- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-27/marketing/seo-agent.md`
+- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-29/security/security-gate-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/operations/metrics.md`
+- `plans/from-buffy/pending-casino-template.md`
 
 ## Замечания
 - нет

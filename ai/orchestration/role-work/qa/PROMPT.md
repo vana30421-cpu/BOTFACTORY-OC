@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 165
+- Проверено файлов: 12
+- Проверено строк: 176
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/ip-patent-agent.md`
 - `ai/rules/rabotat-parallelno-vsegda.md`
-- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-28/customer-success/vip-care.md`
-- `ai/work/2026-12-29/devops/release-engineer-agent.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/research/research-ethics.md`
-- `starter-kits/developer-tools/agents.md`
+- `ai/work/2026-12-23/devops/release-engineer-agent.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/sales/prospecting-agent.md`
+- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-28/design/interaction-designer-agent.md`
+- `ai/work/2026-12-29/engineering/backend-engineer.md`
+- `ai/work/2026-12-30/executive/chief-scientist-agent.md`
+- `handbook/departments/finance/README.md`
+- `handbook/departments/security/dashboards.md`
+- `starter-kits/iot/standards.md`
 
 ## Замечания
 - нет

@@ -1,11 +1,11 @@
 {
- "at": "2026-12-30T04:47+03:00",
+ "at": "2026-12-30T11:59+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 47,
- "roles_ok": 47,
+ "roles": 48,
+ "roles_ok": 48,
  "found": 2,
- "files_changed": 47,
+ "files_changed": 48,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -104,11 +104,19 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249803.md"
   },
   {
+   "title": "Роль ai-engineering/cost-watcher-w249809: цикл выполнен",
+   "owner": "ai-engineering/cost-watcher-w249809",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249809.md"
+  },
+  {
    "title": "Роль ai-engineering/cost-watcher: цикл выполнен",
    "owner": "ai-engineering/cost-watcher",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher.md"
   },
   {
@@ -172,7 +180,7 @@
    "owner": "ai-engineering/dialog-designer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer.md"
   },
   {
@@ -180,7 +188,7 @@
    "owner": "ai-engineering/eval-runner-w249768",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner-w249768.md"
   },
   {

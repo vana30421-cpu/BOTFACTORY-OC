@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/customer-success/vip-care-w249792.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 198
-- Найдено замечаний: 1
+- Проверено строк: 119
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/finance/README.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
-- `handbook/departments/legal/mission.md`
-- `handbook/templates/department-template/roles.md`
-- `tools/marketing-daily.cjs`
+- `ai/agents/ai-engineering/safety-tester-w249740.md`
+- `ai/memory/brain/README.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/executive/chief-designer-agent.md`
+- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-28/product/user-story-agent.md`
+- `ai/work/2026-12-29/security/penetration-testing-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/operations/decision-frameworks.md`
+- `plans/from-buffy/night-2026-12-21.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: customer-success/vip-care-w249792

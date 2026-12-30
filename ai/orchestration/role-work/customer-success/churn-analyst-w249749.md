@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249749.md`
 - Строк в роли: 9
-- Проверено файлов: 12
-- Проверено строк: 260
+- Проверено файлов: 13
+- Проверено строк: 137
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-evaluation-agent.md`
-- `ai/audits/2026-12-18-day-smart-pick.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-27/executive/README.md`
-- `ai/work/2026-12-28/hr/onboarding-agent.md`
-- `ai/work/2026-12-29/operations/vendor-management-agent.md`
-- `handbook/departments/hr/organization.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `tasks/active/T-002-creator-earn-fixes.md`
+- `ai/agents/ai-engineering/cost-watcher-w249755.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-30/qa/screen-live-verifier-agent.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/templates/department-template/roles.md`
+- `tools/next-fixes.cjs`
 
 ## Замечания
 - нет

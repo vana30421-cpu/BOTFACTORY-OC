@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 7
-- Проверено файлов: 11
-- Проверено строк: 192
+- Проверено файлов: 12
+- Проверено строк: 387
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249755.md`
-- `ai/memory/deploys/2026-12-22.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/README.md`
-- `ai/work/2026-12-25/dev/README.md`
-- `ai/work/2026-12-26/executive/release-gate.md`
-- `ai/work/2026-12-27/ops/README.md`
-- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
-- `handbook/departments/marketing/organization.md`
-- `handbook/templates/documents/sales-proposal.md`
+- `ai/agents/customer-success/onboarding-coach-w249757.md`
+- `ai/memory/deploys/2026-12-23.md`
+- `ai/work/2026-12-22/legal/compliance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-28/sales/prospecting-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `runtime/companyos/cli.py`
 
 ## Замечания
 - нет

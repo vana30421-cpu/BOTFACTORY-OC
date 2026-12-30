@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 252
+- Проверено файлов: 13
+- Проверено строк: 243
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-26/customer-success/support-agent.md`
-- `ai/work/2026-12-27/engineering/backend-engineer.md`
-- `ai/work/2026-12-28/finance/accounting-agent.md`
-- `ai/work/2026-12-29/legal/ip-patent-agent.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/departments/strategy/review-process.md`
-- `tasks/active/AUTO-hardware.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-26/data/README.md`
+- `ai/work/2026-12-27/engineering/qa-engineer.md`
+- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-29/operations/self-improvement-agent.md`
+- `ai/work/2026-12-30/product/earnings-report-worker.md`
+- `handbook/departments/investor-relations/quality-gates.md`
+- `handbook/templates/README.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

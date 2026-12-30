@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 11
-- Проверено строк: 121
+- Проверено файлов: 12
+- Проверено строк: 466
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner-w249741.md`
-- `ai/memory/deploy-log.md`
-- `ai/work/2026-12-22/investor-relations/README.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `ai/work/2026-12-26/executive/cycle-metric.md`
-- `ai/work/2026-12-27/operations/self-improvement-agent.md`
-- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-29/strategy/business-model-pricing-agent.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `handbook/templates/documents/release-checklist.md`
+- `ai/agents/customer-success/nps-runner-w249773.md`
+- `ai/memory/deploys/2026-12-20.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/devops/README.md`
+- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-27/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-28/sales/README.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249803.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/post-launch/automation.md`
+- `runtime/README.md`
 
 ## Замечания
 - нет

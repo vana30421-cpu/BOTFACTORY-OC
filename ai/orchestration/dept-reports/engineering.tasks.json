@@ -1,10 +1,10 @@
 {
- "at": "2026-12-30T04:47+03:00",
+ "at": "2026-12-30T11:59+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 18,
  "roles_ok": 18,
- "found": 6,
+ "found": 5,
  "files_changed": 18,
  "tasks": [
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/qa-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/qa-engineer.md"
   },
   {

@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
-- Проверено файлов: 12
-- Проверено строк: 278
+- Проверено файлов: 13
+- Проверено строк: 204
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-27/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-28/executive/release-gate.md`
-- `ai/work/2026-12-29/investor-relations/investor-reporting-agent.md`
-- `handbook/departments/hardware/quality-gates.md`
-- `handbook/departments/strategy/pitching.md`
-- `tasks/active/AUTO-engineering.md`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/prospecting-agent.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/legal/contract-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `ai/work/2026-12-28/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-29/operations/batch-composer-agent.md`
+- `ai/work/2026-12-30/product/README.md`
+- `handbook/departments/investor-relations/mission.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

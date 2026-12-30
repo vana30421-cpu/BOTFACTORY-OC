@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/design/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 12
-- Проверено строк: 154
+- Проверено строк: 110
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249779.md`
-- `ai/memory/brain/retro.md`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/data/data-governance-agent.md`
-- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-28/product/mvp-planning-agent.md`
-- `ai/work/2026-12-29/sales/deal-desk-agent.md`
-- `handbook/departments/legal/templates/README.md`
-- `handbook/templates/documents/board-update.md`
-- `tools/subs-report.cjs`
+- `ai/agents/customer-success/churn-analyst.md`
+- `ai/memory/company-memory.md`
+- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/design/interaction-designer-agent.md`
+- `ai/work/2026-12-26/executive/cro-agent.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `ai/work/2026-12-28/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-30/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/operations/roles.md`
+- `plans/from-buffy/sura-ai-coach-transfer.md`
 
 ## Замечания
 - нет

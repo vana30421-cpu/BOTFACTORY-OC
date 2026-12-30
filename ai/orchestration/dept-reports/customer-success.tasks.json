@@ -1,11 +1,11 @@
 {
- "at": "2026-12-30T04:47+03:00",
+ "at": "2026-12-30T11:59+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 47,
- "roles_ok": 47,
+ "roles": 48,
+ "roles_ok": 48,
  "found": 3,
- "files_changed": 47,
+ "files_changed": 48,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -28,7 +28,7 @@
    "owner": "customer-success/churn-analyst-w249721",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249721.md"
   },
   {
@@ -224,6 +224,14 @@
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249803.md"
   },
   {
+   "title": "Роль customer-success/onboarding-coach-w249809: цикл выполнен",
+   "owner": "customer-success/onboarding-coach-w249809",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249809.md"
+  },
+  {
    "title": "Роль customer-success/onboarding-coach: цикл выполнен",
    "owner": "customer-success/onboarding-coach",
    "done_when": "замечания роли разобраны",
@@ -284,7 +292,7 @@
    "owner": "customer-success/support-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/support-agent.md"
   },
   {
@@ -316,7 +324,7 @@
    "owner": "customer-success/ticket-triage-w249780",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249780.md"
   },
   {
@@ -372,7 +380,7 @@
    "owner": "customer-success/vip-care-w249792",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249792.md"
   },
   {

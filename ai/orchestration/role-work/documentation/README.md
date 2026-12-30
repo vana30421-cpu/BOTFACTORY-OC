@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/documentation/README.md`
 - Строк в роли: 15
-- Проверено файлов: 11
-- Проверено строк: 115
+- Проверено файлов: 12
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249780.md`
 - `ai/memory/growth/2026-12-30.md`
-- `ai/work/2026-12-22/operations/vendor-management-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-26/hr/onboarding-agent.md`
-- `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-28/security/vulnerability-management-agent.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `plans/from-buffy/night-2026-12-20.md`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-26/legal/compliance-agent.md`
+- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `runtime/companyos/orchestration/planner.py`
 
 ## Замечания
 - нет

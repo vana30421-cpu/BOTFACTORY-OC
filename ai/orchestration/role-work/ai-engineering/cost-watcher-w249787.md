@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249787.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 130
+- Проверено файлов: 13
+- Проверено строк: 262
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,16 @@
 - `.github/workflows/ai-mode-cycle.yml`
 - `ai/agents/qa/README.md`
 - `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/executive/stub-hunter.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-28/engineering/refactoring-agent.md`
-- `ai/work/2026-12-29/finance/README.md`
-- `handbook/departments/finance/playbooks.md`
-- `handbook/departments/security/review-process.md`
-- `starter-kits/research-lab/README.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `ai/work/2026-12-24/qa/health-verifier-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-27/devops/README.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-30/operations/batch-composer-agent.md`
+- `handbook/departments/hr/examples/interview-debrief-example.md`
+- `handbook/governance/decision-framework.md`
+- `tasks/active/T-002-creator-earn-fixes.md`
 
 ## Замечания
 - нет

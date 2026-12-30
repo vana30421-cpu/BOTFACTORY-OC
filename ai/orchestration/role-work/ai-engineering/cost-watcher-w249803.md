@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249803.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 171
+- Проверено файлов: 13
+- Проверено строк: 220
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,16 @@
 - `.github/workflows/casino-smoke-15min.yml`
 - `ai/agents/qa/casino-smoke-agent.md`
 - `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/finance/accounting-agent.md`
-- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/customer-success/README.md`
-- `ai/work/2026-12-27/design/ui-designer-agent.md`
-- `ai/work/2026-12-28/engineering/software-architect.md`
-- `ai/work/2026-12-29/finance/cost-optimization-agent.md`
-- `handbook/departments/finance/quality-gates.md`
-- `handbook/departments/security/sops.md`
-- `starter-kits/research-lab/getting-started.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-30/operations/process-optimization-agent.md`
+- `handbook/departments/hr/metrics.md`
+- `handbook/governance/earn-sprint-2026-12-18.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

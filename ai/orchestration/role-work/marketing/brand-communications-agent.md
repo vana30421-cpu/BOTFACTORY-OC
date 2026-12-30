@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/marketing/brand-communications-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 315
+- Проверено файлов: 12
+- Проверено строк: 146
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
 - `ai/rules/balance-check.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-24/executive/MAIN-20.md`
-- `ai/work/2026-12-25/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/security/security-architect-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/product/automation.md`
-- `runtime/tests/test_reviewer.py`
+- `ai/work/2026-12-23/customer-success/README.md`
+- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-30/devops/README.md`
+- `handbook/departments/documentation/principles.md`
+- `handbook/departments/research/organization.md`
+- `starter-kits/consumer-app/workflows.md`
 
 ## Замечания
 - нет

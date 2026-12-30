@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/documentation/technical-writer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 160
+- Проверено файлов: 12
+- Проверено строк: 360
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage.md`
 - `ai/memory/growth/creator-24-7-verify.json`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `ai/work/2026-12-26/investor-relations/README.md`
-- `ai/work/2026-12-27/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-28/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/operations/organization.md`
-- `plans/from-buffy/pending-casino-template.md`
+- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-25/engineering/mobile-engineer.md`
+- `ai/work/2026-12-26/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-27/qa/full-suite-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `runtime/companyos/orchestration/scheduler.py`
 
 ## Замечания
 - ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце

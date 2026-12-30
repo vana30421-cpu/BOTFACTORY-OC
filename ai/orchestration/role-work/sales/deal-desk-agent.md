@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 164
+- Проверено файлов: 12
+- Проверено строк: 263
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/bug-triage-agent.md`
 - `ai/rules/terms.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-28/devops/data-restore-agent.md`
-- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
-- `handbook/departments/engineering/principles.md`
-- `handbook/departments/sales/playbooks.md`
-- `starter-kits/fintech/README.md`
+- `ai/work/2026-12-23/engineering/software-architect.md`
+- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-28/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-30/hardware/electrical-engineer-agent.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

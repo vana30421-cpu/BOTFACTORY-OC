@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 75
-- Проверено файлов: 12
-- Проверено строк: 123
+- Проверено файлов: 13
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/research/PROMPT.md`
-- `ai/work/2026-12-22/design/README.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-24/research/market-research-agent.md`
-- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `starter-kits/saas/workflows.md`
+- `.github/workflows/rich-ui-audit-15min.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/design/accessibility-agent.md`
+- `ai/work/2026-12-23/hr/onboarding-agent.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-27/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-28/executive/stub-hunter.md`
+- `ai/work/2026-12-29/legal/ip-patent-agent.md`
+- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
+- `handbook/departments/hr/workflows.md`
+- `handbook/playbooks/README.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

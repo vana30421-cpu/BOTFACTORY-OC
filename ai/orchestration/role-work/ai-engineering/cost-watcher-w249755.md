@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249755.md`
 - Строк в роли: 9
-- Проверено файлов: 12
-- Проверено строк: 187
+- Проверено файлов: 13
+- Проверено строк: 135
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,16 @@
 - `.github/ISSUE_TEMPLATE/config.yml`
 - `ai/agents/product/mvp-planning-agent.md`
 - `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-23/executive/cycle-metric.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/design/accessibility-agent.md`
-- `ai/work/2026-12-28/engineering/frontend-engineer.md`
-- `ai/work/2026-12-29/executive/decision-office.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/security/mission.md`
-- `starter-kits/marketplace/README.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
+- `ai/work/2026-12-24/qa/README.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `ai/work/2026-12-28/executive/README.md`
+- `ai/work/2026-12-29/growth/README.md`
+- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
+- `handbook/departments/hr/agents.md`
+- `handbook/departments/strategy/vision.md`
+- `tasks/active/AUTO-research.md`
 
 ## Замечания
 - нет

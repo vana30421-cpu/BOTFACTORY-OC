@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/hr/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 277
+- Проверено файлов: 12
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/frontend-engineer.md`
 - `ai/orchestration/owner-requirements.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-28/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/post-launch/sla.md`
-- `runtime/companyos/tools/__init__.py`
+- `ai/work/2026-12-23/README.md`
+- `ai/work/2026-12-24/engineering/api-architect.md`
+- `ai/work/2026-12-25/marketing/README.md`
+- `ai/work/2026-12-26/research/market-research-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-30/data/analytics-engineer-agent.md`
+- `handbook/departments/devops/review-process.md`
+- `handbook/departments/product/standards.md`
+- `scripts/security_gate_scan.py`
 
 ## Замечания
 - нет

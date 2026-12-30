@@ -1,20 +1,20 @@
 # Отчёт департамента legal
 
-- Время (МСК): 2026-12-30 04:47
+- Время (МСК): 2026-12-30 11:59
 - Роль-файлов: 6
 - Ролей OK: 6/6
-- Проверено файлов: 66
-- Проверено строк: 2094
+- Проверено файлов: 72
+- Проверено строк: 1119
 - Замечаний: 0
 - Артефактов ролей: 6
 
 ## Роли
-- PROMPT: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/legal/PROMPT.md`
-- README: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/legal/README.md`
-- compliance-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/legal/compliance-agent.md`
-- contract-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/legal/contract-agent.md`
-- ip-patent-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/legal/ip-patent-agent.md`
-- privacy-terms-agent: OK, файлов 11, замечаний 0 — `ai/orchestration/role-work/legal/privacy-terms-agent.md`
+- PROMPT: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/legal/PROMPT.md`
+- README: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/legal/README.md`
+- compliance-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/legal/compliance-agent.md`
+- contract-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/legal/contract-agent.md`
+- ip-patent-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/legal/ip-patent-agent.md`
+- privacy-terms-agent: OK, файлов 12, замечаний 0 — `ai/orchestration/role-work/legal/privacy-terms-agent.md`
 
 ## Итог цикла
-Департамент legal: отработало ролей 6/6, проверено файлов 66, замечаний 0.
+Департамент legal: отработало ролей 6/6, проверено файлов 72, замечаний 0.

@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 126
-- Найдено замечаний: 1
+- Проверено файлов: 13
+- Проверено строк: 159
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/research/README.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `starter-kits/saas/getting-started.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-22/data/data-scientist-agent.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/sales/README.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `ai/work/2026-12-28/executive/release-gate.md`
+- `ai/work/2026-12-29/legal/compliance-agent.md`
+- `ai/work/2026-12-30/post-launch/casino-live-check-agent.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/guides/onboarding-paths.md`
+- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner-w249768

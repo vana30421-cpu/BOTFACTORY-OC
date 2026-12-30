@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249755.md`
 - Строк в роли: 7
 - Проверено файлов: 12
-- Проверено строк: 148
+- Проверено строк: 142
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/dialog-designer-w249743.md`
-- `ai/audits/2026-12-18-redesign-audit.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `ai/work/2026-12-23/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-26/devops/data-restore-agent.md`
-- `ai/work/2026-12-27/executive/cycle-metric.md`
-- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-29/post-launch/regression-agent.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `tools/block-report.cjs`
+- `ai/audits/2026-12-18-redesign-security.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-23/product/README.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/ops/README.md`
+- `ai/work/2026-12-29/product/user-story-agent.md`
+- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
+- `handbook/departments/marketing/README.md`
+- `handbook/templates/documents/okr.md`
 
 ## Замечания
 - нет

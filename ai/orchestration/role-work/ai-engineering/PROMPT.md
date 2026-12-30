@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 12
-- Проверено строк: 154
+- Проверено файлов: 13
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,16 @@
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/product/earn-antifraud-agent.md`
 - `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-29/executive/cpo-agent.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/security/dashboards.md`
-- `starter-kits/iot/agents.md`
+- `ai/work/2026-12-23/executive/cro-agent.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-29/finance/financial-planning-agent.md`
+- `ai/work/2026-12-30/legal/ip-patent-agent.md`
+- `handbook/departments/hardware/tools.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `tasks/active/AUTO-ops.md`
 
 ## Замечания
 - нет

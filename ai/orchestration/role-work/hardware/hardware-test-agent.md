@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/hardware/hardware-test-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 393
-- Найдено замечаний: 0
+- Проверено файлов: 12
+- Проверено строк: 560
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/copy-final-check-agent.md`
 - `ai/orchestration/metrics-report.md`
-- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-25/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-26/qa/health-verifier-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/roles.md`
-- `runtime/companyos/registry/registry.py`
+- `ai/work/2026-12-22/strategy/fundraising-agent.md`
+- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-25/legal/ip-patent-agent.md`
+- `ai/work/2026-12-26/research/README.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-30/customer-success/vip-care.md`
+- `handbook/departments/devops/principles.md`
+- `handbook/departments/product/roles.md`
+- `scripts/role_cycle.py`
 
 ## Замечания
-- нет
+- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: hardware/hardware-test-agent

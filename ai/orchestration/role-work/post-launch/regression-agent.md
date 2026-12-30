@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 11
-- Проверено строк: 221
+- Проверено файлов: 12
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/PROMPT.md`
 - `ai/rules/master-directive-autonomous-ai-corporation.md`
-- `ai/work/2026-12-23/design/interaction-designer-agent.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/qa/README.md`
-- `ai/work/2026-12-27/ai-engineering/model-router.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-29/design/rich-ui-auditor-agent.md`
-- `handbook/departments/documentation/automation.md`
-- `handbook/departments/research/automation.md`
-- `starter-kits/ai-startup/agents.md`
+- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249787.md`
+- `ai/work/2026-12-29/devops/kanopy-export-guard.md`
+- `ai/work/2026-12-30/engineering/qa-buttons-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/sales/principles.md`
+- `starter-kits/fintech/standards.md`
 
 ## Замечания
 - нет

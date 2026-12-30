@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 99
+- Проверено файлов: 12
+- Проверено строк: 341
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249805.md`
 - `ai/memory/growth/button-smoke.json`
-- `ai/work/2026-12-22/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-25/engineering/api-architect.md`
-- `ai/work/2026-12-26/hr/recruiting-agent.md`
-- `ai/work/2026-12-27/product/earnings-report-worker.md`
-- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/operations/mission.md`
-- `plans/from-buffy/night-20261219.md`
+- `ai/work/2026-12-22/post-launch/README.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-25/engineering/frontend-engineer.md`
+- `ai/work/2026-12-26/legal/ip-patent-agent.md`
+- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `runtime/companyos/orchestration/reviewer.py`
 
 ## Замечания
 - ai/memory/growth/button-smoke.json: нет перевода строки в конце

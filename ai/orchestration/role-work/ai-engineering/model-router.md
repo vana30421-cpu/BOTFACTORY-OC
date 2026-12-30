@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 188
+- Проверено файлов: 13
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/design/ui-designer-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-28/executive/legal-links.md`
-- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/departments/strategy/organization.md`
-- `tasks/active/AUTO-documentation.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `ai/work/2026-12-22/design/ux-research-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-27/engineering/database-engineer.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-30/post-launch/technical-debt-agent.md`
+- `handbook/departments/investor-relations/metrics.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет

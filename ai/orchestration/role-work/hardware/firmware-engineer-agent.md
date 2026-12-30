@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/hardware/firmware-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 11
-- Проверено строк: 372
+- Проверено файлов: 12
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/company-requisites-agent.md`
 - `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-22/strategy/README.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/investor-relations/README.md`
-- `ai/work/2026-12-26/qa/full-suite-agent.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-29/customer-success/customer-health-agent.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/post-launch/review-process.md`
-- `runtime/companyos/registry/parser.py`
+- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-30/customer-success/vip-care-w249792.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/product/roadmap.md`
+- `scripts/rich_ui_scan.py`
 
 ## Замечания
 - нет

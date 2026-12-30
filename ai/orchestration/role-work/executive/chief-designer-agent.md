@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 11
-- Проверено строк: 336
+- Проверено файлов: 12
+- Проверено строк: 259
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/PROMPT.md`
 - `ai/memory/project-context-cache.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/data/README.md`
-- `ai/work/2026-12-25/executive/cmo-agent.md`
-- `ai/work/2026-12-26/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-27/sales/account-executive-agent.md`
-- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `runtime/companyos/memory/filestore.py`
+- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-24/data/data-scientist-agent.md`
+- `ai/work/2026-12-25/executive/decision-office.md`
+- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-27/strategy/README.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249734.md`
+- `handbook/departments/design/decision-frameworks.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `runtime/tests/test_config.py`
 
 ## Замечания
 - нет

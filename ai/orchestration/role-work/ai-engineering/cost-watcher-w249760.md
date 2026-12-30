@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 142
+- Проверено файлов: 13
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,16 @@
 - `.github/PULL_REQUEST_TEMPLATE.md`
 - `ai/agents/product/requests-screen-designer-agent.md`
 - `ai/work/2026-12-22/ai-engineering/model-router.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-28/engineering/performance-engineer.md`
-- `ai/work/2026-12-29/executive/release-gate.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/security/playbooks.md`
-- `starter-kits/marketplace/getting-started.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `ai/work/2026-12-28/executive/cfo-agent.md`
+- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-30/marketing/seo-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/governance/README.md`
+- `tasks/active/AUTO-security.md`
 
 ## Замечания
 - нет

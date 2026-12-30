@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 11
-- Проверено строк: 175
+- Проверено файлов: 12
+- Проверено строк: 278
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/api-compatibility-agent.md`
 - `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/post-launch/README.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-28/devops/cron-ops-agent.md`
-- `ai/work/2026-12-29/engineering/refactoring-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/sales/organization.md`
-- `starter-kits/enterprise-b2b/workflows.md`
+- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-28/documentation/README.md`
+- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-30/hardware/README.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/strategy/decision-frameworks.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

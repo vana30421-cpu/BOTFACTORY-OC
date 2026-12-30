@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 11
-- Проверено строк: 158
+- Проверено файлов: 12
+- Проверено строк: 521
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/button-smoke-agent.md`
 - `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/qa/health-verifier-agent.md`
-- `ai/work/2026-12-24/design/accessibility-agent.md`
-- `ai/work/2026-12-25/executive/decision-office.md`
-- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-27/security/penetration-testing-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249787.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/post-launch/metrics.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-25/finance/accounting-agent.md`
+- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/versioning.md`
+- `runtime/tests/test_orchestrator.py`
 
 ## Замечания
 - нет

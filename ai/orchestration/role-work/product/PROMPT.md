@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 172
+- Проверено файлов: 12
+- Проверено строк: 166
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
 - `ai/rules/no-secrets-in-repo.md`
-- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-29/design/widget-watermark-qa-agent.md`
-- `handbook/departments/documentation/decision-frameworks.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `starter-kits/ai-startup/workflows.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/hr/README.md`
+- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-29/devops/release-engineer-agent.md`
+- `ai/work/2026-12-30/engineering/release-deploy-agent.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/sales/review-process.md`
+- `starter-kits/gaming/agents.md`
 
 ## Замечания
 - нет

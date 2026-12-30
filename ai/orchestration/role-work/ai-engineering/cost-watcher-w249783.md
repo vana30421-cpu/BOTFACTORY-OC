@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 150
+- Проверено файлов: 13
+- Проверено строк: 231
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,15 +11,16 @@
 - `.github/SUPPORT.md`
 - `ai/agents/qa/PROMPT.md`
 - `ai/work/2026-12-22/customer-success/README.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-28/engineering/qa-engineer.md`
-- `ai/work/2026-12-29/executive/stub-hunter.md`
-- `handbook/departments/finance/organization.md`
-- `handbook/departments/security/quality-gates.md`
-- `starter-kits/marketplace/workflows.md`
+- `ai/work/2026-12-23/finance/README.md`
+- `ai/work/2026-12-24/qa/full-suite-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-28/executive/chief-designer-agent.md`
+- `ai/work/2026-12-29/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-30/operations/ad-window-watchdog-agent.md`
+- `handbook/departments/hr/decision-frameworks.md`
+- `handbook/governance/communication-rules.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

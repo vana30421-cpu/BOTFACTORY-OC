@@ -3,23 +3,23 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
 - Строк в роли: 11
 - Проверено файлов: 12
-- Проверено строк: 95
+- Проверено строк: 147
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/marketing/README.md`
-- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-23/qa/README.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/engineering/api-architect.md`
-- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-28/post-launch/README.md`
-- `ai/work/2026-12-29/qa/README.md`
-- `handbook/departments/investor-relations/templates/README.md`
-- `handbook/templates/department-template/automation.md`
-- `tools/cycle-proof.cjs`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-26/engineering/performance-engineer.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-29/research/README.md`
+- `handbook/README.md`
+- `handbook/departments/marketing/roles.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
 
 ## Замечания
 - нет

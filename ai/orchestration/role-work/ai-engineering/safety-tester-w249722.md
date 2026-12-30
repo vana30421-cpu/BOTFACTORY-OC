@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 265
+- Проверено файлов: 13
+- Проверено строк: 258
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-25/ai-engineering/README.md`
-- `ai/work/2026-12-26/customer-success/vip-care.md`
-- `ai/work/2026-12-27/engineering/mobile-engineer.md`
-- `ai/work/2026-12-28/growth/README.md`
-- `ai/work/2026-12-29/marketing/seo-agent.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/strategy/tools.md`
-- `tasks/active/AUTO-ops.md`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-23/operations/batch-composer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/design/accessibility-agent.md`
+- `ai/work/2026-12-27/executive/README.md`
+- `ai/work/2026-12-28/hr/recruiting-agent.md`
+- `ai/work/2026-12-29/post-launch/README.md`
+- `ai/work/2026-12-30/product/user-story-agent.md`
+- `handbook/departments/investor-relations/tools.md`
+- `handbook/templates/department-template/decision-frameworks.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

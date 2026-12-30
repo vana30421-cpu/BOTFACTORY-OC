@@ -1,25 +1,26 @@
 # Роль: ai-engineering/dialog-designer-w249743
 
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249743.md`
-- Строк в роли: 9
-- Проверено файлов: 12
-- Проверено строк: 130
+- Строк в роли: 10
+- Проверено файлов: 13
+- Проверено строк: 355
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/data/README.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/executive/chief-designer-agent.md`
-- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
-- `handbook/departments/finance/vision.md`
-- `handbook/departments/strategy/agents.md`
-- `starter-kits/robotics/workflows.md`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-27/devops/speed-agent.md`
+- `ai/work/2026-12-28/executive/cycle-metric.md`
+- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-30/post-launch/README.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/guides/company-building-guide.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
 - нет

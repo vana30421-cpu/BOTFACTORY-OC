@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 11
-- Проверено строк: 205
+- Проверено файлов: 12
+- Проверено строк: 359
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
 - `ai/memory/project-memory.md`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/executive/cpo-agent.md`
-- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-27/sales/prospecting-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249725.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `runtime/companyos/memory/ledger.py`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/design/accessibility-agent.md`
+- `ai/work/2026-12-25/executive/release-gate.md`
+- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249773.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `runtime/tests/test_decomposer.py`
 
 ## Замечания
 - нет

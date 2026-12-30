@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 153
-- Найдено замечаний: 1
+- Проверено файлов: 13
+- Проверено строк: 256
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator-24-7-verification-15min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-24/qa/full-suite-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/design/ux-research-agent.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/finance/financial-planning-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/security/standards.md`
-- `starter-kits/research-lab/standards.md`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/qa/full-suite-agent.md`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-26/customer-success/faq-builder.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-29/hr/culture-agent.md`
+- `ai/work/2026-12-30/operations/self-improvement-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/governance/founder-report-template.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
-- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher

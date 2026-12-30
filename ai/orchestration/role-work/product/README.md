@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
-- Проверено файлов: 11
-- Проверено строк: 195
+- Проверено файлов: 12
+- Проверено строк: 192
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
 - `ai/rules/podpiski-tri-integracii.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-25/qa/full-suite-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-29/dev/README.md`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/research/examples/opportunity-score-example.md`
-- `starter-kits/climate-tech/README.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/hr/culture-agent.md`
+- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
+- `ai/work/2026-12-29/devops/release-gate-agent.md`
+- `ai/work/2026-12-30/engineering/software-architect.md`
+- `handbook/departments/engineering/review-process.md`
+- `handbook/departments/sales/roles.md`
+- `starter-kits/gaming/getting-started.md`
 
 ## Замечания
 - нет

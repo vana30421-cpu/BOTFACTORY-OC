@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 8
-- Проверено файлов: 12
-- Проверено строк: 182
+- Проверено файлов: 13
+- Проверено строк: 140
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/docs-check.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/growth/README.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-27/devops/README.md`
-- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-29/growth/earnings-tasks-hunter.md`
-- `handbook/departments/finance/tools.md`
-- `handbook/departments/strategy/README.md`
-- `starter-kits/robotics/standards.md`
+- `.github/workflows/full-suite-30min.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-22/data/README.md`
+- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/devops/site-reliability-agent.md`
+- `ai/work/2026-12-28/executive/cto-agent.md`
+- `ai/work/2026-12-29/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-30/ops/growth-analyst-agent.md`
+- `handbook/departments/hr/roles.md`
+- `handbook/guides/README.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

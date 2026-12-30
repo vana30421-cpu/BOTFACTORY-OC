@@ -2,23 +2,24 @@
 
 - Файл роли: `ai/agents/investor-relations/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 11
-- Проверено строк: 336
+- Проверено файлов: 12
+- Проверено строк: 172
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
 - `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-25/marketing/README.md`
-- `ai/work/2026-12-26/research/README.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-29/customer-success/nps-runner-w249773.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/post-launch/technical-debt/policy.md`
-- `runtime/tests/support.py`
+- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-24/engineering/frontend-engineer.md`
+- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/sales/prospecting-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-30/design/accessibility-agent.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/research/README.md`
+- `starter-kits/ai-startup/agents.md`
 
 ## Замечания
 - нет

@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 456
+- Проверено файлов: 13
+- Проверено строк: 322
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-24/security/security-gate-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-27/engineering/api-architect.md`
-- `ai/work/2026-12-28/finance/README.md`
-- `ai/work/2026-12-29/legal/contract-agent.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/departments/strategy/quality-gates.md`
-- `tasks/active/AUTO-growth.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-23/marketing/README.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `ai/work/2026-12-26/customer-success/vip-care.md`
+- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-29/operations/project-management-agent.md`
+- `ai/work/2026-12-30/product/earn-antifraud-agent.md`
+- `handbook/departments/investor-relations/principles.md`
+- `handbook/standards/README.md`
+- `tools/cycle-fast-check.cjs`
 
 ## Замечания
 - нет
