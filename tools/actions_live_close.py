@@ -77,7 +77,7 @@ def main():
                     continue
                 seen_screen.add((sec, sub))
                 pairs.append(("", sec, sub))
-                if len(pairs) >= 10:
+                if len(pairs) >= 6:
                     break
             targets = [(BUTTON.get(sec, sec) + ":" + sub) if sub else BUTTON.get(sec, sec) for _, sec, sub in pairs]
             labels = ",".join(targets)
