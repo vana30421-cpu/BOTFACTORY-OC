@@ -1,0 +1,16 @@
+{
+ "cycles": [
+  {
+   "cycle": "2026-12-30T133449",
+   "at": "2026-12-30T13:34:50+03:00",
+   "planned": 69,
+   "done": 85,
+   "qa_pass": 85,
+   "returned": 0,
+   "blocked": 1,
+   "depts_worked": 24,
+   "roles_worked": 60,
+   "parallel": 8
+  }
+ ]
+}
