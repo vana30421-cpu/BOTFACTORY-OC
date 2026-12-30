@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249755.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 142
+- Проверено файлов: 14
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer-w249743.md`
-- `ai/audits/2026-12-18-redesign-security.md`
-- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-23/product/README.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-27/finance/financial-planning-agent.md`
-- `ai/work/2026-12-28/ops/README.md`
-- `ai/work/2026-12-29/product/user-story-agent.md`
-- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
-- `handbook/departments/marketing/README.md`
-- `handbook/templates/documents/okr.md`
+- `ai/agents/ai-engineering/cost-watcher-w249809.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/operations/batch-composer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-28/legal/ip-patent-agent.md`
+- `ai/work/2026-12-29/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-30/qa/screen-smoke-agent.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/templates/department-template/vision.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-011-S1.md`
 
 ## Замечания
 - нет

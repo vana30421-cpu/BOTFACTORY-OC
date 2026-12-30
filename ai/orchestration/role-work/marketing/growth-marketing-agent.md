@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 133
+- Проверено файлов: 14
+- Проверено строк: 208
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cmo-agent.md`
-- `ai/rules/big-files-and-tg-buttons.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-28/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
-- `ai/work/2026-12-30/devops/cicd-engineer-agent.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/research/principles.md`
-- `starter-kits/developer-tools/agents.md`
+- `ai/agents/executive/cfo-agent.md`
+- `ai/rules/actions-auto-verify.md`
+- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-25/marketing/README.md`
+- `ai/work/2026-12-26/research/problem-discovery-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-30/design/accessibility-agent.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/research/dashboards.md`
+- `starter-kits/ai-startup/README.md`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-066-S1.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

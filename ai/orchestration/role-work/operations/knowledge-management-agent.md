@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/operations/knowledge-management-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 12
-- Проверено строк: 113
+- Проверено файлов: 14
+- Проверено строк: 212
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cycle-metric.md`
-- `ai/rules/claude-code-mode.md`
-- `ai/work/2026-12-23/customer-success/feedback-digester.md`
-- `ai/work/2026-12-24/executive/cmo-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-29/data/data-engineer-agent.md`
-- `ai/work/2026-12-30/devops/platform-engineer-agent.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/research/roles.md`
-- `starter-kits/drone/agents.md`
+- `ai/agents/executive/chief-people-officer-agent.md`
+- `ai/rules/ai-memory.md`
+- `ai/work/2026-12-23/ai-engineering/README.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `ai/work/2026-12-26/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-29/customer-success/support-agent.md`
+- `ai/work/2026-12-30/design/miniapp-creator-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/research/innovation-framework.md`
+- `starter-kits/climate-tech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-002-S1.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
 - нет

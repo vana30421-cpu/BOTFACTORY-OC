@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249745.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 131
-- Найдено замечаний: 0
+- Проверено файлов: 14
+- Проверено строк: 203
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-28/executive/cmo-agent.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/governance/many-features-rule.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `.github/workflows/creator-24-7-verification-15min.yml`
+- `ai/agents/product/user-story-agent.md`
+- `ai/rules/tupik-v-chate-3-minuty.md`
+- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/design/accessibility-agent.md`
+- `ai/work/2026-12-28/engineering/qa-engineer.md`
+- `ai/work/2026-12-29/finance/financial-planning-agent.md`
+- `ai/work/2026-12-30/legal/ip-patent-agent.md`
+- `handbook/departments/hardware/workflows.md`
+- `handbook/departments/strategy/vision.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
 
 ## Замечания
-- нет
+- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/data-labeler-w249745

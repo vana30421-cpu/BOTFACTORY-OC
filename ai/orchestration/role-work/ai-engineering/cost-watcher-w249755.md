@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249755.md`
 - Строк в роли: 9
-- Проверено файлов: 13
-- Проверено строк: 135
+- Проверено файлов: 14
+- Проверено строк: 188
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/config.yml`
-- `ai/agents/product/mvp-planning-agent.md`
-- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-27/design/ux-research-agent.md`
-- `ai/work/2026-12-28/executive/README.md`
-- `ai/work/2026-12-29/growth/README.md`
-- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/departments/strategy/vision.md`
-- `tasks/active/AUTO-research.md`
+- `ai/agents/product/PROMPT.md`
+- `ai/rules/subscriptions-every-15min.md`
+- `ai/work/2026-12-23/engineering/performance-engineer.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage.md`
+- `ai/work/2026-12-28/engineering/README.md`
+- `ai/work/2026-12-29/executive/cro-agent.md`
+- `ai/work/2026-12-30/hr/culture-agent.md`
+- `handbook/departments/hardware/organization.md`
+- `handbook/departments/strategy/playbooks.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
 
 ## Замечания
 - нет

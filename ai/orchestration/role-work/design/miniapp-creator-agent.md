@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 12
-- Проверено строк: 156
-- Найдено замечаний: 1
+- Проверено файлов: 14
+- Проверено строк: 139
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester.md`
-- `ai/memory/decisions/README.md`
-- `ai/work/2026-12-22/hr/recruiting-agent.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `ai/work/2026-12-25/dev/README.md`
-- `ai/work/2026-12-26/executive/stub-hunter.md`
-- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-28/research/market-research-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249783.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/post-launch/README.md`
-- `plans/queue-1920.md`
+- `ai/agents/customer-success/churn-analyst.md`
+- `ai/memory/brain/promises.md`
+- `ai/work/2026-12-22/executive/cto-agent.md`
+- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-28/qa/README.md`
+- `ai/work/2026-12-29/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/from-buffy/pending-creator-tasks.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-058-S1.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: design/miniapp-creator-agent

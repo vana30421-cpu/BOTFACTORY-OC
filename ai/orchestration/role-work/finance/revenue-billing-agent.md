@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/finance/revenue-billing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 245
+- Проверено файлов: 14
+- Проверено строк: 475
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/technical-writer-agent.md`
-- `ai/orchestration/execution-engine.md`
-- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/hr/recruiting-agent.md`
-- `ai/work/2026-12-26/qa/health-verifier-agent.md`
-- `ai/work/2026-12-28/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/feedback-digester-w249799.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249780.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/product/mission.md`
-- `scripts/cycle_watchdog.py`
+- `ai/agents/devops/site-reliability-agent.md`
+- `ai/orchestration/README.md`
+- `ai/work/2026-12-22/product/user-story-agent.md`
+- `ai/work/2026-12-24/data/data-scientist-agent.md`
+- `ai/work/2026-12-25/executive/release-gate.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
+- `handbook/departments/design/review-process.md`
+- `handbook/departments/product/automation.md`
+- `runtime/tests/test_providers.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-035-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-136-S1.md`
 
 ## Замечания
 - нет

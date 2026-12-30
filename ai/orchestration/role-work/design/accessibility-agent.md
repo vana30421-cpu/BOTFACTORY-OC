@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 189
+- Проверено файлов: 14
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-onboarding-agent.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-23/security/security-gate-agent.md`
-- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-26/executive/cycle-metric.md`
-- `ai/work/2026-12-27/operations/vendor-management-agent.md`
-- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/operations/standards.md`
-- `plans/from-buffy/sura-offline-db.md`
+- `ai/agents/customer-success/churn-analyst-w249721.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-23/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-27/legal/compliance-agent.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-29/security/README.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/operations/decision-frameworks.md`
+- `plans/from-buffy/morning-20261219.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-053-S1.md`
 
 ## Замечания
 - нет

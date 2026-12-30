@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/hr/README.md`
 - Строк в роли: 16
-- Проверено файлов: 12
-- Проверено строк: 246
+- Проверено файлов: 14
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/mobile-engineer.md`
-- `ai/orchestration/planner.md`
-- `ai/work/2026-12-23/ai-engineering/README.md`
-- `ai/work/2026-12-24/engineering/backend-engineer.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249787.md`
-- `ai/work/2026-12-30/data/d1-reads-reducer.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/product/templates/README.md`
-- `scripts/self_improve_cycle.py`
+- `ai/agents/engineering/api-architect.md`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-25/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-26/product/product-manager.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-30/customer-success/support-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/product/mission.md`
+- `scripts/casino_smoke.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-046-S1.md`
+- `tasks/active/AUTO-devops.md`
 
 ## Замечания
 - нет

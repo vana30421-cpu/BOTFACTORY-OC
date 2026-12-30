@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
-- Проверено файлов: 12
-- Проверено строк: 179
+- Проверено файлов: 14
+- Проверено строк: 133
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
-- `ai/memory/deploys/2026-12-21.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-25/devops/button-smoke-agent.md`
-- `ai/work/2026-12-26/finance/financial-planning-agent.md`
-- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-28/sales/account-executive-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `runtime/companyos/__init__.py`
+- `ai/agents/customer-success/faq-builder.md`
+- `ai/memory/context-management.md`
+- `ai/work/2026-12-22/executive/release-gate.md`
+- `ai/work/2026-12-23/research/README.md`
+- `ai/work/2026-12-25/customer-success/vip-care.md`
+- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-27/operations/README.md`
+- `ai/work/2026-12-28/qa/full-suite-agent.md`
+- `ai/work/2026-12-29/strategy/fundraising-agent.md`
+- `handbook/departments/ai-engineering/mission.md`
+- `handbook/departments/operations/roles.md`
+- `plans/from-buffy/rule-many-features.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-033-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-062-S1.md`
 
 ## Замечания
 - нет

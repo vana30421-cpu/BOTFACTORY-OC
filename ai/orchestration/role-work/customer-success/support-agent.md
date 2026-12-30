@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/support-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 12
-- Проверено строк: 192
-- Найдено замечаний: 1
+- Проверено файлов: 14
+- Проверено строк: 211
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/qa/health-verifier-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-27/investor-relations/README.md`
-- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/marketing/sops.md`
-- `plans/from-buffy/casino-hub-spec.md`
+- `ai/agents/ai-engineering/model-router-w249769.md`
+- `ai/marketing/2026-12-27.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-28/ops/cost-watch-agent.md`
+- `ai/work/2026-12-29/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-30/security/penetration-testing-agent.md`
+- `handbook/departments/marketing/decision-frameworks.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-031-S1.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: customer-success/support-agent

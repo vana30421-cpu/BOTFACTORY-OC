@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 322
+- Проверено файлов: 14
+- Проверено строк: 179
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-24/strategy/fundraising-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care.md`
-- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-29/operations/project-management-agent.md`
-- `ai/work/2026-12-30/product/earn-antifraud-agent.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/standards/README.md`
-- `tools/cycle-fast-check.cjs`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/sales/PROMPT.md`
+- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-27/devops/site-reliability-agent.md`
+- `ai/work/2026-12-28/executive/decision-office.md`
+- `ai/work/2026-12-29/legal/compliance-agent.md`
+- `ai/work/2026-12-30/post-launch/casino-live-check-agent.md`
+- `handbook/departments/hr/workflows.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-024-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-118-S1.md`
 
 ## Замечания
 - нет

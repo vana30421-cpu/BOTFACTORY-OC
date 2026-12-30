@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 161
+- Проверено файлов: 14
+- Проверено строк: 172
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-22/ai-engineering/model-router.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `ai/work/2026-12-28/executive/cfo-agent.md`
-- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-30/marketing/seo-agent.md`
-- `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/governance/README.md`
-- `tasks/active/AUTO-security.md`
+- `ai/agents/product/customer-journey-agent.md`
+- `ai/rules/task-priority-order.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-28/engineering/backend-engineer.md`
+- `ai/work/2026-12-29/executive/cycle-metric.md`
+- `ai/work/2026-12-30/hr/performance-growth-agent.md`
+- `handbook/departments/hardware/principles.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
 
 ## Замечания
 - нет

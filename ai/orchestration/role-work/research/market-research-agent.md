@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/research/market-research-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 12
-- Проверено строк: 129
+- Проверено файлов: 14
+- Проверено строк: 158
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ops/README.md`
-- `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/engineering/mobile-engineer.md`
-- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-28/devops/release-gate-agent.md`
-- `ai/work/2026-12-29/executive/cfo-agent.md`
-- `ai/work/2026-12-30/finance/payments-reconciliation-agent.md`
-- `handbook/departments/finance/templates/README.md`
-- `handbook/departments/strategy/agents.md`
-- `starter-kits/saas/agents.md`
+- `ai/agents/operations/batch-composer-agent.md`
+- `ai/rules/pravila-v-skillah.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst.md`
+- `ai/work/2026-12-28/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
+- `ai/work/2026-12-30/executive/coo-agent.md`
+- `handbook/departments/finance/decision-frameworks.md`
+- `handbook/departments/security/principles.md`
+- `starter-kits/marketplace/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

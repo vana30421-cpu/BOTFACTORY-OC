@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/webhook-integrations-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 12
-- Проверено строк: 253
+- Проверено файлов: 14
+- Проверено строк: 555
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/metrics/2026-12-25.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-26/post-launch/README.md`
-- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
-- `ai/work/2026-12-30/customer-success/customer-health-agent.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/sla.md`
-- `runtime/companyos/tools/policy.py`
+- `ai/agents/data/data-engineer-agent.md`
+- `ai/memory/lessons-learned.md`
+- `ai/work/2026-12-22/operations/self-improvement-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-26/legal/ip-patent-agent.md`
+- `ai/work/2026-12-27/qa/health-verifier-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249773.md`
+- `handbook/departments/data/metrics.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `runtime/companyos/orchestration/spawner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-005-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-104-S1.md`
 
 ## Замечания
 - нет

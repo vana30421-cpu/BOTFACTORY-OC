@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/ai-architect-agent.md`
 - Строк в роли: 72
-- Проверено файлов: 13
-- Проверено строк: 169
+- Проверено файлов: 14
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/FUNDING.yml`
-- `ai/agents/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/executive/cycle-metric.md`
-- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-30/marketing/README.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/departments/strategy/tools.md`
-- `tasks/active/AUTO-product.md`
+- `ai/agents/post-launch/security-patch-agent.md`
+- `ai/rules/speed-x2-and-understanding.md`
+- `ai/work/2026-12-23/engineering/frontend-engineer.md`
+- `ai/work/2026-12-24/post-launch/README.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-29/executive/coo-agent.md`
+- `ai/work/2026-12-30/hardware/mechanical-engineer-agent.md`
+- `handbook/departments/hardware/metrics.md`
+- `handbook/departments/strategy/organization.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
 
 ## Замечания
 - нет

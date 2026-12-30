@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 118
-- Проверено файлов: 12
-- Проверено строк: 256
+- Проверено файлов: 14
+- Проверено строк: 346
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/menu-entry-guardian-agent.md`
-- `ai/memory/metrics/2026-12-26.md`
-- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage.md`
-- `ai/work/2026-12-25/executive/cmo-agent.md`
-- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-27/security/README.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-30/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/post-launch/sops.md`
-- `runtime/docs/architecture-assessment.md`
+- `ai/agents/data/data-governance-agent.md`
+- `ai/memory/meeting-memory.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-25/engineering/database-engineer.md`
+- `ai/work/2026-12-26/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `runtime/companyos/orchestration/synthesizer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-006-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-106-S1.md`
 
 ## Замечания
 - нет

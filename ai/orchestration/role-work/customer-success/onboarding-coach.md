@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach.md`
 - Строк в роли: 9
-- Проверено файлов: 12
-- Проверено строк: 170
+- Проверено файлов: 14
+- Проверено строк: 133
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249769.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-30/strategy/business-strategy-agent.md`
-- `handbook/departments/marketing/organization.md`
-- `handbook/templates/documents/status-report.md`
+- `ai/agents/ai-engineering/dialog-designer.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/post-launch/README.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/executive/decision-office.md`
+- `ai/work/2026-12-28/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-30/sales/README.md`
+- `handbook/departments/legal/vision.md`
+- `handbook/templates/documents/okr.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-063-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-023-S1.md`
 
 ## Замечания
 - нет

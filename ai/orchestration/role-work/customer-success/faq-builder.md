@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
-- Проверено файлов: 13
-- Проверено строк: 186
+- Проверено файлов: 14
+- Проверено строк: 149
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249803.md`
-- `ai/audits/2026-12-18-night-batch4.md`
-- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/executive/decision-office.md`
-- `ai/work/2026-12-28/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-29/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-30/research/competitor-analysis-agent.md`
-- `handbook/departments/legal/review-process.md`
-- `handbook/templates/documents/README.md`
-- `tools/subs-report.cjs`
+- `ai/agents/ai-engineering/cost-watcher-w249755.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-26/data/data-engineer-agent.md`
+- `ai/work/2026-12-27/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-28/hr/recruiting-agent.md`
+- `ai/work/2026-12-29/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-30/qa/callback-live-checker-agent.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/templates/department-template/principles.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-045-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
 
 ## Замечания
 - нет

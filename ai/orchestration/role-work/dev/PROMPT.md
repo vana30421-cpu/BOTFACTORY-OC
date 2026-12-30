@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/dev/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 12
-- Проверено строк: 150
+- Проверено файлов: 14
+- Проверено строк: 155
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249755.md`
-- `ai/memory/deploys/2026-12-22.md`
-- `ai/work/2026-12-22/legal/README.md`
-- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-28/sales/deal-desk-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249745.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `runtime/companyos/__main__.py`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/customer-memory.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-27/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-28/qa/health-verifier-agent.md`
+- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/operations/sops.md`
+- `plans/from-buffy/speed-brief.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-034-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-063-S1.md`
 
 ## Замечания
 - нет

@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249803.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 220
+- Проверено файлов: 14
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/casino-smoke-15min.yml`
-- `ai/agents/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-30/operations/process-optimization-agent.md`
-- `handbook/departments/hr/metrics.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `tasks/active/T-003-sura-dodelka.md`
+- `.github/workflows/ai-mode-cycle.yml`
+- `ai/agents/product/metrics-keeper-agent.md`
+- `ai/rules/test-progon-creator2.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `ai/work/2026-12-28/engineering/frontend-engineer.md`
+- `ai/work/2026-12-29/executive/stub-hunter.md`
+- `ai/work/2026-12-30/investor-relations/investor-reporting-agent.md`
+- `handbook/departments/hardware/standards.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
 
 ## Замечания
 - нет

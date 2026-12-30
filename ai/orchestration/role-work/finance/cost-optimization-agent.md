@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 237
-- Найдено замечаний: 1
+- Проверено файлов: 14
+- Проверено строк: 277
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/PROMPT.md`
-- `ai/orchestration/coordinator.md`
-- `ai/work/2026-12-22/sales/deal-desk-agent.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `ai/work/2026-12-25/hr/README.md`
-- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-30/customer-success/support-agent.md`
-- `handbook/departments/design/workflows.md`
-- `handbook/departments/product/examples/README.md`
-- `scripts/check-conventions.py`
+- `ai/agents/devops/miniapp-script-check-agent.md`
+- `ai/memory/self-improvement/latest.md`
+- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/executive/cto-agent.md`
+- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249757.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/post-launch/workflows.md`
+- `runtime/tests/test_graph.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-031-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-132-S1.md`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: finance/cost-optimization-agent

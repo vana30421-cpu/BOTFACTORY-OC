@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 162
+- Проверено файлов: 14
+- Проверено строк: 227
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249795.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-27/executive/cycle-metric.md`
-- `ai/work/2026-12-28/operations/README.md`
-- `ai/work/2026-12-29/product/customer-journey-agent.md`
-- `ai/work/2026-12-30/research/README.md`
-- `handbook/departments/legal/quality-gates.md`
-- `handbook/templates/department-template/workflows.md`
-- `tools/subs-due.cjs`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/work/2026-12-22/design/ux-research-agent.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-27/engineering/software-architect.md`
+- `ai/work/2026-12-28/hr/performance-growth-agent.md`
+- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-30/qa/README.md`
+- `handbook/departments/legal/README.md`
+- `handbook/templates/department-template/playbooks.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-044-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
 
 ## Замечания
 - нет

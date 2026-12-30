@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/security-text-guard.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 478
+- Проверено файлов: 14
+- Проверено строк: 237
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/site-reliability-agent.md`
-- `ai/orchestration/ai-operating-modes.md`
-- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-26/product/product-manager.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249729.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/product/customer-journey.md`
-- `scripts/ai_hr_cycle.py`
+- `ai/agents/devops/cicd-engineer-agent.md`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-25/executive/cmo-agent.md`
+- `ai/work/2026-12-26/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-27/security/security-gate-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249741.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `runtime/tests/test_ai_mode_state.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-027-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
 
 ## Замечания
 - нет

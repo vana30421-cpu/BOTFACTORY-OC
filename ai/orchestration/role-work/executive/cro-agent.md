@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/cro-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 226
+- Проверено файлов: 14
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/data-restore-agent.md`
-- `ai/memory/self-improvement/latest.md`
-- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-24/design/ui-designer-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
-- `handbook/departments/design/quality-gates.md`
-- `handbook/departments/product/README.md`
-- `runtime/tests/test_request_ledger.py`
+- `ai/agents/dev/README.md`
+- `ai/memory/project-context-cache.md`
+- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-25/executive/chief-designer-agent.md`
+- `ai/work/2026-12-26/ops/README.md`
+- `ai/work/2026-12-27/sales/prospecting-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-30/customer-success/faq-builder-w249768.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `runtime/companyos/tools/policy.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-021-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-121-S1.md`
 
 ## Замечания
 - нет

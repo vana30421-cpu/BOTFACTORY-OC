@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 12
-- Проверено строк: 187
+- Проверено файлов: 14
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/database-maintenance-agent.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/executive/README.md`
-- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-28/engineering/README.md`
-- `ai/work/2026-12-29/executive/coo-agent.md`
-- `ai/work/2026-12-30/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/hardware/decision-frameworks.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `tasks/active/AUTO-dev.md`
+- `ai/agents/ops/cost-watch-agent.md`
+- `ai/rules/real-work-not-ok.md`
+- `ai/work/2026-12-23/devops/site-reliability-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/security/security-gate-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-28/devops/README.md`
+- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-30/executive/stub-hunter.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/departments/security/workflows.md`
+- `starter-kits/research-lab/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
+- `tools/workforce_activity_watch.py`
 
 ## Замечания
 - нет

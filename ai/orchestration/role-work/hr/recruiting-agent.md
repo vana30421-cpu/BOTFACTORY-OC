@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/hr/recruiting-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 12
-- Проверено строк: 193
+- Проверено файлов: 14
+- Проверено строк: 200
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/refactoring-agent.md`
-- `ai/orchestration/security-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-24/engineering/database-engineer.md`
-- `ai/work/2026-12-25/operations/README.md`
-- `ai/work/2026-12-26/sales/deal-desk-agent.md`
-- `ai/work/2026-12-28/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-29/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-30/design/README.md`
-- `handbook/departments/devops/tools.md`
-- `handbook/departments/product/workflows.md`
-- `starter-kits/ai-startup/README.md`
+- `ai/agents/engineering/company-requisites-agent.md`
+- `ai/orchestration/knowledge-manager.md`
+- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-24/devops/README.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester-w249799.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249780.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/product/quality-gates.md`
+- `scripts/check_real_work.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-050-S1.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

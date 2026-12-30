@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/frontend-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 178
+- Проверено файлов: 14
+- Проверено строк: 273
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/data-engineer-agent.md`
-- `ai/memory/meeting-memory.md`
-- `ai/work/2026-12-22/post-launch/regression-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-26/operations/process-optimization-agent.md`
-- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-29/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester.md`
-- `handbook/departments/data/quality-gates.md`
-- `handbook/departments/post-launch/playbooks/slow-api.md`
-- `runtime/companyos/registry/__init__.py`
+- `ai/agents/customer-success/vip-care-w249752.md`
+- `ai/memory/growth/creator2-check.json`
+- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-26/hr/recruiting-agent.md`
+- `ai/work/2026-12-27/product/product-manager.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249721.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-067-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-096-S1.md`
 
 ## Замечания
 - нет

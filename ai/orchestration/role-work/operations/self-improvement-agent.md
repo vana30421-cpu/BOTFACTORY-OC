@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/operations/self-improvement-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 12
-- Проверено строк: 225
+- Проверено файлов: 14
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/release-gate.md`
-- `ai/rules/company-goals.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/executive/cro-agent.md`
-- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-28/customer-success/nps-runner.md`
-- `ai/work/2026-12-29/design/README.md`
-- `ai/work/2026-12-30/devops/site-reliability-agent.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/research/technology-readiness.md`
-- `starter-kits/drone/workflows.md`
+- `ai/agents/executive/cmo-agent.md`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-24/engineering/frontend-engineer.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-26/security/penetration-testing-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-30/design/ux-research-agent.md`
+- `handbook/departments/documentation/mission.md`
+- `handbook/departments/research/opportunity-scoring.md`
+- `starter-kits/climate-tech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - нет

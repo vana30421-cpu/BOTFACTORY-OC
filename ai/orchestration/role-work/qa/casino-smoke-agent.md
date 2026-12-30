@@ -2,27 +2,30 @@
 
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 135
-- Найдено замечаний: 0
+- Проверено файлов: 14
+- Проверено строк: 458
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/README.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
-- `ai/work/2026-12-30/executive/coo-agent.md`
-- `handbook/departments/finance/checklists/monthly-close-checklist.md`
-- `handbook/departments/security/metrics.md`
-- `starter-kits/marketplace/agents.md`
+- `ai/agents/investor-relations/investor-reporting-agent.md`
+- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage.md`
+- `ai/work/2026-12-29/devops/release-engineer-agent.md`
+- `ai/work/2026-12-30/engineering/release-deploy-agent.md`
+- `handbook/departments/engineering/roles.md`
+- `handbook/departments/sales/templates/README.md`
+- `starter-kits/gaming/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-042-S1.md`
+- `tools/kanopy_cli.py`
 
 ## Замечания
-- нет
+- tools/kanopy_cli.py: есть табуляция
+- tools/kanopy_cli.py: строка 13: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: qa/casino-smoke-agent

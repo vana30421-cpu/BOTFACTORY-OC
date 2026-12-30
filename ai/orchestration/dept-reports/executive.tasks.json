@@ -1,10 +1,10 @@
 {
- "at": "2026-12-30T11:59+03:00",
+ "at": "2026-12-30T19:56+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 1,
+ "found": 0,
  "files_changed": 23,
  "tasks": [
   {
@@ -172,7 +172,7 @@
    "owner": "executive/release-gate",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/release-gate.md"
   },
   {

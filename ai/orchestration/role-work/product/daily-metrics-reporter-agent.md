@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
-- Проверено файлов: 12
-- Проверено строк: 140
+- Проверено файлов: 14
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/investor-relations/PROMPT.md`
-- `ai/rules/posle-pravki-bf-main.md`
-- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-24/hr/performance-growth-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-28/data/README.md`
-- `ai/work/2026-12-29/devops/speed-agent.md`
-- `ai/work/2026-12-30/executive/MAIN-20.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/sales/standards.md`
-- `starter-kits/gaming/workflows.md`
+- `ai/agents/hardware/hardware-test-agent.md`
+- `ai/rules/deploy-posle-chata.md`
+- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-24/executive/cycle-metric.md`
+- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-29/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-30/engineering/backend-engineer.md`
+- `handbook/departments/engineering/examples/README.md`
+- `handbook/departments/sales/methodology.md`
+- `starter-kits/embedded/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-030-S1.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

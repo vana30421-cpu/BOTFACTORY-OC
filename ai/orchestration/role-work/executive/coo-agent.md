@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/coo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 407
+- Проверено файлов: 14
+- Проверено строк: 281
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/cicd-engineer-agent.md`
-- `ai/memory/retention-and-versioning.md`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-25/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-26/product/README.md`
-- `ai/work/2026-12-28/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249766.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/post-launch/vision.md`
-- `runtime/tests/test_providers.py`
+- `ai/agents/design/widget-watermark-qa-agent.md`
+- `ai/memory/metrics/2026-12-30.md`
+- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-25/executive/cfo-agent.md`
+- `ai/work/2026-12-26/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-27/sales/account-executive-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-30/customer-success/customer-health-agent.md`
+- `handbook/departments/design/README.md`
+- `handbook/departments/post-launch/support.md`
+- `runtime/companyos/tools/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-019-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-119-S1.md`
 
 ## Замечания
 - нет

@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/post-launch/casino-live-check-agent.md`
 - Строк в роли: 16
-- Проверено файлов: 12
-- Проверено строк: 121
+- Проверено файлов: 14
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/growth/earnings-tasks-hunter.md`
-- `ai/rules/finish-tasks-yourself.md`
-- `ai/work/2026-12-23/data/data-governance-agent.md`
-- `ai/work/2026-12-24/finance/financial-planning-agent.md`
-- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-29/dev/README.md`
-- `ai/work/2026-12-30/engineering/casino-text-guard-agent.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/sales/decision-frameworks.md`
-- `starter-kits/enterprise-b2b/README.md`
+- `ai/agents/finance/README.md`
+- `ai/rules/chistka-gotovyh.md`
+- `ai/work/2026-12-23/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-24/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-28/customer-success/faq-builder.md`
+- `ai/work/2026-12-29/data/d1-reads-reducer.md`
+- `ai/work/2026-12-30/devops/miniapp-script-check-agent.md`
+- `handbook/departments/documentation/vision.md`
+- `handbook/departments/research/technology-readiness.md`
+- `starter-kits/developer-tools/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-016-S1.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

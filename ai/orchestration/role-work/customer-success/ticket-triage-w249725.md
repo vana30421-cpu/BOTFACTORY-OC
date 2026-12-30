@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249725.md`
 - Строк в роли: 9
-- Проверено файлов: 12
-- Проверено строк: 99
+- Проверено файлов: 14
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/executive/cro-agent.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-26/engineering/qa-engineer.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/product/README.md`
-- `ai/work/2026-12-29/research/market-research-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/marketing/standards.md`
-- `plans/from-buffy/cloud-cycle.md`
+- `ai/agents/ai-engineering/model-router-w249780.md`
+- `ai/marketing/2026-12-28.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-26/devops/site-reliability-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-29/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-30/security/security-architect-agent.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `handbook/templates/documents/security-review.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-002-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-032-S1.md`
 
 ## Замечания
 - нет

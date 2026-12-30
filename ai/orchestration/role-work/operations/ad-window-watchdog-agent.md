@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/operations/ad-window-watchdog-agent.md`
 - Строк в роли: 64
-- Проверено файлов: 12
-- Проверено строк: 158
+- Проверено файлов: 14
+- Проверено строк: 224
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cro-agent.md`
-- `ai/rules/chek-list-pered-otvetom.md`
-- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-29/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-30/devops/kanopy-export-guard.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/research/research-framework.md`
-- `starter-kits/developer-tools/workflows.md`
+- `ai/agents/executive/chief-legal-officer-agent.md`
+- `ai/rules/ai-company-law.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/engineering/backend-engineer.md`
+- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-26/sales/deal-desk-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-30/design/interaction-designer-agent.md`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/research/first-principles.md`
+- `starter-kits/ai-startup/standards.md`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-070-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

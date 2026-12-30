@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 215
+- Проверено файлов: 14
+- Проверено строк: 277
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/README.md`
-- `ai/orchestration/creator2-base.md`
-- `ai/work/2026-12-22/sales/prospecting-agent.md`
-- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-25/hr/culture-agent.md`
-- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-29/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/devops/README.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `scripts/check-links.py`
+- `ai/agents/devops/platform-engineer-agent.md`
+- `ai/memory/session-memory.md`
+- `ai/work/2026-12-22/product/mvp-planning-agent.md`
+- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `ai/work/2026-12-26/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-27/strategy/fundraising-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/product/README.md`
+- `runtime/tests/test_improvement_journal.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-032-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
 
 ## Замечания
 - нет

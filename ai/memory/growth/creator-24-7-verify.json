@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-30T10:01:24.018Z",
+  "ts": "2026-12-30T16:56:57.560Z",
   "status": "FAIL",
-  "sha": "e99b55a",
+  "sha": "d853c32",
   "total": 11,
-  "failedBlocking": 4,
-  "failedAll": 4,
+  "failedBlocking": 1,
+  "failedAll": 1,
   "checks": {
     "syntax": {
       "status": "pass",
@@ -12,8 +12,8 @@
       "blocking": true
     },
     "test:ui.test.cjs": {
-      "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/ui.test.cjs\"",
+      "status": "pass",
+      "detail": "PASS",
       "blocking": true
     },
     "test:empty-data.test.cjs": {
@@ -22,13 +22,13 @@
       "blocking": true
     },
     "test:live-press.test.cjs": {
-      "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/live-press.test.cjs\"",
+      "status": "pass",
+      "detail": "PASS",
       "blocking": true
     },
     "test:full-walk.test.cjs": {
-      "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/full-walk.test.cjs\"",
+      "status": "pass",
+      "detail": "PASS",
       "blocking": true
     },
     "test:block17-45.test.cjs": {
@@ -43,7 +43,7 @@
     },
     "design-earn": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
       "blocking": true
     },
     "security": {

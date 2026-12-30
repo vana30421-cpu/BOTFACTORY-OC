@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 12
+- Проверено файлов: 14
 - Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/documentation/README.md`
-- `ai/work/2026-12-27/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-29/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
-- `handbook/departments/marketing/automation.md`
-- `handbook/templates/documents/prd.md`
+- `ai/agents/ai-engineering/cost-watcher.md`
+- `ai/audits/2026-12-18-night-batch7-tests.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-23/operations/process-optimization-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-28/marketing/README.md`
+- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-30/qa/web-login-qa-agent.md`
+- `handbook/departments/legal/principles.md`
+- `handbook/templates/documents/README.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-055-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
 
 ## Замечания
 - нет

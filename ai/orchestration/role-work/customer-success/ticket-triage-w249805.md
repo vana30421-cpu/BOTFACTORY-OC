@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249805.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 189
+- Проверено файлов: 14
+- Проверено строк: 134
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249773.md`
-- `ai/memory/alerts/2026-12-29-1608.md`
-- `ai/work/2026-12-22/executive/release-gate.md`
-- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-26/executive/MAIN-20.md`
-- `ai/work/2026-12-27/legal/contract-agent.md`
-- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-29/sales/deal-desk-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/operations/README.md`
-- `plans/from-buffy/creator-test-analysis.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-30/strategy/business-strategy-agent.md`
+- `handbook/departments/marketing/principles.md`
+- `plans/ai-proposals.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-008-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-037-S1.md`
 
 ## Замечания
 - нет

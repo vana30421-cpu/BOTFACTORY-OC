@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
-- Проверено файлов: 12
-- Проверено строк: 192
+- Проверено файлов: 14
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/podpiski-tri-integracii.md`
-- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-24/hr/culture-agent.md`
-- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-29/devops/release-gate-agent.md`
-- `ai/work/2026-12-30/engineering/software-architect.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/sales/roles.md`
-- `starter-kits/gaming/getting-started.md`
+- `ai/agents/hardware/electrical-engineer-agent.md`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/customer-success/nps-runner.md`
+- `ai/work/2026-12-24/executive/cro-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-29/design/ui-designer-agent.md`
+- `ai/work/2026-12-30/engineering/README.md`
+- `handbook/departments/engineering/definition-of-ready.md`
+- `handbook/departments/sales/examples/discovery-notes-example.md`
+- `starter-kits/embedded/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-028-S1.md`
+- `tools/cycle-fast-check.cjs`
 
 ## Замечания
 - нет

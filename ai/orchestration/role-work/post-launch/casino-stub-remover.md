@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/post-launch/casino-stub-remover.md`
 - Строк в роли: 16
-- Проверено файлов: 12
-- Проверено строк: 155
+- Проверено файлов: 14
+- Проверено строк: 231
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/freeze-manage-my-bots.md`
-- `ai/work/2026-12-23/data/data-scientist-agent.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/product/user-story-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-29/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-30/engineering/cloud-engineer.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `starter-kits/enterprise-b2b/agents.md`
+- `ai/agents/finance/accounting-agent.md`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-24/executive/cfo-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-29/data/data-engineer-agent.md`
+- `ai/work/2026-12-30/devops/platform-engineer-agent.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/research/templates/README.md`
+- `starter-kits/drone/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-017-S1.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

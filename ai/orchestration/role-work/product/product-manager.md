@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 128
+- Проверено файлов: 14
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/README.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/devops/data-restore-agent.md`
-- `ai/work/2026-12-24/legal/README.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-28/design/accessibility-agent.md`
-- `ai/work/2026-12-29/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-30/executive/chief-legal-officer-agent.md`
-- `handbook/departments/engineering/tools.md`
-- `handbook/departments/security/agents.md`
-- `starter-kits/iot/README.md`
+- `ai/agents/hr/performance-growth-agent.md`
+- `ai/rules/finish-tasks-yourself.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `ai/work/2026-12-25/product/product-manager.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-28/customer-success/support-agent.md`
+- `ai/work/2026-12-29/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-30/engineering/frontend-engineer.md`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/sales/psychology.md`
+- `starter-kits/enterprise-b2b/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-036-S1.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

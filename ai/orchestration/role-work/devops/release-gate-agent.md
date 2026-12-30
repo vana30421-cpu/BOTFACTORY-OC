@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/devops/release-gate-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 12
-- Проверено строк: 129
+- Проверено файлов: 14
+- Проверено строк: 523
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249740.md`
-- `ai/memory/growth/2026-12-20-2255.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-26/hr/recruiting-agent.md`
-- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-29/ai-engineering/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249769.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/post-launch/metrics.md`
-- `runtime/companyos/orchestration/__init__.py`
+- `ai/agents/customer-success/onboarding-coach-w249803.md`
+- `ai/memory/deploys/2026-12-27.md`
+- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-25/design/ux-research-agent.md`
+- `ai/work/2026-12-26/executive/stub-hunter.md`
+- `ai/work/2026-12-27/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-28/sales/account-executive-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `runtime/README.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-048-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-077-S1.md`
 
 ## Замечания
 - нет

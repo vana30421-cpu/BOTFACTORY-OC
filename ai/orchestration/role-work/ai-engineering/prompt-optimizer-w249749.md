@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 474
+- Проверено файлов: 14
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-27/engineering/performance-engineer.md`
-- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-29/operations/process-optimization-agent.md`
-- `ai/work/2026-12-30/product/daily-metrics-reporter-agent.md`
-- `handbook/departments/investor-relations/playbooks.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `tools/cycle-check.sh`
+- `.github/workflows/speed-audit.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester.md`
+- `ai/work/2026-12-27/devops/release-gate-agent.md`
+- `ai/work/2026-12-28/executive/cycle-metric.md`
+- `ai/work/2026-12-29/legal/README.md`
+- `ai/work/2026-12-30/post-launch/bug-triage-agent.md`
+- `handbook/departments/hr/vision.md`
+- `handbook/playbooks/brainstorming-ideas.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
 
 ## Замечания
 - нет

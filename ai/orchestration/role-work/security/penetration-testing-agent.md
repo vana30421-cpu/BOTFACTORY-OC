@@ -2,24 +2,25 @@
 
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 189
+- Проверено файлов: 13
+- Проверено строк: 141
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/infrastructure-health-agent.md`
-- `ai/rules/ukladyvatsya-v-srok.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-27/data/README.md`
-- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-29/executive/cto-agent.md`
-- `ai/work/2026-12-30/hr/onboarding-agent.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/strategy/mission.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/agents/post-launch/README.md`
+- `ai/rules/sam-zahozhu-sam-proveryayu.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/operations/README.md`
+- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-28/devops/cron-ops-agent.md`
+- `ai/work/2026-12-29/executive/MAIN-20.md`
+- `ai/work/2026-12-30/finance/cost-optimization-agent.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/strategy/automation.md`
+- `starter-kits/robotics/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-070-S1.md`
 
 ## Замечания
 - нет

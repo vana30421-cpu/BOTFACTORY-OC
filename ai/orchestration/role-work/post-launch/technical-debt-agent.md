@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
-- Проверено файлов: 12
-- Проверено строк: 197
+- Проверено файлов: 14
+- Проверено строк: 316
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/culture-agent.md`
-- `ai/rules/night-shift.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-29/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-30/engineering/refactoring-agent.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/sales/quality-gates.md`
-- `starter-kits/gaming/README.md`
+- `ai/agents/hardware/PROMPT.md`
+- `ai/rules/deadlines-first.md`
+- `ai/work/2026-12-23/customer-success/faq-builder.md`
+- `ai/work/2026-12-24/executive/coo-agent.md`
+- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-29/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-30/documentation/knowledge-base-agent.md`
+- `handbook/departments/engineering/database-standards.md`
+- `handbook/departments/sales/dashboards.md`
+- `starter-kits/edtech/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

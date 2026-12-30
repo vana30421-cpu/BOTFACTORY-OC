@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/documentation/api-documentation-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 216
+- Проверено файлов: 14
+- Проверено строк: 322
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249787.md`
-- `ai/memory/growth/README.md`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/customer-success/README.md`
-- `ai/work/2026-12-25/engineering/database-engineer.md`
-- `ai/work/2026-12-26/legal/contract-agent.md`
-- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249749.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `runtime/companyos/orchestration/prompts.py`
+- `ai/agents/customer-success/renewal-hunter-w249737.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/investor-relations/README.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-26/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-27/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-28/security/security-architect-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `runtime/companyos/memory/__init__.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-055-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-084-S1.md`
 
 ## Замечания
 - нет

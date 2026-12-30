@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 12
-- Проверено строк: 131
+- Проверено файлов: 14
+- Проверено строк: 246
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/investor-relations/README.md`
-- `ai/rules/pravila-v-skillah.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/research/README.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-28/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-29/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-30/executive/README.md`
-- `handbook/departments/engineering/sops.md`
-- `handbook/departments/sales/templates/README.md`
-- `starter-kits/healthtech/README.md`
+- `ai/agents/hardware/mechanical-engineer-agent.md`
+- `ai/rules/dva-sposoba-skorosti.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-24/executive/decision-office.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-29/dev/README.md`
+- `ai/work/2026-12-30/engineering/casino-text-guard-agent.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/sales/metrics.md`
+- `starter-kits/embedded/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-031-S1.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
 - нет

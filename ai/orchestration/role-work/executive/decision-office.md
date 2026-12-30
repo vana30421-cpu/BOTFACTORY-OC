@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
-- Проверено файлов: 12
-- Проверено строк: 347
+- Проверено файлов: 14
+- Проверено строк: 192
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/platform-engineer-agent.md`
-- `ai/orchestration/README.md`
-- `ai/work/2026-12-22/research/README.md`
-- `ai/work/2026-12-24/dev/README.md`
-- `ai/work/2026-12-25/growth/README.md`
-- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249783.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/product/automation.md`
-- `runtime/tests/test_selector.py`
+- `ai/agents/devops/PROMPT.md`
+- `ai/memory/project-registry.json`
+- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-25/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-26/post-launch/README.md`
+- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester-w249799.md`
+- `handbook/departments/design/dashboards.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `runtime/tests/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-125-S1.md`
 
 ## Замечания
 - нет

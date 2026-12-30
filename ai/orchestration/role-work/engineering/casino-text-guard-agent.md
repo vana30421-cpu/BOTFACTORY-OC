@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/engineering/casino-text-guard-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 180
+- Проверено файлов: 14
+- Проверено строк: 353
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care.md`
-- `ai/memory/growth/speed-log-2026-12-19.md`
-- `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-24/customer-success/feedback-digester.md`
-- `ai/work/2026-12-25/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-26/marketing/seo-agent.md`
-- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `runtime/companyos/providers/_http.py`
+- `ai/agents/customer-success/ticket-triage-w249780.md`
+- `ai/memory/growth/2026-12-23.md`
+- `ai/work/2026-12-22/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249769.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/observability.md`
+- `runtime/companyos/observability/__init__.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-062-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-091-S1.md`
 
 ## Замечания
 - нет

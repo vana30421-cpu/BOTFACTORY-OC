@@ -1,20 +1,29 @@
-# Задачи департаментов на цикл 2026-12-30 11:59 МСК
+# Задачи департаментов на цикл 2026-12-30 19:56 МСК
 
-- [ai-engineering/cost-watcher-w249809] замечаний 1: .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
-- [ai-engineering/dialog-designer] замечаний 1: .github/workflows/marketing-daily.yml: нет перевода строки в конце
-- [customer-success/churn-analyst-w249721] замечаний 1: tools/marketing-daily.cjs: нет перевода строки в конце
-- [customer-success/support-agent] замечаний 1: ai/memory/ai-task-leases.template.json: нет перевода строки в конце
-- [customer-success/ticket-triage-w249731] замечаний 1: ai/memory/ai-task-queue.template.json: нет перевода строки в конце
-- [design/miniapp-creator-agent] замечаний 1: plans/queue-1920.md: строка 12: пометка-заглушка TODO
-- [documentation/knowledge-base-agent] замечаний 1: ai/memory/growth/button-smoke.json: нет перевода строки в конце
-- [documentation/technical-writer-agent] замечаний 1: ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
-- [engineering/README] замечаний 1: ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
-- [engineering/api-architect] замечаний 1: ai/memory/growth/speed-audit.json: нет перевода строки в конце
-- [engineering/backend-engineer] замечаний 1: ai/memory/growth/speed-history.json: нет перевода строки в конце
-- [engineering/cloud-engineer] замечаний 1: ai/memory/growth/stub-trend.json: нет перевода строки в конце
-- [engineering/company-requisites-agent] замечаний 1: ai/memory/growth/velocity.json: нет перевода строки в конце
-- [executive/release-gate] замечаний 1: ai/orchestration/ai-modes.config.json: нет перевода строки в конце
-- [finance/cost-optimization-agent] замечаний 1: scripts/check-conventions.py: строка 28: пометка-заглушка TODO
-- [growth/retention-analyst-agent] замечаний 1: scripts/dept_runner.py: строка 612: пометка-заглушка TODO
-- [hardware/hardware-test-agent] замечаний 1: scripts/role_cycle.py: строка 6: пометка-заглушка TODO
-- [product/metrics-keeper-agent] замечаний 1: ai/rules/prверка-тестов.md: пустой файл
+- [ai-engineering/data-labeler-w249745] замечаний 1: .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- [ai-engineering/llm-engineer-agent] замечаний 1: .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- [customer-success/ticket-triage-w249787] замечаний 1: plans/actions-verify-report.json: нет перевода строки в конце
+- [customer-success/ticket-triage] замечаний 1: ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- [customer-success/vip-care-w249752] замечаний 1: ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- [devops/data-restore-agent] замечаний 2: plans/kanopy-export.json: нет перевода строки в конце
+- [devops/miniapp-script-check-agent] замечаний 1: plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- [engineering/copy-final-check-agent] замечаний 1: ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- [engineering/database-engineer] замечаний 1: ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- [engineering/mobile-engineer] замечаний 1: ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- [engineering/performance-engineer] замечаний 1: ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- [engineering/qa-buttons-agent] замечаний 1: ai/memory/growth/speed-history.json: нет перевода строки в конце
+- [engineering/refactoring-agent] замечаний 1: ai/memory/growth/stub-trend.json: нет перевода строки в конце
+- [engineering/release-deploy-agent] замечаний 1: ai/memory/growth/velocity.json: нет перевода строки в конце
+- [finance/invoice-expiry-watchdog-agent] замечаний 1: ai/memory/store.json: нет перевода строки в конце
+- [growth/earnings-tasks-hunter] замечаний 1: ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- [hr/culture-agent] замечаний 1: scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- [investor-relations/cap-table-agent] замечаний 1: scripts/dept_runner.py: строка 612: пометка-заглушка TODO
+- [legal/contract-agent] замечаний 1: scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- [product/feature-prioritization-agent] замечаний 1: tools/department_orchestrator.py: строка 324: пометка-заглушка todo
+- [qa/README] замечаний 1: tools/gw-runner.py: строка 2: пометка-заглушка todo
+- [qa/casino-smoke-agent] замечаний 2: tools/kanopy_cli.py: есть табуляция
+- [qa/earn-screens-qa-agent] замечаний 1: tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
+- [qa/label-collision-checker-agent] замечаний 1: tools/marketing-daily.cjs: нет перевода строки в конце
+- [sales/PROMPT] замечаний 2: ai/rules/prверка-тестов.md: пустой файл
+- [strategy/fundraising-agent] замечаний 1: state/orchestrator/history.json: нет перевода строки в конце
+- [strategy/go-to-market-agent] замечаний 1: state/orchestrator/queue.json: нет перевода строки в конце

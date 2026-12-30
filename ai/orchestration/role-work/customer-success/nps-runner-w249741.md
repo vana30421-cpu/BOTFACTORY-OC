@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner-w249741.md`
 - Строк в роли: 8
-- Проверено файлов: 12
-- Проверено строк: 145
+- Проверено файлов: 14
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249776.md`
-- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-26/devops/release-gate-agent.md`
-- `ai/work/2026-12-27/finance/README.md`
-- `ai/work/2026-12-28/operations/self-improvement-agent.md`
-- `ai/work/2026-12-29/product/mvp-planning-agent.md`
-- `ai/work/2026-12-30/sales/account-executive-agent.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/templates/documents/incident-report.md`
+- `ai/agents/ai-engineering/cost-watcher-w249787.md`
+- `ai/audits/2026-12-18-night-batch2.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-26/design/design-system-agent.md`
+- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-28/legal/README.md`
+- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-30/qa/info-screen-verifier.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/templates/department-template/standards.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-050-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-008-S1.md`
 
 ## Замечания
 - нет

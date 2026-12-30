@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
-- Проверено файлов: 13
-- Проверено строк: 235
+- Проверено файлов: 14
+- Проверено строк: 197
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/design/design-system-agent.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-28/finance/README.md`
-- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-30/post-launch/dependency-update-agent.md`
-- `handbook/departments/investor-relations/README.md`
-- `handbook/playbooks/brainstorming-ideas.md`
-- `tools/callback-ack.cjs`
+- `.github/workflows/memory-guard-15min.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/product/user-story-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-30/operations/process-optimization-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/governance/quality-gates.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-106-S1.md`
 
 ## Замечания
 - нет

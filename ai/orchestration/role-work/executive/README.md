@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/README.md`
 - Строк в роли: 83
-- Проверено файлов: 12
-- Проверено строк: 158
+- Проверено файлов: 14
+- Проверено строк: 245
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/rich-ui-auditor-agent.md`
-- `ai/memory/metrics/2026-12-28.md`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `ai/work/2026-12-24/data/README.md`
-- `ai/work/2026-12-25/executive/cpo-agent.md`
-- `ai/work/2026-12-26/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-27/security/penetration-testing-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-30/customer-success/faq-builder.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/post-launch/support.md`
-- `runtime/tests/__init__.py`
+- `ai/agents/design/PROMPT.md`
+- `ai/memory/meetings/2026-12-21-1732.md`
+- `ai/work/2026-12-22/ops/README.md`
+- `ai/work/2026-12-24/customer-success/README.md`
+- `ai/work/2026-12-25/engineering/mobile-engineer.md`
+- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `runtime/companyos/providers/_http.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-008-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-108-S1.md`
 
 ## Замечания
 - нет

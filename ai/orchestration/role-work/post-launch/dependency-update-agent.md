@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 224
+- Проверено файлов: 14
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/README.md`
-- `ai/rules/kanban-v-realnom-vremeni.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
-- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-28/customer-success/support-agent.md`
-- `ai/work/2026-12-29/devops/README.md`
-- `ai/work/2026-12-30/engineering/copy-final-check-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/sales/methodology.md`
-- `starter-kits/enterprise-b2b/standards.md`
+- `ai/agents/finance/financial-planning-agent.md`
+- `ai/rules/cofounder-standard.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-29/data/data-scientist-agent.md`
+- `ai/work/2026-12-30/devops/release-gate-agent.md`
+- `handbook/departments/engineering/agents.md`
+- `handbook/departments/research/vision.md`
+- `starter-kits/drone/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-019-S1.md`
+- `tools/check-casino-games.cjs`
 
 ## Замечания
 - нет

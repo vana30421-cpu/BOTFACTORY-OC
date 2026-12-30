@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 359
+- Проверено файлов: 14
+- Проверено строк: 437
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/project-memory.md`
-- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-24/design/accessibility-agent.md`
-- `ai/work/2026-12-25/executive/release-gate.md`
-- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249773.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `runtime/tests/test_decomposer.py`
+- `ai/agents/design/menu-entry-guardian-agent.md`
+- `ai/memory/metrics/2026-12-25.md`
+- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-24/customer-success/faq-builder.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `ai/work/2026-12-26/operations/batch-composer-agent.md`
+- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/post-launch/roles.md`
+- `runtime/companyos/registry/capabilities.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-014-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-114-S1.md`
 
 ## Замечания
 - нет

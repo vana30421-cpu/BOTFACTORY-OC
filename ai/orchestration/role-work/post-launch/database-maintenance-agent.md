@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/post-launch/database-maintenance-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 168
+- Проверено файлов: 14
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/PROMPT.md`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/design/README.md`
-- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-25/qa/README.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-29/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-30/engineering/company-requisites-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/sales/examples/objection-handling-example.md`
-- `starter-kits/enterprise-b2b/getting-started.md`
+- `ai/agents/finance/cost-optimization-agent.md`
+- `ai/rules/claude-code-standard.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-28/customer-success/feedback-digester.md`
+- `ai/work/2026-12-29/data/data-governance-agent.md`
+- `ai/work/2026-12-30/devops/release-engineer-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/research/tools.md`
+- `starter-kits/drone/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-018-S1.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

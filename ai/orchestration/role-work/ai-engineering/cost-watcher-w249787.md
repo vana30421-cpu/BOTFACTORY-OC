@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249787.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 262
+- Проверено файлов: 14
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/ai-mode-cycle.yml`
-- `ai/agents/qa/README.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/finance/accounting-agent.md`
-- `ai/work/2026-12-24/qa/health-verifier-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-27/devops/README.md`
-- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-30/operations/batch-composer-agent.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/governance/decision-framework.md`
-- `tasks/active/T-002-creator-earn-fixes.md`
+- `.github/workflows/actions-verify-5min.yml`
+- `ai/agents/product/earnings-report-worker.md`
+- `ai/rules/telegram-web-clicks.md`
+- `ai/work/2026-12-23/engineering/software-architect.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-27/data/README.md`
+- `ai/work/2026-12-28/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-29/executive/release-gate.md`
+- `ai/work/2026-12-30/investor-relations/board-governance-agent.md`
+- `handbook/departments/hardware/roles.md`
+- `handbook/departments/strategy/sops.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
 
 ## Замечания
 - нет

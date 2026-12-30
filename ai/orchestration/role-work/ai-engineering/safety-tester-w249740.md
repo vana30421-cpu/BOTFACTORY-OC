@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 341
+- Проверено файлов: 14
+- Проверено строк: 254
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/devops/site-reliability-agent.md`
-- `ai/work/2026-12-23/operations/project-management-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
-- `handbook/departments/legal/README.md`
-- `handbook/templates/department-template/mission.md`
-- `tools/invoice-flows-check.cjs`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/data/data-engineer-agent.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-27/engineering/backend-engineer.md`
+- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-29/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-30/post-launch/technical-debt-agent.md`
+- `handbook/departments/investor-relations/organization.md`
+- `handbook/standards/README.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-033-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-130-S1.md`
 
 ## Замечания
 - нет

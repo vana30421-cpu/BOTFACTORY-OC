@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
-- Проверено файлов: 12
-- Проверено строк: 273
+- Проверено файлов: 14
+- Проверено строк: 352
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/orchestration/ceo-agent.md`
-- `ai/work/2026-12-22/sales/README.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-26/product/user-story-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249740.md`
-- `handbook/departments/design/ux-research.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `scripts/button_smoke.py`
+- `ai/agents/devops/data-restore-agent.md`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage.md`
+- `ai/work/2026-12-25/executive/cpo-agent.md`
+- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-27/strategy/README.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-30/customer-success/nps-runner.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/post-launch/versioning.md`
+- `runtime/tests/test_context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-130-S1.md`
 
 ## Замечания
 - нет

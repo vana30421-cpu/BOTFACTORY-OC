@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care-w249776.md`
 - Строк в роли: 7
-- Проверено файлов: 12
-- Проверено строк: 128
+- Проверено файлов: 14
+- Проверено строк: 143
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care.md`
-- `ai/work/2026-12-26/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/operations/dashboards.md`
-- `plans/from-buffy/night-2026-12-20.md`
+- `ai/agents/ai-engineering/prompt-optimizer.md`
+- `ai/memory/alerts/2026-12-28-1531.md`
+- `ai/work/2026-12-22/engineering/software-architect.md`
+- `ai/work/2026-12-23/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-26/engineering/api-architect.md`
+- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-28/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
+- `findings/README.md`
+- `handbook/departments/marketing/roles.md`
+- `plans/from-buffy/autonomous-queue.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-012-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-041-S1.md`
 
 ## Замечания
 - нет

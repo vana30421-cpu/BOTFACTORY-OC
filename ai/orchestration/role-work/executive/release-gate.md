@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 372
-- Найдено замечаний: 1
+- Проверено файлов: 14
+- Проверено строк: 501
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/release-gate-agent.md`
-- `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/research/market-research-agent.md`
-- `ai/work/2026-12-24/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-25/hardware/README.md`
-- `ai/work/2026-12-26/product/mvp-planning-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `runtime/tests/test_tools.py`
+- `ai/agents/devops/button-smoke-agent.md`
+- `ai/memory/request-ledger.schema.json`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/customer-success/support-agent.md`
+- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/security/security-architect-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249734.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `runtime/tests/test_agent_map.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-026-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-127-S1.md`
 
 ## Замечания
-- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/release-gate

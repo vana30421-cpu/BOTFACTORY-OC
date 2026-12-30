@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249776.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 336
+- Проверено файлов: 14
+- Проверено строк: 148
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-27/devops/release-engineer-agent.md`
-- `ai/work/2026-12-28/executive/cpo-agent.md`
-- `ai/work/2026-12-29/hr/recruiting-agent.md`
-- `ai/work/2026-12-30/ops/README.md`
-- `handbook/departments/hr/quality-gates.md`
-- `handbook/governance/request-execution-standard.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `.github/workflows/creator2-hourly-summary.yml`
+- `ai/agents/qa/README.md`
+- `ai/rules/uzkie-vyvody-poiska.md`
+- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-30/marketing/README.md`
+- `handbook/departments/hr/agents.md`
+- `handbook/governance/README.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-097-S1.md`
 
 ## Замечания
 - нет

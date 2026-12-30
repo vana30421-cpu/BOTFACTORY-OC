@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/legal/privacy-terms-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 133
+- Проверено файлов: 14
+- Проверено строк: 258
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/chief-legal-officer-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-24/executive/README.md`
-- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-26/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-30/dev/README.md`
-- `handbook/departments/documentation/mission.md`
-- `handbook/departments/research/metrics.md`
-- `starter-kits/consumer-app/agents.md`
+- `ai/agents/engineering/webhook-integrations-agent.md`
+- `ai/orchestration/security-reviewer.md`
+- `ai/work/2026-12-22/security/penetration-testing-agent.md`
+- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-25/legal/README.md`
+- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-30/data/d1-reads-reducer.md`
+- `handbook/departments/devops/standards.md`
+- `handbook/departments/product/workflows.md`
+- `scripts/security_gate_scan.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-061-S1.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

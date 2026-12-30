@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 12
-- Проверено строк: 151
+- Проверено файлов: 14
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/speed-x1-5-cloud.md`
-- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-29/executive/MAIN-20.md`
-- `ai/work/2026-12-30/finance/cost-optimization-agent.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/security/vision.md`
-- `starter-kits/robotics/standards.md`
+- `ai/agents/marketing/seo-agent.md`
+- `ai/rules/podpiski-tri-integracii.md`
+- `ai/work/2026-12-23/dev/README.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/research/market-research-agent.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-28/design/design-system-agent.md`
+- `ai/work/2026-12-29/engineering/backend-engineer.md`
+- `ai/work/2026-12-30/executive/chief-scientist-agent.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/security/mission.md`
+- `starter-kits/iot/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-054-S1.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 341
-- Найдено замечаний: 1
+- Проверено файлов: 14
+- Проверено строк: 376
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249805.md`
-- `ai/memory/growth/button-smoke.json`
-- `ai/work/2026-12-22/post-launch/README.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-25/engineering/frontend-engineer.md`
-- `ai/work/2026-12-26/legal/ip-patent-agent.md`
-- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `runtime/companyos/orchestration/reviewer.py`
+- `ai/agents/customer-success/renewal-hunter-w249740.md`
+- `ai/memory/growth/2026-12-20-2200.md`
+- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/growth/README.md`
+- `ai/work/2026-12-27/post-launch/regression-agent.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `ai/work/2026-12-30/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `runtime/companyos/memory/filestore.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-056-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
 
 ## Замечания
-- ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: documentation/knowledge-base-agent

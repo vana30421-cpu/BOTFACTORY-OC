@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/cpo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 374
+- Проверено файлов: 14
+- Проверено строк: 401
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/cron-ops-agent.md`
-- `ai/memory/retrieval.md`
-- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/finance/financial-planning-agent.md`
-- `ai/work/2026-12-26/product/customer-journey-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249783.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/post-launch/workflows.md`
-- `runtime/tests/test_registry.py`
+- `ai/agents/dev/PROMPT.md`
+- `ai/memory/metrics/README.md`
+- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-26/operations/vendor-management-agent.md`
+- `ai/work/2026-12-27/sales/deal-desk-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-30/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `runtime/companyos/tools/builtin.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-020-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
 
 ## Замечания
 - нет

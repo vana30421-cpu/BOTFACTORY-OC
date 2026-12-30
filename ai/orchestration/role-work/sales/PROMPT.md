@@ -2,27 +2,30 @@
 
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
-- Проверено файлов: 12
-- Проверено строк: 128
-- Найдено замечаний: 0
+- Проверено файлов: 14
+- Проверено строк: 263
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/PROMPT.md`
-- `ai/rules/telegram-exchange-otpiska.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `ai/work/2026-12-28/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-29/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-30/growth/earnings-tasks-hunter.md`
-- `handbook/departments/finance/workflows.md`
-- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
-- `starter-kits/saas/workflows.md`
+- `ai/agents/operations/project-management-agent.md`
+- `ai/rules/prверка-тестов.md`
+- `ai/work/2026-12-23/devops/cron-ops-agent.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-25/sales/prospecting-agent.md`
+- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
+- `ai/work/2026-12-28/design/ui-designer-agent.md`
+- `ai/work/2026-12-29/engineering/frontend-engineer.md`
+- `ai/work/2026-12-30/executive/cto-agent.md`
+- `handbook/departments/finance/metrics.md`
+- `handbook/departments/security/roles.md`
+- `starter-kits/marketplace/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-060-S1.md`
+- `tools/task_generator.py`
 
 ## Замечания
-- нет
+- ai/rules/prверка-тестов.md: пустой файл
+- tools/task_generator.py: строка 5: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: sales/PROMPT

@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
-- Проверено файлов: 12
-- Проверено строк: 361
-- Найдено замечаний: 0
+- Проверено файлов: 14
+- Проверено строк: 360
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/PROMPT.md`
-- `ai/memory/meetings/README.md`
-- `ai/work/2026-12-22/product/README.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-25/executive/chief-designer-agent.md`
-- `ai/work/2026-12-26/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-27/research/problem-discovery-agent.md`
-- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `runtime/companyos/registry/parser.py`
+- `ai/agents/customer-success/vip-care.md`
+- `ai/memory/growth/speed-history.json`
+- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-25/engineering/README.md`
+- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-27/qa/README.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `runtime/companyos/orchestration/planner.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-099-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/speed-history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/qa-buttons-agent

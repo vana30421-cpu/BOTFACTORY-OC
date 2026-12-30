@@ -2,25 +2,26 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249769.md`
 - Строк в роли: 7
-- Проверено файлов: 13
-- Проверено строк: 187
+- Проверено файлов: 14
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-27/engineering/backend-engineer.md`
-- `ai/work/2026-12-28/finance/financial-planning-agent.md`
-- `ai/work/2026-12-29/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-30/post-launch/maintenance-manager.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `tools/check-casino-texts.cjs`
+- `.github/workflows/predeploy-live-check.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/devops/button-smoke-agent.md`
+- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-29/hr/onboarding-agent.md`
+- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/guides/README.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
 
 ## Замечания
 - нет

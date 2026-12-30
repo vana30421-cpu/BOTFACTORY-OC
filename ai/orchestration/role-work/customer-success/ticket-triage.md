@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage.md`
 - Строк в роли: 8
-- Проверено файлов: 12
-- Проверено строк: 163
-- Найдено замечаний: 0
+- Проверено файлов: 14
+- Проверено строк: 270
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/memory/alerts/2026-12-29-2349.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- `ai/work/2026-12-26/executive/README.md`
-- `ai/work/2026-12-27/legal/ip-patent-agent.md`
-- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-29/sales/prospecting-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/operations/agents.md`
-- `plans/from-buffy/full-bot-audit.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/product/README.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-27/hardware/README.md`
+- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-29/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-30/strategy/fundraising-agent.md`
+- `handbook/departments/marketing/psychology.md`
+- `plans/autonomous-portfolio-2026-12-30.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-009-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-038-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage

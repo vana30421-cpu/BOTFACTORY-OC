@@ -2,27 +2,29 @@
 
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 274
-- Найдено замечаний: 0
+- Проверено файлов: 14
+- Проверено строк: 394
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/design-system-agent.md`
-- `ai/memory/metrics/2026-12-23.md`
-- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-24/customer-success/support-agent.md`
-- `ai/work/2026-12-25/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-26/ops/cost-watch-agent.md`
-- `ai/work/2026-12-27/sales/deal-desk-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249779.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/post-launch/roles.md`
-- `runtime/companyos/tools/__init__.py`
+- `ai/agents/data/analytics-engineer-agent.md`
+- `ai/memory/growth/velocity.json`
+- `ai/work/2026-12-22/operations/process-optimization-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-26/legal/compliance-agent.md`
+- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249734.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `runtime/companyos/orchestration/scheduler.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-003-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-102-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/velocity.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/release-deploy-agent

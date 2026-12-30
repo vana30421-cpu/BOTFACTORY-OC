@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/stub-hunter.md`
 - Строк в роли: 10
-- Проверено файлов: 12
-- Проверено строк: 535
+- Проверено файлов: 14
+- Проверено строк: 338
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/speed-agent.md`
-- `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/devops/button-smoke-agent.md`
-- `ai/work/2026-12-25/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249737.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/product/dashboards.md`
-- `scripts/ai_mode_cycle.py`
+- `ai/agents/devops/cron-ops-agent.md`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249773.md`
+- `handbook/departments/design/interaction-design.md`
+- `handbook/departments/post-launch/tools.md`
+- `runtime/tests/test_config.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-028-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-129-S1.md`
 
 ## Замечания
 - нет

@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/devops/platform-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 12
-- Проверено строк: 293
+- Проверено файлов: 14
+- Проверено строк: 139
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249729.md`
-- `ai/memory/growth/2026-12-19.md`
-- `ai/work/2026-12-22/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-26/hr/onboarding-agent.md`
-- `ai/work/2026-12-27/product/earnings-report-worker.md`
-- `ai/work/2026-12-28/strategy/fundraising-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/post-launch/incident-response.md`
-- `runtime/companyos/observability/__init__.py`
+- `ai/agents/customer-success/onboarding-coach-w249787.md`
+- `ai/memory/deploys/2026-12-25.md`
+- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-26/executive/release-gate.md`
+- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-28/research/problem-discovery-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
+- `handbook/departments/ai-engineering/workflows.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `plans/self-improvement.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-075-S1.md`
 
 ## Замечания
 - нет

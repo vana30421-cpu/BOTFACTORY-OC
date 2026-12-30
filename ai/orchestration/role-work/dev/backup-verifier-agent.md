@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/dev/backup-verifier-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 12
-- Проверено строк: 328
+- Проверено файлов: 14
+- Проверено строк: 266
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249760.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/legal/contract-agent.md`
-- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-25/devops/data-restore-agent.md`
-- `ai/work/2026-12-26/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/post-launch/continuous-improvement.md`
-- `runtime/companyos/config.py`
+- `ai/agents/customer-success/feedback-digester.md`
+- `ai/memory/decisions/2026-12-21.md`
+- `ai/work/2026-12-22/finance/README.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/data/data-engineer-agent.md`
+- `ai/work/2026-12-26/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-28/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/operations/templates/README.md`
+- `plans/from-buffy/sura-app.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-036-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-065-S1.md`
 
 ## Замечания
 - нет

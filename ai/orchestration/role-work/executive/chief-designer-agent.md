@@ -2,24 +2,26 @@
 
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 12
-- Проверено строк: 259
+- Проверено файлов: 14
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/dev/PROMPT.md`
-- `ai/memory/project-context-cache.md`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-24/data/data-scientist-agent.md`
-- `ai/work/2026-12-25/executive/decision-office.md`
-- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-27/strategy/README.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249734.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `runtime/tests/test_config.py`
+- `ai/agents/design/inline-to-text-ui-agent.md`
+- `ai/memory/metrics/2026-12-23.md`
+- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-25/engineering/refactoring-agent.md`
+- `ai/work/2026-12-26/operations/README.md`
+- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-29/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-30/customer-success/README.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/post-launch/release-management.md`
+- `runtime/companyos/purposes.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-012-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-112-S1.md`
 
 ## Замечания
 - нет
