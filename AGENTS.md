@@ -352,3 +352,6 @@
 
 
 EXECUTIVE DIRECTIVE: 5X–10X PRODUCTIVITY EXPANSION (30.12.2026, приказ Founder): рост реальной проверенной работы в 5–10 раз, аудит 262 сотрудников и 25 департаментов, делегирование (CEO управляет, департаменты делают, QA проверяет), параллельные потоки, 30+ улучшений BOTFACTORY, ежедневный отчёт по 13 пунктам, исполнять каждые 25 минут. Полный текст: ai/rules/executive-directive-5x10x.md
+
+
+DEPARTMENT ORCHESTRATOR (30.12.2026, приказ Founder): центральная система автоуправления 25 департаментами и 262 сотрудниками — 14 модулей (Goal Engine, Task Generator, Task Decomposer, Department Router, Employee Matcher, Workload Manager, Priority Engine P0–P4, Dependency Manager, Parallel Execution Engine, Deadline Manager, QA Coordinator, Bottleneck Detector, Resource Optimizer, Reporting Engine), авто-распределение по компетенциям и загрузке, защита от дублей, авто-QA с возвратом на доработку, панель CEO, ежедневный отчёт. Исполнять каждый 15-минутный цикл. Полный текст: ai/rules/department-orchestrator.md
