@@ -1,0 +1,24 @@
+name: Department Orchestrator (15 min)
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  orchestrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run department orchestrator cycle
+        run: python3 tools/department_orchestrator.py --max-seconds 420
+      - name: Print cycle report
+        run: python3 tools/orchestrator_report.py || true
+      - name: Commit cycle state
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY orchestrator"
+          git add state/orchestrator || true
+          git diff --cached --quiet || git commit -m "Orchestrator: цикл $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || true

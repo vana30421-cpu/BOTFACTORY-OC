@@ -292,6 +292,21 @@ def load_tasks(registry: dict) -> list[dict]:
                     role=t.get("role"), source="ai/memory/ai-task-queue.json")
     except Exception:
         pass
+    # 5. kanopy: очередь «Сделать» (plans/kanopy-export.json), чтобы каждый цикл была новая работа.
+    kpath = os.path.join(ROOT, "plans", "kanopy-export.json")
+    try:
+        kdata = json.load(open(kpath, encoding="utf-8"))
+        kitems = kdata if isinstance(kdata, list) else kdata.get("tasks", [])
+        for t in kitems:
+            if not isinstance(t, dict):
+                continue
+            if t.get("status") != "todo" or t.get("archived"):
+                continue
+            title = (t.get("title") or "").strip()
+            if title:
+                add(title, source="kanopy:%s" % t.get("id"))
+    except Exception:
+        pass
     for t in tasks:
         t["priority"] = priority_of(t["title"])
     order = {"P0": 0, "P1": 1, "P2": 2, "P3": 3, "P4": 4}
