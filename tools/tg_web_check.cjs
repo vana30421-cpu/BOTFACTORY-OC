@@ -33,18 +33,19 @@ const { chromium } = require('playwright');
       };
     });
     const count = async () => page.evaluate(() => document.querySelectorAll('.bubble').length);
+    const type = async (text) => {
+      await page.keyboard.press('Escape').catch(() => {});
+      const input = page.locator('.input-message-input').first();
+      try { await input.click({ timeout: 4000 }); }
+      catch (e) { await page.mouse.click(700, 760); }
+      await page.keyboard.type(text, { delay: 30 });
+      await page.keyboard.press('Enter');
+    };
     const start = async () => {
       for (let attempt = 0; attempt < 2; attempt++) {
         const before = await count();
-        const input = await page.$('.input-message-input');
-        if (input) {
-          await input.click();
-          await page.keyboard.press('Escape').catch(() => {});
-          await input.click();
-          await page.keyboard.type('/start', { delay: 30 });
-          await page.keyboard.press('Enter');
-          await page.waitForTimeout(5000);
-        }
+        try { await type('/start'); } catch (e) {}
+        await page.waitForTimeout(5000);
         if (await count() > before) break;
         await page.waitForTimeout(2000);
       }
