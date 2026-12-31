@@ -530,7 +530,8 @@ def build_prompt(task, mode, roles, facts, prev_consensus, directive, file_conte
         "ОБЯЗАТЕЛЬНО в конце ответа верни машинный блок правки в формате JSON (один объект):\n"
         '{"file": "путь/к/файлу/в/репозитории", "find": "точный старый фрагмент кода", '
         '"replace": "новый фрагмент кода", "test": "команда теста (например python3 -m py_compile путь)"}\n'
-        "Правка должна быть в реальном файле проекта (не в plans/auto-company/), например creatorbot_topup_fixed.js в bf-main для задач Creator.\n"
+        "file в JSON обязан быть одним из файлов, перечисленных в 'Реальный контекст файлов проекта' выше. Выдумывать пути запрещено.\n"
+        "Если подходящего файла нет, выбери tools/auto_company_cycle.py и сделай минимальную безопасную правку (например, улучши лог) с тестом python3 -m py_compile tools/auto_company_cycle.py.\n"
         "Если правку сделать нельзя — не выдумывай советы; верни тот же JSON с пустым find (тогда результат не засчитается).\n"
         "Ответ без этого JSON-блока считается ПЛАНОМ, НЕ РЕЗУЛЬТАТОМ."
     )
@@ -762,7 +763,7 @@ def main():
                 if patch:
                     patch_info, patch_error = apply_patch(patch)
                 # Повторный запрос, если find не найден в файле.
-                if patch_info is None and patch is not None and "фрагмент find не найден" in (patch_error or ""):
+                if patch_info is None and patch is not None and ("фрагмент find не найден" in (patch_error or "") or "файл не найден" in (patch_error or "")):
                     target = str(patch.get("file") or "").strip()
                     if target and os.path.isfile(os.path.join(ROOT, target)):
                         content = read_text(os.path.join(ROOT, target))
@@ -776,6 +777,7 @@ def main():
                         "Ниже точные строки файла с номерами.\n"
                         f"{retry_ctx}\n\n"
                         "Верни JSON-блок правки, где find — дословная копия строк из контекста выше. "
+                        "file обязан быть одним из файлов контекста. Выдумывать пути запрещено. "
                         "Если правку сделать нельзя, верни find пустым.\n"
                         '{\"file\": \"...\", \"find\": \"...\", \"replace\": \"...\", \"test\": \"...\"}'
                     )
