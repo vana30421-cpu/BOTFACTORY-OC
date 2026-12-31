@@ -73,5 +73,5 @@ items.filter(item => item.status !== 'cancelled').forEach(item => { ... });
 
 - Файл: bf-main/creatorbot_topup_fixed.js
 - Функция/строка: строка 6573 (фрагмент: const sum = tasks.reduce(function(s,t){ return s + Number(t.reward_minor || 0); }, 0);)
-- SHA коммита: pending
+- SHA коммита: 37d5389d40db66fe66e1b473e7837ab936c84c80
 

@@ -59,5 +59,5 @@ if (tasks && tasks.length > 0) {
 
 - Файл: bf-main/creatorbot_topup_fixed.js
 - Функция/строка: строка 6447 (фрагмент: if (!items.length) { html += '<div class="empty">пока нет заданий. Загляните позже. Подключите провайдера в интеграциях.)
-- SHA коммита: pending
+- SHA коммита: 37d5389d40db66fe66e1b473e7837ab936c84c80
 
