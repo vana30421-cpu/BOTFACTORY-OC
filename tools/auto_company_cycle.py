@@ -242,12 +242,24 @@ def fetch_tasks(dry_run, offline=False):
     return tasks, name
 
 
+def _is_actual(task, now_iso):
+    """Актуальная задача: срок не в прошлом (пустой срок считаем актуальным)."""
+    due = str(task.get("due") or "").strip()
+    if not due:
+        return True
+    return due[:16] >= now_iso
+
+
 def select_tasks(tasks, limit, recent_ids):
+    now_iso = datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%dT%H:%M")
     todo = [
         t for t in tasks
         if str(t.get("status", "")).lower() in ("todo", "сделать", "to do")
         and not int(t.get("archived") or 0)
     ]
+    actual = [t for t in todo if _is_actual(t, now_iso)]
+    log(f"Задач в kanopy «Сделать»: {len(todo)}, актуальных: {len(actual)}, просроченных пропущено: {len(todo) - len(actual)}")
+    todo = actual
 
     def sort_key(t):
         due = str(t.get("due") or "9999-12-31T23:59")
