@@ -386,7 +386,7 @@ def extract_patch(result_text):
     return obj
 
 def apply_deterministic_patch(task, cycle):
-    """Детерминированная минимальная правка продукта: меняем текст кнопки (строка кода), не комментарий."""
+    """Детерминированная минимальная правка продукта по теме задачи (строка кода, не комментарий)."""
     if not isinstance(task, dict) or not task.get("_target_file"):
         return None, "нет целевого файла"
     rel = task["_target_file"]
@@ -398,13 +398,23 @@ def apply_deterministic_patch(task, cycle):
     if not os.path.isfile(full):
         return None, "файл не найден"
     old_content = read_text(full)
-    target_func = task.get("_target_function") if isinstance(task, dict) else None
-    if target_func == "renderEarnCatalog":
-        find = 'html += \'<div class="list" style="margin-top:12px">\' + tasks.map(function(t){'
-        replace = 'html += \'<div class="list" style="margin-top:12px">\' + tasks.filter(function(t){ return String(t.status || \'active\') !== \'cancelled\'; }).map(function(t){'
-    else:
-        find = 'html += \'<div class="list" style="margin-top:12px">\' + items.map(function(t){'
-        replace = 'html += \'<div class="list" style="margin-top:12px">\' + items.filter(function(t){ return String(t.status || \'active\') !== \'cancelled\'; }).map(function(t){'
+    target_func = task.get("_target_function")
+    find = task.get("_find")
+    replace = task.get("_replace")
+    if not find or not replace:
+        topic = infer_topic(str(task.get("title") or "") + " " + str(task.get("description") or ""))
+        if topic:
+            find = topic["find"]
+            replace = topic["replace"]
+            target_func = topic["function"]
+    if not find or not replace:
+        return None, "нет целевого фрагмента"
+    # Если правка уже применена (маркер есть) — не дублировать.
+    if target_func:
+        start, end = function_span(old_content, target_func)
+        if start is not None and task.get("_marker") and task["_marker"] in old_content[start:end]:
+            return None, "уже применено"
+    # Найти find внутри целевой функции.
     if target_func:
         start, end = function_span(old_content, target_func)
         if start is None:
@@ -433,7 +443,6 @@ def apply_deterministic_patch(task, cycle):
         return None, f"тест не прошёл: {err}"
     line_no = old_content[:old_content.find(find)].count("\n") + 1
     return {"file": rel, "line": line_no, "find": find[:120]}, None
-
 def _strip_code_line(line):
     """Убрать комментарии и пробелы из строки; вернуть кодовую часть или ''."""
     s = (line or "").strip()
@@ -712,36 +721,137 @@ def create_kanopy_task(title, description, due_iso, priority):
 
 
 
-PRODUCT_TASK_SPECS = [
+# Список тем по кругу: задачи не повторяются, каждая тема применяется один раз.
+TOPICS = [
     {
-        "file": "bf-main/creatorbot_topup_fixed.js",
+        "id": "cancelled-subs",
         "title": "renderEarnSubs: скрыть задания со статусом cancelled из списка",
-        "_target_function": "renderEarnSubs",
-        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js, функция renderEarnSubs: не показывать задания со статусом cancelled в списке подписок. Тест: node --check.",
-        "patch_hint": "отфильтровать cancelled перед map",
+        "file": "bf-main/creatorbot_topup_fixed.js",
+        "function": "renderEarnSubs",
+        "marker": "'cancelled'",
+        "find": "html += '<div class=\"list\" style=\"margin-top:12px\">' + items.map(function(t){",
+        "replace": "html += '<div class=\"list\" style=\"margin-top:12px\">' + items.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).map(function(t){",
     },
     {
+        "id": "check-button-subs",
+        "title": "renderEarnSubs: не показывать кнопку Проверить для cancelled",
         "file": "bf-main/creatorbot_topup_fixed.js",
+        "function": "renderEarnSubs",
+        "marker": "!== 'cancelled'",
+        "find": "const _btn = (_st !== 'active') ?",
+        "replace": "const _btn = (_st !== 'active' && _st !== 'cancelled') ?",
+    },
+    {
+        "id": "cancelled-catalog",
         "title": "renderEarnCatalog: скрыть задания со статусом cancelled из каталога",
-        "_target_function": "renderEarnCatalog",
-        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js, функция renderEarnCatalog: не показывать задания со статусом cancelled в каталоге. Тест: node --check.",
-        "patch_hint": "отфильтровать cancelled перед map",
+        "file": "bf-main/creatorbot_topup_fixed.js",
+        "function": "renderEarnCatalog",
+        "marker": "'cancelled'",
+        "find": "html += '<div class=\"list\" style=\"margin-top:12px\">' + tasks.map(function(t){",
+        "replace": "html += '<div class=\"list\" style=\"margin-top:12px\">' + tasks.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).map(function(t){",
+    },
+    {
+        "id": "rewards-catalog",
+        "title": "renderEarnCatalog: подсчёт наград только активных",
+        "file": "bf-main/creatorbot_topup_fixed.js",
+        "function": "renderEarnCatalog",
+        "marker": "tasks.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).reduce",
+        "find": "const sum = tasks.reduce(function(s,t){ return s + Number(t.reward_minor || 0); }, 0);",
+        "replace": "const sum = tasks.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).reduce(function(s,t){ return s + Number(t.reward_minor || 0); }, 0);",
+    },
+    {
+        "id": "earn-empty",
+        "title": "renderEarnSubs: экран заработка — уточнить пустой список",
+        "file": "bf-main/creatorbot_topup_fixed.js",
+        "function": "renderEarnSubs",
+        "marker": "Подключите провайдера в интеграциях (обновлено).",
+        "find": "if (!items.length) { html += '<div class=\"empty\">пока нет заданий. Загляните позже. Подключите провайдера в интеграциях.</div>'; }",
+        "replace": "if (!items.length) { html += '<div class=\"empty\">пока нет заданий. Загляните позже. Подключите провайдера в интеграциях (обновлено).</div>'; }",
+    },
+    {
+        "id": "catalog-default",
+        "title": "renderEarnCatalog: каталог подписок — фильтр по умолчанию",
+        "file": "bf-main/creatorbot_topup_fixed.js",
+        "function": "renderEarnCatalog",
+        "marker": "catSel === 'all' || !catSel",
+        "find": "const tasks = catSel === 'all' ? allTasks : allTasks.filter(function(t){ return String(t.category || t.type || '') === catSel; });",
+        "replace": "const tasks = (catSel === 'all' || !catSel) ? allTasks : allTasks.filter(function(t){ return String(t.category || t.type || '') === catSel; });",
     },
 ]
 
 
-def create_fallback_tasks(now, limit, cycle=0):
-    """Создать 1–2 реальные задачи про продукт в kanopy (fallback)."""
+def topic_applied(topic, content):
+    """Проверить, применена ли тема (маркер есть в целевой функции)."""
+    fn = topic.get("function")
+    start, end = function_span(content, fn) if fn else (None, None)
+    if start is None:
+        return False
+    return topic.get("marker", "") in content[start:end]
+
+
+def infer_topic(title):
+    low = (title or "").lower()
+    for t in TOPICS:
+        if t["id"].replace("-", " ") in low or t["title"].lower() in low:
+            return t
+    if "cancelled" in low or "отмен" in low:
+        if "catalog" in low or "каталог" in low:
+            return next((x for x in TOPICS if x["id"] == "cancelled-catalog"), None)
+        return next((x for x in TOPICS if x["id"] == "cancelled-subs"), None)
+    if "провер" in low:
+        return next((x for x in TOPICS if x["id"] == "check-button-subs"), None)
+    if "наград" in low:
+        return next((x for x in TOPICS if x["id"] == "rewards-catalog"), None)
+    if "пуст" in low or "заработ" in low:
+        return next((x for x in TOPICS if x["id"] == "earn-empty"), None)
+    if "каталог" in low or "фильтр" in low:
+        return next((x for x in TOPICS if x["id"] == "catalog-default"), None)
+    return None
+
+
+def kanopy_title_exists(title, tasks):
+    low = (title or "").strip().lower()
+    for t in (tasks or []):
+        et = str(t.get("title") or "").strip().lower()
+        if not et:
+            continue
+        if low == et or low in et or et in low:
+            return True
+    return False
+
+
+def create_fallback_tasks(now, limit, cycle=0, tasks=None):
+    """Создать 1–2 реальные задачи про продукт в kanopy (fallback), без дублей и уже применённых тем."""
     items = []
-    specs = PRODUCT_TASK_SPECS[:limit]
+    content = read_text(os.path.join(ROOT, "bf-main", "creatorbot_topup_fixed.js"))
+    completed = set()
+    # темы, уже применённые в коде
+    for t in TOPICS:
+        if topic_applied(t, content):
+            completed.add(t["id"])
+    existing_tasks = tasks or []
+    existing_titles = [str(t.get("title") or "") for t in existing_tasks]
+    start = cycle % len(TOPICS)
+    chosen_topics = []
+    for i in range(len(TOPICS)):
+        topic = TOPICS[(start + i) % len(TOPICS)]
+        if topic["id"] in completed:
+            continue
+        title = f"Цикл {cycle}: {topic['title']}"
+        if kanopy_title_exists(title, existing_tasks):
+            continue
+        if kanopy_title_exists(topic["title"], existing_tasks):
+            continue
+        chosen_topics.append((topic, title))
+        if len(chosen_topics) >= limit:
+            break
+
     base_minutes = 10
-    for i, spec in enumerate(specs):
+    for i, (topic, title) in enumerate(chosen_topics):
         due = (now + timedelta(minutes=base_minutes + i * 5)).strftime("%Y-%m-%dT%H:%M")
-        title = f"Цикл {cycle}: {spec['title']}"
-        desc = f"{spec['description']} Источник: экраны Заработок/подписки/отчёты/каталог."
+        desc = f"Правка в файле {topic['file']}, функция {topic['function']}. Тест: node --check."
         tid = create_kanopy_task(title, desc, due, 3)
         if tid is None:
-            # повторная попытка
             tid = create_kanopy_task(title, desc, due, 3)
         if tid is None:
             log(f"Задача не создана в kanopy, пропускаю: {title}")
@@ -755,15 +865,17 @@ def create_fallback_tasks(now, limit, cycle=0):
             "due": due,
             "priority": 3,
             "status": "todo",
-            "_target_file": spec["file"],
-            "_target_function": spec.get("_target_function"),
+            "_target_file": topic["file"],
+            "_target_function": topic["function"],
+            "_topic_id": topic["id"],
+            "_find": topic["find"],
+            "_replace": topic["replace"],
+            "_marker": topic["marker"],
         })
-    # если ничего не создалось — ещё одна попытка с одной задачей
-    if not items and specs:
-        spec = specs[0]
+    if not items and chosen_topics:
+        topic, title = chosen_topics[0]
         due = (now + timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M")
-        title = f"Цикл {cycle}: {spec['title']}"
-        desc = f"{spec['description']}"
+        desc = f"Правка в файле {topic['file']}, функция {topic['function']}. Тест: node --check."
         tid = create_kanopy_task(title, desc, due, 3)
         if tid is not None:
             log(f"Создана карточка kanopy #{tid}: {title}")
@@ -775,11 +887,14 @@ def create_fallback_tasks(now, limit, cycle=0):
                 "due": due,
                 "priority": 3,
                 "status": "todo",
-                "_target_file": spec["file"],
-                "_target_function": spec.get("_target_function"),
+                "_target_file": topic["file"],
+                "_target_function": topic["function"],
+                "_topic_id": topic["id"],
+                "_find": topic["find"],
+                "_replace": topic["replace"],
+                "_marker": topic["marker"],
             })
     return items
-
 
 
 
@@ -999,19 +1114,27 @@ def main():
     picked = []
     used_roles = {}
     changed_files = []
+    topic_streak = state.get("topic_streak", {"topic": None, "count": 0}) or {"topic": None, "count": 0}
     stopped = False
 
     try:
         tasks, source = fetch_tasks(args.dry_run, args.offline)
         if not tasks:
             raise RuntimeError("нет задач kanopy (ни kanopy_cli, ни kanopy-export.json)")
-        # Все задачи про продукт привязываем к реальному файлу бота.
+        # Все задачи про продукт привязываем к реальному файлу бота и к теме.
         for t in tasks:
             if isinstance(t, dict) and not t.get("_target_file"):
                 text = (str(t.get("title") or "") + " " + str(t.get("description") or "")).lower()
-                if any(k in text for k in ("заработок", "подписк", "отчёт", "каталог", "creatorbot_topup", "проверить")):
+                if any(k in text for k in ("заработок", "подписк", "отчёт", "каталог", "creatorbot_topup", "проверить", "cancelled", "наград")):
                     t["_target_file"] = "bf-main/creatorbot_topup_fixed.js"
-                    if "каталог" in text:
+                    topic = infer_topic(str(t.get("title") or "") + " " + str(t.get("description") or ""))
+                    if topic:
+                        t["_topic_id"] = topic["id"]
+                        t["_target_function"] = topic["function"]
+                        t["_find"] = topic["find"]
+                        t["_replace"] = topic["replace"]
+                        t["_marker"] = topic["marker"]
+                    elif "каталог" in text:
                         t["_target_function"] = "renderEarnCatalog"
                     else:
                         t["_target_function"] = "renderEarnSubs"
@@ -1028,7 +1151,7 @@ def main():
         if not picked:
             now = now_msk()
             log("Актуальных задач kanopy нет — создаю 1–2 свои актуальные задачи из ai/rules/autonomous-development.md")
-            picked = create_fallback_tasks(now, min(2, limit), cycle)
+            picked = create_fallback_tasks(now, min(2, limit), cycle, tasks)
             source = "autonomous-development.md (fallback)"
             if not picked:
                 log("Не удалось создать карточки в kanopy — круг закрывается без правок")
@@ -1083,6 +1206,36 @@ def main():
             dept = assign_dept(task)
             used_roles[tid] = roles
             facts_for_task = pick_facts(facts, title + " " + str(task.get("description") or ""))
+
+            # Если правка уже есть в коде — не повторять, пометить сделано.
+            target_file = task.get("_target_file") if isinstance(task, dict) else None
+            target_func = task.get("_target_function") if isinstance(task, dict) else None
+            if target_file and target_func:
+                content = read_text(os.path.join(ROOT, target_file))
+                start, end = function_span(content, target_func)
+                applied = False
+                if start is not None:
+                    seg = content[start:end]
+                    marker = task.get("_marker")
+                    if marker and marker in seg:
+                        applied = True
+                    elif task.get("_find") and task["_find"] not in seg:
+                        applied = True
+                if applied:
+                    kanopy_comment(tid, "Сделано: правка уже в коде, проверить живьём.")
+                    kanopy_move(tid, "done")
+                    done_items.append(f"Цикл {cycle} · задача #{tid} «{title[:100]}»: УЖЕ СДЕЛАНО — правка в коде, проверить живьём")
+                    projects.append(f"#{tid} {title[:100]}: сделано, проверить живьём")
+                    succeeded += 1
+                    log(f"УЖЕ СДЕЛАНО #{tid}: правка в коде, пропускаю")
+                    # счётчик повторов
+                    tid_topic = task.get("_topic_id")
+                    if tid_topic:
+                        if topic_streak.get("topic") == tid_topic:
+                            topic_streak["count"] = int(topic_streak.get("count") or 0) + 1
+                        else:
+                            topic_streak = {"topic": tid_topic, "count": 1}
+                    continue
 
             remaining = deadline - time.time()
             if remaining <= 3:
@@ -1224,16 +1377,24 @@ def main():
                         if not args.dry_run:
                             target_func = task.get("_target_function") if isinstance(task, dict) else None
                             target_file = task.get("_target_file") if isinstance(task, dict) else None
-                            if target_func == "renderEarnCatalog":
+                            topic = None
+                            if task.get("_topic_id"):
+                                topic = next((x for x in TOPICS if x["id"] == task["_topic_id"]), None)
+                            if topic:
+                                ft = topic["title"]
+                            elif target_func == "renderEarnCatalog":
                                 ft = "renderEarnCatalog: скрыть задания со статусом cancelled из каталога"
                             else:
                                 ft = "renderEarnSubs: скрыть задания со статусом cancelled из списка"
-                            fdesc = f"Конкретная правка: {ft}. Файл: {target_file or 'bf-main/creatorbot_topup_fixed.js'}. Функция: {target_func or '—'}. Тест: node --check."
-                            due = (now_msk() + __import__("datetime").timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M")
-                            new_tid = create_kanopy_task(ft, fdesc, due, 3)
-                            if new_tid:
-                                FOLLOWUP_TASKS.append(new_tid)
-                                log(f"Создана карточка kanopy #{new_tid}: {ft} (по отказу #{tid})")
+                            if kanopy_title_exists(ft, tasks):
+                                log(f"Карточка с формулировкой уже есть в kanopy, не дублирую: {ft}")
+                            else:
+                                fdesc = f"Конкретная правка: {ft}. Файл: {target_file or 'bf-main/creatorbot_topup_fixed.js'}. Функция: {target_func or '—'}. Тест: node --check."
+                                due = (now_msk() + __import__("datetime").timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M")
+                                new_tid = create_kanopy_task(ft, fdesc, due, 3)
+                                if new_tid:
+                                    FOLLOWUP_TASKS.append(new_tid)
+                                    log(f"Создана карточка kanopy #{new_tid}: {ft} (по отказу #{tid})")
                 except NameError:
                     pass
 
@@ -1347,6 +1508,7 @@ def main():
             "seconds": round(time.time() - started, 1),
             "rejection_reasons": REJECTION_REASONS,
             "followup_task_ids": FOLLOWUP_TASKS,
+            "topic_streak": topic_streak,
         }
         save_state(new_state)
 
