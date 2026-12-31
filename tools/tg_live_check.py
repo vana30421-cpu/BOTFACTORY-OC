@@ -70,7 +70,12 @@ async def main() -> int:
         print("FAIL no buttons on menu")
         return 1
 
-    targets = labels or [menu[0][0]]
+    if labels:
+        targets = labels
+    elif any("Заработок" in t for t, _ in menu):
+        targets = [next(t for t, _ in menu if "Заработок" in t)]
+    else:
+        targets = [menu[0][0]]
     ok = 0
     for label in targets:
         cur = await client.get_messages(entity, limit=1)
