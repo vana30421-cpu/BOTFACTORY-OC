@@ -1,30 +1,30 @@
 # Роль: ai-engineering/model-router-w249805
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249805.md`
-- Строк в роли: 9
+- Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 279
+- Проверено строк: 254
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/data/data-engineer-agent.md`
-- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-27/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-29/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-31/customer-success/renewal-expansion-agent.md`
-- `handbook/departments/devops/playbooks.md`
-- `handbook/departments/research/organization.md`
-- `plans/gw-out/651.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-019-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-068-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-028-S1.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/README.md`
+- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-27/executive/cto-agent.md`
+- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-29/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/post-launch/examples/postmortem-example.md`
+- `plans/gw-out/501.md`
+- `starter-kits/robotics/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S2.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

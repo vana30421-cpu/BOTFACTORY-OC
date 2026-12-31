@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 75
 - Проверено файлов: 17
-- Проверено строк: 202
+- Проверено строк: 238
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-26/engineering/database-engineer.md`
-- `ai/work/2026-12-27/operations/process-optimization-agent.md`
-- `ai/work/2026-12-28/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249787.md`
-- `handbook/departments/devops/checklists/deployment-checklist.md`
-- `handbook/departments/research/examples/opportunity-score-example.md`
-- `plans/gw-out/633.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-012-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-061-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-007-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-022-S1.md`
+- `.github/workflows/memory-guard-15min.yml`
+- `ai/agents/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-28/operations/process-optimization-agent.md`
+- `ai/work/2026-12-29/qa/info-screen-verifier.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249755.md`
+- `handbook/departments/ai-engineering/prompt-engineering.md`
+- `handbook/departments/post-launch/continuous-improvement.md`
+- `plans/gw-out/40.md`
+- `starter-kits/research-lab/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-074-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S2.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

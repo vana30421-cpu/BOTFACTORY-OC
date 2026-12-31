@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T15:47+03:00",
+ "at": "2026-12-31T13:04+03:00",
  "department": "finance",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 0,
+ "found": 2,
  "files_changed": 7,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "finance/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/finance/README.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "finance/invoice-expiry-watchdog-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/finance/invoice-expiry-watchdog-agent.md"
   },
   {

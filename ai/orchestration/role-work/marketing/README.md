@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/marketing/README.md`
 - Строк в роли: 16
-- Проверено файлов: 17
-- Проверено строк: 491
+- Проверено файлов: 16
+- Проверено строк: 354
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-25/security/penetration-testing-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-28/executive/chief-designer-agent.md`
-- `ai/work/2026-12-29/marketing/seo-agent.md`
-- `ai/work/2026-12-30/qa/full-suite-agent.md`
-- `ai/work/2026-12-31/security/security-gate-agent.md`
-- `handbook/departments/operations/dashboards.md`
-- `plans/github-actions-trusted-tasks.md`
-- `starter-kits/marketplace/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-080-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-059-S1.md`
-- `tools/self_evolve.py`
+- `ai/agents/executive/MAIN-20.md`
+- `ai/rules/active-memory.md`
+- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-24/executive/cfo-agent.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-28/data/README.md`
+- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
+- `ai/work/2026-12-30/executive/security-text-guard.md`
+- `ai/work/2026-12-31/investor-relations/cap-table-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/guides/README.md`
+- `runtime/companyos/tools/policy.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-031-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-076-S1.md`
 
 ## Замечания
 - нет

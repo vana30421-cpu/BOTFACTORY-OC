@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/data/data-governance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 17
-- Проверено строк: 286
+- Проверено файлов: 16
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249779.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/hr/README.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-30/engineering/api-architect.md`
-- `ai/work/2026-12-31/executive/chief-people-officer-agent.md`
-- `handbook/departments/finance/vision.md`
-- `handbook/departments/strategy/tools.md`
-- `runtime/companyos/registry/definition.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-035-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-009-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-100-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-116-S1.md`
+- `ai/agents/customer-success/churn-analyst-w249721.md`
+- `ai/memory/brain/index.json`
+- `ai/work/2026-12-22/executive/release-gate.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/devops/README.md`
+- `ai/work/2026-12-26/hr/README.md`
+- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-30/customer-success/faq-builder.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/research/automation.md`
+- `plans/gw-out/615.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-056-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-026-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S2.md`
 
 ## Замечания
 - нет

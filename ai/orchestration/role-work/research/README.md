@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
 - Проверено файлов: 16
-- Проверено строк: 233
-- Найдено замечаний: 0
+- Проверено строк: 328
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/growth-marketing-agent.md`
-- `ai/rules/rabotat-parallelno-vsegda.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-27/executive/chief-designer-agent.md`
-- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-29/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249725.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/post-launch/roles.md`
-- `plans/gw-out/567.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-027-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-121-S1.md`
+- `ai/agents/marketing/seo-agent.md`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-24/ops/README.md`
+- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-29/legal/ip-patent-agent.md`
+- `ai/work/2026-12-30/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-31/qa/web-parity-auditor-agent.md`
+- `handbook/departments/marketing/README.md`
+- `plans/actions-live-report.json`
+- `starter-kits/developer-tools/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-023-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-048-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-137-S1.md`
 
 ## Замечания
-- нет
+- plans/actions-live-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: research/README

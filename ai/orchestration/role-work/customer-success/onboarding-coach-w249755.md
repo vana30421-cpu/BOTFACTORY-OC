@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249755.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 258
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer-w249799.md`
-- `ai/marketing/2026-12-22.md`
-- `ai/work/2026-12-22/engineering/qa-engineer.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-27/sales/account-executive-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249792.md`
-- `ai/work/2026-12-31/devops/cicd-engineer-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `plans/offers-g1-g2-draft.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-064-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-114-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-059-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-073-S1.md`
+- `ai/agents/ai-engineering/data-labeler-w249792.md`
+- `ai/audits/2026-12-18-redesign-audit.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester.md`
+- `ai/work/2026-12-26/engineering/software-architect.md`
+- `ai/work/2026-12-27/operations/batch-composer-agent.md`
+- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
+- `ai/work/2026-12-31/customer-success/README.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `plans/gw-out/569.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-126-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S1.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

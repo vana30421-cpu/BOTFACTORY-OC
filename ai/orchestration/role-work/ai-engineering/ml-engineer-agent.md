@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
 - Проверено файлов: 17
-- Проверено строк: 205
+- Проверено строк: 239
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-26/engineering/frontend-engineer.md`
-- `ai/work/2026-12-27/operations/project-management-agent.md`
-- `ai/work/2026-12-28/strategy/README.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249795.md`
-- `handbook/departments/devops/dashboards.md`
-- `handbook/departments/research/first-principles.md`
-- `plans/gw-out/638.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-013-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-062-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-008-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-022-S2.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/growth/README.md`
+- `ai/work/2026-12-24/security/README.md`
+- `ai/work/2026-12-26/data/data-engineer-agent.md`
+- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-28/operations/project-management-agent.md`
+- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249757.md`
+- `handbook/departments/ai-engineering/quality-gates.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/gw-out/494.md`
+- `starter-kits/research-lab/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-075-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S1.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

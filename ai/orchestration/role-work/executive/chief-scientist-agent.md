@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/executive/chief-scientist-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 287
+- Проверено файлов: 16
+- Проверено строк: 298
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/menu-entry-guardian-agent.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-28/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-30/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-31/post-launch/dependency-update-agent.md`
-- `handbook/departments/legal/README.md`
-- `handbook/templates/documents/one-pager.md`
-- `starter-kits/developer-tools/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-032-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-067-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-016-S2.md`
-- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
+- `ai/agents/design/miniapp-creator-agent.md`
+- `ai/memory/metrics/README.md`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-25/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-26/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-30/devops/release-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/release-deploy-agent.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/security/sops.md`
+- `plans/offers-g1-g2-draft.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-054-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-093-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md`
 
 ## Замечания
 - нет

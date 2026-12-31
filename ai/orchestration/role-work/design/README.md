@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
-- Проверено файлов: 17
-- Проверено строк: 297
+- Проверено файлов: 16
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-25/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-29/data/README.md`
-- `ai/work/2026-12-30/engineering/cloud-engineer.md`
-- `ai/work/2026-12-31/executive/cmo-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/strategy/workflows.md`
-- `runtime/companyos/status.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-038-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-103-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-119-S1.md`
+- `ai/agents/customer-success/churn-analyst-w249764.md`
+- `ai/memory/brain/promises.md`
+- `ai/work/2026-12-22/finance/README.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/hr/performance-growth-agent.md`
+- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249731.md`
+- `handbook/departments/devops/quality-gates.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `plans/gw-out/62.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-059-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S2.md`
 
 ## Замечания
 - нет

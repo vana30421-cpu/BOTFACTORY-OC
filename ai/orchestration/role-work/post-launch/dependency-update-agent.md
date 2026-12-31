@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 233
+- Проверено строк: 240
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/finance/accounting-agent.md`
-- `ai/rules/deploy-posle-chata.md`
-- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-24/operations/README.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-28/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `plans/gw-out/505.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-105-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-013-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-084-S1.md`
+- `ai/agents/finance/cost-optimization-agent.md`
+- `ai/rules/creator-24-7-verification.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/research/README.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-29/executive/cpo-agent.md`
+- `ai/work/2026-12-30/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-31/post-launch/api-compatibility-agent.md`
+- `handbook/departments/investor-relations/examples/investor-update-example.md`
+- `handbook/templates/department-template/decision-frameworks.md`
+- `scripts/casino_smoke.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-056-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-101-S1.md`
 
 ## Замечания
 - нет

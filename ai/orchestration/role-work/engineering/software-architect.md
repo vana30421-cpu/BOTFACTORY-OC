@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 208
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 234
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/README.md`
-- `ai/memory/metrics/2026-12-27.md`
-- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-29/engineering/refactoring-agent.md`
-- `ai/work/2026-12-30/hr/culture-agent.md`
-- `ai/work/2026-12-31/operations/self-improvement-agent.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/templates/department-template/tools.md`
-- `starter-kits/ai-startup/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-055-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-008-S1.md`
-- `tasks/active/T-002-techmode-admin.md`
+- `ai/agents/data/analytics-engineer-agent.md`
+- `ai/memory/meetings/README.md`
+- `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-25/executive/stub-hunter.md`
+- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-30/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-31/engineering/backend-engineer.md`
+- `handbook/departments/engineering/quality-gates.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `plans/gw-out/87.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-042-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-081-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-017-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/87.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: engineering/software-architect

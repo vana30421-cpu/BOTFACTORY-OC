@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249820.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 376
-- Найдено замечаний: 0
+- Проверено строк: 402
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-26/executive/cycle-metric.md`
-- `ai/work/2026-12-27/product/earnings-report-worker.md`
-- `ai/work/2026-12-29/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-31/customer-success/vip-care-w249776.md`
-- `handbook/departments/documentation/mission.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `plans/gw-out/683.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-038-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-087-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-033-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-047-S1.md`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-29/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `plans/gw-out/544.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S2.md`
+- `tools/gw-runner.py`
 
 ## Замечания
-- нет
+- tools/gw-runner.py: строка 2: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249820

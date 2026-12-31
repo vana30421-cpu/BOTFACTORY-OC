@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 16
-- Проверено строк: 186
+- Проверено строк: 228
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/README.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/engineering/mobile-engineer.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-28/operations/vendor-management-agent.md`
-- `ai/work/2026-12-29/sales/account-executive-agent.md`
-- `ai/work/2026-12-31/ai-engineering/eval-runner.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `plans/gw-out/563.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-001-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-012-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-118-S1.md`
+- `ai/agents/marketing/brand-communications-agent.md`
+- `ai/rules/posle-pravki-bf-main.md`
+- `ai/work/2026-12-23/devops/release-gate-agent.md`
+- `ai/work/2026-12-24/operations/self-improvement-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/design/design-system-agent.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/legal/README.md`
+- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-31/qa/screen-smoke-agent.md`
+- `handbook/departments/legal/tools.md`
+- `handbook/templates/documents/status-report.md`
+- `starter-kits/consumer-app/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-045-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-134-S1.md`
 
 ## Замечания
 - нет

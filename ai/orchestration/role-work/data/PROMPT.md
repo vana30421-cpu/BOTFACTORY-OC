@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/data/PROMPT.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 473
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 182
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/README.md`
-- `ai/memory/brain/mistakes.md`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-25/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-26/post-launch/regression-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249780.md`
-- `ai/work/2026-12-30/documentation/README.md`
-- `ai/work/2026-12-31/executive/cfo-agent.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/strategy/roles.md`
-- `runtime/companyos/providers/mock.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-030-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-006-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-095-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-111-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249820.md`
+- `ai/memory/architecture-memory.md`
+- `ai/work/2026-12-22/executive/cro-agent.md`
+- `ai/work/2026-12-23/sales/README.md`
+- `ai/work/2026-12-25/design/ux-research-agent.md`
+- `ai/work/2026-12-26/hardware/README.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249779.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/product/user-personas.md`
+- `plans/gw-out/608.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-051-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-021-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-017-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/608.md: строка 17: хвостовые пробелы
 
 ## Задача роли
 - Владелец: data/PROMPT

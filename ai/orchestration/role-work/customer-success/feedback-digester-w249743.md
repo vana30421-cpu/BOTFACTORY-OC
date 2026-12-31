@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249743.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 193
+- Проверено строк: 223
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249745.md`
-- `ai/audits/2026-12-18-night-summary.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-29/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249780.md`
-- `ai/work/2026-12-31/design/ux-research-agent.md`
-- `handbook/departments/engineering/checklists/pr-checklist.md`
-- `handbook/departments/sales/vision.md`
-- `plans/gw-out/93.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-057-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-107-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-052-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-066-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249803.md`
+- `ai/audits/2026-12-18-night-batch4.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `ai/work/2026-12-27/marketing/README.md`
+- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/principles.md`
+- `handbook/departments/post-launch/support.md`
+- `plans/gw-out/561.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-014-S1.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

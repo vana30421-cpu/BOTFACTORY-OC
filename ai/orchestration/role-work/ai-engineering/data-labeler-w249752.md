@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 241
+- Проверено строк: 268
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/cycle-watchdog-15min.yml`
-- `ai/agents/qa/PROMPT.md`
-- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-23/hr/culture-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-27/legal/contract-agent.md`
-- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester-w249743.md`
-- `handbook/departments/design/roles.md`
-- `handbook/departments/product/standards.md`
-- `plans/gw-out/618.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-049-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-029-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-015-S2.md`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/product/user-story-agent.md`
+- `ai/rules/visible-product-only.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
+- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-27/engineering/software-architect.md`
+- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-29/product/mvp-planning-agent.md`
+- `ai/work/2026-12-30/security/security-gate-agent.md`
+- `handbook/departments/ai-engineering/dashboards.md`
+- `handbook/departments/operations/tools.md`
+- `plans/gw-out/104.md`
+- `starter-kits/iot/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

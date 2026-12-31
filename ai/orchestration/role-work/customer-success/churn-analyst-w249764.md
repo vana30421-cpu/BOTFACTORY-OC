@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 214
-- Найдено замечаний: 1
+- Проверено строк: 265
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249760.md`
-- `ai/audits/2026-12-18-day-weekly-report.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-31/data/data-governance-agent.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/sales/organization.md`
-- `plans/gw-out/79.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-095-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-041-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-055-S1.md`
+- `ai/agents/ai-engineering/ai-architect-agent.md`
+- `ai/audits/2026-12-18-day-hold-reminder.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-27/investor-relations/README.md`
+- `ai/work/2026-12-28/qa/README.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249749.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/gw-out/552.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-009-S1.md`
+- `tools/memory-update.cjs`
 
 ## Замечания
-- plans/gw-out/79.md: строка 21: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/churn-analyst-w249764

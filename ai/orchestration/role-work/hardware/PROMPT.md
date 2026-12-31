@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/hardware/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 967
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 330
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/telegram-callback-doctor-agent.md`
-- `ai/orchestration/knowledge-manager.md`
-- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-28/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-31/qa/full-suite-agent.md`
-- `handbook/departments/marketing/automation.md`
-- `plans/from-buffy/creator-improvements.md`
-- `starter-kits/enterprise-b2b/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-008-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-034-S1.md`
-- `tools/department_orchestrator.py`
+- `ai/agents/devops/webhook-delivery-auditor-agent.md`
+- `ai/orchestration/creator2-base.md`
+- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-29/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-30/engineering/refactoring-agent.md`
+- `ai/work/2026-12-31/executive/security-text-guard.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/strategy/principles.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-007-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-117-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-052-S1.md`
 
 ## Замечания
-- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: hardware/PROMPT

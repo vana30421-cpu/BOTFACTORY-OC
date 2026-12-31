@@ -40,15 +40,25 @@ class Kanopy:
 
     def req(self, method, path, body=None):
         data = json.dumps(body).encode() if body is not None else None
-        r = urllib.request.Request(self.url + path, data=data, method=method)
-        r.add_header("Content-Type", "application/json")
-        r.add_header("Origin", self.url)
-        with self.op.open(r, timeout=60) as resp:
-            raw = resp.read().decode()
+        last = None
+        for attempt in range(3):
+            r = urllib.request.Request(self.url + path, data=data, method=method)
+            r.add_header("Content-Type", "application/json")
+            r.add_header("Origin", self.url)
             try:
-                return json.loads(raw)
-            except Exception:
-                return {"raw": raw}
+                with self.op.open(r, timeout=60) as resp:
+                    raw = resp.read().decode()
+                    try:
+                        return json.loads(raw)
+                    except Exception:
+                        return {"raw": raw}
+            except urllib.error.HTTPError as e:
+                if e.code in (502, 503, 504) and attempt < 2:
+                    last = e
+                    time.sleep(5 * (attempt + 1))
+                    continue
+                raise
+        raise last
 
     def login(self):
         return self.req("POST", "/api/login", {

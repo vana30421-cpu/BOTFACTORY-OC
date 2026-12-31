@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 271
+- Проверено файлов: 16
+- Проверено строк: 488
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/mobile-engineer.md`
-- `ai/rules/active-memory.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-24/finance/accounting-agent.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-28/engineering/software-architect.md`
-- `ai/work/2026-12-29/legal/contract-agent.md`
-- `ai/work/2026-12-30/product/product-manager.md`
-- `ai/work/2026-12-31/sales/deal-desk-agent.md`
-- `handbook/departments/marketing/tools.md`
-- `plans/from-buffy/sura-ai-coach-transfer.md`
-- `starter-kits/iot/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-073-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-052-S1.md`
-- `tools/memory_guard.py`
+- `ai/agents/engineering/performance-engineer.md`
+- `ai/orchestration/runtime.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/engineering/refactoring-agent.md`
+- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249780.md`
+- `ai/work/2026-12-29/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-30/executive/cpo-agent.md`
+- `ai/work/2026-12-31/hr/README.md`
+- `handbook/departments/hardware/templates/README.md`
+- `handbook/governance/earn-sprint-2026-12-18.md`
+- `runtime/companyos/registry/capabilities.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-135-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-069-S1.md`
 
 ## Замечания
 - нет

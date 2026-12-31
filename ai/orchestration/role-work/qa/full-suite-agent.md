@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 16
-- Проверено строк: 252
+- Проверено строк: 338
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/investor-relations/investor-reporting-agent.md`
-- `ai/rules/ponytail-minimalnaya-pravka.md`
-- `ai/work/2026-12-23/engineering/README.md`
-- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-28/operations/README.md`
-- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249822.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `plans/gw-out/555.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-020-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-133-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-007-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-110-S1.md`
+- `ai/agents/legal/PROMPT.md`
+- `ai/rules/management-reporting-system.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-27/customer-success/vip-care.md`
+- `ai/work/2026-12-28/engineering/software-architect.md`
+- `ai/work/2026-12-29/hr/culture-agent.md`
+- `ai/work/2026-12-30/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-31/qa/callback-live-checker-agent.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/templates/documents/one-pager.md`
+- `starter-kits/climate-tech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-012-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-037-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-126-S1.md`
 
 ## Замечания
 - нет

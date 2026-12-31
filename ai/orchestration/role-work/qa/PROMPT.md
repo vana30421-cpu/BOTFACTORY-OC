@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 255
+- Проверено строк: 242
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/recruiting-agent.md`
-- `ai/rules/ne-dublirovat-zadaniya.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-27/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-28/marketing/README.md`
-- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher.md`
-- `handbook/departments/customer-success/agents.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `plans/gw-out/550.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-128-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-104-S1.md`
+- `ai/agents/investor-relations/PROMPT.md`
+- `ai/rules/integrations-cycle-15min.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-28/engineering/performance-engineer.md`
+- `ai/work/2026-12-29/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-30/ops/README.md`
+- `ai/work/2026-12-31/product/mvp-planning-agent.md`
+- `handbook/departments/legal/decision-frameworks.md`
+- `handbook/templates/documents/employment-agreement.md`
+- `starter-kits/ai-startup/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-007-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-032-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-121-S1.md`
 
 ## Замечания
 - нет

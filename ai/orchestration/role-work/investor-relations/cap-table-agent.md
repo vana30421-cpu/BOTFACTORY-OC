@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 17
-- Проверено строк: 269
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 291
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/database-engineer.md`
-- `ai/rules/README.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-28/engineering/refactoring-agent.md`
-- `ai/work/2026-12-29/legal/README.md`
-- `ai/work/2026-12-30/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-31/sales/README.md`
-- `handbook/departments/marketing/standards.md`
-- `plans/from-buffy/rule-many-features.md`
-- `starter-kits/healthtech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-071-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-050-S1.md`
-- `tools/marketing-daily.cjs`
+- `ai/agents/engineering/frontend-engineer.md`
+- `ai/orchestration/qa-reviewer.md`
+- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-29/documentation/README.md`
+- `ai/work/2026-12-30/executive/cmo-agent.md`
+- `ai/work/2026-12-31/hardware/hardware-test-agent.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/governance/decision-framework.md`
+- `runtime/companyos/purposes.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-022-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: investor-relations/cap-table-agent

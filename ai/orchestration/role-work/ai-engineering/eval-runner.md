@@ -3,31 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 201
-- Найдено замечаний: 0
+- Проверено строк: 317
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/predeploy-live-check.yml`
-- `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-28/security/security-gate-agent.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder-w249773.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249783.md`
-- `handbook/departments/devops/automation.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `plans/gw-out/632.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-011-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-060-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-021-S2.md`
+- `.github/workflows/marketing-daily.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/data/README.md`
+- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-28/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-29/qa/health-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `plans/gw-out/38.md`
+- `starter-kits/research-lab/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-073-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S1.md`
+- `tools/ai_model_worker.py`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- plans/gw-out/38.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner

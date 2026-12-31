@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249795.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 270
+- Проверено файлов: 16
+- Проверено строк: 227
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/llm-engineer-agent.md`
-- `ai/marketing/2026-12-28.md`
-- `ai/work/2026-12-22/executive/README.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/legal/ip-patent-agent.md`
-- `ai/work/2026-12-27/security/penetration-testing-agent.md`
-- `ai/work/2026-12-29/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-30/data/data-governance-agent.md`
-- `ai/work/2026-12-31/devops/release-engineer-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/security/principles.md`
-- `runtime/companyos/__main__.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-065-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-079-S1.md`
+- `ai/agents/ai-engineering/eval-runner-w249816.md`
+- `ai/marketing/2026-12-22.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-26/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-27/operations/vendor-management-agent.md`
+- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst.md`
+- `handbook/departments/design/automation.md`
+- `handbook/departments/product/README.md`
+- `plans/gw-out/575.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-132-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S2.md`
 
 ## Замечания
 - нет

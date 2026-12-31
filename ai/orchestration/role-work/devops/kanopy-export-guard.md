@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/devops/kanopy-export-guard.md`
 - Строк в роли: 50
-- Проверено файлов: 17
-- Проверено строк: 400
+- Проверено файлов: 16
+- Проверено строк: 152
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249803.md`
-- `ai/memory/growth/2026-12-20-2200.md`
-- `ai/work/2026-12-22/operations/project-management-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-26/research/market-research-agent.md`
-- `ai/work/2026-12-28/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-29/devops/button-smoke-agent.md`
-- `ai/work/2026-12-30/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-31/hardware/README.md`
-- `handbook/departments/hr/agents.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `runtime/tests/test_scheduler.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-059-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-025-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-124-S1.md`
-- `state/self-evolve/brief.md`
+- `ai/agents/customer-success/onboarding-coach-w249787.md`
+- `ai/memory/deploys/2026-12-29.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-25/engineering/frontend-engineer.md`
+- `ai/work/2026-12-26/operations/project-management-agent.md`
+- `ai/work/2026-12-27/security/security-gate-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-30/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-31/design/interaction-designer-agent.md`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/research/vision.md`
+- `plans/gw-out/66.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-012-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-051-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-021-S1.md`
 
 ## Замечания
 - нет

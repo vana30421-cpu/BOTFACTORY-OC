@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 16
-- Проверено строк: 229
+- Проверено строк: 1153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/project-management-agent.md`
-- `ai/rules/self-learning-loop.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-29/strategy/README.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249721.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `plans/gw-out/574.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-034-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-011-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-019-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-128-S1.md`
+- `ai/agents/operations/self-improvement-agent.md`
+- `ai/rules/rabotat-parallelno-vsegda.md`
+- `ai/work/2026-12-23/engineering/api-architect.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-28/executive/cycle-metric.md`
+- `ai/work/2026-12-29/operations/README.md`
+- `ai/work/2026-12-30/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/sales/README.md`
+- `handbook/departments/marketing/metrics.md`
+- `plans/from-buffy/botfactory-oc-digest.md`
+- `starter-kits/drone/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-030-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-055-S1.md`
+- `tasks/active/AUTO-data.md`
 
 ## Замечания
 - нет

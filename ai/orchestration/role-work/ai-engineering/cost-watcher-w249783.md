@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 232
+- Проверено строк: 298
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
-- `ai/agents/product/customer-journey-agent.md`
-- `ai/rules/verify-before-report.md`
-- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-26/devops/button-smoke-agent.md`
-- `ai/work/2026-12-27/hr/culture-agent.md`
-- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249779.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/product/mission.md`
-- `plans/gw-out/604.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-058-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-039-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-019-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-008-S1.md`
+- `ai/agents/product/daily-metrics-reporter-agent.md`
+- `ai/rules/test-progon-creator2.md`
+- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-24/qa/full-suite-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-27/engineering/database-engineer.md`
+- `ai/work/2026-12-28/investor-relations/README.md`
+- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-30/sales/account-executive-agent.md`
+- `handbook/company/structure.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/from-buffy/sura-video-spec-2.md`
+- `starter-kits/gaming/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S2.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
 - нет

@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 224
+- Проверено файлов: 16
+- Проверено строк: 321
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter-w249737.md`
-- `ai/memory/growth/button-smoke.json`
-- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/hr/culture-agent.md`
-- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-29/devops/site-reliability-agent.md`
-- `ai/work/2026-12-30/executive/decision-office.md`
-- `ai/work/2026-12-31/hr/recruiting-agent.md`
-- `handbook/departments/hr/organization.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `scripts/check-links.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-069-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-034-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-133-S1.md`
-- `tasks/active/AUTO-documentation.md`
+- `ai/memory/growth/2026-12-20.md`
+- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-25/executive/MAIN-20.md`
+- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-30/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/sales/examples/discovery-notes-example.md`
+- `plans/gw-out/674.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-021-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-060-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-030-S1.md`
 
 ## Замечания
-- ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- plans/gw-out/674.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: documentation/PROMPT

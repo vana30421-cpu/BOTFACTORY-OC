@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249809.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 412
+- Проверено файлов: 16
+- Проверено строк: 267
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249725.md`
-- `ai/marketing/2026-12-30.md`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/devops/data-restore-agent.md`
-- `ai/work/2026-12-26/marketing/README.md`
-- `ai/work/2026-12-27/security/security-gate-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-30/design/README.md`
-- `ai/work/2026-12-31/devops/site-reliability-agent.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/security/review-process.md`
-- `runtime/companyos/config.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-002-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-122-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-081-S1.md`
+- `ai/agents/ai-engineering/llm-engineer-agent.md`
+- `ai/marketing/2026-12-24.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/product/earnings-report-worker.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-27/ops/cost-watch-agent.md`
+- `ai/work/2026-12-28/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/design/dashboards.md`
+- `handbook/departments/product/analytics.md`
+- `plans/gw-out/577.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-027-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-134-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-002-S2.md`
 
 ## Замечания
 - нет

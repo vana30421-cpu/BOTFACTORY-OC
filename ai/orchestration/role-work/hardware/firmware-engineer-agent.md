@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/hardware/firmware-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 17
-- Проверено строк: 256
+- Проверено файлов: 16
+- Проверено строк: 385
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/README.md`
-- `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-25/qa/full-suite-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester.md`
-- `ai/work/2026-12-28/engineering/README.md`
-- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
-- `handbook/departments/marketing/decision-frameworks.md`
-- `plans/from-buffy/creator-test-analysis.md`
-- `starter-kits/fintech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-058-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-037-S1.md`
-- `tools/endpoint-check.cjs`
+- `ai/agents/documentation/api-documentation-agent.md`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-22/sales/account-executive-agent.md`
+- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-29/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-30/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-31/finance/accounting-agent.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/departments/strategy/roles.md`
+- `runtime/companyos/orchestration/planner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-010-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-055-S1.md`
 
 ## Замечания
 - нет

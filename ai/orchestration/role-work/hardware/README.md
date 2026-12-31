@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
-- Проверено файлов: 17
-- Проверено строк: 186
+- Проверено файлов: 16
+- Проверено строк: 378
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/webhook-delivery-auditor-agent.md`
-- `ai/orchestration/live-check-playbook.md`
-- `ai/work/2026-12-23/README.md`
-- `ai/work/2026-12-24/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-25/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-29/hardware/README.md`
-- `ai/work/2026-12-30/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-31/qa/health-verifier-agent.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `starter-kits/enterprise-b2b/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-035-S1.md`
-- `tools/deploy-staging.sh`
+- `ai/agents/documentation/PROMPT.md`
+- `ai/orchestration/data-digest.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-29/devops/README.md`
+- `ai/work/2026-12-30/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-31/executive/stub-hunter.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `runtime/companyos/orchestration/decomposer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-008-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-053-S1.md`
 
 ## Замечания
 - нет

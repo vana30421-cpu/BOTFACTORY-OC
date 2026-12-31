@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
-- Проверено файлов: 17
-- Проверено строк: 418
+- Проверено файлов: 16
+- Проверено строк: 472
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/software-architect.md`
-- `ai/rules/autonomous-15min-big-tasks.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage.md`
-- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-30/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-31/security/security-architect-agent.md`
-- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
-- `plans/full-bot-audit.md`
-- `starter-kits/marketplace/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-079-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-058-S1.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/agents/engineering/webhook-integrations-agent.md`
+- `ai/rules/actions-auto-verify.md`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-24/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-28/customer-success/vip-care.md`
+- `ai/work/2026-12-29/engineering/cloud-engineer.md`
+- `ai/work/2026-12-30/executive/release-gate.md`
+- `ai/work/2026-12-31/investor-relations/board-governance-agent.md`
+- `handbook/departments/hr/automation.md`
+- `handbook/governance/universal-output-format.md`
+- `runtime/companyos/tools/builtin.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-030-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-075-S1.md`
 
 ## Замечания
 - нет

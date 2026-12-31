@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 255
-- Найдено замечаний: 1
+- Проверено строк: 443
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/product/PROMPT.md`
-- `ai/rules/ukladyvatsya-v-srok.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-24/strategy/README.md`
-- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-28/qa/full-suite-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/product/examples/user-story-example.md`
-- `plans/gw-out/60.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-056-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-037-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-007-S1.md`
+- `ai/agents/product/README.md`
+- `ai/rules/telegram-web-clicks.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/engineering/cloud-engineer.md`
+- `ai/work/2026-12-28/hr/performance-growth-agent.md`
+- `ai/work/2026-12-29/post-launch/regression-agent.md`
+- `ai/work/2026-12-30/research/problem-discovery-agent.md`
+- `handbook/company/principles.md`
+- `handbook/departments/operations/mission.md`
+- `plans/from-buffy/sura-app.md`
+- `starter-kits/gaming/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-053-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S2.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
-- plans/gw-out/60.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249760

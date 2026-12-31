@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249799.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 245
+- Проверено строк: 262
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-26/engineering/README.md`
-- `ai/work/2026-12-27/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-31/customer-success/nps-runner.md`
-- `handbook/departments/design/ux-research.md`
-- `handbook/departments/research/README.md`
-- `plans/gw-out/626.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-006-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-055-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-001-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-019-S1.md`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-22/README.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `ai/work/2026-12-24/research/problem-discovery-agent.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage.md`
+- `ai/work/2026-12-27/executive/cfo-agent.md`
+- `ai/work/2026-12-28/marketing/seo-agent.md`
+- `ai/work/2026-12-29/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-30/strategy/fundraising-agent.md`
+- `handbook/departments/ai-engineering/metrics.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/gw-out/32.md`
+- `starter-kits/marketplace/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md`
+- `tasks/active/T-016-moi-podpiski-pustye.md`
 
 ## Замечания
 - нет

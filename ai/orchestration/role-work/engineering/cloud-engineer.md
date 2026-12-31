@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/engineering/cloud-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 200
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 161
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249780.md`
-- `ai/memory/lessons-learned.md`
-- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/legal/contract-agent.md`
-- `ai/work/2026-12-27/ai-engineering/README.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-29/engineering/backend-engineer.md`
-- `ai/work/2026-12-30/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-31/marketing/README.md`
-- `handbook/departments/hr/vision.md`
-- `handbook/templates/department-template/metrics.md`
-- `scripts/rich_ui_scan.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-009-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-044-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-002-S1.md`
-- `tasks/active/AUTO-operations.md`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-30/data/data-scientist-agent.md`
+- `ai/work/2026-12-31/devops/release-gate-agent.md`
+- `handbook/departments/engineering/definition-of-ready.md`
+- `handbook/departments/sales/review-process.md`
+- `plans/gw-out/72.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-031-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-070-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/cloud-engineer

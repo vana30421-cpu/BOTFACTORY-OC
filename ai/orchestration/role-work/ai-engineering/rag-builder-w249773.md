@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 276
-- Найдено замечаний: 1
+- Проверено строк: 548
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `GLOSSARY.md`
-- `ai/agents/security/security-architect-agent.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-26/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-27/post-launch/regression-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-30/customer-success/feedback-digester.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249769.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/research/tools.md`
-- `plans/gw-out/674.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-031-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-080-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-040-S1.md`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/data/data-engineer-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-26/devops/README.md`
+- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-28/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-29/security/README.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/post-launch/playbooks.md`
+- `plans/gw-out/535.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-092-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
-- plans/gw-out/674.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/rag-builder-w249773

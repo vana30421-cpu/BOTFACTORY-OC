@@ -351,15 +351,3 @@
 - +31.12 12:02 наняты: ai-engineering/safety-tester-w249821, customer-success/renewal-hunter-w249821; улучшены: data-labeler-w249745, nps-runner.
 
 - +31.12 13:04 наняты: ai-engineering/prompt-optimizer-w249822, customer-success/churn-analyst-w249822; улучшены: model-router-w249787, renewal-hunter-w249722.
-
-- +31.12 13:33 наняты: ai-engineering/eval-runner-w249822, customer-success/faq-builder-w249822; улучшены: cost-watcher, churn-analyst-w249722.
-
-- +31.12 13:54 наняты: ai-engineering/cost-watcher-w249822, customer-success/onboarding-coach-w249822; улучшены: safety-tester-w249729, ticket-triage-w249805.
-
-- +31.12 14:33 наняты: ai-engineering/data-labeler-w249822, customer-success/vip-care-w249822; улучшены: model-router-w249805, renewal-hunter-w249722.
-
-- +31.12 14:42 наняты: ai-engineering/data-labeler-w249822, customer-success/vip-care-w249822; улучшены: model-router-w249805, renewal-hunter-w249722.
-
-- +31.12 15:05 наняты: ai-engineering/prompt-optimizer-w249823, customer-success/churn-analyst-w249823; улучшены: prompt-optimizer-w249779, support-agent.
-
-- +31.12 15:47 наняты: ai-engineering/cost-watcher-w249823, customer-success/onboarding-coach-w249823; улучшены: safety-tester-w249737, vip-care-w249745.

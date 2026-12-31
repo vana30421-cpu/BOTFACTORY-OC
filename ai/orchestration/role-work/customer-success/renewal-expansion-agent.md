@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-expansion-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 17
-- Проверено строк: 236
+- Проверено файлов: 16
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249805.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-25/devops/site-reliability-agent.md`
-- `ai/work/2026-12-26/operations/README.md`
-- `ai/work/2026-12-27/strategy/fundraising-agent.md`
-- `ai/work/2026-12-29/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-30/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-31/documentation/api-documentation-agent.md`
-- `handbook/departments/engineering/sops.md`
-- `handbook/departments/security/tools.md`
-- `runtime/companyos/memory/improvement.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-007-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-072-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-086-S1.md`
+- `ai/agents/ai-engineering/model-router-w249731.md`
+- `ai/marketing/2026-12-27.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/product/mvp-planning-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-26/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
+- `ai/work/2026-12-31/customer-success/faq-builder.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `plans/gw-out/580.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-030-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-137-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S1.md`
 
 ## Замечания
 - нет

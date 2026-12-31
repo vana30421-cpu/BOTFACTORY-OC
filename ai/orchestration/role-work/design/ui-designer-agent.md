@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/design/ui-designer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 17
-- Проверено строк: 342
+- Проверено файлов: 16
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester-w249799.md`
-- `ai/memory/deploys/2026-12-23.md`
-- `ai/work/2026-12-22/legal/contract-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst.md`
-- `ai/work/2026-12-25/executive/cto-agent.md`
-- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-29/design/design-system-agent.md`
-- `ai/work/2026-12-30/engineering/qa-engineer.md`
-- `ai/work/2026-12-31/executive/release-gate.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/governance/founder-report-template.md`
-- `runtime/tests/test_agent_map.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-046-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-128-S1.md`
+- `ai/agents/customer-success/faq-builder.md`
+- `ai/memory/decisions/2026-12-28.md`
+- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/README.md`
+- `ai/work/2026-12-25/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-26/legal/contract-agent.md`
+- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249776.md`
+- `handbook/departments/devops/workflows.md`
+- `handbook/departments/research/organization.md`
+- `plans/gw-out/629.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-067-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-038-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md`
 
 ## Замечания
 - нет

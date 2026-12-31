@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/post-launch/bug-triage-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 210
+- Проверено строк: 349
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/release-gate.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
-- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `plans/gw-out/501.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-080-S1.md`
+- `ai/agents/executive/security-text-guard.md`
+- `ai/rules/cofounder-standard.md`
+- `ai/work/2026-12-23/customer-success/nps-runner.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-30/hr/recruiting-agent.md`
+- `ai/work/2026-12-31/ops/README.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/templates/department-template/agents.md`
+- `runtime/tests/test_tools.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-052-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-013-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-097-S1.md`
 
 ## Замечания
 - нет

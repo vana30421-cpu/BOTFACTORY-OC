@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 8
-- Проверено файлов: 17
-- Проверено строк: 401
+- Проверено файлов: 16
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/PROMPT.md`
-- `ai/memory/brain/journal.md`
-- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-25/engineering/software-architect.md`
-- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-30/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-31/executive/ai-cofounder-agent.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/strategy/review-process.md`
-- `runtime/companyos/providers/anthropic.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-029-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-005-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-094-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-110-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249818.md`
+- `ai/memory/alerts/README.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/design/ui-designer-agent.md`
+- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-27/product/product-manager.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/product/tools.md`
+- `plans/gw-out/606.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-050-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-020-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md`
 
 ## Замечания
 - нет

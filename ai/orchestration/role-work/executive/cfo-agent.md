@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 249
+- Проверено файлов: 16
+- Проверено строк: 235
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/PROMPT.md`
-- `ai/memory/project-context-cache.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/devops/speed-agent.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-30/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-31/post-launch/README.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/templates/documents/dpa.md`
-- `starter-kits/climate-tech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-061-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-013-S1.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `ai/agents/design/README.md`
+- `ai/memory/metrics/2026-12-26.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/data/data-engineer-agent.md`
+- `ai/work/2026-12-25/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-26/qa/full-suite-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-30/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/frontend-engineer.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/security/organization.md`
+- `plans/gw-out/94.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-048-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-087-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md`
 
 ## Замечания
 - нет

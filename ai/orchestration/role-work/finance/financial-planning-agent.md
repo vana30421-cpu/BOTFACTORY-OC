@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 17
-- Проверено строк: 415
+- Проверено файлов: 16
+- Проверено строк: 393
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/kanopy-export-guard.md`
-- `ai/orchestration/creator2-base.md`
-- `ai/work/2026-12-22/security/security-architect-agent.md`
-- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-28/devops/release-engineer-agent.md`
-- `ai/work/2026-12-29/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-30/ops/cost-watch-agent.md`
-- `ai/work/2026-12-31/product/product-manager.md`
-- `handbook/departments/legal/standards.md`
-- `plans/creator-improvements.md`
-- `starter-kits/embedded/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-048-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-004-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-027-S1.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/agents/devops/miniapp-script-check-agent.md`
+- `ai/orchestration/active-roles.json`
+- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-26/security/security-architect-agent.md`
+- `ai/work/2026-12-28/customer-success/faq-builder.md`
+- `ai/work/2026-12-29/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-30/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-31/executive/cpo-agent.md`
+- `handbook/departments/finance/roles.md`
+- `handbook/departments/strategy/idea-validation.md`
+- `runtime/companyos/memory/store.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-110-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
 
 ## Замечания
 - нет

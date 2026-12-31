@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/dev/backup-verifier-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 17
-- Проверено строк: 293
+- Проверено файлов: 16
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
-- `ai/memory/deploys/2026-12-28.md`
-- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-25/executive/security-text-guard.md`
-- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-29/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-30/executive/MAIN-20.md`
-- `ai/work/2026-12-31/finance/cost-optimization-agent.md`
-- `handbook/departments/hardware/roles.md`
-- `handbook/guides/README.md`
-- `runtime/tests/test_graph.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-051-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-116-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-133-S1.md`
+- `ai/agents/customer-success/nps-runner-w249741.md`
+- `ai/memory/deploys/2026-12-21.md`
+- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-26/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-27/sales/account-executive-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249809.md`
+- `ai/work/2026-12-31/data/d1-reads-reducer.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/research/research-framework.md`
+- `plans/gw-out/639.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-003-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-043-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md`
 
 ## Замечания
 - нет

@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 17
-- Проверено строк: 210
+- Проверено файлов: 16
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-25/executive/cycle-metric.md`
-- `ai/work/2026-12-26/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-29/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-30/engineering/refactoring-agent.md`
-- `ai/work/2026-12-31/executive/security-text-guard.md`
-- `handbook/departments/hardware/playbooks.md`
-- `handbook/governance/many-features-rule.md`
-- `runtime/tests/test_ai_mode_state.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-047-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-112-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-129-S1.md`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/hardware/README.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-26/legal/ip-patent-agent.md`
+- `ai/work/2026-12-27/research/market-research-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249792.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/research/playbooks.md`
+- `plans/gw-out/630.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-039-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-009-S1.md`
 
 ## Замечания
 - нет

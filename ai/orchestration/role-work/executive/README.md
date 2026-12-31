@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/executive/README.md`
 - Строк в роли: 83
-- Проверено файлов: 17
-- Проверено строк: 231
+- Проверено файлов: 16
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/data-governance-agent.md`
-- `ai/memory/metrics/2026-12-31.md`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-28/data/data-engineer-agent.md`
-- `ai/work/2026-12-29/executive/MAIN-20.md`
-- `ai/work/2026-12-30/investor-relations/README.md`
-- `ai/work/2026-12-31/ops/cost-watch-agent.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/templates/documents/adr.md`
-- `starter-kits/climate-tech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-024-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-059-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-011-S1.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/agents/data/data-scientist-agent.md`
+- `ai/memory/metrics/2026-12-24.md`
+- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/finance/financial-planning-agent.md`
+- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-29/customer-success/support-agent.md`
+- `ai/work/2026-12-30/devops/README.md`
+- `ai/work/2026-12-31/engineering/copy-final-check-agent.md`
+- `handbook/departments/engineering/security-standards.md`
+- `handbook/departments/security/metrics.md`
+- `plans/gw-out/92.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-021-S1.md`
 
 ## Замечания
 - нет

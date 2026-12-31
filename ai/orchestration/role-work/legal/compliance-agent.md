@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/legal/compliance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 17
-- Проверено строк: 347
+- Проверено файлов: 16
+- Проверено строк: 445
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/qa-buttons-agent.md`
-- `ai/rules/ai-company-law.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-24/finance/financial-planning-agent.md`
-- `ai/work/2026-12-25/sales/deal-desk-agent.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-30/product/user-story-agent.md`
-- `ai/work/2026-12-31/sales/sales-engineer-agent.md`
-- `handbook/departments/marketing/workflows.md`
-- `plans/from-buffy/sura-offline-db.md`
-- `starter-kits/iot/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-075-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-021-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-054-S1.md`
-- `tools/orchestrator_report.py`
+- `ai/agents/engineering/qa-engineer.md`
+- `ai/orchestration/task-decomposer.md`
+- `ai/work/2026-12-23/ai-engineering/README.md`
+- `ai/work/2026-12-24/engineering/software-architect.md`
+- `ai/work/2026-12-25/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage.md`
+- `ai/work/2026-12-29/engineering/README.md`
+- `ai/work/2026-12-30/executive/cto-agent.md`
+- `ai/work/2026-12-31/hr/onboarding-agent.md`
+- `handbook/departments/hardware/vision.md`
+- `handbook/governance/founder-report-template.md`
+- `runtime/companyos/registry/parser.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-026-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-137-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-071-S1.md`
 
 ## Замечания
 - нет

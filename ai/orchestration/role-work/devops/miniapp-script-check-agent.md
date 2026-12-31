@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 17
-- Проверено строк: 283
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 150
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249809.md`
-- `ai/memory/growth/2026-12-20-2255.md`
-- `ai/work/2026-12-22/operations/self-improvement-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-25/growth/README.md`
-- `ai/work/2026-12-26/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-28/customer-success/faq-builder.md`
-- `ai/work/2026-12-29/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-30/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-31/hardware/electrical-engineer-agent.md`
-- `handbook/departments/hr/automation.md`
-- `handbook/playbooks/fundraising.md`
-- `runtime/tests/test_selector.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-060-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-026-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-125-S1.md`
-- `state/self-evolve/last.json`
+- `ai/agents/customer-success/onboarding-coach-w249795.md`
+- `ai/memory/deploys/2026-12-30.md`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-25/engineering/mobile-engineer.md`
+- `ai/work/2026-12-26/operations/self-improvement-agent.md`
+- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-29/customer-success/README.md`
+- `ai/work/2026-12-30/customer-success/support-agent.md`
+- `ai/work/2026-12-31/design/menu-entry-guardian-agent.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/research/workflows.md`
+- `plans/gw-out/660.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-013-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-022-S1.md`
 
 ## Замечания
-- state/self-evolve/last.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: devops/miniapp-script-check-agent

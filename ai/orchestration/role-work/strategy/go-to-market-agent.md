@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 16
-- Проверено строк: 219
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-28/product/product-manager.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249818.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `plans/gw-out/590.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-003-S1.md`
+- `ai/agents/post-launch/infrastructure-health-agent.md`
+- `ai/rules/speed-x2-and-understanding.md`
+- `ai/work/2026-12-23/executive/README.md`
+- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-29/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-30/qa/web-login-qa-agent.md`
+- `docs/INFRASTRUCTURE.md`
+- `handbook/departments/operations/agents.md`
+- `plans/from-buffy/pending-creator-tasks.md`
+- `starter-kits/enterprise-b2b/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-046-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-071-S1.md`
+- `tasks/active/AUTO-post-launch.md`
 
 ## Замечания
 - нет

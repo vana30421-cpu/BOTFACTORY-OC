@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249776.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 205
+- Проверено строк: 198
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/department-orchestrator-15min.yml`
-- `ai/agents/qa/README.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-27/legal/ip-patent-agent.md`
-- `ai/work/2026-12-28/research/problem-discovery-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester-w249799.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/product/templates/README.md`
-- `plans/gw-out/62.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-069-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-050-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-030-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-016-S1.md`
+- `.github/workflows/creator2-hourly-summary.yml`
+- `ai/agents/qa/PROMPT.md`
+- `ai/rules/wake-turn-limity.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/research/README.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-27/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-28/marketing/README.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/operations/vision.md`
+- `plans/gw-out/105.md`
+- `starter-kits/iot/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-064-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-007-S1.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
 - нет

@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 17
-- Проверено строк: 236
+- Проверено файлов: 16
+- Проверено строк: 417
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/rules/backup-rotation.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-25/strategy/README.md`
-- `ai/work/2026-12-27/data/README.md`
-- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-30/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-31/strategy/business-strategy-agent.md`
-- `handbook/departments/operations/mission.md`
-- `plans/gw-out/104.md`
-- `starter-kits/research-lab/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-063-S1.md`
-- `tools/subs-report.cjs`
+- `ai/agents/executive/cfo-agent.md`
+- `ai/rules/ai-memory.md`
+- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-24/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-28/data/data-scientist-agent.md`
+- `ai/work/2026-12-29/engineering/mobile-engineer.md`
+- `ai/work/2026-12-30/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-31/legal/contract-agent.md`
+- `handbook/departments/hr/examples/scorecard-example.md`
+- `handbook/guides/onboarding-paths.md`
+- `runtime/tests/support.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-035-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-080-S1.md`
 
 ## Замечания
 - нет

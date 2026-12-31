@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/post-launch/infrastructure-health-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 252
-- Найдено замечаний: 1
+- Проверено строк: 206
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/finance/financial-planning-agent.md`
-- `ai/rules/ego-browser.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/operations/batch-composer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-29/product/README.md`
-- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `plans/gw-out/508.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-086-S1.md`
+- `ai/agents/finance/invoice-expiry-watchdog-agent.md`
+- `ai/rules/deadline-10min.md`
+- `ai/work/2026-12-23/customer-success/support-agent.md`
+- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-25/research/market-research-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-28/devops/release-gate-agent.md`
+- `ai/work/2026-12-29/executive/cto-agent.md`
+- `ai/work/2026-12-30/legal/compliance-agent.md`
+- `ai/work/2026-12-31/post-launch/casino-live-check-agent.md`
+- `handbook/departments/investor-relations/mission.md`
+- `handbook/templates/department-template/metrics.md`
+- `scripts/check-links.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-103-S1.md`
 
 ## Замечания
-- plans/gw-out/508.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: post-launch/infrastructure-health-agent

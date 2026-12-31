@@ -1,50 +1,47 @@
-# Задачи департаментов на цикл 2026-12-31 15:47 МСК
+# Задачи департаментов на цикл 2026-12-31 13:04 МСК
 
-- [ai-engineering/cost-watcher-w249760] замечаний 1: plans/gw-out/60.md: строка 5: хвостовые пробелы
-- [ai-engineering/cost-watcher-w249803] замечаний 1: plans/gw-out/608.md: строка 17: хвостовые пробелы
-- [ai-engineering/cost-watcher-w249822] замечаний 1: plans/gw-out/612.md: строка 7: хвостовые пробелы
-- [ai-engineering/cost-watcher-w249823] замечаний 1: .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
-- [ai-engineering/dialog-designer] замечаний 2: .github/workflows/marketing-daily.yml: нет перевода строки в конце
-- [ai-engineering/model-router-w249780] замечаний 1: plans/gw-out/647.md: строка 7: хвостовые пробелы
-- [ai-engineering/rag-builder-w249773] замечаний 1: plans/gw-out/674.md: строка 5: хвостовые пробелы
-- [customer-success/churn-analyst-w249764] замечаний 1: plans/gw-out/79.md: строка 21: хвостовые пробелы
-- [customer-success/customer-onboarding-agent] замечаний 1: plans/gw-out/87.md: строка 5: хвостовые пробелы
-- [customer-success/faq-builder-w249822] замечаний 1: plans/gw-out/91.md: строка 7: хвостовые пробелы
-- [customer-success/nps-runner-w249773] замечаний 1: plans/gw-run-last.json: нет перевода строки в конце
-- [customer-success/nps-runner] замечаний 2: plans/kanopy-export.json: нет перевода строки в конце
-- [customer-success/onboarding-coach-w249757] замечаний 1: plans/queue-1920.md: строка 12: пометка-заглушка TODO
-- [customer-success/onboarding-coach] замечаний 1: ai/memory/ai-task-leases.template.json: нет перевода строки в конце
-- [customer-success/renewal-hunter-w249722] замечаний 1: ai/memory/ai-task-queue.template.json: нет перевода строки в конце
-- [devops/miniapp-script-check-agent] замечаний 1: state/self-evolve/last.json: нет перевода строки в конце
-- [devops/webhook-delivery-auditor-agent] замечаний 1: scripts/check-conventions.py: строка 28: пометка-заглушка TODO
-- [documentation/PROMPT] замечаний 1: ai/memory/growth/button-smoke.json: нет перевода строки в конце
-- [documentation/README] замечаний 1: ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
-- [documentation/knowledge-base-agent] замечаний 1: ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
-- [documentation/technical-writer-agent] замечаний 1: ai/memory/growth/speed-audit.json: нет перевода строки в конце
-- [engineering/PROMPT] замечаний 1: ai/memory/growth/speed-history.json: нет перевода строки в конце
-- [engineering/README] замечаний 1: scripts/dept_runner.py: строка 612: пометка-заглушка TODO
-- [engineering/api-architect] замечаний 1: ai/memory/growth/stub-trend.json: нет перевода строки в конце
-- [engineering/backend-engineer] замечаний 1: ai/memory/growth/velocity.json: нет перевода строки в конце
-- [engineering/company-requisites-agent] замечаний 1: scripts/role_cycle.py: строка 6: пометка-заглушка TODO
-- [executive/cto-agent] замечаний 1: ai/memory/store.json: нет перевода строки в конце
-- [executive/release-gate] замечаний 1: ai/orchestration/ai-modes.config.json: нет перевода строки в конце
-- [executive/security-text-guard] замечаний 1: plans/actions-live-report.json: нет перевода строки в конце
-- [executive/stub-hunter] замечаний 1: plans/actions-verify-report.json: нет перевода строки в конце
-- [hardware/PROMPT] замечаний 1: tools/department_orchestrator.py: строка 372: пометка-заглушка todo
-- [hr/culture-agent] замечаний 1: tools/gw-runner.py: строка 2: пометка-заглушка todo
-- [hr/performance-growth-agent] замечаний 2: tools/kanopy_cli.py: есть табуляция
-- [hr/recruiting-agent] замечаний 1: tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
-- [investor-relations/cap-table-agent] замечаний 1: tools/marketing-daily.cjs: нет перевода строки в конце
-- [operations/README] замечаний 1: tools/task_generator.py: строка 5: пометка-заглушка todo
-- [operations/telegram-tasks-agent] замечаний 1: plans/gw-out/37.md: строка 7: хвостовые пробелы
-- [operations/vendor-management-agent] замечаний 1: plans/gw-out/38.md: строка 9: хвостовые пробелы
-- [post-launch/PROMPT] замечаний 2: plans/gw-out/497.md: строка 5: хвостовые пробелы
-- [post-launch/README] замечаний 1: state/orchestrator/queue.json: нет перевода строки в конце
-- [post-launch/infrastructure-health-agent] замечаний 1: plans/gw-out/508.md: строка 5: хвостовые пробелы
-- [post-launch/security-patch-agent] замечаний 1: plans/gw-out/534.md: строка 14: хвостовые пробелы
-- [product/customer-journey-agent] замечаний 1: plans/gw-out/540.md: строка 15: хвостовые пробелы
-- [product/earnings-report-worker] замечаний 1: plans/gw-out/543.md: строка 19: хвостовые пробелы
-- [qa/selfcheck-watcher-agent] замечаний 1: ai/rules/prверка-тестов.md: пустой файл
-- [research/problem-discovery-agent] замечаний 1: plans/gw-out/571.md: строка 10: хвостовые пробелы
-- [security/README] замечаний 1: plans/gw-out/579.md: строка 5: хвостовые пробелы
-- [strategy/business-model-pricing-agent] замечаний 1: plans/gw-out/587.md: строка 22: хвостовые пробелы
+- [ai-engineering/data-labeler-w249745] замечаний 1: .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
+- [ai-engineering/eval-runner-w249816] замечаний 1: plans/gw-out/37.md: строка 7: хвостовые пробелы
+- [ai-engineering/eval-runner] замечаний 2: .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- [ai-engineering/model-router-w249769] замечаний 1: plans/gw-out/497.md: строка 5: хвостовые пробелы
+- [ai-engineering/prompt-optimizer-w249779] замечаний 1: plans/gw-out/508.md: строка 5: хвостовые пробелы
+- [ai-engineering/prompt-optimizer-w249822] замечаний 1: state/orchestrator/history.json: нет перевода строки в конце
+- [ai-engineering/prompt-optimizer] замечаний 1: state/orchestrator/queue.json: нет перевода строки в конце
+- [ai-engineering/rag-builder-w249741] замечаний 2: plans/gw-out/534.md: строка 14: хвостовые пробелы
+- [ai-engineering/safety-tester-w249729] замечаний 1: plans/gw-out/540.md: строка 15: хвостовые пробелы
+- [ai-engineering/safety-tester-w249818] замечаний 1: plans/gw-out/543.md: строка 19: хвостовые пробелы
+- [ai-engineering/safety-tester-w249820] замечаний 1: tools/gw-runner.py: строка 2: пометка-заглушка todo
+- [ai-engineering/safety-tester] замечаний 2: tools/kanopy_cli.py: есть табуляция
+- [customer-success/PROMPT] замечаний 1: tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
+- [customer-success/churn-analyst-w249749] замечаний 1: tools/marketing-daily.cjs: нет перевода строки в конце
+- [customer-success/nps-runner-w249734] замечаний 1: tools/task_generator.py: строка 5: пометка-заглушка todo
+- [customer-success/onboarding-coach-w249760] замечаний 1: plans/gw-out/571.md: строка 10: хвостовые пробелы
+- [customer-success/onboarding-coach] замечаний 1: plans/gw-out/579.md: строка 5: хвостовые пробелы
+- [customer-success/renewal-hunter-w249821] замечаний 2: ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- [customer-success/support-agent] замечаний 1: ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- [customer-success/vip-care-w249745] замечаний 1: plans/gw-out/60.md: строка 5: хвостовые пробелы
+- [data/PROMPT] замечаний 1: plans/gw-out/608.md: строка 17: хвостовые пробелы
+- [data/d1-reads-reducer] замечаний 1: plans/gw-out/612.md: строка 7: хвостовые пробелы
+- [design/miniapp-creator-agent] замечаний 1: plans/gw-out/627.md: строка 5: хвостовые пробелы
+- [devops/README] замечаний 1: plans/gw-out/647.md: строка 7: хвостовые пробелы
+- [documentation/PROMPT] замечаний 1: plans/gw-out/674.md: строка 5: хвостовые пробелы
+- [engineering/api-architect] замечаний 1: ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- [engineering/backend-engineer] замечаний 1: ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- [engineering/cloud-engineer] замечаний 1: ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- [engineering/company-requisites-agent] замечаний 1: ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- [engineering/copy-final-check-agent] замечаний 1: ai/memory/growth/speed-history.json: нет перевода строки в конце
+- [engineering/frontend-engineer] замечаний 1: ai/memory/growth/stub-trend.json: нет перевода строки в конце
+- [engineering/mobile-engineer] замечаний 2: ai/memory/growth/velocity.json: нет перевода строки в конце
+- [engineering/software-architect] замечаний 1: plans/gw-out/87.md: строка 5: хвостовые пробелы
+- [executive/PROMPT] замечаний 1: plans/gw-out/91.md: строка 7: хвостовые пробелы
+- [executive/chief-of-staff-agent] замечаний 1: plans/gw-run-last.json: нет перевода строки в конце
+- [executive/chief-people-officer-agent] замечаний 2: plans/kanopy-export.json: нет перевода строки в конце
+- [executive/chief-security-officer-agent] замечаний 1: plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- [finance/README] замечаний 1: ai/memory/store.json: нет перевода строки в конце
+- [finance/invoice-expiry-watchdog-agent] замечаний 1: ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- [post-launch/documentation-maintenance-agent] замечаний 1: scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- [product/PROMPT] замечаний 1: scripts/dept_runner.py: строка 612: пометка-заглушка TODO
+- [product/earnings-report-worker] замечаний 1: scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- [research/README] замечаний 1: plans/actions-live-report.json: нет перевода строки в конце
+- [research/competitor-analysis-agent] замечаний 1: plans/actions-verify-report.json: нет перевода строки в конце
+- [research/market-research-agent] замечаний 1: ai/rules/prверка-тестов.md: пустой файл

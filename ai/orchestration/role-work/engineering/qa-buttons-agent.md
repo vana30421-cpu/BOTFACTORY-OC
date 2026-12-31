@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
-- Проверено файлов: 17
-- Проверено строк: 199
+- Проверено файлов: 16
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249792.md`
-- `ai/memory/metrics/2026-12-23.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/marketing/seo-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-29/engineering/mobile-engineer.md`
-- `ai/work/2026-12-30/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-31/operations/batch-composer-agent.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/templates/department-template/roles.md`
-- `starter-kits/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-016-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-051-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-005-S2.md`
-- `tasks/active/AUTO-security.md`
+- `ai/memory/lessons-learned.md`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-25/executive/decision-office.md`
+- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249803.md`
+- `ai/work/2026-12-30/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-31/documentation/knowledge-base-agent.md`
+- `handbook/departments/engineering/organization.md`
+- `handbook/departments/sales/workflows.md`
+- `plans/gw-out/82.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-038-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-077-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-013-S1.md`
 
 ## Замечания
 - нет

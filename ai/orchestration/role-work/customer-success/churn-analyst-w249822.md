@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249822.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 188
+- Проверено строк: 194
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249783.md`
-- `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/product/earnings-report-worker.md`
-- `ai/work/2026-12-25/customer-success/vip-care.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-31/design/README.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/sales/principles.md`
-- `plans/gw-out/82.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-048-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-097-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-043-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-057-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249755.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-26/engineering/README.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-28/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/release-management.md`
+- `plans/gw-out/554.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
+- `tools/next-fixes.cjs`
 
 ## Замечания
 - нет

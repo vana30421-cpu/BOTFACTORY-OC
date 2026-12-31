@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 275
+- Проверено строк: 304
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/dev/README.md`
-- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner.md`
-- `ai/work/2026-12-26/executive/cmo-agent.md`
-- `ai/work/2026-12-27/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249787.md`
-- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
-- `handbook/departments/research/workflows.md`
-- `plans/gw-out/677.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-033-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-082-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-028-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-042-S1.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/data/data-scientist-agent.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-29/security/penetration-testing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `plans/gw-out/538.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-094-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S1.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет

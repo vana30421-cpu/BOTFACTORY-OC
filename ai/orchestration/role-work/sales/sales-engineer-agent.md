@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 245
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/speed-3x-menus.md`
-- `ai/work/2026-12-23/executive/chief-designer-agent.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-29/strategy/fundraising-agent.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249764.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
-- `plans/gw-out/577.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S2.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-015-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-131-S1.md`
+- `ai/agents/ops/PROMPT.md`
+- `ai/rules/retro-every-15min.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-27/devops/button-smoke-agent.md`
+- `ai/work/2026-12-28/executive/release-gate.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-30/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/sales/prospecting-agent.md`
+- `handbook/departments/marketing/playbooks.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `starter-kits/edtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-033-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-058-S1.md`
+- `tasks/active/AUTO-devops.md`
 
 ## Замечания
 - нет

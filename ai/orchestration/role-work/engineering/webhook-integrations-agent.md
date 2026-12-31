@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/engineering/webhook-integrations-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 17
-- Проверено строк: 282
+- Проверено файлов: 16
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/analytics-engineer-agent.md`
-- `ai/memory/metrics/2026-12-28.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-28/customer-success/vip-care.md`
-- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-30/hr/onboarding-agent.md`
-- `ai/work/2026-12-31/operations/telegram-tasks-agent.md`
-- `handbook/departments/investor-relations/playbooks.md`
-- `handbook/templates/department-template/vision.md`
-- `starter-kits/ai-startup/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-021-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-056-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-009-S1.md`
-- `tasks/active/T-003-sura-dodelka.md`
+- `ai/agents/data/d1-reads-reducer.md`
+- `ai/memory/metrics/2026-12-18.md`
+- `ai/work/2026-12-22/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-25/finance/README.md`
+- `ai/work/2026-12-26/product/user-story-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-30/dev/README.md`
+- `ai/work/2026-12-31/engineering/casino-text-guard-agent.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/security/dashboards.md`
+- `plans/gw-out/88.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-043-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-082-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-018-S1.md`
 
 ## Замечания
 - нет

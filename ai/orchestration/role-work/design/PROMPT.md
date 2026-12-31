@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/design/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 444
+- Проверено файлов: 16
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249823.md`
-- `ai/memory/decision-memory.md`
-- `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-25/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-26/product/earnings-report-worker.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-29/customer-success/vip-care.md`
-- `ai/work/2026-12-30/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-31/executive/chief-security-officer-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/strategy/vision.md`
-- `runtime/companyos/registry/registry.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-037-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-102-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-118-S1.md`
+- `ai/agents/customer-success/churn-analyst-w249749.md`
+- `ai/memory/brain/mistakes.md`
+- `ai/work/2026-12-22/executive/stub-hunter.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-26/hr/onboarding-agent.md`
+- `ai/work/2026-12-27/qa/health-verifier-agent.md`
+- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester-w249799.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249725.md`
+- `handbook/departments/devops/principles.md`
+- `handbook/departments/research/dashboards.md`
+- `plans/gw-out/618.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-058-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-029-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S1.md`
 
 ## Замечания
 - нет

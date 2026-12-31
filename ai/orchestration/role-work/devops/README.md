@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/devops/README.md`
 - Строк в роли: 16
-- Проверено файлов: 17
-- Проверено строк: 513
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 168
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249760.md`
-- `ai/memory/deploys/2026-12-31.md`
-- `ai/work/2026-12-22/operations/README.md`
-- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-25/finance/accounting-agent.md`
-- `ai/work/2026-12-26/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-29/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-30/executive/cfo-agent.md`
-- `ai/work/2026-12-31/finance/payments-reconciliation-agent.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/guides/okrs.md`
-- `runtime/tests/test_orchestrator.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-054-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-022-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-119-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-136-S1.md`
+- `ai/agents/customer-success/onboarding-coach-w249755.md`
+- `ai/memory/deploys/2026-12-24.md`
+- `ai/work/2026-12-22/hr/onboarding-agent.md`
+- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/backend-engineer.md`
+- `ai/work/2026-12-26/operations/README.md`
+- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-30/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-31/data/data-scientist-agent.md`
+- `handbook/departments/documentation/metrics.md`
+- `handbook/departments/research/sops.md`
+- `plans/gw-out/647.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-007-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-046-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/647.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: devops/README

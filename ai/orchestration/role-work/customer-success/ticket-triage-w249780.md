@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249780.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 372
+- Проверено файлов: 16
+- Проверено строк: 166
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/memory/alerts/2026-12-31-1304.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-24/ai-engineering/README.md`
-- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-29/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-30/devops/data-restore-agent.md`
-- `ai/work/2026-12-31/engineering/performance-engineer.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/strategy/idea-validation.md`
-- `runtime/companyos/orchestration/planner.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-020-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-085-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-101-S1.md`
+- `ai/agents/ai-engineering/rag-builder-w249734.md`
+- `ai/memory/alerts/2026-12-29-1608.md`
+- `ai/work/2026-12-22/executive/chief-designer-agent.md`
+- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/finance/README.md`
+- `ai/work/2026-12-27/product/README.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249787.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/gw-out/594.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-010-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-012-S1.md`
 
 ## Замечания
 - нет

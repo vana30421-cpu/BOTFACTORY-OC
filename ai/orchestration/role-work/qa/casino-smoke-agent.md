@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 230
+- Проверено строк: 262
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/investor-relations/board-governance-agent.md`
-- `ai/rules/no-secrets-in-repo.md`
-- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-27/engineering/mobile-engineer.md`
-- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-29/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `plans/gw-out/553.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-131-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-107-S1.md`
+- `ai/agents/investor-relations/cap-table-agent.md`
+- `ai/rules/kanopy-vedu-ya.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-28/engineering/refactoring-agent.md`
+- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-30/post-launch/README.md`
+- `ai/work/2026-12-31/product/user-story-agent.md`
+- `handbook/departments/legal/mission.md`
+- `handbook/templates/documents/offer-letter.md`
+- `starter-kits/ai-startup/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-035-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-124-S1.md`
 
 ## Замечания
 - нет

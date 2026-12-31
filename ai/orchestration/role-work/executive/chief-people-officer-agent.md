@@ -2,32 +2,32 @@
 
 - Файл роли: `ai/agents/executive/chief-people-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 401
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 165685
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-28/design/interaction-designer-agent.md`
-- `ai/work/2026-12-29/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-30/legal/ip-patent-agent.md`
-- `ai/work/2026-12-31/post-launch/database-maintenance-agent.md`
-- `handbook/departments/investor-relations/workflows.md`
-- `handbook/templates/documents/okr.md`
-- `starter-kits/consumer-app/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-031-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-066-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-016-S1.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/agents/design/menu-entry-guardian-agent.md`
+- `ai/memory/metrics/2026-12-31.md`
+- `ai/work/2026-12-22/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-24/design/design-system-agent.md`
+- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-26/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-30/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/refactoring-agent.md`
+- `handbook/departments/engineering/vision.md`
+- `handbook/departments/security/roles.md`
+- `plans/kanopy-export.json`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-092-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-028-S1.md`
 
 ## Замечания
-- нет
+- plans/kanopy-export.json: нет перевода строки в конце
+- plans/kanopy-export.json: строка 149: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: executive/chief-people-officer-agent

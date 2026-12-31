@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
 - Проверено файлов: 17
-- Проверено строк: 318
-- Найдено замечаний: 0
+- Проверено строк: 17492
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `ai/work/2026-12-25/customer-success/faq-builder.md`
-- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-30/customer-success/faq-builder.md`
-- `ai/work/2026-12-31/customer-success/support-agent.md`
-- `handbook/departments/devops/vision.md`
-- `handbook/departments/research/standards.md`
-- `plans/gw-out/67.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-028-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-077-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-037-S1.md`
+- `.github/workflows/telegram-live-check.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `ai/work/2026-12-22/customer-success/vip-care.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-26/dev/README.md`
+- `ai/work/2026-12-27/finance/accounting-agent.md`
+- `ai/work/2026-12-28/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-29/sales/deal-desk-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/post-launch/observability.md`
+- `plans/gw-out/532.md`
+- `state/orchestrator/queue.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
-- нет
+- state/orchestrator/queue.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer

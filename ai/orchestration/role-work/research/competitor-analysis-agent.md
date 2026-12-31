@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 16
-- Проверено строк: 239
-- Найдено замечаний: 0
+- Проверено строк: 597
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/seo-agent.md`
-- `ai/rules/real-work-not-ok.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-27/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-28/post-launch/README.md`
-- `ai/work/2026-12-29/security/README.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249731.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/post-launch/rollback.md`
-- `plans/gw-out/568.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-005-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-122-S1.md`
+- `ai/agents/operations/README.md`
+- `ai/rules/proverka-knopok-s-webhook.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-30/product/README.md`
+- `ai/work/2026-12-31/qa/web-parity-live-agent.md`
+- `handbook/departments/marketing/agents.md`
+- `plans/actions-verify-report.json`
+- `starter-kits/developer-tools/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-049-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-138-S1.md`
 
 ## Замечания
-- нет
+- plans/actions-verify-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: research/competitor-analysis-agent

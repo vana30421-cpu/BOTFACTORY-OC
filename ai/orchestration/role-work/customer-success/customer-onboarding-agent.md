@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 17
-- Проверено строк: 212
-- Найдено замечаний: 1
+- Проверено строк: 236
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249809.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/product/product-manager.md`
-- `ai/work/2026-12-25/data/data-governance-agent.md`
-- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-27/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-31/design/interaction-designer-agent.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/sales/roles.md`
-- `plans/gw-out/87.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-052-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-101-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-047-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-061-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249766.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/work/2026-12-22/devops/cron-ops-agent.md`
+- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-27/legal/compliance-agent.md`
+- `ai/work/2026-12-28/qa/health-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder-w249741.md`
+- `handbook/departments/data/metrics.md`
+- `handbook/departments/post-launch/rollback.md`
+- `plans/gw-out/557.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-112-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S1.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
-- plans/gw-out/87.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/customer-onboarding-agent

@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/hardware/mechanical-engineer-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 17
-- Проверено строк: 346
+- Проверено файлов: 16
+- Проверено строк: 515
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/knowledge-base-agent.md`
-- `ai/orchestration/owner-orders-weekly.md`
-- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-24/executive/cmo-agent.md`
-- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-28/engineering/backend-engineer.md`
-- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-31/qa/screen-smoke-agent.md`
-- `handbook/departments/marketing/metrics.md`
-- `plans/from-buffy/global-redesign.md`
-- `starter-kits/fintech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-060-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-012-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-039-S1.md`
-- `tools/feature-log.cjs`
+- `ai/agents/documentation/technical-writer-agent.md`
+- `ai/orchestration/fon-15min.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `ai/work/2026-12-24/engineering/README.md`
+- `ai/work/2026-12-25/operations/self-improvement-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-29/devops/data-restore-agent.md`
+- `ai/work/2026-12-30/executive/README.md`
+- `ai/work/2026-12-31/finance/financial-planning-agent.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/strategy/standards.md`
+- `runtime/companyos/orchestration/reviewer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-012-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-122-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md`
 
 ## Замечания
 - нет

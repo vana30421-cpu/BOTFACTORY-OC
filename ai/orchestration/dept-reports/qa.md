@@ -1,11 +1,11 @@
 # Отчёт департамента qa
 
-- Время (МСК): 2026-12-31 15:47
+- Время (МСК): 2026-12-31 13:04
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 240
-- Проверено строк: 3294
-- Замечаний: 1
+- Проверено строк: 3756
+- Замечаний: 0
 - Артефактов ролей: 15
 
 ## Роли
@@ -20,10 +20,10 @@
 - label-collision-checker-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/qa/label-collision-checker-agent.md`
 - screen-live-verifier-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/qa/screen-live-verifier-agent.md`
 - screen-smoke-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/qa/screen-smoke-agent.md`
-- selfcheck-watcher-agent: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/qa/selfcheck-watcher-agent.md`
+- selfcheck-watcher-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/qa/selfcheck-watcher-agent.md`
 - web-login-qa-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/qa/web-login-qa-agent.md`
 - web-parity-auditor-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/qa/web-parity-auditor-agent.md`
 - web-parity-live-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/qa/web-parity-live-agent.md`
 
 ## Итог цикла
-Департамент qa: отработало ролей 15/15, проверено файлов 240, замечаний 1.
+Департамент qa: отработало ролей 15/15, проверено файлов 240, замечаний 0.

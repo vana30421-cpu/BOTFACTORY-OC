@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/faq-builder-w249768.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 208
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249813.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/engineering/README.md`
-- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-25/data/data-scientist-agent.md`
-- `ai/work/2026-12-26/hardware/README.md`
-- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-30/customer-success/support-agent.md`
-- `ai/work/2026-12-31/design/menu-entry-guardian-agent.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/sales/sops.md`
-- `plans/gw-out/88.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-102-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-048-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-062-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249783.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/post-launch/README.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-26/engineering/cloud-engineer.md`
+- `ai/work/2026-12-27/legal/contract-agent.md`
+- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249803.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder-w249773.md`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/gw-out/558.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S2.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

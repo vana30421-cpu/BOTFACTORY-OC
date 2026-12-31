@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 269
+- Проверено строк: 325
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/engineering/software-architect.md`
-- `ai/work/2026-12-27/post-launch/README.md`
-- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/research/playbooks.md`
-- `plans/gw-out/654.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-020-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-069-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-015-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-029-S1.md`
+- `.github/workflows/self-improve-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-26/design/interaction-designer-agent.md`
+- `ai/work/2026-12-27/executive/cycle-metric.md`
+- `ai/work/2026-12-28/post-launch/README.md`
+- `ai/work/2026-12-29/research/README.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249809.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `plans/gw-out/502.md`
+- `starter-kits/robotics/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
 - нет

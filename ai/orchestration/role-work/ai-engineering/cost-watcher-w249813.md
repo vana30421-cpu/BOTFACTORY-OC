@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249813.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 279
+- Проверено строк: 251
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/button-smoke-15min.yml`
-- `ai/agents/product/metrics-keeper-agent.md`
-- `ai/rules/zadacha-15-minut-i-v-rabote.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-30/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/design/organization.md`
-- `handbook/departments/product/requirements.md`
-- `plans/gw-out/611.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-063-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-044-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-024-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-011-S2.md`
+- `ai/agents/product/mvp-planning-agent.md`
+- `ai/rules/ukladyvatsya-v-srok.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-27/engineering/qa-engineer.md`
+- `ai/work/2026-12-28/legal/compliance-agent.md`
+- `ai/work/2026-12-29/product/earnings-report-worker.md`
+- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/operations/sops.md`
+- `plans/gw-out/100.md`
+- `starter-kits/healthtech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-060-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S1.md`
+- `tasks/active/T-007-casino28-duckydice-batch2.md`
 
 ## Замечания
 - нет

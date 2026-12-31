@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T15:47+03:00",
+ "at": "2026-12-31T13:04+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 4,
+ "found": 5,
  "files_changed": 23,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "executive/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/PROMPT.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "executive/chief-of-staff-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-of-staff-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "executive/chief-people-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/executive/chief-people-officer-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "executive/chief-security-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/chief-security-officer-agent.md"
   },
   {
@@ -140,7 +140,7 @@
    "owner": "executive/cto-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/cto-agent.md"
   },
   {
@@ -172,7 +172,7 @@
    "owner": "executive/release-gate",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/release-gate.md"
   },
   {
@@ -180,7 +180,7 @@
    "owner": "executive/security-text-guard",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/security-text-guard.md"
   },
   {
@@ -188,7 +188,7 @@
    "owner": "executive/stub-hunter",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/stub-hunter.md"
   }
  ]

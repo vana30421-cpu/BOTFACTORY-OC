@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249779.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 195
+- Проверено строк: 314
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249766.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-26/finance/financial-planning-agent.md`
-- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router.md`
-- `ai/work/2026-12-30/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-31/data/data-scientist-agent.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/sales/playbooks.md`
-- `plans/gw-out/80.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-096-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-042-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-056-S1.md`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/gw-out/553.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-108-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S1.md`
+- `tools/memory_guard.py`
 
 ## Замечания
 - нет

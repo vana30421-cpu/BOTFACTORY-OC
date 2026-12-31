@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249792.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 241
+- Проверено строк: 223
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/documentation/README.md`
-- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-28/sales/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/product/tools.md`
-- `plans/gw-out/620.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-001-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-051-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-031-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-016-S2.md`
+- `.github/workflows/cycle-watchdog-15min.yml`
+- `ai/agents/qa/README.md`
+- `ai/rules/webhooks-creator.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/customer-success/support-agent.md`
+- `ai/work/2026-12-27/executive/MAIN-20.md`
+- `ai/work/2026-12-28/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-30/strategy/README.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/operations/workflows.md`
+- `plans/gw-out/106.md`
+- `starter-kits/iot/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-065-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-008-S1.md`
+- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
 
 ## Замечания
 - нет

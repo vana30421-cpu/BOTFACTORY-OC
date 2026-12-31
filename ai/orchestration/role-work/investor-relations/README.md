@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
-- Проверено файлов: 17
-- Проверено строк: 209
+- Проверено файлов: 16
+- Проверено строк: 487
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/company-requisites-agent.md`
-- `ai/orchestration/task-routing.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `ai/work/2026-12-25/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-30/product/earnings-report-worker.md`
-- `ai/work/2026-12-31/research/opportunity-ranking-agent.md`
-- `handbook/departments/marketing/roles.md`
-- `plans/from-buffy/queue-1130.md`
-- `starter-kits/healthtech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-048-S1.md`
-- `tools/legal-links.cjs`
+- `ai/agents/engineering/copy-final-check-agent.md`
+- `ai/orchestration/owner-requirements.md`
+- `ai/work/2026-12-22/strategy/README.md`
+- `ai/work/2026-12-24/engineering/mobile-engineer.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-28/customer-success/support-agent.md`
+- `ai/work/2026-12-29/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-30/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-31/hardware/electrical-engineer-agent.md`
+- `handbook/departments/hardware/review-process.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `runtime/companyos/providers/mock.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-020-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-131-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-065-S1.md`
 
 ## Замечания
 - нет

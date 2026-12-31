@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 222
+- Проверено строк: 268
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/content-marketing-agent.md`
-- `ai/rules/quiet-mode.md`
-- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-28/ops/cost-watch-agent.md`
-- `ai/work/2026-12-29/sales/prospecting-agent.md`
-- `ai/work/2026-12-31/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/post-launch/review-process.md`
-- `plans/gw-out/566.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-120-S1.md`
+- `ai/agents/marketing/growth-marketing-agent.md`
+- `ai/rules/pravila-v-skillah.md`
+- `ai/work/2026-12-23/devops/speed-agent.md`
+- `ai/work/2026-12-24/operations/vendor-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-29/legal/contract-agent.md`
+- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
+- `handbook/departments/legal/workflows.md`
+- `handbook/workflows/sdlc.md`
+- `starter-kits/developer-tools/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-022-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-047-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-136-S1.md`
 
 ## Замечания
 - нет

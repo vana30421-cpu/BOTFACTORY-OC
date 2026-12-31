@@ -201,9 +201,3 @@
 {"at": "2026-12-31T10:05+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 240, "lines_checked": 3490, "found": 1}
 {"at": "2026-12-31T12:02+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 240, "lines_checked": 3202, "found": 2}
 {"at": "2026-12-31T13:04+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 240, "lines_checked": 3103, "found": 1}
-{"at": "2026-12-31T13:33+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 240, "lines_checked": 3183, "found": 1}
-{"at": "2026-12-31T13:54+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 240, "lines_checked": 170272, "found": 4}
-{"at": "2026-12-31T14:33+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 255, "lines_checked": 7698, "found": 1}
-{"at": "2026-12-31T14:42+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 255, "lines_checked": 6969, "found": 1}
-{"at": "2026-12-31T15:05+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 255, "lines_checked": 6045, "found": 0}
-{"at": "2026-12-31T15:47+03:00", "department": "devops", "roles": 15, "roles_ok": 15, "ok": true, "files_checked": 255, "lines_checked": 6938, "found": 2}

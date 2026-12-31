@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 16
-- Проверено строк: 367
+- Проверено строк: 284
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/management-reporting-system.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-28/legal/ip-patent-agent.md`
-- `ai/work/2026-12-29/qa/health-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249813.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `plans/gw-out/549.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-126-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-102-S1.md`
+- `ai/agents/hr/performance-growth-agent.md`
+- `ai/rules/github-actions-operations.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-28/engineering/frontend-engineer.md`
+- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-31/product/feature-prioritization-agent.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/templates/documents/board-update.md`
+- `scripts/velocity_check.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-030-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-119-S1.md`
 
 ## Замечания
 - нет

@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/nps-runner-w249741.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 204
+- Проверено строк: 327
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249822.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/security/automation.md`
-- `plans/gw-out/99.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-061-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-111-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-056-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-070-S1.md`
+- `ai/agents/ai-engineering/data-labeler-w249745.md`
+- `ai/audits/2026-12-18-night-batch8.md`
+- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-26/engineering/qa-engineer.md`
+- `ai/work/2026-12-27/marketing/seo-agent.md`
+- `ai/work/2026-12-28/research/README.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249792.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249820.md`
+- `handbook/departments/data/sops.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `plans/gw-out/566.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-020-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-122-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S1.md`
+- `tools/tg_live_check.py`
 
 ## Замечания
 - нет

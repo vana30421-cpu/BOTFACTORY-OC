@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 17
-- Проверено строк: 169
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 166
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/deploys/2026-12-21.md`
-- `ai/work/2026-12-22/legal/README.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-25/executive/cpo-agent.md`
-- `ai/work/2026-12-26/qa/README.md`
-- `ai/work/2026-12-28/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-29/design/README.md`
-- `ai/work/2026-12-30/engineering/performance-engineer.md`
-- `ai/work/2026-12-31/executive/decision-office.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `runtime/tests/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-044-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-109-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-125-S1.md`
+- `ai/agents/customer-success/faq-builder-w249768.md`
+- `ai/memory/decision-memory.md`
+- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-23/strategy/fundraising-agent.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `ai/work/2026-12-26/legal/README.md`
+- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249745.md`
+- `handbook/departments/devops/tools.md`
+- `handbook/departments/research/mission.md`
+- `plans/gw-out/627.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-065-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-036-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/627.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: design/miniapp-creator-agent

@@ -1,33 +1,33 @@
 # Роль: ai-engineering/safety-tester-w249729
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
-- Строк в роли: 9
+- Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 348
-- Найдено замечаний: 0
+- Проверено строк: 332
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-26/executive/coo-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249805.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/sales/README.md`
-- `plans/gw-out/679.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-034-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-083-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-043-S1.md`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/design/README.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/growth/README.md`
+- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-29/security/security-architect-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/540.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S2.md`
+- `tools/errors-watch.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/540.md: строка 15: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249729

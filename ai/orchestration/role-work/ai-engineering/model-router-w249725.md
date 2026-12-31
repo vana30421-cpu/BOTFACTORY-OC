@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 274
+- Проверено строк: 197
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-audit.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-26/engineering/mobile-engineer.md`
-- `ai/work/2026-12-27/operations/self-improvement-agent.md`
-- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249803.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/research/ideation.md`
-- `plans/gw-out/639.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-014-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-063-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-009-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-023-S1.md`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-26/data/data-governance-agent.md`
+- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-28/operations/self-improvement-agent.md`
+- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/gw-out/495.md`
+- `starter-kits/research-lab/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S2.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет
