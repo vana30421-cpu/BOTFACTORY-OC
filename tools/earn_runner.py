@@ -170,12 +170,15 @@ async def run_providers(client, limit=25):
                 provs.append(t.split(' · ')[0].strip())
     total = 0; rep = []
     for pv in provs:
+        if total >= limit: break
         n, m = await take_one_from_provider(c, e, m, pv, rep, limit=max(1, limit - total))
         total += n
-        if total >= limit: break
-        mm = await press(c, e, m, 'Заработок') or m
-        mm = await press(c, e, mm, 'Подписки')
+        # всегда заново открываем меню подписок: после «Пропустить»/«Назад» сообщение может потеряться
+        m = (await c.get_messages(e, limit=1))[0]
+        mm = await press(c, e, m, 'Заработок')
         if mm: m = mm
+        mm2 = await press(c, e, m, 'Подписки')
+        if mm2: m = mm2
     return total, rep
 
 
