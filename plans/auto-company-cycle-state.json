@@ -1,17 +1,33 @@
 {
- "cycle": 25,
+ "cycle": 26,
  "mode": "execution",
- "updated": "2027-01-01T00:03:52+03:00",
+ "updated": "2027-01-01T00:05:10+03:00",
  "dry_run": false,
- "consecutive_errors": 1,
- "stopped": false,
- "status": "ERROR",
- "written_next_action": "Повтор после ошибки: NameError: name 'is_meaningful_code_change' is not defined",
- "last_next_action": "Повтор после ошибки: NameError: name 'is_meaningful_code_change' is not defined",
- "last_error": "NameError: name 'is_meaningful_code_change' is not defined",
+ "source": "kanopy_cli",
+ "task_ids": [
+  "1125",
+  "1126"
+ ],
+ "roles": {
+  "1125": [
+   "product-norman",
+   "cfo-campbell",
+   "interaction-cooper",
+   "qa-bach"
+  ],
+  "1126": [
+   "cfo-campbell",
+   "qa-bach",
+   "critic-munger",
+   "product-norman"
+  ]
+ },
+ "progress": {
+  "cycle": 26,
+  "done": 2,
+  "errors": []
+ },
  "recent_task_ids": [
-  "1101",
-  "1102",
   "1103",
   "1104",
   "1105",
@@ -29,6 +45,15 @@
   "1121",
   "1122",
   "1123",
-  "1124"
- ]
+  "1124",
+  "1125",
+  "1126"
+ ],
+ "consecutive_errors": 0,
+ "stopped": false,
+ "same_next_action_streak": 0,
+ "written_next_action": "Цикл 27: реальный результат по задаче #1125 «Цикл 25: Заработок: проверить кнопку «Проверить» и подсчёт подписок»",
+ "last_next_action": "Цикл 27: реальный результат по задаче #1125 «Цикл 25: Заработок: проверить кнопку «Проверить» и подсчёт подписок»",
+ "status": "OK",
+ "seconds": 39.3
 }

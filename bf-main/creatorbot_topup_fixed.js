@@ -6448,7 +6448,7 @@ function renderEarnSubs(){
   else {
     html += '<div class="list" style="margin-top:12px">' + items.map(function(t){
       const _st = String(t.status || 'active');
-      const _btn = (_st !== 'active') ? '<button class="btn success" data-action="checkearn" data-id="'+esc(t.id || '')+'">✅ Проверить</button>' : '<button class="btn primary" data-action="take" data-id="'+esc(t.id || '')+'">Взять</button>';
+      const _btn = (_st !== 'active') ? '<button class="btn success" data-action="checkearn" data-id="'+esc(t.id || '')+'">✅ Проверить</button>' : '<button class="btn primary" data-action="take" data-id="'+esc(t.id || '')+'">Взять.</button>';
       return '<div class="item"><h3>'+esc(t.title || t.taskTitle || 'Задание')+'</h3><div class="meta"><span class="pill">Провайдер <b>'+esc(t.provider || 'провайдер не подключён')+'</b></span><span class="pill">Награда <b>'+esc(fmtEarnMinor(t.reward))+'</b></span></div><div class="row">'+_btn+'<button class="btn ghost" data-action="continue" data-id="'+esc(t.id || '')+'">Продолжить</button></div></div>';
     }).join('') + '</div>';
   }
@@ -6585,7 +6585,7 @@ function renderEarnCatalog(){
   } else {
     html += '<div class="list" style="margin-top:12px">' + tasks.map(function(t){
       const _st = String(t.status || 'active');
-      const _btn = (_st !== 'active') ? '<button class="btn success" data-action="checkearn" data-id="'+esc(t.id || t.task_id || '')+'">✅ Проверить</button>' : '<button class="btn primary" data-action="take" data-id="'+esc(t.id || t.task_id || '')+'">Взять</button>';
+      const _btn = (_st !== 'active') ? '<button class="btn success" data-action="checkearn" data-id="'+esc(t.id || t.task_id || '')+'">✅ Проверить</button>' : '<button class="btn primary" data-action="take" data-id="'+esc(t.id || t.task_id || '')+'">Взять.</button>';
       return '<div class="item"><div class="kv"><span>Тип</span><span>'+esc(catLabels[t.category] || t.category || t.type || '—')+'</span></div>' +
         '<div class="kv"><span>Провайдер</span><span>'+esc(t.provider || 'провайдер не подключён')+'</span></div>' +
         '<div class="kv"><span>Награда</span><span>'+esc(fmtEarnMinor(t.reward_minor || t.reward))+'</span></div>' +
@@ -10059,7 +10059,7 @@ const update = await request.json().catch(() => null);
                                 return new Response("OK");
                             }
                             // Boostly message gate is disabled: /start and all messages go straight to handleCreatorBot.
-                            // The forced subscription screen ("...") blocked the main menu.
+                            // The forced subscription screen ("Доступ откроется после подписки...") blocked the main menu.
                             // boostly_op_check callback above stays for manual checks.
                         }
 
@@ -73379,5 +73379,3 @@ function validateCasinoConfigValue(param, raw) {
   }
   return { ok: true, value: text };
 }
-
-/* auto-company cycle 22: проверка Цикл 20: Подписки: отчёт и каталог — проверка кнопок */
