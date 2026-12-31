@@ -40,4 +40,8 @@ jobs:
           git config user.name "BotFACTORY actions verify"
           git add plans/actions-verify-report.json plans/live-buttons-report.json || true
           git diff --cached --quiet || git commit -m "Auto-verify $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push || true
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "push failed"; exit 1
