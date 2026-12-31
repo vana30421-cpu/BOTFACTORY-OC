@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 172
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/README.md`
-- `ai/audits/2026-12-18-day-adapters.md`
-- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `ai/work/2026-12-28/operations/batch-composer-agent.md`
-- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-30/security/README.md`
-- `handbook/departments/ai-engineering/agents.md`
-- `handbook/departments/operations/mission.md`
-- `plans/from-buffy/pending-testbot-version.md`
-- `starter-kits/embedded/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-035-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-054-S1.md`
+- `ai/agents/ai-engineering/ai-architect-agent.md`
+- `ai/audits/2026-12-18-day-hold-reminder.md`
+- `ai/work/2026-12-22/design/ux-research-agent.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/devops/README.md`
+- `ai/work/2026-12-27/finance/README.md`
+- `ai/work/2026-12-28/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `plans/gw-out/31.md`
+- `starter-kits/iot/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-059-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S2.md`
 
 ## Замечания
 - нет

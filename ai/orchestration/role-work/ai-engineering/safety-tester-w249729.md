@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
 - Проверено файлов: 16
-- Проверено строк: 708
+- Проверено строк: 248
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `CONTRIBUTING.md`
 - `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/data/README.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/security/security-architect-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care.md`
-- `ai/work/2026-12-27/executive/MAIN-20.md`
-- `ai/work/2026-12-28/legal/README.md`
-- `ai/work/2026-12-29/post-launch/regression-agent.md`
-- `ai/work/2026-12-30/qa/web-parity-auditor-agent.md`
-- `docs/company-hierarchy.md`
-- `handbook/departments/marketing/templates/README.md`
-- `plans/from-buffy/creator-improvements.md`
-- `starter-kits/drone/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-023-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-042-S1.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/investor-relations/README.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/design/accessibility-agent.md`
+- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-28/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-29/product/user-story-agent.md`
+- `ai/work/2026-12-30/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/operations/review-process.md`
+- `plans/from-buffy/sura-offline-db.md`
+- `starter-kits/fintech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-046-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-067-S1.md`
 
 ## Замечания
 - нет

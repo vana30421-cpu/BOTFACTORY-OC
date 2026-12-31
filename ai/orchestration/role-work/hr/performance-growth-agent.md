@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/hr/performance-growth-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 276
-- Найдено замечаний: 0
+- Проверено строк: 309
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/casino-text-guard-agent.md`
-- `ai/orchestration/goal-keeper.md`
-- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/research/market-research-agent.md`
-- `ai/work/2026-12-28/ai-engineering/rag-builder-w249773.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-30/design/ux-research-agent.md`
-- `ai/work/2026-12-31/engineering/api-architect.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/sales/psychology.md`
-- `plans/gw-out/677.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-017-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-050-S1.md`
-- `tools/speed-log.cjs`
+- `ai/orchestration/knowledge-manager.md`
+- `ai/work/2026-12-22/sales/account-executive-agent.md`
+- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-29/data/d1-reads-reducer.md`
+- `ai/work/2026-12-30/devops/site-reliability-agent.md`
+- `ai/work/2026-12-31/engineering/webhook-integrations-agent.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/security/organization.md`
+- `plans/gw-out/90.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-040-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-075-S1.md`
+- `tools/marketing-daily.cjs`
 
 ## Замечания
-- нет
+- tools/marketing-daily.cjs: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: hr/performance-growth-agent

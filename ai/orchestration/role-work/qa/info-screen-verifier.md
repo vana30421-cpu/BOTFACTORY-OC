@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/qa/info-screen-verifier.md`
 - Строк в роли: 8
 - Проверено файлов: 15
-- Проверено строк: 301
+- Проверено строк: 385
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/compliance-agent.md`
-- `ai/rules/kanopy-vedu-ya.md`
-- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-24/hr/performance-growth-agent.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-29/executive/MAIN-20.md`
-- `ai/work/2026-12-30/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-31/legal/privacy-terms-agent.md`
-- `handbook/departments/hr/checklists/hiring-checklist.md`
-- `handbook/governance/failure-handling.md`
-- `runtime/companyos/providers/anthropic.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-013-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-117-S1.md`
+- `ai/rules/keepalive.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-28/devops/speed-agent.md`
+- `ai/work/2026-12-29/executive/cpo-agent.md`
+- `ai/work/2026-12-30/hr/recruiting-agent.md`
+- `ai/work/2026-12-31/ops/README.md`
+- `handbook/departments/hr/vision.md`
+- `handbook/playbooks/launching-a-product.md`
+- `runtime/tests/test_decomposer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-036-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S1.md`
 
 ## Замечания
 - нет

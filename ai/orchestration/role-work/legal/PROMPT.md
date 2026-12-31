@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 247
+- Проверено строк: 278
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
-- `ai/orchestration/owner-requirements.md`
-- `ai/work/2026-12-22/security/README.md`
-- `ai/work/2026-12-24/documentation/README.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-28/customer-success/README.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-30/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-31/engineering/frontend-engineer.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/sales/tools.md`
-- `plans/gw-out/70.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-057-S1.md`
-- `tools/velocity.cjs`
+- `ai/orchestration/planner.md`
+- `ai/work/2026-12-22/security/security-architect-agent.md`
+- `ai/work/2026-12-24/engineering/api-architect.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-26/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-29/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-30/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-31/executive/chief-legal-officer-agent.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/security/standards.md`
+- `plans/gw-out/99.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-082-S1.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

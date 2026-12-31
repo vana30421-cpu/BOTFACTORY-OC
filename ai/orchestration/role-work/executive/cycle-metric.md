@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/executive/cycle-metric.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 238
-- Найдено замечаний: 1
+- Проверено строк: 271
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/project-memory.md`
-- `ai/work/2026-12-22/product/customer-journey-agent.md`
-- `ai/work/2026-12-24/customer-success/vip-care.md`
-- `ai/work/2026-12-25/executive/legal-links.md`
-- `ai/work/2026-12-26/product/README.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249787.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-31/design/rich-ui-auditor-agent.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/research/research-ethics.md`
-- `plans/gw-out/627.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-059-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-023-S1.md`
-- `tools/cycle-proof.cjs`
+- `ai/memory/project-registry.json`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `ai/work/2026-12-24/data/data-scientist-agent.md`
+- `ai/work/2026-12-25/finance/financial-planning-agent.md`
+- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-30/data/data-governance-agent.md`
+- `ai/work/2026-12-31/devops/release-engineer-agent.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/sales/examples/objection-handling-example.md`
+- `plans/gw-out/67.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-014-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-049-S1.md`
+- `tools/check-earn-screens.cjs`
 
 ## Замечания
-- plans/gw-out/627.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: executive/cycle-metric

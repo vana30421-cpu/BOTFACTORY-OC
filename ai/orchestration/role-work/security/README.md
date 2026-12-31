@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/security/README.md`
 - Строк в роли: 16
 - Проверено файлов: 15
-- Проверено строк: 330
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/cost-watch-agent.md`
-- `ai/rules/real-work-not-ok.md`
-- `ai/work/2026-12-23/documentation/README.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-29/executive/stub-hunter.md`
-- `ai/work/2026-12-30/legal/compliance-agent.md`
-- `ai/work/2026-12-31/post-launch/casino-live-check-agent.md`
-- `handbook/departments/investor-relations/automation.md`
-- `handbook/playbooks/running-a-sprint.md`
-- `runtime/tests/test_decomposer.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-034-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-139-S1.md`
+- `ai/rules/render-deploy.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/data/data-governance-agent.md`
+- `ai/work/2026-12-28/engineering/software-architect.md`
+- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-30/operations/self-improvement-agent.md`
+- `ai/work/2026-12-31/product/earnings-report-worker.md`
+- `handbook/departments/investor-relations/vision.md`
+- `handbook/templates/department-template/roles.md`
+- `scripts/cycle_watchdog.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-057-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S1.md`
 
 ## Замечания
 - нет

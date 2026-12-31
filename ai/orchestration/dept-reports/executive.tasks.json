@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T06:06+03:00",
+ "at": "2026-12-31T10:05+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 4,
+ "found": 2,
  "files_changed": 23,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "executive/ai-cofounder-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/ai-cofounder-agent.md"
   },
   {
@@ -148,7 +148,7 @@
    "owner": "executive/cycle-metric",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/cycle-metric.md"
   },
   {

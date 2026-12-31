@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/qa/screen-smoke-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 15
-- Проверено строк: 369
+- Проверено строк: 353
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/master-directive-autonomous-ai-corporation.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-29/executive/cfo-agent.md`
-- `ai/work/2026-12-30/growth/README.md`
-- `ai/work/2026-12-31/marketing/content-marketing-agent.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/governance/quality-gates.md`
-- `runtime/companyos/purposes.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-016-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
+- `ai/rules/ne-dublirovat-zadaniya.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-24/legal/contract-agent.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-28/documentation/README.md`
+- `ai/work/2026-12-29/executive/cycle-metric.md`
+- `ai/work/2026-12-30/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-31/post-launch/README.md`
+- `handbook/departments/investor-relations/agents.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `runtime/tests/test_memory.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-039-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S2.md`
 
 ## Замечания
 - нет

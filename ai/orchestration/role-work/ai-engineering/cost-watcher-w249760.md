@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 238
+- Проверено строк: 233
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
 - `ai/agents/product/README.md`
-- `ai/rules/subscriptions-every-cycle.md`
-- `ai/work/2026-12-23/engineering/software-architect.md`
-- `ai/work/2026-12-24/post-launch/regression-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-28/executive/chief-designer-agent.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/ops/README.md`
-- `ai/work/2026-12-31/product/mvp-planning-agent.md`
-- `handbook/departments/investor-relations/workflows.md`
-- `handbook/templates/department-template/review-process.md`
-- `scripts/check-links.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-052-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-010-S1.md`
+- `ai/rules/task-priority-order.md`
+- `ai/work/2026-12-23/executive/README.md`
+- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/executive/cycle-metric.md`
+- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
+- `handbook/departments/legal/standards.md`
+- `handbook/templates/documents/qbr.md`
+- `starter-kits/ai-startup/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-006-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
 
 ## Замечания
 - нет

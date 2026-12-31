@@ -9,21 +9,21 @@
 
 ## Проверенные файлы
 - `ai/agents/engineering/refactoring-agent.md`
-- `ai/orchestration/reviewer.md`
-- `ai/work/2026-12-22/security/security-architect-agent.md`
-- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-25/marketing/seo-agent.md`
-- `ai/work/2026-12-26/security/penetration-testing-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-29/customer-success/vip-care.md`
-- `ai/work/2026-12-30/devops/kanopy-export-guard.md`
-- `ai/work/2026-12-31/engineering/qa-buttons-agent.md`
-- `handbook/departments/engineering/roles.md`
-- `handbook/departments/security/README.md`
-- `plans/gw-out/74.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-027-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-060-S1.md`
-- `tools/widget-wm-check.cjs`
+- `ai/orchestration/runtime.md`
+- `ai/work/2026-12-22/strategy/README.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/operations/self-improvement-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-29/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-30/engineering/backend-engineer.md`
+- `ai/work/2026-12-31/executive/chief-scientist-agent.md`
+- `handbook/departments/finance/examples/runway-model-example.md`
+- `handbook/departments/security/vision.md`
+- `plans/offers-g1-g2-draft.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-050-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
 - нет

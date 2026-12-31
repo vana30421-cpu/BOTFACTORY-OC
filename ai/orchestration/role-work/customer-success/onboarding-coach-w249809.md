@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249809.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 181
+- Проверено строк: 203
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer.md`
-- `ai/audits/README.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-26/documentation/README.md`
-- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-28/post-launch/regression-agent.md`
-- `ai/work/2026-12-29/sales/README.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
-- `handbook/departments/ai-engineering/tools.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `plans/gw-out/32.md`
-- `starter-kits/iot/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-075-S1.md`
+- `ai/agents/ai-engineering/eval-runner-w249768.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-26/engineering/cloud-engineer.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-29/strategy/fundraising-agent.md`
+- `ai/work/2026-12-31/ai-engineering/ml-engineer-agent.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `plans/gw-out/532.md`
+- `starter-kits/saas/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S1.md`
 
 ## Замечания
 - нет

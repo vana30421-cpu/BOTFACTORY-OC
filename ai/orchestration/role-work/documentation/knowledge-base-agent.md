@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 136
-- Найдено замечаний: 1
+- Проверено строк: 302
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249740.md`
-- `ai/memory/growth/2026-12-20-2255.md`
-- `ai/work/2026-12-22/legal/README.md`
-- `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-27/qa/health-verifier-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-30/customer-success/README.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249795.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/product/examples/README.md`
-- `plans/gw-out/579.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-024-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-123-S1.md`
-- `tasks/active/AUTO-sales.md`
+- `ai/agents/customer-success/renewal-hunter-w249818.md`
+- `ai/memory/growth/2026-12-20.md`
+- `ai/work/2026-12-22/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-25/engineering/cloud-engineer.md`
+- `ai/work/2026-12-26/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249780.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/product/workflows.md`
+- `plans/gw-out/605.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-045-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-009-S1.md`
+- `tasks/active/AUTO-investor-relations.md`
 
 ## Замечания
-- plans/gw-out/579.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: documentation/knowledge-base-agent

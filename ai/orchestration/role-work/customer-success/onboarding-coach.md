@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach.md`
 - Строк в роли: 9
 - Проверено файлов: 16
-- Проверено строк: 208
-- Найдено замечаний: 0
+- Проверено строк: 196
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/eval-runner-w249816.md`
-- `ai/marketing/2026-12-22.md`
-- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-29/sales/deal-desk-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249813.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `plans/gw-out/35.md`
-- `starter-kits/iot/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-058-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md`
+- `ai/agents/ai-engineering/eval-runner.md`
+- `ai/marketing/2026-12-23.md`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-26/engineering/database-engineer.md`
+- `ai/work/2026-12-27/legal/README.md`
+- `ai/work/2026-12-28/qa/README.md`
+- `ai/work/2026-12-30/ai-engineering/README.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/534.md`
+- `starter-kits/saas/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-083-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/534.md: строка 14: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/onboarding-coach

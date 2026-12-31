@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
 - Проверено файлов: 15
-- Проверено строк: 306
+- Проверено строк: 578
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-24/executive/release-gate.md`
-- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-29/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-30/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-31/growth/earnings-tasks-hunter.md`
-- `handbook/departments/hardware/dashboards.md`
-- `handbook/departments/strategy/pitching.md`
-- `runtime/companyos/memory/scratch.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-063-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-096-S1.md`
+- `ai/rules/department-orchestrator.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/qa/health-verifier-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-28/design/interaction-designer-agent.md`
+- `ai/work/2026-12-29/engineering/performance-engineer.md`
+- `ai/work/2026-12-30/executive/stub-hunter.md`
+- `ai/work/2026-12-31/investor-relations/investor-reporting-agent.md`
+- `handbook/departments/hr/README.md`
+- `handbook/governance/earn-sprint-2026-12-18.md`
+- `runtime/companyos/providers/mock.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-016-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-122-S1.md`
 
 ## Замечания
 - нет

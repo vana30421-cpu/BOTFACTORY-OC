@@ -345,3 +345,5 @@
 - +31.12 01:41 наняты: ai-engineering/eval-runner-w249816, customer-success/faq-builder-w249816; улучшены: prompt-optimizer-w249749, ticket-triage.
 
 - +31.12 06:06 наняты: ai-engineering/safety-tester-w249818, customer-success/renewal-hunter-w249818; улучшены: cost-watcher-w249813, feedback-digester-w249743.
+
+- +31.12 10:05 наняты: ai-engineering/safety-tester-w249820, customer-success/renewal-hunter-w249820; улучшены: rag-builder-w249773, ticket-triage-w249787.

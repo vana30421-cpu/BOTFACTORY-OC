@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/executive/security-text-guard.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 212
+- Проверено строк: 282
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/button-smoke-agent.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/data/data-governance-agent.md`
-- `ai/work/2026-12-25/finance/README.md`
-- `ai/work/2026-12-26/product/earnings-report-worker.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-29/customer-success/feedback-digester-w249799.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249805.md`
-- `ai/work/2026-12-31/dev/README.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/research/sops.md`
-- `plans/gw-out/632.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-063-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-027-S1.md`
-- `tools/deploy-staging.sh`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/product/product-manager.md`
+- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-25/growth/README.md`
+- `ai/work/2026-12-26/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249803.md`
+- `ai/work/2026-12-30/design/design-system-agent.md`
+- `ai/work/2026-12-31/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/engineering/decision-frameworks.md`
+- `handbook/departments/sales/organization.md`
+- `plans/gw-out/675.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-018-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-053-S1.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

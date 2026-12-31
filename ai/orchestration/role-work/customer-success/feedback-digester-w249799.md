@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249799.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 185
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249783.md`
-- `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `ai/work/2026-12-22/devops/README.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-27/executive/release-gate.md`
-- `ai/work/2026-12-28/ops/README.md`
-- `ai/work/2026-12-29/qa/health-verifier-agent.md`
-- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/operations/sops.md`
-- `plans/from-buffy/sura-offline-db.md`
-- `starter-kits/fintech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-042-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-061-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249787.md`
+- `ai/audits/2026-12-18-night-batch2.md`
+- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-23/operations/self-improvement-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/growth/README.md`
+- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-29/sales/README.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249813.md`
+- `handbook/departments/ai-engineering/workflows.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `plans/gw-out/494.md`
+- `starter-kits/marketplace/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md`
 
 ## Замечания
 - нет

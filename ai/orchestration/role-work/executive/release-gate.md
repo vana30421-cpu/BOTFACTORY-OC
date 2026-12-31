@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 939
+- Проверено строк: 261
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/product/earnings-report-worker.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/executive/stub-hunter.md`
-- `ai/work/2026-12-26/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-29/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-31/design/widget-watermark-qa-agent.md`
-- `handbook/departments/documentation/quality-gates.md`
-- `handbook/departments/research/roles.md`
-- `plans/gw-out/630.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-062-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-026-S1.md`
-- `tools/department_orchestrator.py`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/product/mvp-planning-agent.md`
+- `ai/work/2026-12-24/design/design-system-agent.md`
+- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249795.md`
+- `ai/work/2026-12-30/design/accessibility-agent.md`
+- `ai/work/2026-12-31/devops/speed-agent.md`
+- `handbook/departments/engineering/database-standards.md`
+- `handbook/departments/sales/mission.md`
+- `plans/gw-out/674.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-017-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
+- `tools/check-provider-sync.cjs`
 
 ## Замечания
-- tools/department_orchestrator.py: строка 324: пометка-заглушка todo
+- plans/gw-out/674.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: executive/release-gate

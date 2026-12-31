@@ -3,32 +3,30 @@
 - Файл роли: `ai/agents/finance/invoice-expiry-watchdog-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 16
-- Проверено строк: 839
-- Найдено замечаний: 3
+- Проверено строк: 265
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/platform-engineer-agent.md`
-- `ai/memory/store.json`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/design/interaction-designer-agent.md`
-- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-26/product/user-story-agent.md`
-- `ai/work/2026-12-28/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-30/customer-success/vip-care.md`
-- `ai/work/2026-12-31/devops/cron-ops-agent.md`
-- `handbook/departments/documentation/vision.md`
-- `handbook/departments/research/workflows.md`
-- `plans/gw-out/647.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-069-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-034-S1.md`
-- `tools/gw-runner.py`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/design/ux-research-agent.md`
+- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-30/design/ui-designer-agent.md`
+- `ai/work/2026-12-31/engineering/README.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/sales/roles.md`
+- `plans/gw-out/683.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-059-S1.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
-- ai/memory/store.json: нет перевода строки в конце
-- plans/gw-out/647.md: строка 7: хвостовые пробелы
-- tools/gw-runner.py: строка 2: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: finance/invoice-expiry-watchdog-agent

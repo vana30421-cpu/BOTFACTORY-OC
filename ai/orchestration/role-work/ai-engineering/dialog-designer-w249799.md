@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249799.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 297
+- Проверено строк: 217
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/docs-check.yml`
 - `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/rules/wake-turn-limity.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-27/devops/release-gate-agent.md`
-- `ai/work/2026-12-28/executive/security-text-guard.md`
-- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
-- `handbook/departments/legal/roles.md`
-- `handbook/templates/documents/offer-letter.md`
-- `scripts/speed_audit.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-068-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-020-S1.md`
+- `ai/rules/webhooks-creator.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/engineering/README.md`
+- `ai/work/2026-12-28/hardware/README.md`
+- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-31/security/penetration-testing-agent.md`
+- `handbook/departments/marketing/playbooks.md`
+- `plans/from-buffy/autonomous-queue.md`
+- `starter-kits/developer-tools/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-021-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-042-S1.md`
 
 ## Замечания
 - нет

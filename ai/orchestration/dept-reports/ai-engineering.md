@@ -1,12 +1,12 @@
 # Отчёт департамента ai-engineering
 
-- Время (МСК): 2026-12-31 06:06
-- Роль-файлов: 51
-- Ролей OK: 51/51
-- Проверено файлов: 816
-- Проверено строк: 17278
-- Замечаний: 7
-- Артефактов ролей: 51
+- Время (МСК): 2026-12-31 10:05
+- Роль-файлов: 52
+- Ролей OK: 52/52
+- Проверено файлов: 832
+- Проверено строк: 15389
+- Замечаний: 4
+- Артефактов ролей: 52
 
 ## Роли
 - PROMPT: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/PROMPT.md`
@@ -14,19 +14,19 @@
 - ai-architect-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ai-architect-agent.md`
 - ai-evaluation-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/ai-evaluation-agent.md`
 - cost-watcher-w249755: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249755.md`
-- cost-watcher-w249757: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249757.md`
+- cost-watcher-w249757: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249757.md`
 - cost-watcher-w249760: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249760.md`
 - cost-watcher-w249766: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249766.md`
 - cost-watcher-w249783: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249783.md`
 - cost-watcher-w249787: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249787.md`
 - cost-watcher-w249795: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249795.md`
 - cost-watcher-w249803: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249803.md`
-- cost-watcher-w249809: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249809.md`
+- cost-watcher-w249809: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249809.md`
 - cost-watcher-w249813: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher-w249813.md`
 - cost-watcher: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/cost-watcher.md`
-- data-labeler-w249745: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249745.md`
-- data-labeler-w249752: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249752.md`
-- data-labeler-w249776: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249776.md`
+- data-labeler-w249745: OK, файлов 16, замечаний 2 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249745.md`
+- data-labeler-w249752: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249752.md`
+- data-labeler-w249776: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249776.md`
 - data-labeler-w249792: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/data-labeler-w249792.md`
 - data-labeler: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/data-labeler.md`
 - dialog-designer-w249743: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/dialog-designer-w249743.md`
@@ -43,8 +43,8 @@
 - model-router-w249780: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249780.md`
 - model-router-w249787: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249787.md`
 - model-router-w249805: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router-w249805.md`
-- model-router: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/ai-engineering/model-router.md`
-- prompt-optimizer-w249721: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md`
+- model-router: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/model-router.md`
+- prompt-optimizer-w249721: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md`
 - prompt-optimizer-w249722: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md`
 - prompt-optimizer-w249749: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249749.md`
 - prompt-optimizer-w249764: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249764.md`
@@ -59,7 +59,8 @@
 - safety-tester-w249737: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249737.md`
 - safety-tester-w249740: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249740.md`
 - safety-tester-w249818: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249818.md`
+- safety-tester-w249820: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester-w249820.md`
 - safety-tester: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/ai-engineering/safety-tester.md`
 
 ## Итог цикла
-Департамент ai-engineering: отработало ролей 51/51, проверено файлов 816, замечаний 7.
+Департамент ai-engineering: отработало ролей 52/52, проверено файлов 832, замечаний 4.

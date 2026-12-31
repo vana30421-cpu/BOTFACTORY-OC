@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 16
-- Проверено строк: 391
+- Проверено строк: 217
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `ai/work/2026-12-27/design/design-system-agent.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-30/operations/process-optimization-agent.md`
-- `ai/work/2026-12-31/product/daily-metrics-reporter-agent.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/templates/department-template/mission.md`
-- `scripts/ai_hr_cycle.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-047-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-006-S2.md`
+- `ai/rules/speed-x1-5-cloud.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `ai/work/2026-12-28/executive/cmo-agent.md`
+- `ai/work/2026-12-29/legal/compliance-agent.md`
+- `ai/work/2026-12-30/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-31/qa/info-screen-verifier.md`
+- `handbook/departments/legal/principles.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `scripts/velocity_check.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-001-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-023-S1.md`
 
 ## Замечания
 - нет

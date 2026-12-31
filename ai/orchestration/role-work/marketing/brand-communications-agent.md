@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/marketing/brand-communications-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 496
+- Проверено файлов: 16
+- Проверено строк: 379
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/PROMPT.md`
-- `ai/orchestration/workers-roster.md`
-- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-24/engineering/cloud-engineer.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-28/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-29/data/data-governance-agent.md`
-- `ai/work/2026-12-30/devops/site-reliability-agent.md`
-- `ai/work/2026-12-31/engineering/webhook-integrations-agent.md`
-- `handbook/departments/engineering/templates/README.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `plans/gw-out/82.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-032-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-065-S1.md`
+- `ai/rules/README.md`
+- `ai/work/2026-12-23/README.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-29/dev/README.md`
+- `ai/work/2026-12-30/engineering/database-engineer.md`
+- `ai/work/2026-12-31/executive/cro-agent.md`
+- `handbook/departments/finance/principles.md`
+- `handbook/departments/strategy/business-model.md`
+- `runtime/companyos/__init__.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-055-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-090-S1.md`
+- `tools/tg_web_check.cjs`
 
 ## Замечания
 - нет

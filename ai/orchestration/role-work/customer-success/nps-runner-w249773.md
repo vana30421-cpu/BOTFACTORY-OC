@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/nps-runner-w249773.md`
 - Строк в роли: 8
 - Проверено файлов: 16
-- Проверено строк: 259
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249809.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/operations/self-improvement-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/finance/accounting-agent.md`
-- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-29/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-31/ai-engineering/README.md`
-- `handbook/departments/ai-engineering/organization.md`
-- `handbook/departments/operations/vision.md`
-- `plans/full-bot-audit.md`
-- `starter-kits/gaming/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-046-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-065-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249813.md`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-23/ops/cost-watch-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-29/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `plans/gw-out/498.md`
+- `starter-kits/research-lab/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-071-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S1.md`
 
 ## Замечания
 - нет

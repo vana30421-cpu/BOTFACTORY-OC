@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 242
-- Найдено замечаний: 0
+- Проверено строк: 776
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/miniapp-script-check-agent.md`
-- `ai/memory/session-memory.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-25/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-26/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-29/customer-success/nps-runner.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249792.md`
-- `ai/work/2026-12-31/devops/cicd-engineer-agent.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/research/vision.md`
-- `plans/gw-out/640.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-033-S1.md`
-- `tools/free_llm.py`
+- `ai/memory/store.json`
+- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-30/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-31/documentation/technical-writer-agent.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/sales/review-process.md`
+- `plans/gw-out/682.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-023-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-058-S1.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
-- нет
+- ai/memory/store.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: finance/financial-planning-agent

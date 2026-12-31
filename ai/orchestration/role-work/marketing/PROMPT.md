@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
-- Проверено файлов: 15
-- Проверено строк: 280
+- Проверено файлов: 16
+- Проверено строк: 369
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-22/strategy/README.md`
-- `ai/work/2026-12-24/engineering/backend-engineer.md`
-- `ai/work/2026-12-25/operations/batch-composer-agent.md`
-- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst.md`
-- `ai/work/2026-12-29/data/d1-reads-reducer.md`
-- `ai/work/2026-12-30/devops/release-engineer-agent.md`
-- `ai/work/2026-12-31/engineering/release-deploy-agent.md`
-- `handbook/departments/engineering/standards.md`
-- `handbook/departments/security/checklists/security-review-checklist.md`
-- `plans/gw-out/79.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-030-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-063-S1.md`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-22/strategy/fundraising-agent.md`
+- `ai/work/2026-12-24/engineering/frontend-engineer.md`
+- `ai/work/2026-12-25/ops/README.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-29/design/ux-research-agent.md`
+- `ai/work/2026-12-30/engineering/company-requisites-agent.md`
+- `ai/work/2026-12-31/executive/coo-agent.md`
+- `handbook/departments/finance/organization.md`
+- `handbook/departments/strategy/agents.md`
+- `rules/BUFFY-EGOR.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
+- `tools/task_generator.py`
 
 ## Замечания
-- plans/gw-out/79.md: строка 21: хвостовые пробелы
+- tools/task_generator.py: строка 5: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: marketing/PROMPT

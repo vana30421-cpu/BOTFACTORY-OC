@@ -8,22 +8,22 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249731.md`
-- `ai/marketing/2026-12-27.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst.md`
-- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-27/hr/recruiting-agent.md`
-- `ai/work/2026-12-28/product/earnings-report-worker.md`
-- `ai/work/2026-12-29/security/penetration-testing-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249792.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/gw-out/495.md`
-- `starter-kits/marketplace/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S2.md`
+- `ai/agents/ai-engineering/model-router-w249769.md`
+- `ai/marketing/2026-12-28.md`
+- `ai/work/2026-12-22/engineering/database-engineer.md`
+- `ai/work/2026-12-23/product/customer-journey-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/engineering/qa-engineer.md`
+- `ai/work/2026-12-27/marketing/README.md`
+- `ai/work/2026-12-28/qa/health-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-31/ai-engineering/model-router.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/gw-out/541.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S2.md`
 
 ## Замечания
 - нет

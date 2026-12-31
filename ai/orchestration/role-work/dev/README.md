@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 290
-- Найдено замечаний: 0
+- Проверено строк: 166
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester-w249799.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-26/finance/accounting-agent.md`
-- `ai/work/2026-12-27/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-28/strategy/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249764.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `plans/gw-out/557.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-010-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-100-S1.md`
-- `tasks/active/AUTO-customer-success.md`
+- `ai/agents/customer-success/feedback-digester.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-23/security/security-gate-agent.md`
+- `ai/work/2026-12-25/devops/README.md`
+- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249757.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `plans/gw-out/579.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-128-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S2.md`
 
 ## Замечания
-- нет
+- plans/gw-out/579.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: dev/README

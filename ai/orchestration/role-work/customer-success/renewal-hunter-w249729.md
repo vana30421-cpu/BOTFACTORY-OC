@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249729.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 265
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ml-engineer-agent.md`
-- `ai/marketing/2026-12-25.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `ai/work/2026-12-23/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-26/engineering/api-architect.md`
-- `ai/work/2026-12-27/hr/onboarding-agent.md`
-- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-29/security/README.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249752.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `plans/gw-out/40.md`
-- `starter-kits/marketplace/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-061-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S2.md`
+- `ai/agents/ai-engineering/model-router-w249725.md`
+- `ai/marketing/2026-12-26.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-26/engineering/performance-engineer.md`
+- `ai/work/2026-12-27/legal/ip-patent-agent.md`
+- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249787.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `plans/gw-out/538.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md`
 
 ## Замечания
 - нет

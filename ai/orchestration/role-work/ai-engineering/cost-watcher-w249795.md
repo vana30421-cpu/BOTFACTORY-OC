@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249795.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 189
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/ai-memory-15min.yml`
 - `ai/agents/product/earnings-report-worker.md`
-- `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/product/customer-journey-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-29/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-30/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-31/qa/README.md`
-- `handbook/departments/legal/checklists/contract-review-checklist.md`
-- `handbook/templates/department-template/templates/README.md`
-- `scripts/dept_parallel.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-056-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-012-S2.md`
+- `ai/rules/terms.md`
+- `ai/work/2026-12-23/executive/chief-designer-agent.md`
+- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-28/executive/security-text-guard.md`
+- `ai/work/2026-12-29/operations/README.md`
+- `ai/work/2026-12-30/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-31/research/competitor-analysis-agent.md`
+- `handbook/departments/legal/workflows.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `starter-kits/climate-tech/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-031-S1.md`
 
 ## Замечания
 - нет

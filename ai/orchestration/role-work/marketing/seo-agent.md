@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 187
+- Проверено файлов: 16
+- Проверено строк: 469
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cfo-agent.md`
-- `ai/rules/active-memory.md`
-- `ai/work/2026-12-23/README.md`
-- `ai/work/2026-12-24/engineering/frontend-engineer.md`
-- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-26/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-29/design/accessibility-agent.md`
-- `ai/work/2026-12-30/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-31/executive/ai-cofounder-agent.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/security/mission.md`
-- `plans/gw-out/85.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-035-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-068-S1.md`
+- `ai/rules/agents-md-v2-20261225.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-24/engineering/refactoring-agent.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-29/devops/README.md`
+- `ai/work/2026-12-30/engineering/performance-engineer.md`
+- `ai/work/2026-12-31/executive/decision-office.md`
+- `handbook/departments/finance/roles.md`
+- `handbook/departments/strategy/decision-frameworks.md`
+- `runtime/companyos/config.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-058-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-093-S1.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

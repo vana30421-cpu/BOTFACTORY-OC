@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249737.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 234
-- Найдено замечаний: 0
+- Проверено строк: 191
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249725.md`
-- `ai/marketing/2026-12-26.md`
-- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/engineering/backend-engineer.md`
-- `ai/work/2026-12-27/hr/performance-growth-agent.md`
-- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `plans/gw-out/494.md`
-- `starter-kits/marketplace/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S1.md`
+- `ai/agents/ai-engineering/model-router-w249731.md`
+- `ai/marketing/2026-12-27.md`
+- `ai/work/2026-12-22/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-23/product/README.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester.md`
+- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-28/qa/full-suite-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249805.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `plans/gw-out/540.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-087-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/540.md: строка 15: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249737

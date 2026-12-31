@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249776.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 668
-- Найдено замечаний: 1
+- Проверено строк: 204
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator2-hourly-summary.yml`
 - `ai/agents/qa/PROMPT.md`
-- `ai/rules/ukladyvatsya-v-srok.md`
-- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `ai/work/2026-12-28/executive/cycle-metric.md`
-- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
-- `handbook/departments/legal/playbooks.md`
-- `handbook/templates/documents/dpa.md`
-- `scripts/role_cycle.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-063-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S2.md`
+- `ai/rules/uzkie-vyvody-poiska.md`
+- `ai/work/2026-12-23/executive/coo-agent.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-30/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/sales/prospecting-agent.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `plans/ai-proposals.md`
+- `starter-kits/consumer-app/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-017-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-038-S1.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/data-labeler-w249776

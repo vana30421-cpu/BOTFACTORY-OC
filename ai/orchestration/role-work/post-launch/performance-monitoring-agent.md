@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 15
-- Проверено строк: 439
+- Проверено строк: 470
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/rules/creator-24-7-verification.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage.md`
-- `ai/work/2026-12-29/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-30/executive/cfo-agent.md`
-- `ai/work/2026-12-31/finance/payments-reconciliation-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/departments/strategy/metrics.md`
-- `runtime/companyos/memory/filestore.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-060-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-093-S1.md`
+- `ai/rules/d1-kesh-polnyh-skanov.md`
+- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-24/executive/stub-hunter.md`
+- `ai/work/2026-12-25/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-28/design/accessibility-agent.md`
+- `ai/work/2026-12-29/engineering/database-engineer.md`
+- `ai/work/2026-12-30/executive/legal-links.md`
+- `ai/work/2026-12-31/investor-relations/README.md`
+- `handbook/departments/hardware/tools.md`
+- `handbook/governance/communication-rules.md`
+- `runtime/companyos/providers/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-013-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-119-S1.md`
 
 ## Замечания
 - нет

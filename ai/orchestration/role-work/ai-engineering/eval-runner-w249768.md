@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 226
+- Проверено строк: 258
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/inline-text-audit-15min.yml`
 - `ai/agents/qa/health-verifier-agent.md`
-- `ai/rules/workforce-activity-control.md`
-- `ai/work/2026-12-23/executive/cto-agent.md`
-- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/devops/speed-agent.md`
-- `ai/work/2026-12-28/finance/README.md`
-- `ai/work/2026-12-29/operations/README.md`
-- `ai/work/2026-12-30/product/README.md`
-- `ai/work/2026-12-31/qa/web-parity-live-agent.md`
-- `handbook/departments/legal/standards.md`
-- `handbook/templates/documents/one-pager.md`
-- `starter-kits/README.md`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-070-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S2.md`
+- `ai/rules/zadacha-15-minut-i-v-rabote.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-27/engineering/backend-engineer.md`
+- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-30/qa/full-suite-agent.md`
+- `ai/work/2026-12-31/security/security-gate-agent.md`
+- `handbook/departments/marketing/psychology.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
+- `starter-kits/drone/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-023-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-044-S1.md`
 
 ## Замечания
 - нет

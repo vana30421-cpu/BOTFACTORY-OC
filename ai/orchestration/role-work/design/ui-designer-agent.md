@@ -8,22 +8,22 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder-w249768.md`
-- `ai/memory/constraints.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/sales/README.md`
-- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-26/executive/release-gate.md`
-- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-28/security/penetration-testing-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-31/customer-success/README.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/post-launch/sops.md`
-- `plans/gw-out/553.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-007-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-096-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
+- `ai/agents/customer-success/faq-builder-w249816.md`
+- `ai/memory/customer-memory.md`
+- `ai/work/2026-12-22/finance/accounting-agent.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-26/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249741.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/product/checklists/README.md`
+- `plans/gw-out/575.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-123-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S1.md`
 
 ## Замечания
 - нет
