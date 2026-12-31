@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 8
-- Проверено файлов: 17
-- Проверено строк: 313
+- Проверено файлов: 16
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/memory/alerts/2026-12-31-0559.md`
-- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `ai/work/2026-12-26/executive/stub-hunter.md`
-- `ai/work/2026-12-27/post-launch/regression-agent.md`
-- `ai/work/2026-12-29/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-31/customer-success/nps-runner-w249741.md`
-- `handbook/departments/design/organization.md`
-- `handbook/departments/product/dashboards.md`
-- `plans/gw-out/580.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-133-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S1.md`
-- `tools/workforce_activity_watch.py`
+- `ai/agents/ai-engineering/safety-tester-w249818.md`
+- `ai/memory/alerts/README.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/design/ui-designer-agent.md`
+- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-27/product/product-manager.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/product/tools.md`
+- `plans/gw-out/606.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-050-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-020-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md`
 
 ## Замечания
 - нет

@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 16
-- Проверено строк: 244
-- Найдено замечаний: 0
+- Проверено строк: 597
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/devops/site-reliability-agent.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/hr/README.md`
-- `ai/work/2026-12-30/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-31/product/requests-screen-designer-agent.md`
-- `handbook/departments/legal/decision-frameworks.md`
-- `handbook/templates/documents/board-update.md`
-- `scripts/self_improve_cycle.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-001-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-024-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md`
+- `ai/rules/proverka-knopok-s-webhook.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-30/product/README.md`
+- `ai/work/2026-12-31/qa/web-parity-live-agent.md`
+- `handbook/departments/marketing/agents.md`
+- `plans/actions-verify-report.json`
+- `starter-kits/developer-tools/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-049-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-138-S1.md`
 
 ## Замечания
-- нет
+- plans/actions-verify-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: research/competitor-analysis-agent

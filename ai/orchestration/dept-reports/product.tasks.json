@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T12:02+03:00",
+ "at": "2026-12-31T13:04+03:00",
  "department": "product",
  "ok": true,
  "roles": 12,
  "roles_ok": 12,
- "found": 0,
+ "found": 2,
  "files_changed": 12,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "product/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/PROMPT.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "product/earnings-report-worker",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/earnings-report-worker.md"
   },
   {

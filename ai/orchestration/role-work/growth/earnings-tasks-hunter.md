@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/growth/earnings-tasks-hunter.md`
 - Строк в роли: 50
 - Проверено файлов: 16
-- Проверено строк: 363
+- Проверено строк: 558
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/speed-agent.md`
-- `ai/orchestration/ceo-agent.md`
-- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-25/legal/contract-agent.md`
-- `ai/work/2026-12-26/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-29/data/data-governance-agent.md`
-- `ai/work/2026-12-30/documentation/README.md`
-- `ai/work/2026-12-31/executive/cfo-agent.md`
-- `handbook/departments/finance/checklists/monthly-close-checklist.md`
-- `handbook/departments/security/templates/README.md`
-- `plans/offers-g1-g2-draft.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-052-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-089-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md`
+- `ai/orchestration/continuous-improvement-engine.md`
+- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-24/devops/speed-agent.md`
+- `ai/work/2026-12-25/marketing/seo-agent.md`
+- `ai/work/2026-12-26/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-29/dev/README.md`
+- `ai/work/2026-12-30/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-31/executive/legal-links.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/strategy/pitching.md`
+- `runtime/companyos/orchestration/agent_map.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-005-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-115-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-050-S1.md`
 
 ## Замечания
 - нет

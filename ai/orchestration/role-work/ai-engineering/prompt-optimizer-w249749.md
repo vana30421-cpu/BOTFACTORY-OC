@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 269
+- Проверено строк: 268
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/speed-plus-10-15min.yml`
 - `ai/agents/research/problem-discovery-agent.md`
-- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-23/hr/README.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-26/design/README.md`
-- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-28/operations/process-optimization-agent.md`
-- `ai/work/2026-12-29/qa/full-suite-agent.md`
-- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/mission.md`
-- `handbook/departments/post-launch/agents.md`
-- `plans/gw-out/106.md`
-- `starter-kits/iot/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-061-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-004-S2.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-27/executive/release-gate.md`
+- `ai/work/2026-12-28/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-29/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/maintenance.md`
+- `plans/gw-out/505.md`
+- `starter-kits/saas/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-085-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-021-S1.md`
+- `tools/cycle-check.sh`
 
 ## Замечания
 - нет

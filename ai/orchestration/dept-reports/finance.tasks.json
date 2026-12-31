@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T12:02+03:00",
+ "at": "2026-12-31T13:04+03:00",
  "department": "finance",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 3,
+ "found": 2,
  "files_changed": 7,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "finance/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/finance/README.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "finance/accounting-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/finance/accounting-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "finance/invoice-expiry-watchdog-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/finance/invoice-expiry-watchdog-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "finance/payments-reconciliation-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/finance/payments-reconciliation-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "finance/revenue-billing-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/finance/revenue-billing-agent.md"
   }
  ]

@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/engineering/database-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 225
-- Найдено замечаний: 1
+- Проверено строк: 186
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage.md`
-- `ai/memory/growth/speed-history.json`
-- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-24/customer-success/faq-builder.md`
-- `ai/work/2026-12-25/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-26/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249805.md`
-- `ai/work/2026-12-31/dev/README.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/sales/agents.md`
-- `plans/gw-out/660.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-011-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-048-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-24/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-25/executive/cpo-agent.md`
+- `ai/work/2026-12-26/product/customer-journey-agent.md`
+- `ai/work/2026-12-28/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-30/design/design-system-agent.md`
+- `ai/work/2026-12-31/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/sales/standards.md`
+- `plans/gw-out/75.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-034-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-073-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-009-S1.md`
 
 ## Замечания
-- ai/memory/growth/speed-history.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/database-engineer

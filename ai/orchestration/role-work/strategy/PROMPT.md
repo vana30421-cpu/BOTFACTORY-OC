@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/strategy/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 198
+- Проверено строк: 165
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `ai/rules/speed-3x-menus.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/devops/README.md`
-- `ai/work/2026-12-28/executive/cycle-metric.md`
-- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-30/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-31/research/competitor-analysis-agent.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/workflows/sdlc.md`
-- `starter-kits/consumer-app/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-018-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-041-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-128-S1.md`
+- `ai/rules/speed-50.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/product/customer-journey-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/devops/site-reliability-agent.md`
+- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-30/qa/info-screen-verifier.md`
+- `ai/work/2026-12-31/strategy/README.md`
+- `handbook/departments/marketing/templates/README.md`
+- `plans/from-buffy/morning-20261219.md`
+- `starter-kits/embedded/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-041-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-066-S1.md`
+- `tasks/active/AUTO-investor-relations.md`
 
 ## Замечания
 - нет

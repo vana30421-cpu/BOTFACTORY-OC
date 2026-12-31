@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
 - Проверено файлов: 16
-- Проверено строк: 161
+- Проверено строк: 156
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249749.md`
-- `ai/memory/brain/mistakes.md`
-- `ai/work/2026-12-22/executive/release-gate.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249795.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/product/playbooks.md`
-- `plans/gw-out/589.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S2.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-005-S2.md`
+- `ai/agents/customer-success/churn-analyst-w249764.md`
+- `ai/memory/brain/promises.md`
+- `ai/work/2026-12-22/finance/README.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/hr/performance-growth-agent.md`
+- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249731.md`
+- `handbook/departments/devops/quality-gates.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `plans/gw-out/62.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-059-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S2.md`
 
 ## Замечания
 - нет

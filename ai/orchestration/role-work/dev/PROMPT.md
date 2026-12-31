@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/dev/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 189
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/feedback-digester.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `ai/work/2026-12-26/investor-relations/README.md`
-- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-30/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249820.md`
-- `handbook/departments/devops/examples/pipeline-example.md`
-- `handbook/departments/product/user-personas.md`
-- `plans/gw-out/605.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-047-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-012-S2.md`
+- `ai/memory/deploy-log.md`
+- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-26/marketing/README.md`
+- `ai/work/2026-12-27/research/problem-discovery-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249795.md`
+- `ai/work/2026-12-31/data/README.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/research/quality-gates.md`
+- `plans/gw-out/633.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-041-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-011-S1.md`
 
 ## Замечания
 - нет

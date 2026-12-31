@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/dev/deploy-runner-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 16
-- Проверено строк: 211
+- Проверено строк: 201
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/nps-runner-w249773.md`
-- `ai/memory/deploys/2026-12-21.md`
-- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/README.md`
-- `ai/work/2026-12-25/devops/speed-agent.md`
-- `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-30/customer-success/feedback-digester-w249799.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/devops/organization.md`
-- `handbook/departments/research/README.md`
-- `plans/gw-out/609.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-050-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S1.md`
+- `ai/memory/deploys/2026-12-22.md`
+- `ai/work/2026-12-22/hr/README.md`
+- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-25/engineering/README.md`
+- `ai/work/2026-12-26/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-27/sales/deal-desk-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249813.md`
+- `ai/work/2026-12-31/data/data-engineer-agent.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/research/review-process.md`
+- `plans/gw-out/64.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-044-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-014-S1.md`
 
 ## Замечания
 - нет

@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care-w249776.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 265
+- Проверено файлов: 16
+- Проверено строк: 176
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249729.md`
-- `ai/memory/alerts/2026-12-30-1936.md`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-25/data/data-scientist-agent.md`
-- `ai/work/2026-12-26/executive/release-gate.md`
-- `ai/work/2026-12-27/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `plans/gw-out/578.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-131-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S1.md`
-- `tools/webhook-delivery-check.cjs`
+- `ai/agents/ai-engineering/safety-tester-w249737.md`
+- `ai/memory/alerts/2026-12-31-0559.md`
+- `ai/work/2026-12-22/executive/cmo-agent.md`
+- `ai/work/2026-12-23/research/market-research-agent.md`
+- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-26/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-31/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/product/standards.md`
+- `plans/gw-out/604.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-048-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-015-S1.md`
 
 ## Замечания
 - нет

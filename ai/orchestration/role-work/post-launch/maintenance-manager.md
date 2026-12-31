@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 318
+- Проверено строк: 287
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/payments-reconciliation-agent.md`
-- `ai/rules/deadline-10min.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-28/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-29/executive/cfo-agent.md`
-- `ai/work/2026-12-30/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-31/operations/ad-window-watchdog-agent.md`
-- `handbook/departments/hr/review-process.md`
-- `handbook/playbooks/fundraising.md`
-- `runtime/tests/test_config.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-036-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-077-S1.md`
+- `ai/rules/deadlines-first.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/hardware/README.md`
+- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-28/devops/site-reliability-agent.md`
+- `ai/work/2026-12-29/executive/cycle-metric.md`
+- `ai/work/2026-12-30/legal/contract-agent.md`
+- `ai/work/2026-12-31/post-launch/casino-stub-remover.md`
+- `handbook/departments/investor-relations/organization.md`
+- `handbook/templates/department-template/mission.md`
+- `scripts/check-structure.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-059-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-019-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-104-S1.md`
 
 ## Замечания
 - нет

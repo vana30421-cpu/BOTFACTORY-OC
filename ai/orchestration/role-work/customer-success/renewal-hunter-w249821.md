@@ -2,32 +2,32 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249821.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 240
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 213
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/engineering/refactoring-agent.md`
-- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-27/ops/README.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249722.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `plans/gw-out/566.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-013-S1.md`
-- `tools/preflight-all.sh`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-25/customer-success/vip-care.md`
+- `ai/work/2026-12-26/executive/cycle-metric.md`
+- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-29/ai-engineering/README.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-31/customer-success/nps-runner.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `plans/gw-out/587.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S2.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- plans/gw-out/587.md: строка 22: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249821

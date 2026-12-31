@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/engineering/qa-buttons-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 16
-- Проверено строк: 183
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249792.md`
-- `ai/memory/knowledge-base.md`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner.md`
-- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249787.md`
-- `ai/work/2026-12-29/customer-success/feedback-digester-w249799.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-31/devops/button-smoke-agent.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/sales/dashboards.md`
-- `plans/gw-out/668.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-015-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md`
+- `ai/memory/lessons-learned.md`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-25/executive/decision-office.md`
+- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249803.md`
+- `ai/work/2026-12-30/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-31/documentation/knowledge-base-agent.md`
+- `handbook/departments/engineering/organization.md`
+- `handbook/departments/sales/workflows.md`
+- `plans/gw-out/82.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-038-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-077-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-013-S1.md`
 
 ## Замечания
 - нет

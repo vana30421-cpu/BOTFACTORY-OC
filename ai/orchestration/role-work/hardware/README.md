@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/hardware/README.md`
 - Строк в роли: 16
 - Проверено файлов: 16
-- Проверено строк: 267
+- Проверено строк: 378
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/PROMPT.md`
-- `ai/orchestration/creator2-base.md`
-- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/marketing/README.md`
-- `ai/work/2026-12-26/security/penetration-testing-agent.md`
-- `ai/work/2026-12-28/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-29/design/accessibility-agent.md`
-- `ai/work/2026-12-30/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-31/executive/chief-legal-officer-agent.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/security/workflows.md`
-- `rules/BUFFY-EGOR.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-055-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-092-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md`
+- `ai/orchestration/data-digest.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-29/devops/README.md`
+- `ai/work/2026-12-30/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-31/executive/stub-hunter.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `runtime/companyos/orchestration/decomposer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-008-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-053-S1.md`
 
 ## Замечания
 - нет

@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
 - Проверено файлов: 16
-- Проверено строк: 257
+- Проверено строк: 394
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/documentation/README.md`
-- `ai/work/2026-12-24/ops/README.md`
-- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-27/design/accessibility-agent.md`
-- `ai/work/2026-12-28/executive/cfo-agent.md`
-- `ai/work/2026-12-29/hr/recruiting-agent.md`
-- `ai/work/2026-12-30/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-31/qa/casino-smoke-agent.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/templates/documents/meeting-notes.md`
-- `starter-kits/ai-startup/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-028-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-115-S1.md`
+- `ai/rules/push-posle-rebase.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-28/executive/cro-agent.md`
+- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-30/product/earnings-report-worker.md`
+- `ai/work/2026-12-31/research/opportunity-ranking-agent.md`
+- `handbook/departments/marketing/decision-frameworks.md`
+- `plans/creator-improvements.md`
+- `starter-kits/drone/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-028-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-053-S1.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

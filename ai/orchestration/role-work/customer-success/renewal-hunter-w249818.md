@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249818.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 327
+- Проверено файлов: 16
+- Проверено строк: 221
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249787.md`
-- `ai/marketing/2026-12-30.md`
-- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-23/product/mvp-planning-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-26/executive/chief-designer-agent.md`
-- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-28/sales/account-executive-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-31/customer-success/README.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `plans/gw-out/563.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-115-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S1.md`
-- `tools/orchestrator_report.py`
+- `ai/agents/ai-engineering/model-router.md`
+- `ai/memory/README.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-26/executive/cro-agent.md`
+- `ai/work/2026-12-27/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-28/strategy/fundraising-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249741.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/product/examples/README.md`
+- `plans/gw-out/585.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-035-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S2.md`
 
 ## Замечания
 - нет

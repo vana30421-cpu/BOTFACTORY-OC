@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/executive/ai-cofounder-agent.md`
 - Строк в роли: 48
 - Проверено файлов: 16
-- Проверено строк: 172
+- Проверено строк: 187
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/metrics/2026-12-24.md`
-- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/executive/release-gate.md`
-- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-30/design/README.md`
-- `ai/work/2026-12-31/devops/site-reliability-agent.md`
-- `handbook/departments/engineering/decision-frameworks.md`
-- `handbook/departments/sales/principles.md`
-- `plans/gw-out/681.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-061-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-029-S1.md`
+- `ai/memory/metrics/2026-12-25.md`
+- `ai/work/2026-12-22/post-launch/regression-agent.md`
+- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-26/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-30/devops/button-smoke-agent.md`
+- `ai/work/2026-12-31/engineering/database-engineer.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/security/mission.md`
+- `plans/gw-out/93.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-086-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-022-S1.md`
 
 ## Замечания
 - нет

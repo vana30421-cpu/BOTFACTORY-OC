@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 253
+- Проверено строк: 190
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/PROMPT.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-28/executive/coo-agent.md`
-- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/templates/documents/sales-proposal.md`
-- `starter-kits/climate-tech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-014-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-037-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-124-S1.md`
+- `ai/rules/self-learning-loop.md`
+- `ai/work/2026-12-23/engineering/mobile-engineer.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-28/finance/accounting-agent.md`
+- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-31/security/penetration-testing-agent.md`
+- `handbook/departments/marketing/review-process.md`
+- `plans/from-buffy/creator-new-base.md`
+- `starter-kits/embedded/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-037-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-062-S1.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

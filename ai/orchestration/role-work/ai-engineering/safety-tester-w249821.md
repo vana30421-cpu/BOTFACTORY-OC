@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249821.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 492
+- Проверено строк: 306
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/devops/README.md`
-- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-29/research/problem-discovery-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/gw-out/500.md`
-- `starter-kits/robotics/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S2.md`
-- `tools/ai_memory.py`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/marketing/seo-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-28/product/earnings-report-worker.md`
+- `ai/work/2026-12-29/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249769.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/gw-out/545.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-100-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S1.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

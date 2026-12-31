@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 262
+- Проверено строк: 284
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/speed-audit-15min.yml`
 - `ai/agents/research/market-research-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/security/security-architect-agent.md`
-- `ai/work/2026-12-26/data/data-governance-agent.md`
-- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-28/operations/batch-composer-agent.md`
-- `ai/work/2026-12-29/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-30/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/operations/workflows.md`
-- `plans/gw-out/104.md`
-- `starter-kits/healthtech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-059-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S2.md`
-- `tasks/active/T-002-techmode-admin.md`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/executive/decision-office.md`
+- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249813.md`
+- `handbook/departments/ai-engineering/workflows.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `plans/gw-out/503.md`
+- `starter-kits/saas/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-083-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 296
-- Найдено замечаний: 0
+- Проверено строк: 332
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/executive/release-gate.md`
-- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-29/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `plans/gw-out/494.md`
-- `starter-kits/research-lab/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-071-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/design/README.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/growth/README.md`
+- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-29/security/security-architect-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/540.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S2.md`
+- `tools/errors-watch.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/540.md: строка 15: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249729

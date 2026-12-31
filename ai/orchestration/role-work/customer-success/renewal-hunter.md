@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter.md`
 - Строк в роли: 11
-- Проверено файлов: 17
-- Проверено строк: 208
+- Проверено файлов: 16
+- Проверено строк: 163
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-23/product/user-story-agent.md`
-- `ai/work/2026-12-25/customer-success/support-agent.md`
-- `ai/work/2026-12-26/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-27/ops/cost-watch-agent.md`
-- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-30/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/technical-debt/tracking.md`
-- `plans/gw-out/567.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-118-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-013-S2.md`
-- `tools/scan-placeholders.cjs`
+- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `ai/work/2026-12-23/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/executive/decision-office.md`
+- `ai/work/2026-12-27/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-29/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249755.md`
+- `handbook/departments/design/review-process.md`
+- `handbook/departments/product/metrics.md`
+- `plans/gw-out/588.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-037-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-005-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S2.md`
 
 ## Замечания
 - нет

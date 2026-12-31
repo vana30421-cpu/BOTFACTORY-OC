@@ -3,31 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 251
-- Найдено замечаний: 0
+- Проверено строк: 953
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/ops/README.md`
-- `ai/work/2026-12-29/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249757.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `plans/gw-out/35.md`
-- `starter-kits/marketplace/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-007-S1.md`
-- `tasks/active/T-010-casino-28-1to1.md`
+- `.github/workflows/workforce-activity-watch.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-29/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/post-launch/organization.md`
+- `plans/gw-out/534.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md`
+- `tools/department_orchestrator.py`
 
 ## Замечания
-- нет
+- plans/gw-out/534.md: строка 14: хвостовые пробелы
+- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: ai-engineering/rag-builder-w249741

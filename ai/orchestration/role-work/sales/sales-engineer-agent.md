@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 223
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/render-deploy.md`
-- `ai/work/2026-12-23/engineering/api-architect.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-29/legal/README.md`
-- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
-- `handbook/departments/legal/roles.md`
-- `handbook/templates/documents/qbr.md`
-- `starter-kits/climate-tech/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-033-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md`
+- `ai/rules/retro-every-15min.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-27/devops/button-smoke-agent.md`
+- `ai/work/2026-12-28/executive/release-gate.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-30/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/sales/prospecting-agent.md`
+- `handbook/departments/marketing/playbooks.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `starter-kits/edtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-033-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-058-S1.md`
+- `tasks/active/AUTO-devops.md`
 
 ## Замечания
 - нет

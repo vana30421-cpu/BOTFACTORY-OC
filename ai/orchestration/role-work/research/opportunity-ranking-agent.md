@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/research/opportunity-ranking-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 221
-- Найдено замечаний: 1
+- Проверено строк: 267
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/batch-composer-agent.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/executive/README.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-31/qa/README.md`
-- `handbook/departments/legal/metrics.md`
-- `handbook/templates/documents/employment-agreement.md`
-- `scripts/velocity_check.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-003-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-026-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-113-S1.md`
+- `ai/rules/push-main-cherez-skript.md`
+- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-24/post-launch/README.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/design/ui-designer-agent.md`
+- `ai/work/2026-12-28/executive/coo-agent.md`
+- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-30/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-31/research/competitor-analysis-agent.md`
+- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
+- `plans/autonomous-portfolio-2026-12-30.md`
+- `starter-kits/developer-tools/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-051-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-140-S1.md`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
+- нет
 
 ## Задача роли
 - Владелец: research/opportunity-ranking-agent

@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care-w249792.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 178
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 165
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/memory/alerts/2026-12-31-0131.md`
-- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-25/design/README.md`
-- `ai/work/2026-12-26/executive/security-text-guard.md`
-- `ai/work/2026-12-27/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-29/ai-engineering/README.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
-- `handbook/departments/design/mission.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/gw-out/579.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-027-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-132-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S2.md`
-- `tools/widget-wm-check.cjs`
+- `ai/agents/ai-engineering/safety-tester-w249740.md`
+- `ai/memory/alerts/2026-12-31-1202.md`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-26/growth/README.md`
+- `ai/work/2026-12-27/product/mvp-planning-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/product/templates/README.md`
+- `plans/gw-out/605.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-019-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S1.md`
 
 ## Замечания
-- plans/gw-out/579.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/vip-care-w249792

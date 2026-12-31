@@ -1,11 +1,11 @@
 # Отчёт департамента post-launch
 
-- Время (МСК): 2026-12-31 12:02
+- Время (МСК): 2026-12-31 13:04
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 240
-- Проверено строк: 4982
-- Замечаний: 0
+- Проверено строк: 4678
+- Замечаний: 1
 - Артефактов ролей: 15
 
 ## Роли
@@ -17,7 +17,7 @@
 - casino-stub-remover: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-stub-remover.md`
 - database-maintenance-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/database-maintenance-agent.md`
 - dependency-update-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/dependency-update-agent.md`
-- documentation-maintenance-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
+- documentation-maintenance-agent: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
 - infrastructure-health-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/infrastructure-health-agent.md`
 - maintenance-manager: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/maintenance-manager.md`
 - performance-monitoring-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/performance-monitoring-agent.md`
@@ -26,4 +26,4 @@
 - technical-debt-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
 
 ## Итог цикла
-Департамент post-launch: отработало ролей 15/15, проверено файлов 240, замечаний 0.
+Департамент post-launch: отработало ролей 15/15, проверено файлов 240, замечаний 1.
