@@ -1,0 +1,38 @@
+name: Self-evolve cycle (5 min)
+
+# Алгоритм: Oxforce/self-improving-agent-kit (REMEMBER -> REFLECT -> PROMOTE -> VERIFY),
+# DYNO-SOFT/self-improving-loop (уроки -> правила), Letta skill learning, mem0 (ADD-only память).
+# Скрипт: tools/self_evolve.py
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: self-evolve-5min
+  cancel-in-progress: false
+
+jobs:
+  evolve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read memory before cycle (REMEMBER)
+        run: python3 tools/ai_memory.py brief | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Self-evolve (REFLECT -> PROMOTE -> VERIFY)
+        run: python3 tools/self_evolve.py
+
+      - name: Commit result
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY self-evolve"
+          git add ai/rules/auto-lessons.md ai/memory/store.json state/self-evolve || true
+          git diff --cached --quiet || git commit -m "Self-evolve 5min: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git pull --rebase || true
+          git push || true
