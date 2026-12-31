@@ -22,8 +22,12 @@ jobs:
           code=$(curl -s -m 90 -w '%{http_code}' "$SELFCHECK_URL/selfcheck?key=$SELFCHECK_KEY&nc=$RANDOM" -o out.json)
           echo "HTTP $code"
           if [ "$code" = "403" ]; then
-            echo "::warning::/selfcheck ответил 403: ключ в переменной репозитория не совпадает с секретом воркера. Внутренняя проверка кнопок выключена, нужен верный SELFCHECK_KEY от Егора."
-            exit 0
+            echo "::error::/selfcheck ответил 403: ключ в переменной репозитория не совпадает с секретом воркера. Проверка кнопок не выполнена. Ключ теста лежит в secrets/selfcheck.key, переменную SELFCHECK_KEY привести к нему."
+            exit 1
+          fi
+          if [ "$code" != "200" ]; then
+            echo "::error::/selfcheck ответил HTTP $code, ожидался 200"
+            exit 1
           fi
           cat out.json
           node -e 'const r=require("./out.json");console.log(`ok ${r.okCount}/${r.total}, failed ${r.failedCount}, ${r.tookMs} ms`);process.exit(r.failedCount?1:0)'
