@@ -4,40 +4,40 @@
 > Founder может менять `## Next Action`, чтобы задать направление.
 
 ## Last Updated
-- 2026-12-31 22:05 МСК · цикл 3 · режим: реальный результат
+- 2026-12-31 22:46 МСК · цикл 4 · режим: реальный результат
 
 ## Current Phase
 - Cycle 3+: Execution (реальный результат)
 
 ## Cycle
-3
+4
 
 ## What We Did This Cycle
+- Цикл 4 · задача #543 «Заработок: экран «Просмотры»: проверить права доступа для обычного пользователя»: реальный результат, роли product-norman, fullstack-dhh, qa-bach, devops-hightower, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-4-task-543.md`
+- Цикл 4 · задача #544 «Казино #28: экран «Партнёры»: проверить, что данные из KV не теряются»: реальный результат, роли product-norman, sales-ross, fullstack-dhh, qa-bach, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-4-task-544.md`
+- Цикл 4 · задача #545 «Казино #28: экран «Ставки»: проверить тексты и кнопки»: реальный результат, роли product-norman, interaction-cooper, fullstack-dhh, qa-bach, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-4-task-545.md`
 - Цикл 3 · задача #540 «Каталог шаблонов: карточка PR-бота: добавить кнопку «Назад» без потери экрана»: реальный результат, роли product-norman, interaction-cooper, fullstack-dhh, qa-bach, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-3-task-540.md`
 - Цикл 3 · задача #541 «Главное меню: переход: проверить после возврата из другого экрана»: реальный результат, роли product-norman, interaction-cooper, fullstack-dhh, qa-bach, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-3-task-541.md`
 - Цикл 3 · задача #542 «Кабинет: экран «Рефералы»: сделать читаемые подписи кнопок»: реальный результат, роли product-norman, fullstack-dhh, qa-bach, devops-hightower, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-3-task-542.md`
 - Цикл 2 · задача #535 «Боты: экран «Мои боты»: проверить работу на трёх аккаунтах»: GO/NO-GO, роли product-norman, critic-munger, research-thompson, cfo-campbell, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-2-task-535.md`
 - Цикл 2 · задача #536 «Кабинет: экран «Мои устройства»: выровнять отступы и проверить на телефоне»: GO/NO-GO, роли product-norman, critic-munger, research-thompson, cfo-campbell, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-2-task-536.md`
-- Цикл 2 · задача #538 «Казино #28: игра Баскетбол: проверить пустое состояние экрана»: GO/NO-GO, роли product-norman, critic-munger, research-thompson, cfo-campbell, департамент design, шлюз apisfreellm → `plans/auto-company/cycle-2-task-538.md`
-- Цикл 1 · задача #57 «Казино #28: улучшать и добавлять разделы в параметры казино»: брейншторм, роли ceo-bezos, research-thompson, critic-munger, product-norman, департамент operations, шлюз dry-run → `plans/auto-company/cycle-1-task-57.md`
-- Цикл 1 · задача #508 «Боты: экран «Аналитика бота»: сверить с эталоном в тест-боте»: брейншторм, роли product-norman, qa-bach, research-thompson, ceo-bezos, департамент qa, шлюз dry-run → `plans/auto-company/cycle-1-task-508.md`
 
 ## Key Decisions Made
 - Правление — отдельный отряд (ai/board/), 25 департаментов и их роли не меняются.
 - Только бесплатные шлюзы tools/free_llm.py, без платных ключей. Прод и деньги — только с «да» Founder.
 
 ## Active Projects
+- #543 Заработок: экран «Просмотры»: проверить права доступа для обычного пользователя: реальный результат выполнен (plans/auto-company/cycle-4-task-543.md) — следующий шаг по Next Action
+- #544 Казино #28: экран «Партнёры»: проверить, что данные из KV не теряются: реальный результат выполнен (plans/auto-company/cycle-4-task-544.md) — следующий шаг по Next Action
+- #545 Казино #28: экран «Ставки»: проверить тексты и кнопки: реальный результат выполнен (plans/auto-company/cycle-4-task-545.md) — следующий шаг по Next Action
 - #540 Каталог шаблонов: карточка PR-бота: добавить кнопку «Назад» без потери экрана: реальный результат выполнен (plans/auto-company/cycle-3-task-540.md) — следующий шаг по Next Action
 - #541 Главное меню: переход: проверить после возврата из другого экрана: реальный результат выполнен (plans/auto-company/cycle-3-task-541.md) — следующий шаг по Next Action
 - #542 Кабинет: экран «Рефералы»: сделать читаемые подписи кнопок: реальный результат выполнен (plans/auto-company/cycle-3-task-542.md) — следующий шаг по Next Action
 - #535 Боты: экран «Мои боты»: проверить работу на трёх аккаунтах: GO/NO-GO выполнен (plans/auto-company/cycle-2-task-535.md) — следующий шаг по Next Action
 - #536 Кабинет: экран «Мои устройства»: выровнять отступы и проверить на телефоне: GO/NO-GO выполнен (plans/auto-company/cycle-2-task-536.md) — следующий шаг по Next Action
-- #538 Казино #28: игра Баскетбол: проверить пустое состояние экрана: GO/NO-GO выполнен (plans/auto-company/cycle-2-task-538.md) — следующий шаг по Next Action
-- #57 Казино #28: улучшать и добавлять разделы в параметры казино: брейншторм выполнен (plans/auto-company/cycle-1-task-57.md) — следующий шаг по Next Action
-- #508 Боты: экран «Аналитика бота»: сверить с эталоном в тест-боте: брейншторм выполнен (plans/auto-company/cycle-1-task-508.md) — следующий шаг по Next Action
 
 ## Next Action
-- Цикл 4: реальный результат по задаче #540 «Каталог шаблонов: карточка PR-бота: добавить кнопку «Назад» без потери экрана»
+- Цикл 5: реальный результат по задаче #543 «Заработок: экран «Просмотры»: проверить права доступа для обычного пользователя»
 
 ## Company State
 - Product: BOTFACTORY Creator (25 департаментов, 262 роли + 14 ролей Правления = 276 ролей)
