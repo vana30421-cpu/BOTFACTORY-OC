@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/design/widget-watermark-qa-agent.md`
 - Строк в роли: 11
-- Проверено файлов: 16
-- Проверено строк: 213
+- Проверено файлов: 17
+- Проверено строк: 281
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester-w249799.md`
-- `ai/memory/deploys/2026-12-20.md`
-- `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router.md`
-- `ai/work/2026-12-25/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-26/post-launch/README.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-29/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-30/data/data-scientist-agent.md`
-- `ai/work/2026-12-31/devops/release-gate-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/security/README.md`
-- `plans/gw-out/88.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-090-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-030-S1.md`
+- `ai/agents/customer-success/feedback-digester.md`
+- `ai/memory/deploys/2026-12-22.md`
+- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-25/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-30/devops/button-smoke-agent.md`
+- `ai/work/2026-12-31/engineering/database-engineer.md`
+- `handbook/departments/engineering/vision.md`
+- `handbook/departments/security/workflows.md`
+- `runtime/companyos/memory/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-117-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-058-S1.md`
+- `tools/memory_guard.py`
 
 ## Замечания
 - нет

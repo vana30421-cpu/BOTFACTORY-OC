@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/design/interaction-designer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 16
-- Проверено строк: 226
-- Найдено замечаний: 0
+- Проверено файлов: 17
+- Проверено строк: 267
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-onboarding-agent.md`
-- `ai/memory/decision-memory.md`
-- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-25/engineering/cloud-engineer.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/strategy/fundraising-agent.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-30/customer-success/vip-care.md`
-- `ai/work/2026-12-31/devops/cron-ops-agent.md`
-- `handbook/departments/engineering/database-standards.md`
-- `handbook/departments/sales/sops.md`
-- `plans/gw-out/80.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-041-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-084-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-024-S1.md`
+- `ai/agents/customer-success/faq-builder-w249768.md`
+- `ai/memory/decisions/2026-12-28.md`
+- `ai/work/2026-12-22/hr/README.md`
+- `ai/work/2026-12-24/ai-engineering/model-router.md`
+- `ai/work/2026-12-25/engineering/refactoring-agent.md`
+- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-30/design/ux-research-agent.md`
+- `ai/work/2026-12-31/engineering/api-architect.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/security/roles.md`
+- `runtime/companyos/__init__.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-065-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-111-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-052-S1.md`
+- `tools/kanopy_wip_limit.py`
 
 ## Замечания
-- нет
+- tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: design/interaction-designer-agent

@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 164
+- Проверено файлов: 17
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/dialog-designer-w249799.md`
-- `ai/audits/README.md`
-- `ai/work/2026-12-22/engineering/cloud-engineer.md`
-- `ai/work/2026-12-23/product/mvp-planning-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage.md`
-- `ai/work/2026-12-26/executive/decision-office.md`
-- `ai/work/2026-12-27/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249722.md`
-- `handbook/departments/devops/examples/pipeline-example.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `plans/gw-out/621.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-065-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-040-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-014-S1.md`
+- `ai/marketing/2026-12-21.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-25/data/data-governance-agent.md`
+- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-27/product/user-story-agent.md`
+- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/research/standards.md`
+- `plans/gw-out/661.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-020-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-065-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-007-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 198
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-stub-remover.md`
-- `ai/rules/speed-x1-5-cloud.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-27/engineering/refactoring-agent.md`
-- `ai/work/2026-12-28/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-29/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/post-launch/deprecation-policy.md`
-- `plans/gw-out/502.md`
-- `starter-kits/saas/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-090-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S1.md`
-- `tools/feature-log.cjs`
+- `ai/rules/speed-x3-cloud.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/support-agent.md`
+- `ai/work/2026-12-27/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-28/operations/vendor-management-agent.md`
+- `ai/work/2026-12-29/research/market-research-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `plans/gw-out/547.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-115-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-085-S1.md`
 
 ## Замечания
 - нет

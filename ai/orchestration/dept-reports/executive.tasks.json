@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T13:54+03:00",
+ "at": "2026-12-31T14:33+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 1,
+ "found": 2,
  "files_changed": 23,
  "tasks": [
   {
@@ -164,7 +164,7 @@
    "owner": "executive/legal-links",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/executive/legal-links.md"
   },
   {
@@ -180,7 +180,7 @@
    "owner": "executive/security-text-guard",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/security-text-guard.md"
   },
   {

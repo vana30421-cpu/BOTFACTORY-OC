@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/executive/coo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 332
+- Проверено строк: 424
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ui-designer-agent.md`
-- `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-25/marketing/README.md`
-- `ai/work/2026-12-26/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-29/devops/kanopy-export-guard.md`
-- `ai/work/2026-12-30/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-31/growth/earnings-tasks-hunter.md`
-- `handbook/departments/hardware/roles.md`
-- `handbook/governance/failure-handling.md`
-- `runtime/companyos/tools/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-033-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-086-S1.md`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/devops/release-gate-agent.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-29/engineering/api-architect.md`
+- `ai/work/2026-12-30/finance/README.md`
+- `ai/work/2026-12-31/legal/README.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `runtime/tests/test_spawner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-057-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-114-S1.md`
 
 ## Замечания
 - нет

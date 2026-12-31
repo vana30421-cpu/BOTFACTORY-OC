@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249799.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 346
+- Проверено строк: 244
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/finance/README.md`
-- `ai/work/2026-12-28/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-29/security/security-gate-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249731.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `plans/gw-out/553.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S1.md`
-- `tools/tg_web_check.cjs`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/full-suite-agent.md`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `plans/gw-out/575.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-031-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-012-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-113-S1.md`
 
 ## Замечания
 - нет

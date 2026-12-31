@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
 - Проверено файлов: 16
-- Проверено строк: 287
+- Проверено строк: 399
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/growth-marketing-agent.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/engineering/README.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-27/devops/site-reliability-agent.md`
-- `ai/work/2026-12-28/hardware/README.md`
-- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/research/problem-discovery-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/operations/quality-gates.md`
-- `plans/gw-out/101.md`
-- `starter-kits/iot/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-070-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S2.md`
-- `tools/ceo-gate.cjs`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- `ai/work/2026-12-27/engineering/backend-engineer.md`
+- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-29/product/mvp-planning-agent.md`
+- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
+- `handbook/departments/ai-engineering/mission.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/gw-out/502.md`
+- `state/orchestrator/history.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-094-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-065-S1.md`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
+- state/orchestrator/history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: research/README

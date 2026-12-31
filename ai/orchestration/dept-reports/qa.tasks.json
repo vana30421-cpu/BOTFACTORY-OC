@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T13:54+03:00",
+ "at": "2026-12-31T14:33+03:00",
  "department": "qa",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 0,
+ "found": 4,
  "files_changed": 15,
  "tasks": [
   {
@@ -60,7 +60,7 @@
    "owner": "qa/health-verifier-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/health-verifier-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "qa/info-screen-verifier",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/info-screen-verifier.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "qa/web-login-qa-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/web-login-qa-agent.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "qa/web-parity-live-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/web-parity-live-agent.md"
   }
  ]

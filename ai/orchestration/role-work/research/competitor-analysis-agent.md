@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 16
-- Проверено строк: 331
-- Найдено замечаний: 0
+- Проверено строк: 20187
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
-- `ai/rules/push-main-cherez-skript.md`
-- `ai/work/2026-12-23/engineering/api-architect.md`
-- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/devops/speed-agent.md`
-- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-30/sales/README.md`
-- `handbook/company/roles.md`
-- `handbook/departments/operations/review-process.md`
-- `plans/gw-out/103.md`
-- `starter-kits/iot/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-071-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S1.md`
-- `tools/check-casino-games.cjs`
+- `ai/rules/push-posle-rebase.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-24/product/README.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-28/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-31/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/gw-out/503.md`
+- `state/orchestrator/queue.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-066-S1.md`
 
 ## Замечания
-- нет
+- state/orchestrator/queue.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: research/competitor-analysis-agent

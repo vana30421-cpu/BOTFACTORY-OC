@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/operations/vendor-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 285
+- Проверено строк: 170
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/rules/ceo-cikl-15-min.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-28/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-31/product/feature-prioritization-agent.md`
-- `handbook/departments/legal/metrics.md`
-- `handbook/templates/documents/prd.md`
-- `starter-kits/consumer-app/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-021-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-050-S1.md`
-- `tasks/README.md`
+- `ai/rules/chek-list-pered-otvetom.md`
+- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-28/engineering/qa-engineer.md`
+- `ai/work/2026-12-29/hr/recruiting-agent.md`
+- `ai/work/2026-12-30/post-launch/regression-agent.md`
+- `ai/work/2026-12-31/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/marketing/dashboards.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `starter-kits/embedded/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-045-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-019-S2.md`
 
 ## Замечания
 - нет

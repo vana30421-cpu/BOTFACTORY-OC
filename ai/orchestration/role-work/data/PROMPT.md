@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/data/PROMPT.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 150
+- Проверено файлов: 17
+- Проверено строк: 285
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249821.md`
-- `ai/memory/brain/decisions.md`
-- `ai/work/2026-12-22/executive/security-text-guard.md`
-- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-25/devops/site-reliability-agent.md`
-- `ai/work/2026-12-26/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-27/sales/deal-desk-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-30/customer-success/support-agent.md`
-- `ai/work/2026-12-31/design/menu-entry-guardian-agent.md`
-- `handbook/departments/documentation/templates/README.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `plans/gw-out/68.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-029-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-072-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/memory/brain/ideas.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/README.md`
+- `ai/work/2026-12-25/engineering/README.md`
+- `ai/work/2026-12-26/operations/process-optimization-agent.md`
+- `ai/work/2026-12-27/strategy/fundraising-agent.md`
+- `ai/work/2026-12-29/customer-success/faq-builder.md`
+- `ai/work/2026-12-30/data/data-engineer-agent.md`
+- `ai/work/2026-12-31/devops/platform-engineer-agent.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/security/automation.md`
+- `plans/gw-out/93.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-098-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-040-S1.md`
+- `tools/db-integrity.cjs`
 
 ## Замечания
 - нет

@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249773.md`
 - Строк в роли: 9
-- Проверено файлов: 16
-- Проверено строк: 327
+- Проверено файлов: 17
+- Проверено строк: 301
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CHANGELOG.md`
-- `ai/agents/security/README.md`
-- `ai/work/2026-12-22/design/accessibility-agent.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-27/legal/compliance-agent.md`
-- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester.md`
-- `handbook/departments/data/vision.md`
-- `handbook/departments/post-launch/workflows.md`
-- `plans/gw-out/578.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-032-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-010-S1.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/operations/process-optimization-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/operations/batch-composer-agent.md`
+- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249799.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/gw-out/604.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-054-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-031-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-007-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-137-S1.md`
 
 ## Замечания
 - нет

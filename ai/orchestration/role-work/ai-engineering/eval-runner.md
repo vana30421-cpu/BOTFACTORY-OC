@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 347
+- Проверено строк: 196
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/metrics-snapshot.yml`
-- `ai/agents/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/dev/README.md`
-- `ai/work/2026-12-27/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-28/product/customer-journey-agent.md`
-- `ai/work/2026-12-29/strategy/fundraising-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/post-launch/release-management.md`
-- `plans/gw-out/558.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-123-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-021-S1.md`
-- `tools/workforce_activity_watch.py`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-22/customer-success/README.md`
+- `ai/work/2026-12-23/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-27/hr/onboarding-agent.md`
+- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249818.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/post-launch/workflows.md`
+- `plans/gw-out/580.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-009-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-118-S1.md`
 
 ## Замечания
 - нет

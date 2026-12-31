@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/engineering/casino-text-guard-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 193
-- Найдено замечаний: 1
+- Проверено строк: 413
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249731.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/post-launch/README.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-25/finance/accounting-agent.md`
-- `ai/work/2026-12-26/qa/full-suite-agent.md`
-- `ai/work/2026-12-28/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
-- `ai/work/2026-12-30/documentation/README.md`
-- `ai/work/2026-12-31/executive/cfo-agent.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/strategy/finding-investors.md`
-- `runtime/companyos/observability/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-006-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-059-S1.md`
+- `ai/agents/customer-success/ticket-triage-w249769.md`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/hardware/README.md`
+- `ai/work/2026-12-26/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-29/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-30/engineering/qa-engineer.md`
+- `ai/work/2026-12-31/executive/release-gate.md`
+- `handbook/departments/hardware/decision-frameworks.md`
+- `handbook/departments/strategy/workflows.md`
+- `runtime/companyos/registry/capabilities.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-030-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-087-S1.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/casino-text-guard-agent

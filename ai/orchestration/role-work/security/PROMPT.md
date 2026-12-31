@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 232
-- Найдено замечаний: 1
+- Проверено строк: 199
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `ai/work/2026-12-23/engineering/qa-engineer.md`
-- `ai/work/2026-12-24/product/earnings-report-worker.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-28/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-29/product/earnings-report-worker.md`
-- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/post-launch/analytics.md`
-- `plans/gw-out/38.md`
-- `starter-kits/research-lab/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-021-S1.md`
-- `tools/cycle-log.cjs`
+- `ai/rules/sleduyushchee-zadanie-srazu.md`
+- `ai/work/2026-12-23/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-24/product/user-story-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-27/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-28/marketing/seo-agent.md`
+- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/post-launch/mission.md`
+- `plans/gw-out/536.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-105-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-076-S1.md`
 
 ## Замечания
-- plans/gw-out/38.md: строка 9: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: security/PROMPT

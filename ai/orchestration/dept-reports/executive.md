@@ -1,11 +1,11 @@
 # Отчёт департамента executive
 
-- Время (МСК): 2026-12-31 13:54
+- Время (МСК): 2026-12-31 14:33
 - Роль-файлов: 23
 - Ролей OK: 23/23
 - Проверено файлов: 368
-- Проверено строк: 8953
-- Замечаний: 1
+- Проверено строк: 9012
+- Замечаний: 2
 - Артефактов ролей: 23
 
 ## Роли
@@ -28,10 +28,10 @@
 - cto-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/executive/cto-agent.md`
 - cycle-metric: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/executive/cycle-metric.md`
 - decision-office: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/executive/decision-office.md`
-- legal-links: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/executive/legal-links.md`
+- legal-links: OK, файлов 16, замечаний 2 — `ai/orchestration/role-work/executive/legal-links.md`
 - release-gate: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/executive/release-gate.md`
-- security-text-guard: OK, файлов 16, замечаний 1 — `ai/orchestration/role-work/executive/security-text-guard.md`
+- security-text-guard: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/executive/security-text-guard.md`
 - stub-hunter: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/executive/stub-hunter.md`
 
 ## Итог цикла
-Департамент executive: отработало ролей 23/23, проверено файлов 368, замечаний 1.
+Департамент executive: отработало ролей 23/23, проверено файлов 368, замечаний 2.

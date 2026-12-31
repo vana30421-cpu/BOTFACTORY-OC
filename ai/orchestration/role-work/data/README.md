@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
-- Проверено файлов: 16
-- Проверено строк: 190
-- Найдено замечаний: 0
+- Проверено файлов: 17
+- Проверено строк: 895
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/facts.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/strategy/README.md`
-- `ai/work/2026-12-25/devops/speed-agent.md`
-- `ai/work/2026-12-26/marketing/README.md`
-- `ai/work/2026-12-27/sales/prospecting-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-31/design/miniapp-creator-agent.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/sales/examples/objection-handling-example.md`
-- `plans/gw-out/681.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-030-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-073-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-013-S1.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/memory/brain/index.json`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/engineering/api-architect.md`
+- `ai/work/2026-12-26/operations/project-management-agent.md`
+- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-30/data/data-governance-agent.md`
+- `ai/work/2026-12-31/devops/release-engineer-agent.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `plans/gw-out/94.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-054-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-099-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-041-S1.md`
+- `tools/department_orchestrator.py`
 
 ## Замечания
-- нет
+- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: data/README

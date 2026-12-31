@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
-- Проверено файлов: 16
-- Проверено строк: 523
+- Проверено файлов: 17
+- Проверено строк: 344
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `AGENTS.md`
-- `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/design/README.md`
-- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-27/legal/README.md`
-- `ai/work/2026-12-28/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249821.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/post-launch/vision.md`
-- `plans/gw-out/577.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-031-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-009-S1.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
+- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `ai/work/2026-12-27/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-28/sales/prospecting-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249743.md`
+- `handbook/departments/design/principles.md`
+- `handbook/departments/product/principles.md`
+- `plans/gw-out/603.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-136-S1.md`
 
 ## Замечания
 - нет

@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 9
-- Проверено файлов: 16
-- Проверено строк: 264
-- Найдено замечаний: 1
+- Проверено файлов: 17
+- Проверено строк: 405
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-23/operations/vendor-management-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/engineering/mobile-engineer.md`
-- `ai/work/2026-12-27/operations/README.md`
-- `ai/work/2026-12-28/sales/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-31/customer-success/customer-health-agent.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/gw-out/587.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-040-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-012-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-015-S1.md`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-26/executive/README.md`
+- `ai/work/2026-12-27/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-28/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249766.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/product/user-personas.md`
+- `plans/gw-out/616.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-063-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-040-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
-- plans/gw-out/587.md: строка 22: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester

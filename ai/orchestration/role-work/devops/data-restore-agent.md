@@ -2,32 +2,32 @@
 
 - Файл роли: `ai/agents/devops/data-restore-agent.md`
 - Строк в роли: 58
-- Проверено файлов: 16
-- Проверено строк: 165646
-- Найдено замечаний: 2
+- Проверено файлов: 17
+- Проверено строк: 439
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249783.md`
-- `ai/memory/deploys/2026-12-30.md`
-- `ai/work/2026-12-22/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249795.md`
-- `ai/work/2026-12-30/design/ux-research-agent.md`
-- `ai/work/2026-12-31/engineering/api-architect.md`
-- `handbook/departments/engineering/roles.md`
-- `handbook/departments/security/playbooks.md`
-- `plans/kanopy-export.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-057-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-100-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-040-S1.md`
+- `ai/agents/customer-success/onboarding-coach-w249787.md`
+- `ai/memory/deploys/README.md`
+- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249787.md`
+- `ai/work/2026-12-30/devops/speed-agent.md`
+- `ai/work/2026-12-31/executive/MAIN-20.md`
+- `handbook/departments/finance/metrics.md`
+- `handbook/departments/strategy/go-to-market.md`
+- `runtime/companyos/orchestration/agent_map.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-011-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-068-S1.md`
+- `tools/subs-due.cjs`
 
 ## Замечания
-- plans/kanopy-export.json: нет перевода строки в конце
-- plans/kanopy-export.json: строка 149: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: devops/data-restore-agent

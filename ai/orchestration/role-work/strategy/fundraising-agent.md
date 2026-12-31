@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/strategy/fundraising-agent.md`
 - Строк в роли: 66
 - Проверено файлов: 16
-- Проверено строк: 350
-- Найдено замечаний: 1
+- Проверено строк: 200
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/dependency-update-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-24/qa/full-suite-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-27/engineering/software-architect.md`
-- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-29/qa/full-suite-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `plans/gw-out/504.md`
-- `state/orchestrator/history.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-092-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S1.md`
-- `tools/gh_dispatch.sh`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-28/ops/cost-watch-agent.md`
+- `ai/work/2026-12-29/research/problem-discovery-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `plans/gw-out/55.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-019-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-087-S1.md`
 
 ## Замечания
-- state/orchestrator/history.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: strategy/fundraising-agent

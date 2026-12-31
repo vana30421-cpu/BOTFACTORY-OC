@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 16
-- Проверено строк: 379
+- Проверено файлов: 17
+- Проверено строк: 321
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/dev/README.md`
-- `ai/work/2026-12-23/ops/README.md`
-- `ai/work/2026-12-25/customer-success/README.md`
-- `ai/work/2026-12-26/engineering/performance-engineer.md`
-- `ai/work/2026-12-27/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-28/sales/account-executive-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/design/examples/design-critique-example.md`
-- `handbook/departments/product/discovery.md`
-- `plans/gw-out/588.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-041-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S1.md`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/customer-success/faq-builder.md`
+- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-27/post-launch/README.md`
+- `ai/work/2026-12-28/strategy/fundraising-agent.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249783.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/product/vision.md`
+- `plans/gw-out/618.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-064-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-041-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

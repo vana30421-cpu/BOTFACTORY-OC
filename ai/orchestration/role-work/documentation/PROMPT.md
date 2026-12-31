@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/documentation/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 285
+- Проверено строк: 692
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249729.md`
-- `ai/memory/growth/2026-12-22-postmortem.md`
-- `ai/work/2026-12-22/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-25/executive/cro-agent.md`
-- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-30/devops/kanopy-export-guard.md`
-- `ai/work/2026-12-31/engineering/qa-buttons-agent.md`
-- `handbook/departments/finance/README.md`
-- `handbook/departments/security/workflows.md`
-- `runtime/companyos/errors.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-067-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-111-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-050-S1.md`
+- `ai/agents/customer-success/renewal-hunter-w249737.md`
+- `ai/memory/growth/2026-12-23.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-25/finance/README.md`
+- `ai/work/2026-12-26/qa/health-verifier-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-29/data/data-engineer-agent.md`
+- `ai/work/2026-12-30/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-31/executive/chief-security-officer-agent.md`
+- `handbook/departments/finance/templates/README.md`
+- `handbook/departments/strategy/review-process.md`
+- `runtime/companyos/orchestration/spawner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-021-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-138-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-078-S1.md`
 
 ## Замечания
 - нет

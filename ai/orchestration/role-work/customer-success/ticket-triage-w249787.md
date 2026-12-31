@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249787.md`
 - Строк в роли: 9
-- Проверено файлов: 16
-- Проверено строк: 171
+- Проверено файлов: 17
+- Проверено строк: 204
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/rag-builder-w249773.md`
-- `ai/memory/alerts/2026-12-30-1936.md`
-- `ai/work/2026-12-22/executive/coo-agent.md`
-- `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/devops/button-smoke-agent.md`
-- `ai/work/2026-12-26/investor-relations/README.md`
-- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249813.md`
-- `ai/work/2026-12-31/data/data-engineer-agent.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/research/workflows.md`
-- `plans/gw-out/668.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-021-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-064-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-004-S1.md`
+- `ai/memory/alerts/2026-12-31-0131.md`
+- `ai/work/2026-12-22/executive/cto-agent.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/devops/release-gate-agent.md`
+- `ai/work/2026-12-26/marketing/README.md`
+- `ai/work/2026-12-27/security/README.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage.md`
+- `ai/work/2026-12-31/dev/backup-verifier-agent.md`
+- `handbook/departments/engineering/checklists/code-review-checklist.md`
+- `handbook/departments/sales/roles.md`
+- `plans/gw-out/82.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-044-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-089-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-031-S1.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

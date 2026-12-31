@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 336
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/copy-final-check-agent.md`
-- `ai/orchestration/reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-24/executive/cfo-agent.md`
-- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-29/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-30/hr/performance-growth-agent.md`
-- `ai/work/2026-12-31/operations/vendor-management-agent.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/templates/department-template/mission.md`
-- `scripts/dept_real_work.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-068-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md`
+- `ai/orchestration/security-reviewer.md`
+- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-25/qa/README.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-29/executive/legal-links.md`
+- `ai/work/2026-12-30/operations/README.md`
+- `ai/work/2026-12-31/post-launch/security-patch-agent.md`
+- `handbook/departments/legal/automation.md`
+- `handbook/templates/documents/offer-letter.md`
+- `starter-kits/climate-tech/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-022-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-053-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-004-S2.md`
 
 ## Замечания
 - нет

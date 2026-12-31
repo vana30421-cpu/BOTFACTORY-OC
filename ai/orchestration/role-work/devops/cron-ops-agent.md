@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
-- Проверено файлов: 16
-- Проверено строк: 378
-- Найдено замечаний: 1
+- Проверено файлов: 17
+- Проверено строк: 252
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249766.md`
-- `ai/memory/deploys/2026-12-29.md`
-- `ai/work/2026-12-22/legal/contract-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-25/executive/cfo-agent.md`
-- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249787.md`
-- `ai/work/2026-12-30/design/ui-designer-agent.md`
-- `ai/work/2026-12-31/engineering/README.md`
-- `handbook/departments/engineering/review-process.md`
-- `handbook/departments/security/organization.md`
-- `plans/gw-run-last.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-056-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-099-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md`
+- `ai/agents/customer-success/onboarding-coach-w249783.md`
+- `ai/memory/deploys/2026-12-31.md`
+- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst.md`
+- `ai/work/2026-12-25/executive/cmo-agent.md`
+- `ai/work/2026-12-26/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249780.md`
+- `ai/work/2026-12-30/devops/site-reliability-agent.md`
+- `ai/work/2026-12-31/engineering/webhook-integrations-agent.md`
+- `handbook/departments/finance/examples/runway-model-example.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `runtime/companyos/orchestration/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-010-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-127-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
-- plans/gw-run-last.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: devops/cron-ops-agent

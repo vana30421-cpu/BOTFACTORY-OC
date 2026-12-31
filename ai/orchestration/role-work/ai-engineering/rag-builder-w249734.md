@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
 - Строк в роли: 8
-- Проверено файлов: 16
-- Проверено строк: 249
-- Найдено замечаний: 0
+- Проверено файлов: 17
+- Проверено строк: 539
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/workforce-activity-watch.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-28/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249820.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/post-launch/versioning.md`
-- `plans/gw-out/576.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-030-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-001-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S2.md`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/design/design-system-agent.md`
+- `ai/work/2026-12-23/operations/batch-composer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-26/engineering/database-engineer.md`
+- `ai/work/2026-12-27/operations/README.md`
+- `ai/work/2026-12-28/sales/deal-desk-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-31/customer-success/faq-builder.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/gw-out/60.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-052-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-029-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-005-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-135-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/60.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/rag-builder-w249734

@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
-- Проверено файлов: 16
-- Проверено строк: 242
+- Проверено файлов: 17
+- Проверено строк: 283
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/data/data-governance-agent.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `ai/work/2026-12-26/documentation/README.md`
-- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249818.md`
-- `handbook/departments/data/standards.md`
-- `handbook/departments/post-launch/tools.md`
-- `plans/gw-out/575.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-029-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-140-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S1.md`
+- `.github/workflows/workforce-activity-watch.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/design/accessibility-agent.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-27/marketing/seo-agent.md`
+- `ai/work/2026-12-28/sales/account-executive-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-31/customer-success/faq-builder-w249822.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/product/organization.md`
+- `plans/gw-out/599.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-051-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-027-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-004-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-134-S1.md`
 
 ## Замечания
 - нет

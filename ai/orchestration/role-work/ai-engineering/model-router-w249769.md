@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249769.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 227
+- Проверено файлов: 17
+- Проверено строк: 202
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-audit.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/post-launch/sops.md`
-- `plans/gw-out/563.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-021-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-129-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-002-S1.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-28/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/product/checklists/README.md`
+- `plans/gw-out/585.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-040-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-015-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-019-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-123-S1.md`
 
 ## Замечания
 - нет

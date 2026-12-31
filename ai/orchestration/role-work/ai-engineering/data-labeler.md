@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 328
-- Найдено замечаний: 1
+- Проверено строк: 290
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/ai-engineering/README.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/security/security-architect-agent.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/executive/security-text-guard.md`
-- `ai/work/2026-12-28/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-29/security/penetration-testing-agent.md`
-- `ai/work/2026-12-31/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `plans/gw-out/551.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-115-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S2.md`
-- `tools/task_generator.py`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-27/hardware/README.md`
+- `ai/work/2026-12-28/product/mvp-planning-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder-w249741.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `plans/gw-out/573.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-011-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-111-S1.md`
 
 ## Замечания
-- tools/task_generator.py: строка 5: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/data-labeler

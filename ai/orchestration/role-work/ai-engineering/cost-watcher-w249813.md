@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249813.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 249
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/button-smoke-15min.yml`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `ai/rules/verify-before-report.md`
-- `ai/work/2026-12-23/executive/stub-hunter.md`
-- `ai/work/2026-12-24/sales/account-executive-agent.md`
-- `ai/work/2026-12-26/data/data-engineer-agent.md`
-- `ai/work/2026-12-27/executive/cpo-agent.md`
-- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-29/sales/README.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `plans/gw-out/544.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-008-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
-- `tools/scan-placeholders.cjs`
+- `ai/rules/wake-turn-limity.md`
+- `ai/work/2026-12-23/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/security/penetration-testing-agent.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/finance/accounting-agent.md`
+- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-29/strategy/fundraising-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249721.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/gw-out/565.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-134-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-005-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-102-S1.md`
 
 ## Замечания
 - нет

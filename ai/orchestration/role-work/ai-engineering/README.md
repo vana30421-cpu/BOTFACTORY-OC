@@ -3,33 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 17
-- Проверено строк: 456
-- Найдено замечаний: 3
+- Проверено строк: 218
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/post-launch/maintenance-manager.md`
-- `ai/rules/task-priority-order.md`
-- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-27/executive/README.md`
-- `ai/work/2026-12-28/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/post-launch/hotfix-policy.md`
-- `plans/gw-out/508.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S2.md`
-- `tools/kanopy_cli.py`
+- `ai/rules/telegram-input-and-joins.md`
+- `ai/work/2026-12-23/executive/cpo-agent.md`
+- `ai/work/2026-12-24/research/README.md`
+- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-27/executive/cmo-agent.md`
+- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-29/sales/deal-desk-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `plans/gw-out/552.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-120-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-021-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-090-S1.md`
 
 ## Замечания
-- plans/gw-out/508.md: строка 5: хвостовые пробелы
-- tools/kanopy_cli.py: есть табуляция
-- tools/kanopy_cli.py: строка 13: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/README

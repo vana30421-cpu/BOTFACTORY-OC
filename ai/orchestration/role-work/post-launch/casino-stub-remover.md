@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/post-launch/casino-stub-remover.md`
 - Строк в роли: 16
 - Проверено файлов: 16
-- Проверено строк: 275
-- Найдено замечаний: 1
+- Проверено строк: 147
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/stub-hunter.md`
-- `ai/rules/creator-24-7-verification.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/security/penetration-testing-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-28/engineering/performance-engineer.md`
-- `ai/work/2026-12-29/hr/README.md`
-- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-31/qa/full-suite-agent.md`
-- `handbook/departments/legal/templates/README.md`
-- `plans/actions-live-report.json`
-- `starter-kits/drone/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-031-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-060-S1.md`
-- `tasks/active/AUTO-finance.md`
+- `ai/rules/deadline-10min.md`
+- `ai/work/2026-12-23/data/data-engineer-agent.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-27/data/README.md`
+- `ai/work/2026-12-28/executive/chief-designer-agent.md`
+- `ai/work/2026-12-29/marketing/README.md`
+- `ai/work/2026-12-30/product/mvp-planning-agent.md`
+- `ai/work/2026-12-31/sales/account-executive-agent.md`
+- `handbook/departments/marketing/review-process.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `starter-kits/fintech/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-026-S1.md`
 
 ## Замечания
-- plans/actions-live-report.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: post-launch/casino-stub-remover

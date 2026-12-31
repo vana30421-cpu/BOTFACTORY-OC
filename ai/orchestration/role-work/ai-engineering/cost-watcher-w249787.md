@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249787.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 218
-- Найдено замечаний: 1
+- Проверено строк: 245
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/actions-verify-5min.yml`
 - `ai/agents/product/daily-metrics-reporter-agent.md`
-- `ai/rules/time-budget-3min.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/research/market-research-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-28/ops/README.md`
-- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/organization.md`
-- `plans/gw-out/540.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-103-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-009-S1.md`
-- `tools/next-fixes.cjs`
+- `ai/rules/ukladyvatsya-v-srok.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/design/accessibility-agent.md`
+- `ai/work/2026-12-27/executive/release-gate.md`
+- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-29/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249780.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/post-launch/release-management.md`
+- `plans/gw-out/56.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-020-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-130-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-098-S1.md`
 
 ## Замечания
-- plans/gw-out/540.md: строка 15: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249787

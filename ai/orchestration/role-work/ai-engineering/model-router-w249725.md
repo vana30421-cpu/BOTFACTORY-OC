@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
-- Проверено файлов: 16
-- Проверено строк: 190
+- Проверено файлов: 17
+- Проверено строк: 219
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-22/customer-success/README.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-26/devops/README.md`
-- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-28/product/earnings-report-worker.md`
-- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249749.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/post-launch/rollback.md`
-- `plans/gw-out/561.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-020-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S1.md`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-26/devops/site-reliability-agent.md`
+- `ai/work/2026-12-27/investor-relations/README.md`
+- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/product/analytics.md`
+- `plans/gw-out/583.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-038-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-012-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-121-S1.md`
 
 ## Замечания
 - нет

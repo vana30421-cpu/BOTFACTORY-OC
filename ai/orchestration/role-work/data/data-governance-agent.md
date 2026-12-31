@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/data/data-governance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 16
-- Проверено строк: 196
-- Найдено замечаний: 0
+- Проверено файлов: 17
+- Проверено строк: 371
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249722.md`
-- `ai/memory/brain/mistakes.md`
-- `ai/work/2026-12-22/finance/financial-planning-agent.md`
-- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-26/marketing/seo-agent.md`
-- `ai/work/2026-12-27/security/penetration-testing-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-31/design/widget-watermark-qa-agent.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/sales/organization.md`
-- `plans/gw-out/70.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-034-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-077-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-017-S1.md`
+- `ai/agents/customer-success/churn-analyst-w249749.md`
+- `ai/memory/brain/retro.md`
+- `ai/work/2026-12-22/growth/README.md`
+- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-26/ops/README.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-29/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-30/design/design-system-agent.md`
+- `ai/work/2026-12-31/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/security/metrics.md`
+- `plans/gw-run-last.json`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-058-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
+- `tools/errors-watch.cjs`
 
 ## Замечания
-- нет
+- plans/gw-run-last.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: data/data-governance-agent

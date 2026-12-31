@@ -3,31 +3,30 @@
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 16
-- Проверено строк: 17491
-- Найдено замечаний: 2
+- Проверено строк: 226
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/qa/health-verifier-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-27/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-28/marketing/seo-agent.md`
-- `ai/work/2026-12-29/qa/health-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249766.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `plans/gw-out/505.md`
-- `state/orchestrator/queue.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-093-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S2.md`
-- `tools/gw-runner.py`
+- `ai/rules/task-priority-order.md`
+- `ai/work/2026-12-23/executive/cmo-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage.md`
+- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-29/sales/README.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/playbooks/emergency-hotfix.md`
+- `plans/gw-out/550.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-118-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-088-S1.md`
 
 ## Замечания
-- state/orchestrator/queue.json: нет перевода строки в конце
-- tools/gw-runner.py: строка 2: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: strategy/go-to-market-agent

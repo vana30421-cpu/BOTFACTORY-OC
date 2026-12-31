@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 193
+- Проверено файлов: 17
+- Проверено строк: 305
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/README.md`
-- `ai/work/2026-12-22/data/README.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-26/devops/speed-agent.md`
-- `ai/work/2026-12-27/hr/recruiting-agent.md`
-- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249729.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `plans/gw-out/572.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-137-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S1.md`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/data/data-governance-agent.md`
+- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-26/engineering/backend-engineer.md`
+- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/design/interaction-design.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `plans/gw-out/594.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-048-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-024-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-001-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-131-S1.md`
 
 ## Замечания
 - нет

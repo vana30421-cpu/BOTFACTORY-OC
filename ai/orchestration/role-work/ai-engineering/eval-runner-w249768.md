@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 255
-- Найдено замечаний: 0
+- Проверено строк: 193
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-26/design/ui-designer-agent.md`
-- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-29/strategy/README.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249780.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/post-launch/principles.md`
-- `plans/gw-out/555.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-119-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-019-S1.md`
-- `tools/web-login-check.cjs`
+- `.github/workflows/marketing-daily.yml`
+- `ai/agents/qa/info-screen-verifier.md`
+- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-28/qa/README.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249803.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/post-launch/tools.md`
+- `plans/gw-out/577.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-033-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-006-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-115-S1.md`
 
 ## Замечания
-- нет
+- .github/workflows/marketing-daily.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner-w249768
