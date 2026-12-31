@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/hr/culture-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 18
-- Проверено строк: 501
-- Найдено замечаний: 0
+- Проверено строк: 439
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/documentation/knowledge-base-agent.md`
-- `ai/orchestration/mars-workbench.md`
-- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-28/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-31/qa/full-suite-agent.md`
-- `handbook/departments/marketing/automation.md`
-- `plans/from-buffy/creator-global-plan-20261218.md`
-- `runtime/companyos/providers/anthropic.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-029-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-005-S2.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-005-S2.md`
-- `tasks/active/T-001-all-departments-180-roles-cloud.md`
+- `ai/orchestration/memory-manager.md`
+- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-24/executive/cmo-agent.md`
+- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-28/engineering/mobile-engineer.md`
+- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-30/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/sales/README.md`
+- `handbook/departments/marketing/tools.md`
+- `plans/from-buffy/sura-app.md`
+- `plans/gw-out/949.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-034-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-030-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-091-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-112-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/949.md: строка 21: хвостовые пробелы
 
 ## Задача роли
 - Владелец: hr/culture-agent

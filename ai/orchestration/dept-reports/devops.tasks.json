@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T19:46+03:00",
+ "at": "2026-12-31T20:18+03:00",
  "department": "devops",
  "ok": true,
  "roles": 15,
@@ -28,7 +28,7 @@
    "owner": "devops/button-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/button-smoke-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "devops/cron-ops-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/cron-ops-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "devops/kanopy-export-guard",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/kanopy-export-guard.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "devops/telegram-callback-doctor-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md"
   },
   {

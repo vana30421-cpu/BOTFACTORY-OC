@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/README.md`
 - Строк в роли: 16
-- Проверено файлов: 18
-- Проверено строк: 321
-- Найдено замечаний: 0
+- Проверено файлов: 19
+- Проверено строк: 229
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-26/executive/coo-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249805.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/sales/README.md`
-- `plans/gw-out/677.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-124-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-009-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-011-S2.md`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-26/executive/security-text-guard.md`
+- `ai/work/2026-12-27/product/user-story-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-30/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-31/design/README.md`
+- `handbook/departments/documentation/workflows.md`
+- `handbook/departments/sales/roles.md`
+- `plans/gw-out/706.md`
+- `starter-kits/enterprise-b2b/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-089-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-099-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-120-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/706.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/README

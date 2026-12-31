@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ops/cost-watch-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 18
-- Проверено строк: 847
+- Проверено строк: 283
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/rules/check-status-before-task.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-24/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/executive/cpo-agent.md`
-- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-30/qa/web-parity-auditor-agent.md`
-- `docs/company-hierarchy.md`
-- `handbook/departments/operations/quality-gates.md`
-- `plans/gw-out/107.md`
-- `runtime/tests/test_spawner.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-061-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-020-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-027-S1.md`
-- `tools/cycle-fast-check.cjs`
+- `ai/rules/chek-list-pered-otvetom.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-27/design/ui-designer-agent.md`
+- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-30/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/gw-out/506.md`
+- `plans/offers-g1-g2-draft.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-066-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-028-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-123-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-002-S2.md`
 
 ## Замечания
 - нет

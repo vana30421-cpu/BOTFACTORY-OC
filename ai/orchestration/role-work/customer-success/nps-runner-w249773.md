@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner-w249773.md`
 - Строк в роли: 8
-- Проверено файлов: 18
-- Проверено строк: 194
-- Найдено замечаний: 1
+- Проверено файлов: 19
+- Проверено строк: 253
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249792.md`
-- `ai/audits/2026-12-18-redesign-security.md`
-- `ai/work/2026-12-22/engineering/api-architect.md`
-- `ai/work/2026-12-23/product/user-story-agent.md`
-- `ai/work/2026-12-25/design/README.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-31/design/miniapp-creator-agent.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/sales/standards.md`
-- `plans/gw-out/706.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-005-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-014-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-010-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-026-S1.md`
+- `ai/agents/ai-engineering/dialog-designer-w249743.md`
+- `ai/audits/2026-12-18-redesign-ui.md`
+- `ai/work/2026-12-22/engineering/cloud-engineer.md`
+- `ai/work/2026-12-23/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-26/investor-relations/README.md`
+- `ai/work/2026-12-27/sales/deal-desk-agent.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-30/data/data-engineer-agent.md`
+- `ai/work/2026-12-31/devops/platform-engineer-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/security/roles.md`
+- `plans/gw-out/735.md`
+- `starter-kits/iot/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-079-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-110-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-121-S1.md`
+- `state/self-evolve/brief.md`
 
 ## Замечания
-- plans/gw-out/706.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/nps-runner-w249773

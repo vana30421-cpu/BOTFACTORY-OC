@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 18
-- Проверено строк: 301
-- Найдено замечаний: 1
+- Проверено строк: 309
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
-- `ai/rules/deploy-after-chat-commit.md`
-- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-30/security/penetration-testing-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `plans/gw-out/501.md`
-- `scripts/inline_text_audit.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-006-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-041-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-034-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-042-S1.md`
-- `tools/gw-runner.py`
+- `ai/rules/deploy-delayu-sama.md`
+- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-27/devops/release-gate-agent.md`
+- `ai/work/2026-12-28/hr/onboarding-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249766.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/post-launch/observability.md`
+- `plans/gw-out/545.md`
+- `runtime/companyos/memory/ledger.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-010-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-137-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-011-S1.md`
 
 ## Замечания
-- tools/gw-runner.py: строка 2: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: post-launch/regression-agent

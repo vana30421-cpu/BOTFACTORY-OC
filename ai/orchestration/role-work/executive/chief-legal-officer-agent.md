@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/executive/chief-legal-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 18
-- Проверено строк: 214
+- Проверено строк: 222
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/metrics/2026-12-30.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-28/customer-success/vip-care.md`
-- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-30/hr/onboarding-agent.md`
-- `ai/work/2026-12-31/operations/telegram-tasks-agent.md`
-- `handbook/departments/investor-relations/playbooks.md`
-- `handbook/templates/department-template/vision.md`
-- `plans/queue-1920.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-065-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-115-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-023-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-116-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-135-S1.md`
+- `ai/memory/metrics/2026-12-31.md`
+- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-24/devops/speed-agent.md`
+- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/ai-engineering/model-router.md`
+- `ai/work/2026-12-28/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-29/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-30/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-31/post-launch/performance-monitoring-agent.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `handbook/templates/documents/status-report.md`
+- `plans/gw-out/908.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-051-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-078-S1.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- plans/gw-out/908.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: executive/chief-legal-officer-agent

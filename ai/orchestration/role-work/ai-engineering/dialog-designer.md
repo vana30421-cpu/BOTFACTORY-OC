@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/ai-engineering/dialog-designer.md`
 - Строк в роли: 11
-- Проверено файлов: 18
-- Проверено строк: 231
-- Найдено замечаний: 1
+- Проверено файлов: 19
+- Проверено строк: 294
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/full-suite-30min.yml`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/ai-engineering/README.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/devops/release-gate-agent.md`
-- `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-28/research/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-31/customer-success/faq-builder-w249816.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/product/roadmap.md`
-- `plans/gw-out/612.md`
-- `starter-kits/research-lab/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-085-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-112-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-121-S1.md`
+- `.github/workflows/inline-text-audit-15min.yml`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-23/hr/onboarding-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-27/marketing/seo-agent.md`
+- `ai/work/2026-12-28/security/penetration-testing-agent.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249787.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/research/innovation-framework.md`
+- `plans/gw-out/640.md`
+- `starter-kits/ai-startup/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-057-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-052-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-062-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-083-S1.md`
 
 ## Замечания
-- plans/gw-out/612.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/dialog-designer

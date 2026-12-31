@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T19:46+03:00",
+ "at": "2026-12-31T20:18+03:00",
  "department": "security",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 1,
+ "found": 0,
  "files_changed": 7,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "security/compliance-privacy-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/security/compliance-privacy-agent.md"
   },
   {

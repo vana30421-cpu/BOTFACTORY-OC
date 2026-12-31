@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 18
-- Проверено строк: 435
-- Найдено замечаний: 1
+- Проверено строк: 596
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/kanopy-deploy.md`
-- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-28/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-29/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/post-launch/observability.md`
-- `plans/gw-out/543.md`
-- `starter-kits/climate-tech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-023-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-058-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-051-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-059-S1.md`
-- `tools/self_evolve.py`
+- `ai/rules/kanopy-vedu-ya.md`
+- `ai/work/2026-12-23/devops/site-reliability-agent.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- `ai/work/2026-12-27/engineering/mobile-engineer.md`
+- `ai/work/2026-12-28/operations/README.md`
+- `ai/work/2026-12-29/research/README.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/post-launch/principles.md`
+- `plans/gw-out/562.md`
+- `runtime/companyos/orchestration/spawner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-027-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-005-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-025-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-008-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-022-S2.md`
 
 ## Замечания
-- plans/gw-out/543.md: строка 19: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: qa/callback-live-checker-agent

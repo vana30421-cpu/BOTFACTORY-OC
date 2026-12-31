@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 17
-- Проверено строк: 242
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 501
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/brand-communications-agent.md`
-- `ai/rules/proverka-knopok-s-webhook.md`
-- `ai/work/2026-12-23/engineering/cloud-engineer.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/customer-success/nps-runner.md`
-- `ai/work/2026-12-27/engineering/software-architect.md`
-- `ai/work/2026-12-28/operations/process-optimization-agent.md`
-- `ai/work/2026-12-29/research/market-research-agent.md`
-- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `plans/gw-out/558.md`
-- `starter-kits/drone/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-038-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-073-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-066-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-074-S1.md`
+- `ai/rules/prверка-тестов.md`
+- `ai/work/2026-12-23/engineering/frontend-engineer.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-28/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-29/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `plans/gw-out/578.md`
+- `runtime/companyos/tools/builtin.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-042-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-005-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-018-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-036-S1.md`
 
 ## Замечания
-- нет
+- ai/rules/prверка-тестов.md: пустой файл
 
 ## Задача роли
 - Владелец: research/competitor-analysis-agent

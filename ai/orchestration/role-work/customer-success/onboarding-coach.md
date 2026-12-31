@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach.md`
 - Строк в роли: 9
-- Проверено файлов: 18
-- Проверено строк: 224
+- Проверено файлов: 19
+- Проверено строк: 251
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249769.md`
-- `ai/marketing/2026-12-30.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-26/legal/README.md`
-- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-30/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-31/devops/kanopy-export-guard.md`
-- `handbook/departments/engineering/mission.md`
-- `handbook/departments/security/mission.md`
-- `plans/gw-out/73.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-040-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-020-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-039-S1.md`
+- `ai/agents/ai-engineering/model-router-w249780.md`
+- `ai/marketing/README.md`
+- `ai/work/2026-12-22/executive/README.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-26/marketing/seo-agent.md`
+- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-29/customer-success/nps-runner.md`
+- `ai/work/2026-12-30/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-31/engineering/backend-engineer.md`
+- `handbook/departments/engineering/workflows.md`
+- `handbook/departments/strategy/decision-frameworks.md`
+- `plans/gw-out/760.md`
+- `starter-kits/robotics/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-092-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-007-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-123-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-134-S1.md`
+- `tasks/active/AUTO-growth.md`
 
 ## Замечания
 - нет

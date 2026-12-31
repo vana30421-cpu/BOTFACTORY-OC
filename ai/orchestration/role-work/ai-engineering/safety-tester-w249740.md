@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249740.md`
 - Строк в роли: 7
-- Проверено файлов: 18
-- Проверено строк: 580
+- Проверено файлов: 19
+- Проверено строк: 310
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `README.md`
-- `ai/agents/security/security-gate-agent.md`
-- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/ops/README.md`
-- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-26/executive/chief-designer-agent.md`
-- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
-- `ai/work/2026-12-30/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter.md`
-- `handbook/departments/devops/tools.md`
-- `handbook/departments/research/sops.md`
-- `plans/gw-out/665.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-116-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-021-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-002-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-007-S1.md`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner.md`
+- `ai/work/2026-12-26/executive/cpo-agent.md`
+- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-31/customer-success/vip-care.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/sales/mission.md`
+- `plans/gw-out/693.md`
+- `starter-kits/embedded/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-050-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-082-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-092-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-113-S1.md`
 
 ## Замечания
 - нет

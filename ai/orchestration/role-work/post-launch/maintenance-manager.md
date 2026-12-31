@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/post-launch/maintenance-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 18
-- Проверено строк: 476
-- Найдено замечаний: 0
+- Проверено строк: 518
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/accounting-agent.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
-- `ai/work/2026-12-24/marketing/README.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `ai/work/2026-12-28/finance/financial-planning-agent.md`
-- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/security/README.md`
-- `handbook/departments/ai-engineering/agents.md`
-- `handbook/departments/post-launch/automation.md`
-- `plans/gw-out/498.md`
-- `scripts/dept_real_work.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-004-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-039-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-032-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-039-S1.md`
-- `tools/free_llm.py`
+- `ai/rules/department-orchestrator.md`
+- `ai/work/2026-12-23/design/interaction-designer-agent.md`
+- `ai/work/2026-12-24/operations/README.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-28/hr/README.md`
+- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249757.md`
+- `handbook/departments/ai-engineering/quality-gates.md`
+- `handbook/departments/post-launch/mission.md`
+- `plans/gw-out/543.md`
+- `runtime/companyos/memory/filestore.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-008-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-131-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-135-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-009-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/543.md: строка 19: хвостовые пробелы
 
 ## Задача роли
 - Владелец: post-launch/maintenance-manager

@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 18
-- Проверено строк: 595
-- Найдено замечаний: 0
+- Проверено строк: 231
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/rules/big-files-and-tg-buttons.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/executive/cmo-agent.md`
-- `ai/work/2026-12-29/operations/project-management-agent.md`
-- `ai/work/2026-12-30/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-31/strategy/go-to-market-agent.md`
-- `handbook/departments/operations/playbooks.md`
-- `plans/gw-out/105.md`
-- `runtime/tests/test_scheduler.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-059-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-025-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-018-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-025-S2.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/rules/ceo-cikl-15-min.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/finance/README.md`
+- `ai/work/2026-12-29/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/ai-security.md`
+- `handbook/departments/post-launch/checklists/incident-checklist.md`
+- `plans/gw-out/504.md`
+- `plans/live-buttons-report.json`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-064-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-116-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-026-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-121-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-001-S2.md`
 
 ## Замечания
-- нет
+- plans/live-buttons-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ops/PROMPT

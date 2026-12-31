@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 18
-- Проверено строк: 207
-- Найдено замечаний: 0
+- Проверено файлов: 19
+- Проверено строк: 234
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder-w249768.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/hr/culture-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-25/executive/chief-designer-agent.md`
-- `ai/work/2026-12-26/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
-- `ai/work/2026-12-30/engineering/backend-engineer.md`
-- `ai/work/2026-12-31/executive/chief-scientist-agent.md`
-- `handbook/departments/finance/workflows.md`
-- `handbook/departments/strategy/unit-economics.md`
-- `plans/gw-out/796.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-011-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-060-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-081-S1.md`
+- `ai/agents/customer-success/faq-builder-w249816.md`
+- `ai/memory/decisions/2026-12-28.md`
+- `ai/work/2026-12-22/hr/recruiting-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-29/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-30/executive/MAIN-20.md`
+- `ai/work/2026-12-31/finance/cost-optimization-agent.md`
+- `handbook/departments/hardware/standards.md`
+- `handbook/guides/onboarding-paths.md`
+- `plans/gw-out/822.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-134-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-003-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-021-S2.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/822.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: design/miniapp-creator-agent

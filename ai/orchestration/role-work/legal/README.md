@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/legal/README.md`
 - Строк в роли: 16
 - Проверено файлов: 18
-- Проверено строк: 394
+- Проверено строк: 245
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/database-engineer.md`
-- `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-28/engineering/frontend-engineer.md`
-- `ai/work/2026-12-29/hr/recruiting-agent.md`
-- `ai/work/2026-12-30/product/customer-journey-agent.md`
-- `ai/work/2026-12-31/research/README.md`
-- `handbook/departments/marketing/psychology.md`
-- `plans/from-buffy/night-20261219.md`
-- `runtime/companyos/tools/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-039-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-012-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-033-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-013-S2.md`
-- `tasks/active/T-011-dohod-op-v-zarabotok.md`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-24/executive/stub-hunter.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/customer-success/support-agent.md`
+- `ai/work/2026-12-28/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-30/qa/health-verifier-agent.md`
+- `ai/work/2026-12-31/security/vulnerability-management-agent.md`
+- `handbook/departments/operations/metrics.md`
+- `plans/gw-out/104.md`
+- `plans/gw-out/964.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-044-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-095-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-006-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-101-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-122-S1.md`
 
 ## Замечания
 - нет

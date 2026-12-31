@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T19:46+03:00",
+ "at": "2026-12-31T20:18+03:00",
  "department": "data",
  "ok": true,
  "roles": 7,
@@ -20,7 +20,7 @@
    "owner": "data/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/README.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "data/d1-reads-reducer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/data/d1-reads-reducer.md"
   },
   {

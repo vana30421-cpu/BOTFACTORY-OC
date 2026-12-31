@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 18
-- Проверено строк: 416
+- Проверено файлов: 19
+- Проверено строк: 471
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/onboarding-coach-w249787.md`
-- `ai/memory/deploys/2026-12-31.md`
-- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-24/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-25/executive/stub-hunter.md`
-- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-29/design/ui-designer-agent.md`
-- `ai/work/2026-12-30/executive/README.md`
-- `ai/work/2026-12-31/finance/financial-planning-agent.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/guides/company-building-guide.md`
-- `plans/gw-out/823.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-027-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-076-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-019-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-078-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-097-S1.md`
+- `ai/memory/deploys/README.md`
+- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-26/research/problem-discovery-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-29/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-30/executive/cycle-metric.md`
+- `ai/work/2026-12-31/hr/performance-growth-agent.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/templates/department-template/README.md`
+- `plans/gw-out/848.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-031-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-010-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-020-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-019-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-037-S1.md`
+- `tools/earn_runner.py`
 
 ## Замечания
 - нет

@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 18
-- Проверено строк: 1519
-- Найдено замечаний: 1
+- Проверено строк: 317
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/cost-optimization-agent.md`
-- `ai/rules/department-orchestrator.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
-- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `plans/gw-out/500.md`
-- `scripts/dept_runner.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-040-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-033-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-041-S1.md`
-- `tools/gh_dispatch.sh`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-27/devops/release-engineer-agent.md`
+- `ai/work/2026-12-28/hr/culture-agent.md`
+- `ai/work/2026-12-29/product/mvp-planning-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/monitoring.md`
+- `plans/gw-out/544.md`
+- `runtime/companyos/memory/improvement.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-009-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-132-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-007-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-136-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-010-S1.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: post-launch/performance-monitoring-agent

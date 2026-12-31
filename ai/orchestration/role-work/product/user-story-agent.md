@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 18
-- Проверено строк: 230
-- Найдено замечаний: 1
+- Проверено строк: 459
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/documentation/README.md`
-- `ai/work/2026-12-28/investor-relations/README.md`
-- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/gw-out/540.md`
-- `starter-kits/ai-startup/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-055-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-048-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-056-S1.md`
-- `tools/preflight-all.sh`
+- `ai/rules/integrations-cycle-15min.md`
+- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-27/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-28/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-29/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249743.md`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `plans/gw-out/559.md`
+- `runtime/companyos/orchestration/reviewer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-022-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-006-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-021-S1.md`
 
 ## Замечания
-- plans/gw-out/540.md: строка 15: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: product/user-story-agent

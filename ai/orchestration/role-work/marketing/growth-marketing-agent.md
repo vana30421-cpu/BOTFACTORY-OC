@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/marketing/growth-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 18
-- Проверено строк: 625
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/rules/ai-memory.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-24/finance/financial-planning-agent.md`
-- `ai/work/2026-12-25/sales/deal-desk-agent.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-30/product/user-story-agent.md`
-- `ai/work/2026-12-31/sales/sales-engineer-agent.md`
-- `handbook/departments/marketing/workflows.md`
-- `plans/from-buffy/sura-app.md`
-- `runtime/tests/test_config.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-048-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-017-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-007-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-018-S2.md`
-- `tools/ai_model_worker.py`
+- `ai/rules/aktualnye-zadaniya-i-proverit.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-25/security/security-gate-agent.md`
+- `ai/work/2026-12-27/data/README.md`
+- `ai/work/2026-12-28/executive/cmo-agent.md`
+- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-30/research/README.md`
+- `findings/findings.md`
+- `handbook/departments/operations/standards.md`
+- `plans/gw-out/38.md`
+- `plans/gw-out/977.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-104-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-110-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-131-S1.md`
 
 ## Замечания
 - нет

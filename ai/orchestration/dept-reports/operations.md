@@ -1,23 +1,23 @@
 # Отчёт департамента operations
 
-- Время (МСК): 2026-12-31 19:46
+- Время (МСК): 2026-12-31 20:18
 - Роль-файлов: 9
 - Ролей OK: 9/9
 - Проверено файлов: 162
-- Проверено строк: 3990
-- Замечаний: 0
+- Проверено строк: 168351
+- Замечаний: 6
 - Артефактов ролей: 9
 
 ## Роли
 - README: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/README.md`
 - ad-window-watchdog-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/ad-window-watchdog-agent.md`
 - batch-composer-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/batch-composer-agent.md`
-- knowledge-management-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/knowledge-management-agent.md`
-- process-optimization-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/process-optimization-agent.md`
+- knowledge-management-agent: OK, файлов 18, замечаний 2 — `ai/orchestration/role-work/operations/knowledge-management-agent.md`
+- process-optimization-agent: OK, файлов 18, замечаний 1 — `ai/orchestration/role-work/operations/process-optimization-agent.md`
 - project-management-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/project-management-agent.md`
 - self-improvement-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/self-improvement-agent.md`
-- telegram-tasks-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/telegram-tasks-agent.md`
-- vendor-management-agent: OK, файлов 18, замечаний 0 — `ai/orchestration/role-work/operations/vendor-management-agent.md`
+- telegram-tasks-agent: OK, файлов 18, замечаний 1 — `ai/orchestration/role-work/operations/telegram-tasks-agent.md`
+- vendor-management-agent: OK, файлов 18, замечаний 2 — `ai/orchestration/role-work/operations/vendor-management-agent.md`
 
 ## Итог цикла
-Департамент operations: отработало ролей 9/9, проверено файлов 162, замечаний 0.
+Департамент operations: отработало ролей 9/9, проверено файлов 162, замечаний 6.

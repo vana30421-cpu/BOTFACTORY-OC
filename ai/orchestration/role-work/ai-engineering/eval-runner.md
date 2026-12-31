@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/ai-engineering/eval-runner.md`
 - Строк в роли: 7
-- Проверено файлов: 18
-- Проверено строк: 227
-- Найдено замечаний: 1
+- Проверено файлов: 19
+- Проверено строк: 262
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/qa/health-verifier-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-27/legal/ip-patent-agent.md`
-- `ai/work/2026-12-28/research/problem-discovery-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester-w249799.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/product/templates/README.md`
-- `plans/gw-out/618.md`
-- `starter-kits/robotics/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-116-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-125-S1.md`
+- `.github/workflows/memory-guard-15min.yml`
+- `ai/agents/qa/info-screen-verifier.md`
+- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-28/strategy/README.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249813.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/research/organization.md`
+- `plans/gw-out/654.md`
+- `starter-kits/climate-tech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-061-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-056-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-066-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-087-S1.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner

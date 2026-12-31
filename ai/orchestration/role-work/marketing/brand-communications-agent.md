@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/marketing/brand-communications-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 18
-- Проверено строк: 540
+- Проверено строк: 605
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/rules/ai-company-law.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-24/finance/accounting-agent.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-28/engineering/software-architect.md`
-- `ai/work/2026-12-29/legal/contract-agent.md`
-- `ai/work/2026-12-30/product/product-manager.md`
-- `ai/work/2026-12-31/sales/deal-desk-agent.md`
-- `handbook/departments/marketing/tools.md`
-- `plans/from-buffy/speed-brief.md`
-- `runtime/tests/test_agent_map.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-046-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-005-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-017-S2.md`
-- `tools/actions_verify.py`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `ai/work/2026-12-23/customer-success/README.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249776.md`
+- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-29/operations/project-management-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-auditor-agent.md`
+- `docs/company-hierarchy.md`
+- `handbook/departments/operations/roles.md`
+- `plans/gw-out/35.md`
+- `plans/gw-out/975.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-051-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-102-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-013-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-108-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-129-S1.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T19:46+03:00",
+ "at": "2026-12-31T20:18+03:00",
  "department": "product",
  "ok": true,
  "roles": 12,
  "roles_ok": 12,
- "found": 6,
+ "found": 0,
  "files_changed": 12,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "product/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "product/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/README.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "product/daily-metrics-reporter-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/daily-metrics-reporter-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "product/earn-antifraud-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/earn-antifraud-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "product/metrics-keeper-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/metrics-keeper-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "product/user-story-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/user-story-agent.md"
   }
  ]

@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249818.md`
 - Строк в роли: 7
-- Проверено файлов: 18
-- Проверено строк: 209
+- Проверено файлов: 19
+- Проверено строк: 206
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/memory/ai-task-queue.json`
-- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-23/sales/README.md`
-- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder.md`
-- `ai/work/2026-12-30/design/accessibility-agent.md`
-- `ai/work/2026-12-31/devops/speed-agent.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/security/roles.md`
-- `plans/gw-out/739.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-026-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-046-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/memory/alerts/2026-12-28-1531.md`
+- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-26/operations/project-management-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-30/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/frontend-engineer.md`
+- `handbook/departments/finance/decision-frameworks.md`
+- `handbook/departments/strategy/metrics.md`
+- `plans/gw-out/769.md`
+- `starter-kits/saas/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-098-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-129-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-001-S1.md`
+- `tasks/active/AUTO-operations.md`
 
 ## Замечания
 - нет

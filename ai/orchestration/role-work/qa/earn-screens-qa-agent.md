@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 18
-- Проверено строк: 220
+- Проверено строк: 529
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/PROMPT.md`
-- `ai/rules/keepalive.md`
-- `ai/work/2026-12-23/devops/release-gate-agent.md`
-- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-26/customer-success/README.md`
-- `ai/work/2026-12-27/engineering/api-architect.md`
-- `ai/work/2026-12-28/legal/compliance-agent.md`
-- `ai/work/2026-12-29/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
-- `handbook/departments/ai-engineering/tools.md`
-- `handbook/departments/post-launch/organization.md`
-- `plans/gw-out/545.md`
-- `starter-kits/climate-tech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-025-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-060-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-053-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-061-S1.md`
-- `tools/stub-trend.cjs`
+- `ai/rules/management-reporting-system.md`
+- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-28/operations/batch-composer-agent.md`
+- `ai/work/2026-12-29/research/market-research-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249824.md`
+- `handbook/departments/customer-success/quality-gates.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/gw-out/565.md`
+- `runtime/companyos/providers/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-029-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-006-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-009-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-023-S2.md`
 
 ## Замечания
 - нет

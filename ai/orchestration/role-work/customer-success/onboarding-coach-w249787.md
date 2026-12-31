@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249787.md`
 - Строк в роли: 7
-- Проверено файлов: 18
-- Проверено строк: 234
+- Проверено файлов: 19
+- Проверено строк: 312
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/eval-runner-w249824.md`
-- `ai/marketing/2026-12-24.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/security/automation.md`
-- `plans/gw-out/72.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-035-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-012-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-017-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-033-S1.md`
+- `ai/agents/ai-engineering/eval-runner.md`
+- `ai/marketing/2026-12-26.md`
+- `ai/work/2026-12-22/engineering/qa-engineer.md`
+- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-25/devops/README.md`
+- `ai/work/2026-12-26/legal/ip-patent-agent.md`
+- `ai/work/2026-12-27/security/security-gate-agent.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-30/design/interaction-designer-agent.md`
+- `ai/work/2026-12-31/documentation/README.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/strategy/README.md`
+- `plans/gw-out/747.md`
+- `starter-kits/research-lab/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-117-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-128-S1.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

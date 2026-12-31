@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/product/earnings-report-worker.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 260
+- Проверено строк: 338
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
-- `ai/rules/finish-tasks-yourself.md`
-- `ai/work/2026-12-23/dev/README.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-27/devops/release-engineer-agent.md`
-- `ai/work/2026-12-28/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-29/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/mission.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `plans/gw-out/532.md`
-- `scripts/speed_audit.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-014-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-049-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-042-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-050-S1.md`
-- `tools/memory-update.cjs`
+- `ai/rules/founder-directives-2026-12-30.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-28/legal/compliance-agent.md`
+- `ai/work/2026-12-29/qa/health-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `plans/gw-out/553.md`
+- `runtime/companyos/orchestration/aggregator.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-018-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-003-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-017-S1.md`
 
 ## Замечания
 - нет

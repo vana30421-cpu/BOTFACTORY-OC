@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 18
-- Проверено строк: 300
+- Проверено строк: 396
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage.md`
-- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-30/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-31/security/security-architect-agent.md`
-- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
-- `runtime/tests/test_improvement_journal.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-052-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-011-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-021-S1.md`
-- `tools/check-casino-games.cjs`
+- `ai/rules/autonomous-development.md`
+- `ai/work/2026-12-23/customer-success/faq-builder.md`
+- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/data/data-scientist-agent.md`
+- `ai/work/2026-12-28/executive/cto-agent.md`
+- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-30/research/problem-discovery-agent.md`
+- `handbook/company/principles.md`
+- `handbook/departments/operations/workflows.md`
+- `plans/gw-out/496.md`
+- `plans/gw-out/980.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-057-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-109-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-019-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-114-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-135-S1.md`
 
 ## Замечания
 - нет

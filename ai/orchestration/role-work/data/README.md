@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
-- Проверено файлов: 18
-- Проверено строк: 197
-- Найдено замечаний: 0
+- Проверено файлов: 19
+- Проверено строк: 291
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/decisions.md`
-- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-25/engineering/mobile-engineer.md`
-- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-30/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-31/engineering/refactoring-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/strategy/mission.md`
-- `plans/gw-out/775.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-066-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-047-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-049-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-067-S1.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
+- `ai/work/2026-12-30/engineering/cloud-engineer.md`
+- `ai/work/2026-12-31/executive/cmo-agent.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/governance/decision-framework.md`
+- `plans/gw-out/799.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-010-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-119-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-009-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-012-S2.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
-- нет
+- plans/gw-out/799.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: data/README

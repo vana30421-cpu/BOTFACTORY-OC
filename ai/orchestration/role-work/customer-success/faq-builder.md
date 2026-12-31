@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
-- Проверено файлов: 18
-- Проверено строк: 206
-- Найдено замечаний: 0
+- Проверено файлов: 19
+- Проверено строк: 221
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249813.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/product/earnings-report-worker.md`
-- `ai/work/2026-12-25/customer-success/vip-care.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-31/design/README.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/sales/principles.md`
-- `plans/gw-out/694.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-139-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-011-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-004-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-021-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249825.md`
+- `ai/audits/2026-12-18-night-batch7-tests.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/product/product-manager.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-27/research/README.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-30/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-31/devops/README.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/security/metrics.md`
+- `plans/gw-out/727.md`
+- `starter-kits/healthtech/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-072-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-103-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-114-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-134-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/727.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/faq-builder

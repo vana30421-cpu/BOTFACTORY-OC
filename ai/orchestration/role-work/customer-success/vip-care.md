@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 8
-- Проверено файлов: 18
-- Проверено строк: 243
+- Проверено файлов: 19
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249821.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/finance/README.md`
-- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-25/engineering/database-engineer.md`
-- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-30/devops/kanopy-export-guard.md`
-- `ai/work/2026-12-31/engineering/qa-buttons-agent.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/strategy/market-analysis.md`
-- `plans/gw-out/772.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-064-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-045-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-047-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-064-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249823.md`
+- `ai/memory/brain/README.md`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-25/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-30/engineering/backend-engineer.md`
+- `ai/work/2026-12-31/executive/chief-scientist-agent.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `plans/gw-out/796.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-007-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-011-S2.md`
+- `tasks/active/T-010-casino-28-1to1.md`
 
 ## Замечания
 - нет

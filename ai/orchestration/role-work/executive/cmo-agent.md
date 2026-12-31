@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 18
-- Проверено строк: 327
-- Найдено замечаний: 0
+- Проверено строк: 1263
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/project-memory.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/devops/speed-agent.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-30/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-31/post-launch/README.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/templates/documents/dpa.md`
-- `runtime/companyos/__main__.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-028-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-121-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-140-S1.md`
+- `ai/memory/project-registry.json`
+- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-29/executive/cto-agent.md`
+- `ai/work/2026-12-30/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-31/product/customer-journey-agent.md`
+- `handbook/departments/legal/principles.md`
+- `plans/actions-verify-report.json`
+- `plans/gw-out/914.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-056-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-083-S1.md`
 
 ## Замечания
-- нет
+- plans/actions-verify-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/cmo-agent

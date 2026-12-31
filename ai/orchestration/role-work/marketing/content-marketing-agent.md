@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/marketing/content-marketing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 18
-- Проверено строк: 360
+- Проверено строк: 246
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/software-architect.md`
-- `ai/rules/ai-hiring-every-cycle.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-25/sales/account-executive-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/legal/ip-patent-agent.md`
-- `ai/work/2026-12-30/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-31/sales/prospecting-agent.md`
-- `handbook/departments/marketing/vision.md`
-- `plans/from-buffy/sura-ai-coach-transfer.md`
-- `runtime/tests/test_ai_mode_state.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-047-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-006-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-018-S1.md`
-- `tools/ai_memory.py`
+- `ai/rules/ai-memory.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-24/growth/README.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care.md`
+- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-29/operations/self-improvement-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
+- `findings/README.md`
+- `handbook/departments/operations/sops.md`
+- `plans/gw-out/37.md`
+- `plans/gw-out/976.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-052-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-109-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-130-S1.md`
 
 ## Замечания
 - нет

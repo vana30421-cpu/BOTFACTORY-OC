@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 18
-- Проверено строк: 519
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/cloud-engineer.md`
-- `ai/orchestration/reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-24/executive/cpo-agent.md`
-- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner.md`
-- `ai/work/2026-12-28/engineering/cloud-engineer.md`
-- `ai/work/2026-12-29/hr/culture-agent.md`
-- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
-- `handbook/departments/marketing/organization.md`
-- `plans/from-buffy/morning-20261219.md`
-- `runtime/companyos/registry/parser.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-036-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-010-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-030-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-010-S1.md`
-- `tasks/active/T-007-casino28-duckydice-batch2.md`
+- `ai/orchestration/runtime.md`
+- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-24/executive/legal-links.md`
+- `ai/work/2026-12-25/research/market-research-agent.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-29/marketing/README.md`
+- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-31/security/penetration-testing-agent.md`
+- `handbook/departments/operations/dashboards.md`
+- `plans/gw-out/100.md`
+- `plans/gw-out/960.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-041-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-092-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-098-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-119-S1.md`
 
 ## Замечания
 - нет
