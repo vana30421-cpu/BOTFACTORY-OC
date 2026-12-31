@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/post-launch/api-compatibility-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 18
-- Проверено строк: 688
+- Проверено файлов: 19
+- Проверено строк: 393
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cto-agent.md`
-- `ai/rules/cofounder-standard.md`
-- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-28/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/gw-out/533.md`
-- `runtime/README.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-122-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-032-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-127-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-004-S2.md`
+- `ai/rules/claude-code-standard.md`
+- `ai/work/2026-12-23/data/data-engineer-agent.md`
+- `ai/work/2026-12-24/marketing/README.md`
+- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-28/hr/culture-agent.md`
+- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249795.md`
+- `handbook/departments/ai-engineering/templates/README.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `plans/gw-out/552.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-021-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-008-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-023-S2.md`
+- `tools/check-earn-screens.cjs`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T20:18+03:00",
+ "at": "2026-12-31T21:05+03:00",
  "department": "research",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 2,
+ "found": 3,
  "files_changed": 6,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "research/competitor-analysis-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/research/competitor-analysis-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "research/market-research-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/research/market-research-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "research/opportunity-ranking-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/research/opportunity-ranking-agent.md"
   },
   {

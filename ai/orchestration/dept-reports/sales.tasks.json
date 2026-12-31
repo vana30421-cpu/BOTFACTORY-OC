@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T20:18+03:00",
+ "at": "2026-12-31T21:05+03:00",
  "department": "sales",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 1,
+ "found": 2,
  "files_changed": 6,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "sales/deal-desk-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/sales/deal-desk-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "sales/prospecting-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/sales/prospecting-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "sales/sales-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/sales/sales-engineer-agent.md"
   }
  ]

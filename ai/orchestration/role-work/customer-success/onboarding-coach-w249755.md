@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249755.md`
 - Строк в роли: 7
 - Проверено файлов: 19
-- Проверено строк: 300
+- Проверено строк: 224
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer-w249825.md`
-- `ai/marketing/2026-12-21.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-25/design/ux-research-agent.md`
-- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst.md`
-- `ai/work/2026-12-30/data/data-scientist-agent.md`
-- `ai/work/2026-12-31/devops/release-gate-agent.md`
-- `handbook/departments/engineering/refactoring-policy.md`
-- `handbook/departments/security/standards.md`
-- `plans/gw-out/739.md`
-- `starter-kits/marketplace/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-112-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-123-S1.md`
-- `tasks/README.md`
+- `ai/agents/ai-engineering/eval-runner-w249768.md`
+- `ai/marketing/2026-12-23.md`
+- `ai/work/2026-12-22/engineering/frontend-engineer.md`
+- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-25/devops/README.md`
+- `ai/work/2026-12-26/marketing/README.md`
+- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-29/customer-success/nps-runner.md`
+- `ai/work/2026-12-30/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-31/engineering/cloud-engineer.md`
+- `handbook/departments/finance/checklists/monthly-close-checklist.md`
+- `handbook/departments/strategy/metrics.md`
+- `plans/gw-out/771.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-139-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-008-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-020-S1.md`
 
 ## Замечания
 - нет

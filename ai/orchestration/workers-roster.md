@@ -365,3 +365,5 @@
 - +31.12 19:46 наняты: ai-engineering/cost-watcher-w249825, customer-success/onboarding-coach-w249825; улучшены: cost-watcher-w249809, faq-builder-w249768.
 
 - +31.12 20:18 наняты: ai-engineering/dialog-designer-w249825, customer-success/feedback-digester-w249825; улучшены: cost-watcher-w249766, churn-analyst-w249822.
+
+- +31.12 21:05 наняты: ai-engineering/prompt-optimizer-w249826, customer-success/churn-analyst-w249826; улучшены: model-router-w249823, renewal-hunter-w249722.

@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 18
-- Проверено строк: 231
+- Проверено файлов: 19
+- Проверено строк: 318
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
 - `ai/rules/actions-auto-verify.md`
-- `ai/work/2026-12-23/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-28/executive/chief-designer-agent.md`
-- `ai/work/2026-12-29/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-30/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-31/strategy/business-strategy-agent.md`
-- `handbook/departments/operations/playbooks.md`
-- `plans/gw-out/107.md`
-- `plans/gw-out/968.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-098-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-009-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-104-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-125-S1.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-28/executive/cro-agent.md`
+- `ai/work/2026-12-29/post-launch/README.md`
+- `ai/work/2026-12-30/sales/deal-desk-agent.md`
+- `handbook/company/vision.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `plans/gw-out/504.md`
+- `plans/offers-g1-g2-draft.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-068-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-122-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-034-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-131-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-007-S2.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
 - нет

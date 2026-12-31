@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249820.md`
 - Строк в роли: 7
 - Проверено файлов: 19
-- Проверено строк: 243
-- Найдено замечаний: 0
+- Проверено строк: 211
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/memory/alerts/2026-12-29-0201.md`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-25/documentation/README.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249795.md`
-- `ai/work/2026-12-30/devops/cron-ops-agent.md`
-- `ai/work/2026-12-31/engineering/mobile-engineer.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/strategy/mission.md`
-- `plans/gw-out/77.md`
-- `starter-kits/saas/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-130-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-001-S2.md`
-- `tasks/active/AUTO-ops.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/memory/alerts/2026-12-29-1608.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/security/security-gate-agent.md`
+- `ai/work/2026-12-25/engineering/api-architect.md`
+- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-28/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-30/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-31/executive/chief-designer-agent.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/governance/autonomous-performance-standard.md`
+- `plans/gw-out/799.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-124-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-005-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-017-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-020-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-038-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/799.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249820

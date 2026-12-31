@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 18
-- Проверено строк: 372
+- Проверено файлов: 19
+- Проверено строк: 337
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/batch-composer-agent.md`
-- `ai/rules/real-work-not-ok.md`
-- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-27/executive/cpo-agent.md`
-- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-30/ai-engineering/README.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/data/playbooks.md`
-- `handbook/departments/post-launch/vision.md`
-- `plans/gw-out/584.md`
-- `runtime/tests/test_agent_map.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-048-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-019-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-011-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-022-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-042-S1.md`
+- `ai/rules/rabotat-parallelno-vsegda.md`
+- `ai/work/2026-12-23/engineering/software-architect.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/vip-care.md`
+- `ai/work/2026-12-27/executive/security-text-guard.md`
+- `ai/work/2026-12-28/product/earnings-report-worker.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249823.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/product/metrics.md`
+- `plans/gw-out/606.md`
+- `scripts/button_smoke.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-070-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-039-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-036-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-048-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-072-S1.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
 - нет

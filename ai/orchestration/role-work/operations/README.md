@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/operations/README.md`
 - Строк в роли: 16
-- Проверено файлов: 18
-- Проверено строк: 343
+- Проверено файлов: 19
+- Проверено строк: 433
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/PROMPT.md`
-- `ai/rules/autonomous-15min-big-tasks.md`
-- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-25/strategy/README.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/executive/cpo-agent.md`
-- `ai/work/2026-12-29/ops/README.md`
-- `ai/work/2026-12-30/research/market-research-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/operations/tools.md`
-- `plans/gw-out/494.md`
-- `plans/gw-out/979.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-055-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-107-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-017-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-112-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-133-S1.md`
+- `ai/rules/auto-lessons.md`
+- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/README.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/finance/README.md`
+- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `plans/gw-out/535.md`
+- `runtime/companyos/config.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-006-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-131-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-013-S2.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

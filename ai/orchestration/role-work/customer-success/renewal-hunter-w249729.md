@@ -8,28 +8,28 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249823.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/devops/site-reliability-agent.md`
-- `ai/work/2026-12-26/operations/batch-composer-agent.md`
-- `ai/work/2026-12-28/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-30/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-31/engineering/company-requisites-agent.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/strategy/go-to-market.md`
-- `plans/gw-out/765.md`
-- `starter-kits/saas/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-009-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-126-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-137-S1.md`
-- `tasks/active/AUTO-investor-relations.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/memory/ai-task-queue.template.json`
+- `ai/work/2026-12-22/executive/chief-designer-agent.md`
+- `ai/work/2026-12-23/security/README.md`
+- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-26/ops/README.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-30/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-31/executive/README.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/strategy/unit-economics.md`
+- `plans/gw-out/794.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-119-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-013-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-017-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-034-S1.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
+- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249729

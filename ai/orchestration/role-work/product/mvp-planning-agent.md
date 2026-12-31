@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 18
-- Проверено строк: 716
-- Найдено замечаний: 0
+- Проверено файлов: 19
+- Проверено строк: 457
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/hardware-test-agent.md`
-- `ai/rules/github-actions-command.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-27/engineering/backend-engineer.md`
-- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `plans/gw-out/556.md`
-- `runtime/companyos/orchestration/orchestrator.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-021-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S2.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-019-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-004-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-019-S2.md`
+- `ai/rules/github-actions-ai-model.md`
+- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-27/engineering/performance-engineer.md`
+- `ai/work/2026-12-28/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-29/sales/README.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249725.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/post-launch/standards.md`
+- `plans/gw-out/574.md`
+- `runtime/companyos/status.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-042-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-009-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-022-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-044-S1.md`
+- `tools/gw-runner.py`
 
 ## Замечания
-- нет
+- tools/gw-runner.py: строка 2: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: product/mvp-planning-agent

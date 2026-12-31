@@ -1,19 +1,19 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-31 20:18
+- Время (МСК): 2026-12-31 21:05
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 285
-- Проверено строк: 5432
-- Замечаний: 2
+- Проверено строк: 4175
+- Замечаний: 1
 - Артефактов ролей: 15
 
 ## Роли
 - PROMPT: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/PROMPT.md`
 - README: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/README.md`
-- button-smoke-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
+- button-smoke-agent: OK, файлов 19, замечаний 1 — `ai/orchestration/role-work/devops/button-smoke-agent.md`
 - cicd-engineer-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/cicd-engineer-agent.md`
-- cron-ops-agent: OK, файлов 19, замечаний 1 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
+- cron-ops-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
 - data-restore-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/data-restore-agent.md`
 - kanopy-export-guard: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/kanopy-export-guard.md`
 - miniapp-script-check-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
@@ -22,8 +22,8 @@
 - release-gate-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/release-gate-agent.md`
 - site-reliability-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/site-reliability-agent.md`
 - speed-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/speed-agent.md`
-- telegram-callback-doctor-agent: OK, файлов 19, замечаний 1 — `ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md`
+- telegram-callback-doctor-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md`
 - webhook-delivery-auditor-agent: OK, файлов 19, замечаний 0 — `ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md`
 
 ## Итог цикла
-Департамент devops: отработало ролей 15/15, проверено файлов 285, замечаний 2.
+Департамент devops: отработало ролей 15/15, проверено файлов 285, замечаний 1.

@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/ops/cost-watch-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 18
-- Проверено строк: 283
+- Проверено файлов: 19
+- Проверено строк: 411
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/rules/chek-list-pered-otvetom.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-27/design/ui-designer-agent.md`
-- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-30/security/security-architect-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `plans/gw-out/506.md`
-- `plans/offers-g1-g2-draft.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-066-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-028-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-123-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-002-S2.md`
+- `ai/rules/check-status-before-task.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/devops/button-smoke-agent.md`
+- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-29/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/on-call.md`
+- `plans/gw-out/549.md`
+- `runtime/companyos/observability/trace.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-017-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-019-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-005-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-021-S2.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - нет

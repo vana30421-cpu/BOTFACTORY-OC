@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249780.md`
 - Строк в роли: 7
 - Проверено файлов: 19
-- Проверено строк: 230
+- Проверено строк: 228
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249773.md`
-- `ai/memory/alerts/2026-12-31-0559.md`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-23/strategy/fundraising-agent.md`
-- `ai/work/2026-12-25/engineering/cloud-engineer.md`
-- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-30/devops/speed-agent.md`
-- `ai/work/2026-12-31/executive/MAIN-20.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/strategy/sops.md`
-- `plans/gw-out/783.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-138-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-005-S2.md`
-- `tasks/active/T-001-all-departments-180-roles-cloud.md`
+- `ai/agents/ai-engineering/rag-builder.md`
+- `ai/memory/alerts/2026-12-31-1304.md`
+- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/work/2026-12-24/ai-engineering/README.md`
+- `ai/work/2026-12-25/engineering/performance-engineer.md`
+- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
+- `ai/work/2026-12-30/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-31/executive/cpo-agent.md`
+- `handbook/departments/hardware/metrics.md`
+- `handbook/governance/quality-gates.md`
+- `plans/gw-out/817.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-133-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-026-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-046-S1.md`
 
 ## Замечания
 - нет

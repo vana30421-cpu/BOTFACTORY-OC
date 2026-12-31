@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/engineering/frontend-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 19
-- Проверено строк: 262
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249787.md`
 - `ai/memory/knowledge-base.md`
-- `ai/work/2026-12-22/post-launch/regression-agent.md`
-- `ai/work/2026-12-24/design/ui-designer-agent.md`
-- `ai/work/2026-12-25/marketing/README.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-29/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-30/hr/culture-agent.md`
-- `ai/work/2026-12-31/operations/self-improvement-agent.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/templates/documents/adr.md`
-- `plans/gw-out/880.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-052-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-035-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-010-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-041-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-060-S1.md`
-- `tools/seed-earn-tasks.cjs`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/dev/README.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-28/data/data-governance-agent.md`
+- `ai/work/2026-12-29/executive/chief-designer-agent.md`
+- `ai/work/2026-12-30/marketing/README.md`
+- `ai/work/2026-12-31/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/legal/decision-frameworks.md`
+- `handbook/workflows/README.md`
+- `plans/gw-out/911.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-058-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-005-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-068-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-091-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-108-S1.md`
 
 ## Замечания
 - нет

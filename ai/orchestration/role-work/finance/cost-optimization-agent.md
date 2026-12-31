@@ -2,33 +2,36 @@
 
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 18
-- Проверено строк: 299
-- Найдено замечаний: 1
+- Проверено файлов: 19
+- Проверено строк: 318
+- Найдено замечаний: 3
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/button-smoke-agent.md`
 - `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/sales/deal-desk-agent.md`
-- `ai/work/2026-12-24/engineering/qa-engineer.md`
-- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-28/devops/site-reliability-agent.md`
-- `ai/work/2026-12-29/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-30/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-31/qa/earn-screens-qa-agent.md`
-- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
-- `plans/from-buffy/creator-new-base.md`
-- `plans/gw-out/930.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-018-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-069-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-014-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-075-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-096-S1.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `ai/work/2026-12-24/engineering/software-architect.md`
+- `ai/work/2026-12-25/product/product-manager.md`
+- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
+- `ai/work/2026-12-28/engineering/api-architect.md`
+- `ai/work/2026-12-29/hr/onboarding-agent.md`
+- `ai/work/2026-12-30/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-31/research/market-research-agent.md`
+- `handbook/departments/marketing/templates/README.md`
+- `plans/from-buffy/sura-offline-db.md`
+- `plans/gw-out/954.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-039-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-092-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-005-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-102-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-125-S1.md`
+- `state/self-evolve/last.json`
 
 ## Замечания
 - ai/orchestration/ai-modes.config.json: нет перевода строки в конце
+- plans/gw-out/954.md: строка 9: хвостовые пробелы
+- state/self-evolve/last.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: finance/cost-optimization-agent

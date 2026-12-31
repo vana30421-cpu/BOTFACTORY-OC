@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/engineering/copy-final-check-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 19
-- Проверено строк: 250
+- Проверено строк: 252
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249769.md`
 - `ai/memory/growth/stub-trend.json`
-- `ai/work/2026-12-22/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-25/legal/ip-patent-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-29/engineering/mobile-engineer.md`
-- `ai/work/2026-12-30/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-31/operations/process-optimization-agent.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/templates/department-template/workflows.md`
-- `plans/gw-out/879.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-050-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-033-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-058-S1.md`
-- `tools/preflight-all.sh`
+- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-24/design/ux-research-agent.md`
+- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-28/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-29/executive/cfo-agent.md`
+- `ai/work/2026-12-30/legal/ip-patent-agent.md`
+- `ai/work/2026-12-31/post-launch/database-maintenance-agent.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `handbook/templates/documents/security-review.md`
+- `plans/gw-out/909.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-002-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-056-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-089-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-106-S1.md`
 
 ## Замечания
 - ai/memory/growth/stub-trend.json: нет перевода строки в конце
