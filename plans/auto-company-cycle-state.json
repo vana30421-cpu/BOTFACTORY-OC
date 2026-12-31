@@ -1,33 +1,33 @@
 {
- "cycle": 30,
+ "cycle": 31,
  "mode": "execution",
- "updated": "2027-01-01T00:23:51+03:00",
+ "updated": "2027-01-01T00:25:48+03:00",
  "dry_run": false,
- "source": "kanopy_cli",
+ "source": "autonomous-development.md (fallback)",
  "task_ids": [
-  "1133",
-  "1134"
+  "1135",
+  "1136"
  ],
  "roles": {
-  "1133": [
+  "1135": [
+   "cfo-campbell",
    "fullstack-dhh",
-   "qa-bach",
-   "devops-hightower"
+   "product-norman",
+   "qa-bach"
   ],
-  "1134": [
+  "1136": [
+   "cfo-campbell",
    "fullstack-dhh",
-   "qa-bach",
-   "devops-hightower"
+   "product-norman",
+   "qa-bach"
   ]
  },
  "progress": {
-  "cycle": 30,
+  "cycle": 31,
   "done": 2,
   "errors": []
  },
  "recent_task_ids": [
-  "AD-14-2",
-  "1111",
   "1112",
   "1113",
   "1114",
@@ -45,18 +45,20 @@
   "1131",
   "1132",
   "1133",
-  "1134"
+  "1134",
+  "1135",
+  "1136"
  ],
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 31: реальный результат по задаче #1133 «renderEarnSubs: скрыть задания со статусом cancelled из списка»",
- "last_next_action": "Цикл 31: реальный результат по задаче #1133 «renderEarnSubs: скрыть задания со статусом cancelled из списка»",
+ "written_next_action": "Цикл 32: реальный результат по задаче #1135 «Цикл 31: renderEarnSubs: скрыть задания со статусом cancelled из списка»",
+ "last_next_action": "Цикл 32: реальный результат по задаче #1135 «Цикл 31: renderEarnSubs: скрыть задания со статусом cancelled из списка»",
  "status": "OK",
- "seconds": 39.0,
+ "seconds": 43.5,
  "rejection_reasons": {
-  "1133": "правка не в функции задачи (renderEarnSubs)",
-  "1134": "правка не в функции задачи (renderEarnCatalog)"
+  "1135": "шлюз выбрал не тот файл (ожидался bf-main/creatorbot_topup_fixed.js)",
+  "1136": "шлюз не вернул JSON-блок правки"
  },
  "followup_task_ids": []
 }
