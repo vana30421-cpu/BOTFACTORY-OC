@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/sales/prospecting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 235
+- Проверено строк: 242
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/screenshots-hide-keyboard.md`
-- `ai/work/2026-12-23/engineering/software-architect.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-28/operations/self-improvement-agent.md`
-- `ai/work/2026-12-29/research/market-research-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `plans/gw-out/552.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-124-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-005-S1.md`
-- `tasks/active/AUTO-finance.md`
+- `ai/rules/sam-zahozhu-sam-proveryayu.md`
+- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-24/product/user-story-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-27/executive/README.md`
+- `ai/work/2026-12-28/operations/project-management-agent.md`
+- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `plans/gw-out/55.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-120-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-002-S1.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
 - нет

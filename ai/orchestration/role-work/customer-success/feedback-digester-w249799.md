@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249799.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 245
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 324
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/data-labeler-w249776.md`
 - `ai/audits/2026-12-18-night-summary.md`
-- `ai/work/2026-12-22/engineering/README.md`
-- `ai/work/2026-12-23/product/mvp-planning-agent.md`
-- `ai/work/2026-12-25/data/README.md`
-- `ai/work/2026-12-26/finance/financial-planning-agent.md`
-- `ai/work/2026-12-27/qa/README.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
-- `ai/work/2026-12-31/customer-success/vip-care.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/sales/channels.md`
-- `plans/gw-out/679.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-031-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-078-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-019-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-076-S1.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-25/customer-success/vip-care.md`
+- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-27/product/user-story-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249752.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/sales/README.md`
+- `plans/gw-out/674.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-028-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-075-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-073-S1.md`
+- `tools/webhook-delivery-check.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/674.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/feedback-digester-w249799

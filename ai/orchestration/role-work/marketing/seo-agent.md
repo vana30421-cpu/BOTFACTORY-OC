@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 338
+- Проверено строк: 327
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/sales/account-executive-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-28/engineering/qa-engineer.md`
-- `ai/work/2026-12-29/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-30/product/customer-journey-agent.md`
-- `ai/work/2026-12-31/research/README.md`
-- `handbook/departments/marketing/playbooks.md`
-- `plans/from-buffy/global-redesign.md`
-- `starter-kits/fintech/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-079-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-085-S1.md`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-24/finance/financial-planning-agent.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-29/investor-relations/README.md`
+- `ai/work/2026-12-30/product/README.md`
+- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
+- `handbook/departments/marketing/metrics.md`
+- `plans/from-buffy/creator-new-base.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-052-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-076-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-082-S1.md`
 
 ## Замечания
 - нет

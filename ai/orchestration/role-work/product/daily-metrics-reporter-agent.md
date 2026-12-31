@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
 - Проверено файлов: 17
-- Проверено строк: 292
-- Найдено замечаний: 1
+- Проверено строк: 337
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/electrical-engineer-agent.md`
-- `ai/rules/founder-directives-2026-12-30.md`
-- `ai/work/2026-12-23/dev/README.md`
-- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/sales/prospecting-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/operations/workflows.md`
-- `plans/gw-out/38.md`
-- `starter-kits/robotics/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-111-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-118-S1.md`
+- `ai/rules/finish-tasks-yourself.md`
+- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/devops/README.md`
+- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-29/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-30/sales/deal-desk-agent.md`
+- `handbook/company/roles.md`
+- `handbook/departments/operations/templates/README.md`
+- `plans/gw-out/34.md`
+- `starter-kits/research-lab/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-085-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-108-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-115-S1.md`
 
 ## Замечания
-- plans/gw-out/38.md: строка 9: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: product/daily-metrics-reporter-agent

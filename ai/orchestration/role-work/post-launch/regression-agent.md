@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 247
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/rules/dva-sposoba-skorosti.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-27/design/ux-research-agent.md`
-- `ai/work/2026-12-28/executive/stub-hunter.md`
-- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-30/research/market-research-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/operations/roles.md`
-- `plans/gw-out/107.md`
-- `starter-kits/research-lab/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-105-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-112-S1.md`
+- `ai/rules/deploy-posle-chata.md`
+- `ai/work/2026-12-23/design/interaction-designer-agent.md`
+- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-27/design/ui-designer-agent.md`
+- `ai/work/2026-12-28/executive/security-text-guard.md`
+- `ai/work/2026-12-29/post-launch/README.md`
+- `ai/work/2026-12-30/research/competitor-analysis-agent.md`
+- `findings/README.md`
+- `handbook/departments/operations/principles.md`
+- `plans/gw-out/104.md`
+- `starter-kits/marketplace/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-079-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-102-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-108-S1.md`
 
 ## Замечания
 - нет

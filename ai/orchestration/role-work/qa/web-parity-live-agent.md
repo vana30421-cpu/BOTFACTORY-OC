@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/qa/web-parity-live-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 17
-- Проверено строк: 252
-- Найдено замечаний: 1
+- Проверено строк: 279
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/brand-communications-agent.md`
-- `ai/rules/proverka-knopok-s-webhook.md`
-- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/engineering/frontend-engineer.md`
-- `ai/work/2026-12-28/marketing/README.md`
-- `ai/work/2026-12-29/qa/health-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
-- `handbook/departments/ai-engineering/tools.md`
-- `handbook/departments/post-launch/observability.md`
-- `plans/gw-out/541.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-008-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-111-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-134-S1.md`
-- `state/self-evolve/last.json`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/engineering/backend-engineer.md`
+- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-27/engineering/database-engineer.md`
+- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-29/qa/full-suite-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249795.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/post-launch/metrics.md`
+- `plans/gw-out/536.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-108-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-131-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-138-S1.md`
 
 ## Замечания
-- state/self-evolve/last.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: qa/web-parity-live-agent

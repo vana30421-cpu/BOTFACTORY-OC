@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 17
-- Проверено строк: 311
+- Проверено строк: 234
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/project-management-agent.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-27/executive/MAIN-20.md`
-- `ai/work/2026-12-28/operations/process-optimization-agent.md`
-- `ai/work/2026-12-29/research/README.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249743.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `plans/gw-out/550.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-122-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-003-S1.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/rules/render-deploy.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-27/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-28/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-29/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/547.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-118-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-140-S1.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/qa/info-screen-verifier.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 210
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/no-secrets-in-repo.md`
-- `ai/work/2026-12-23/documentation/README.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/engineering/README.md`
-- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/gw-out/532.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-127-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-134-S1.md`
+- `ai/rules/night-shift.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-28/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-31/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `plans/gw-out/506.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-124-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-131-S1.md`
 
 ## Замечания
 - нет

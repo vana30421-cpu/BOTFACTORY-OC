@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/legal/compliance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 268
+- Проверено строк: 609
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-buttons-agent.md`
-- `ai/rules/README.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-24/executive/decision-office.md`
-- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner.md`
-- `ai/work/2026-12-28/engineering/backend-engineer.md`
-- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-30/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-31/qa/health-verifier-agent.md`
-- `handbook/departments/marketing/agents.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `starter-kits/embedded/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-046-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-070-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-076-S1.md`
+- `ai/orchestration/workers-roster.md`
+- `ai/work/2026-12-23/ai-engineering/model-router.md`
+- `ai/work/2026-12-24/executive/cycle-metric.md`
+- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-28/engineering/api-architect.md`
+- `ai/work/2026-12-29/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-31/qa/casino-smoke-agent.md`
+- `handbook/departments/legal/vision.md`
+- `plans/creator-improvements.md`
+- `starter-kits/edtech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-043-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-067-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-073-S1.md`
 
 ## Замечания
 - нет

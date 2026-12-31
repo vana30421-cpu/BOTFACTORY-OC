@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 8
 - Проверено файлов: 18
-- Проверено строк: 278
+- Проверено строк: 267
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SECURITY.md`
 - `ai/agents/product/README.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/data/organization.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `plans/gw-out/575.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-032-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-007-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-014-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-008-S1.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/rules/tg-bot-rate-limit.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-27/finance/accounting-agent.md`
+- `ai/work/2026-12-28/product/customer-journey-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249824.md`
+- `handbook/departments/data/examples/metric-definition-example.md`
+- `handbook/departments/post-launch/technical-debt/policy.md`
+- `plans/gw-out/572.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-013-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-005-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

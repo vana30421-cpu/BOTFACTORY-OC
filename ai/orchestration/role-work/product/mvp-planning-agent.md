@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 186
-- Найдено замечаний: 1
+- Проверено строк: 234
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-30/security/security-architect-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/post-launch/bug-management.md`
-- `plans/gw-out/497.md`
-- `starter-kits/saas/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-093-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-116-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-123-S1.md`
+- `ai/rules/github-actions-operations.md`
+- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-28/hardware/README.md`
+- `ai/work/2026-12-29/post-launch/regression-agent.md`
+- `ai/work/2026-12-30/security/penetration-testing-agent.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/post-launch/agents.md`
+- `plans/gw-out/494.md`
+- `starter-kits/robotics/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-090-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-113-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-120-S1.md`
 
 ## Замечания
-- plans/gw-out/497.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: product/mvp-planning-agent

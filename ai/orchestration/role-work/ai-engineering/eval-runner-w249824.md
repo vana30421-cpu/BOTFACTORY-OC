@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249824.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 240
+- Проверено строк: 247
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/marketing-daily.yml`
 - `ai/agents/qa/info-screen-verifier.md`
-- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-23/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-26/devops/release-gate-agent.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249779.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `plans/gw-out/594.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-027-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md`
-- `tools/check-casino-texts.cjs`
+- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/investor-relations/README.md`
+- `ai/work/2026-12-28/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
+- `handbook/departments/design/automation.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `plans/gw-out/590.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-024-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md`
+- `tools/callback-ack.cjs`
 
 ## Замечания
 - .github/workflows/marketing-daily.yml: нет перевода строки в конце
