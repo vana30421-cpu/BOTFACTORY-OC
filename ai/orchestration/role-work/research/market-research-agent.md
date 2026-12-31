@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/research/market-research-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 16
-- Проверено строк: 155
-- Найдено замечаний: 1
+- Проверено строк: 236
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/executive/stub-hunter.md`
-- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-30/qa/full-suite-agent.md`
-- `ai/work/2026-12-31/security/security-gate-agent.md`
-- `handbook/departments/marketing/templates/README.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `starter-kits/enterprise-b2b/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-047-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-074-S1.md`
-- `tasks/active/AUTO-research.md`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/engineering/backend-engineer.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-30/sales/account-executive-agent.md`
+- `handbook/company/structure.md`
+- `handbook/departments/operations/roles.md`
+- `plans/gw-out/104.md`
+- `starter-kits/marketplace/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-072-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S2.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
+- нет
 
 ## Задача роли
 - Владелец: research/market-research-agent

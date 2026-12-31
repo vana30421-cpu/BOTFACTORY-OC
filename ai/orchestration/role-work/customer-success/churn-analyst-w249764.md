@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249764.md`
 - Строк в роли: 8
 - Проверено файлов: 16
-- Проверено строк: 227
+- Проверено строк: 250
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-architect-agent.md`
-- `ai/audits/2026-12-18-day-hold-reminder.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/ops/README.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-27/marketing/README.md`
-- `ai/work/2026-12-28/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249821.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `plans/gw-out/572.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-133-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S1.md`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-26/engineering/software-architect.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `ai/work/2026-12-28/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249743.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/product/mission.md`
+- `plans/gw-out/594.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-020-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-020-S1.md`
 
 ## Замечания
 - нет

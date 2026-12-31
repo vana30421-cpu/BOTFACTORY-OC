@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249818.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 288
+- Проверено файлов: 16
+- Проверено строк: 333
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ROADMAP.md`
-- `ai/agents/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-22/design/interaction-designer-agent.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-26/documentation/README.md`
-- `ai/work/2026-12-27/investor-relations/README.md`
-- `ai/work/2026-12-28/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249787.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/data/mission.md`
-- `handbook/departments/post-launch/standards.md`
-- `plans/gw-out/562.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-123-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S1.md`
-- `tools/velocity.cjs`
+- `STRUCTURE.md`
+- `ai/agents/strategy/PROMPT.md`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-23/operations/project-management-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-28/research/market-research-agent.md`
+- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249779.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `plans/gw-out/584.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-037-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-009-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S2.md`
 
 ## Замечания
 - нет

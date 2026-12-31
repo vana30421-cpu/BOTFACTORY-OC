@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ops/README.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 203
+- Проверено строк: 361
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/rules/ceo-cikl-15-min.md`
-- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-24/finance/README.md`
-- `ai/work/2026-12-25/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-29/executive/cto-agent.md`
-- `ai/work/2026-12-30/legal/ip-patent-agent.md`
-- `ai/work/2026-12-31/post-launch/database-maintenance-agent.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/templates/department-template/review-process.md`
-- `scripts/main_syntax_check.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-069-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-026-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-117-S1.md`
+- `ai/rules/chek-list-pered-otvetom.md`
+- `ai/work/2026-12-23/customer-success/nps-runner.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/research/problem-discovery-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-28/engineering/api-architect.md`
+- `ai/work/2026-12-29/growth/README.md`
+- `ai/work/2026-12-30/ops/README.md`
+- `ai/work/2026-12-31/product/mvp-planning-agent.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/templates/documents/release-checklist.md`
+- `starter-kits/consumer-app/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-023-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

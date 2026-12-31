@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 16
-- Проверено строк: 167
+- Проверено строк: 245
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/decisions.md`
-- `ai/work/2026-12-22/executive/legal-links.md`
-- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-25/devops/cron-ops-agent.md`
-- `ai/work/2026-12-26/investor-relations/README.md`
-- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-31/customer-success/vip-care-w249776.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/research/research-ethics.md`
-- `plans/gw-out/64.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-007-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-048-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/memory/brain/ideas.md`
+- `ai/work/2026-12-22/finance/README.md`
+- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-25/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-31/design/rich-ui-auditor-agent.md`
+- `handbook/departments/documentation/vision.md`
+- `handbook/departments/sales/methodology.md`
+- `plans/gw-out/682.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-031-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-074-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md`
 
 ## Замечания
 - нет

@@ -9,21 +9,21 @@
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/data-labeler-w249752.md`
-- `ai/audits/2026-12-18-night-batch9-admin-keys.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/post-launch/regression-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner.md`
-- `ai/work/2026-12-26/executive/cfo-agent.md`
-- `ai/work/2026-12-27/ops/README.md`
-- `ai/work/2026-12-28/security/penetration-testing-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
-- `ai/work/2026-12-31/customer-success/faq-builder.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/product/discovery.md`
-- `plans/gw-out/586.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-037-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-007-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-011-S2.md`
+- `ai/audits/2026-12-18-night-summary.md`
+- `ai/work/2026-12-22/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-26/executive/coo-agent.md`
+- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249803.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/product/vision.md`
+- `plans/gw-out/615.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-060-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-035-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-009-S1.md`
 
 ## Замечания
 - нет

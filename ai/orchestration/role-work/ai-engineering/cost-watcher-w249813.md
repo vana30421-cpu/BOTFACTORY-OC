@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249813.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 254
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/button-smoke-15min.yml`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `ai/rules/ukladyvatsya-v-srok.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/research/README.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-27/executive/cfo-agent.md`
-- `ai/work/2026-12-28/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-29/qa/health-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249757.md`
-- `handbook/departments/ai-engineering/quality-gates.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `plans/gw-out/498.md`
-- `starter-kits/robotics/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-083-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-021-S1.md`
-- `tools/cycle-check.sh`
+- `ai/rules/verify-before-report.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/sales/account-executive-agent.md`
+- `ai/work/2026-12-26/data/data-engineer-agent.md`
+- `ai/work/2026-12-27/executive/cpo-agent.md`
+- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-29/sales/README.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/544.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-008-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

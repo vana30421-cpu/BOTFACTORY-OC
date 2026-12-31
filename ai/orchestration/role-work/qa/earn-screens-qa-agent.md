@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/earn-screens-qa-agent.md`
 - Строк в роли: 24
 - Проверено файлов: 16
-- Проверено строк: 255
+- Проверено строк: 326
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/cap-table-agent.md`
-- `ai/rules/keepalive.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-27/design/accessibility-agent.md`
-- `ai/work/2026-12-28/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-29/legal/ip-patent-agent.md`
-- `ai/work/2026-12-30/product/customer-journey-agent.md`
-- `ai/work/2026-12-31/research/README.md`
-- `handbook/departments/marketing/dashboards.md`
-- `plans/from-buffy/autonomous-queue.md`
-- `starter-kits/drone/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-033-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-060-S1.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/rules/master-directive-autonomous-ai-corporation.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/dev/README.md`
+- `ai/work/2026-12-28/executive/release-gate.md`
+- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-30/qa/info-screen-verifier.md`
+- `ai/work/2026-12-31/strategy/README.md`
+- `handbook/departments/operations/README.md`
+- `plans/from-buffy/quiet-mode.md`
+- `starter-kits/gaming/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

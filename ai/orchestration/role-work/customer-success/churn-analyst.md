@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 183
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249757.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/post-launch/README.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-26/engineering/mobile-engineer.md`
-- `ai/work/2026-12-27/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-28/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249721.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/vision.md`
-- `plans/gw-out/575.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-027-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-136-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S2.md`
+- `ai/agents/ai-engineering/cost-watcher-w249760.md`
+- `ai/audits/2026-12-18-day-weekly-report.md`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-26/executive/README.md`
+- `ai/work/2026-12-27/ops/README.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
+- `handbook/departments/design/review-process.md`
+- `handbook/departments/product/principles.md`
+- `plans/gw-out/599.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-023-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-022-S1.md`
 
 ## Замечания
 - нет

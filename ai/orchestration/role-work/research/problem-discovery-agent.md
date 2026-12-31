@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/research/problem-discovery-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 16
-- Проверено строк: 164
+- Проверено строк: 218
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/batch-composer-agent.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/engineering/README.md`
-- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/devops/cron-ops-agent.md`
-- `ai/work/2026-12-28/finance/accounting-agent.md`
-- `ai/work/2026-12-29/ops/README.md`
-- `ai/work/2026-12-30/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/strategy/README.md`
-- `handbook/departments/marketing/vision.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `starter-kits/fintech/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-049-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md`
-- `tasks/active/AUTO-security.md`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `ai/work/2026-12-28/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-29/post-launch/regression-agent.md`
+- `ai/work/2026-12-30/sales/prospecting-agent.md`
+- `handbook/departments/README.md`
+- `handbook/departments/operations/standards.md`
+- `plans/gw-out/106.md`
+- `starter-kits/marketplace/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-074-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S2.md`
+- `tools/check-mini-script.cjs`
 
 ## Замечания
 - нет

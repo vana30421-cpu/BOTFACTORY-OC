@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/devops/release-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 171
+- Проверено строк: 520
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249803.md`
-- `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-25/executive/MAIN-20.md`
-- `ai/work/2026-12-26/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-29/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-30/data/data-engineer-agent.md`
-- `ai/work/2026-12-31/devops/platform-engineer-agent.md`
-- `handbook/departments/engineering/definition-of-ready.md`
-- `handbook/departments/sales/sops.md`
-- `plans/gw-out/77.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-037-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-078-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-016-S1.md`
+- `ai/agents/customer-success/onboarding-coach-w249809.md`
+- `ai/memory/growth/2026-12-18.md`
+- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-25/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-26/product/README.md`
+- `ai/work/2026-12-28/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-30/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-31/engineering/company-requisites-agent.md`
+- `handbook/departments/engineering/technical-debt-policy.md`
+- `handbook/departments/security/roles.md`
+- `rules/BUFFY-EGOR.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-061-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-104-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-044-S1.md`
 
 ## Замечания
 - нет

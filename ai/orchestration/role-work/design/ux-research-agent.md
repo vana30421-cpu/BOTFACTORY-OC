@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/design/ux-research-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 16
-- Проверено строк: 164
-- Найдено замечаний: 0
+- Проверено строк: 196
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/decisions/README.md`
-- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-25/engineering/api-architect.md`
-- `ai/work/2026-12-26/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-27/security/penetration-testing-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-31/design/miniapp-creator-agent.md`
-- `handbook/departments/documentation/standards.md`
-- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
-- `plans/gw-out/672.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-022-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-063-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-001-S1.md`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/deploy-log.md`
+- `ai/work/2026-12-22/hr/culture-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-25/engineering/performance-engineer.md`
+- `ai/work/2026-12-26/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester.md`
+- `ai/work/2026-12-30/data/data-governance-agent.md`
+- `ai/work/2026-12-31/devops/release-engineer-agent.md`
+- `handbook/departments/engineering/examples/adr-example.md`
+- `handbook/departments/sales/workflows.md`
+- `plans/gw-out/87.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-089-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/87.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: design/ux-research-agent

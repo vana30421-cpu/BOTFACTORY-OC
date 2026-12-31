@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T13:33+03:00",
+ "at": "2026-12-31T13:54+03:00",
  "department": "security",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 0,
+ "found": 3,
  "files_changed": 7,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "security/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/security/PROMPT.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "security/security-architect-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/security/security-architect-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "security/security-gate-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/security/security-gate-agent.md"
   },
   {

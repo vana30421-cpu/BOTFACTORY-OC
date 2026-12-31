@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 169
+- Проверено строк: 167
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner-w249773.md`
-- `ai/memory/deploys/2026-12-23.md`
-- `ai/work/2026-12-22/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-25/engineering/frontend-engineer.md`
-- `ai/work/2026-12-26/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-27/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage.md`
-- `ai/work/2026-12-31/dev/backup-verifier-agent.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/sales/metrics.md`
-- `plans/gw-out/681.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-028-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-069-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-007-S1.md`
+- `ai/agents/customer-success/nps-runner.md`
+- `ai/memory/deploys/2026-12-25.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-25/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-30/design/interaction-designer-agent.md`
+- `ai/work/2026-12-31/documentation/README.md`
+- `handbook/departments/engineering/playbooks.md`
+- `handbook/departments/security/decision-frameworks.md`
+- `plans/gw-out/94.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-052-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-095-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-035-S1.md`
 
 ## Замечания
 - нет

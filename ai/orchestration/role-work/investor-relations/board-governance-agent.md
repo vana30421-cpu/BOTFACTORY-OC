@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 343
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/copy-final-check-agent.md`
-- `ai/orchestration/planner.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-27/ai-engineering/model-router.md`
-- `ai/work/2026-12-28/data/README.md`
-- `ai/work/2026-12-29/engineering/database-engineer.md`
-- `ai/work/2026-12-30/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-31/legal/contract-agent.md`
-- `handbook/departments/hr/mission.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `runtime/tests/test_graph.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-043-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-009-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-092-S1.md`
+- `ai/orchestration/reviewer.md`
+- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-24/executive/cfo-agent.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-29/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-30/hr/performance-growth-agent.md`
+- `ai/work/2026-12-31/operations/vendor-management-agent.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/templates/department-template/mission.md`
+- `scripts/dept_real_work.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-068-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md`
 
 ## Замечания
 - нет

@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 295
+- Проверено файлов: 16
+- Проверено строк: 193
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/PROMPT.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-26/devops/button-smoke-agent.md`
-- `ai/work/2026-12-27/growth/README.md`
-- `ai/work/2026-12-28/product/customer-journey-agent.md`
-- `ai/work/2026-12-29/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249780.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/post-launch/playbooks/rollback.md`
-- `plans/gw-out/550.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
-- `tools/predeploy_live_check.py`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/README.md`
+- `ai/work/2026-12-22/data/README.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-26/devops/speed-agent.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `plans/gw-out/572.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-137-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S1.md`
 
 ## Замечания
 - нет

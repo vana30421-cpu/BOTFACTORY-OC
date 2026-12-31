@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 410
+- Проверено строк: 250
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
-- `ai/rules/github-actions-command.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/investor-relations/README.md`
-- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/workflows/sdlc.md`
-- `starter-kits/developer-tools/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-053-S1.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-24/operations/README.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/executive/coo-agent.md`
+- `ai/work/2026-12-29/operations/README.md`
+- `ai/work/2026-12-30/product/user-story-agent.md`
+- `ai/work/2026-12-31/sales/sales-engineer-agent.md`
+- `handbook/departments/marketing/roles.md`
+- `plans/from-buffy/night-2026-12-20.md`
+- `starter-kits/enterprise-b2b/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-050-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

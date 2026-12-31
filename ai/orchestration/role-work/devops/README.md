@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/devops/README.md`
 - Строк в роли: 16
 - Проверено файлов: 16
-- Проверено строк: 180
+- Проверено строк: 189
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/hr/recruiting-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router.md`
-- `ai/work/2026-12-25/engineering/mobile-engineer.md`
-- `ai/work/2026-12-26/operations/vendor-management-agent.md`
-- `ai/work/2026-12-27/strategy/fundraising-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
-- `handbook/departments/engineering/api-standards.md`
-- `handbook/departments/sales/mission.md`
-- `plans/gw-out/682.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-029-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-070-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-008-S1.md`
+- `ai/agents/customer-success/onboarding-coach-w249755.md`
+- `ai/memory/deploys/2026-12-26.md`
+- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-25/executive/MAIN-20.md`
+- `ai/work/2026-12-26/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-28/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-30/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-31/documentation/api-documentation-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `plans/gw-out/96.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-096-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-036-S1.md`
 
 ## Замечания
 - нет

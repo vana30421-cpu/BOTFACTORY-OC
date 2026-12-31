@@ -3,32 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249822.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 282
-- Найдено замечаний: 2
+- Проверено строк: 211
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/qa/info-screen-verifier.md`
-- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-23/growth/README.md`
-- `ai/work/2026-12-24/security/penetration-testing-agent.md`
-- `ai/work/2026-12-26/design/accessibility-agent.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-29/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/observability.md`
-- `plans/gw-out/534.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S2.md`
-- `tools/free_llm.py`
+- `.github/workflows/memory-guard-15min.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-28/product/README.md`
+- `ai/work/2026-12-29/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249805.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/gw-out/557.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-122-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S2.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
-- plans/gw-out/534.md: строка 14: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner-w249822

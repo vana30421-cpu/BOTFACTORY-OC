@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 16
-- Проверено строк: 224
+- Проверено строк: 401
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/privacy-terms-agent.md`
-- `ai/rules/podpiski-tri-integracii.md`
-- `ai/work/2026-12-23/devops/release-gate-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-27/design/ui-designer-agent.md`
-- `ai/work/2026-12-28/executive/cro-agent.md`
-- `ai/work/2026-12-29/operations/README.md`
-- `ai/work/2026-12-30/product/product-manager.md`
-- `ai/work/2026-12-31/sales/deal-desk-agent.md`
-- `handbook/departments/marketing/principles.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `starter-kits/embedded/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-040-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-067-S1.md`
-- `tasks/active/AUTO-legal.md`
+- `ai/rules/posle-pravki-bf-main.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-29/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
+- `findings/README.md`
+- `handbook/departments/operations/metrics.md`
+- `plans/from-buffy/sura-video-spec.md`
+- `starter-kits/healthtech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-064-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md`
+- `tools/actions_verify.py`
 
 ## Замечания
 - нет

@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 17
-- Проверено строк: 381
+- Проверено строк: 277
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/post-launch/infrastructure-health-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/customer-success/nps-runner.md`
-- `ai/work/2026-12-27/engineering/database-engineer.md`
-- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-29/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-30/security/penetration-testing-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/operations/tools.md`
-- `plans/gw-out/106.md`
-- `starter-kits/marketplace/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-070-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-012-S2.md`
-- `tools/ai_memory.py`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-27/executive/MAIN-20.md`
+- `ai/work/2026-12-28/operations/README.md`
+- `ai/work/2026-12-29/qa/info-screen-verifier.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249783.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `plans/gw-out/506.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-094-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S1.md`
+- `tools/invoice-flows-check.cjs`
 
 ## Замечания
 - нет

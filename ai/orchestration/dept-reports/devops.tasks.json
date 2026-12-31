@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T13:33+03:00",
+ "at": "2026-12-31T13:54+03:00",
  "department": "devops",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 1,
+ "found": 4,
  "files_changed": 15,
  "tasks": [
   {
@@ -44,7 +44,7 @@
    "owner": "devops/cron-ops-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/cron-ops-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "devops/data-restore-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/devops/data-restore-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "devops/miniapp-script-check-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/miniapp-script-check-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "devops/release-gate-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/release-gate-agent.md"
   },
   {

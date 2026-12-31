@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/vip-care-w249792.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 173
+- Проверено строк: 154
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/memory/alerts/2026-12-31-1304.md`
-- `ai/work/2026-12-22/executive/cro-agent.md`
-- `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-26/hr/culture-agent.md`
-- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-30/customer-success/nps-runner.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249805.md`
-- `handbook/departments/devops/tools.md`
-- `handbook/departments/research/organization.md`
-- `plans/gw-out/632.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-002-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-044-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249818.md`
+- `ai/memory/architecture-memory.md`
+- `ai/work/2026-12-22/executive/legal-links.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/devops/release-engineer-agent.md`
+- `ai/work/2026-12-26/legal/contract-agent.md`
+- `ai/work/2026-12-27/sales/README.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-30/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-31/design/inline-to-text-ui-agent.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/sales/dashboards.md`
+- `plans/gw-out/677.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-027-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-070-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-010-S1.md`
 
 ## Замечания
 - нет

@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 665
-- Найдено замечаний: 1
+- Проверено строк: 220
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-28/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-31/qa/screen-smoke-agent.md`
-- `handbook/departments/legal/workflows.md`
-- `plans/actions-verify-report.json`
-- `starter-kits/developer-tools/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-028-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-055-S1.md`
-- `tasks/active/AUTO-data.md`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/executive/cro-agent.md`
+- `ai/work/2026-12-29/operations/batch-composer-agent.md`
+- `ai/work/2026-12-30/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-31/security/compliance-privacy-agent.md`
+- `handbook/departments/marketing/standards.md`
+- `plans/from-buffy/night-20261219.md`
+- `starter-kits/fintech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-052-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S1.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
-- plans/actions-verify-report.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: product/user-story-agent

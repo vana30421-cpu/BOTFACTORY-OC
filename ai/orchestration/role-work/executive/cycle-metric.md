@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/executive/cycle-metric.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 259
+- Проверено строк: 352
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/legal/compliance-agent.md`
-- `ai/work/2026-12-26/security/penetration-testing-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-29/design/ux-research-agent.md`
-- `ai/work/2026-12-30/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-31/executive/legal-links.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/strategy/review-process.md`
-- `runtime/companyos/orchestration/prompts.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-013-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-126-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-25/marketing/seo-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-29/devops/release-gate-agent.md`
+- `ai/work/2026-12-30/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-31/hardware/firmware-engineer-agent.md`
+- `handbook/departments/hardware/tools.md`
+- `handbook/governance/request-execution-standard.md`
+- `runtime/run_tests.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-037-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-006-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-090-S1.md`
 
 ## Замечания
 - нет

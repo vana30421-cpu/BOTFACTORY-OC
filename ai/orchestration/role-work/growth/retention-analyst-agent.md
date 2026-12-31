@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 16
-- Проверено строк: 502
+- Проверено строк: 414
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/speed-agent.md`
-- `ai/orchestration/coordinator.md`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-29/devops/site-reliability-agent.md`
-- `ai/work/2026-12-30/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-31/hardware/electrical-engineer-agent.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `runtime/companyos/registry/parser.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-028-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-077-S1.md`
+- `ai/orchestration/data-digest.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-29/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-30/finance/financial-planning-agent.md`
+- `ai/work/2026-12-31/legal/ip-patent-agent.md`
+- `handbook/departments/hr/principles.md`
+- `handbook/playbooks/launching-a-product.md`
+- `runtime/tests/test_reviewer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-052-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-105-S1.md`
 
 ## Замечания
 - нет

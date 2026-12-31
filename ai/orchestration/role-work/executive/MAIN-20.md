@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 118
 - Проверено файлов: 16
-- Проверено строк: 228
+- Проверено строк: 332
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/d1-reads-reducer.md`
-- `ai/memory/metrics/2026-12-22.md`
-- `ai/work/2026-12-22/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/growth/README.md`
-- `ai/work/2026-12-26/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-28/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
-- `ai/work/2026-12-30/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-31/executive/README.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/strategy/automation.md`
-- `runtime/companyos/ids.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-066-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-108-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
+- `ai/memory/metrics/2026-12-24.md`
+- `ai/work/2026-12-22/product/README.md`
+- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-25/hr/culture-agent.md`
+- `ai/work/2026-12-26/sales/README.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst.md`
+- `ai/work/2026-12-29/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-30/engineering/performance-engineer.md`
+- `ai/work/2026-12-31/executive/decision-office.md`
+- `handbook/departments/hardware/agents.md`
+- `handbook/departments/strategy/standards.md`
+- `runtime/companyos/orchestration/synthesizer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-020-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-135-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-073-S1.md`
 
 ## Замечания
 - нет

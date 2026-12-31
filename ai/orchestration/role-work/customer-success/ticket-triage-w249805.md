@@ -1,29 +1,29 @@
 # Роль: customer-success/ticket-triage-w249805
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249805.md`
-- Строк в роли: 7
+- Строк в роли: 8
 - Проверено файлов: 16
-- Проверено строк: 209
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249773.md`
-- `ai/memory/alerts/2026-12-30-1141.md`
-- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-30/customer-success/feedback-digester-w249799.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/devops/review-process.md`
-- `handbook/departments/research/ideation.md`
-- `plans/gw-out/626.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-066-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-039-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-011-S1.md`
+- `ai/agents/ai-engineering/rag-builder.md`
+- `ai/memory/alerts/2026-12-31-0131.md`
+- `ai/work/2026-12-22/executive/cpo-agent.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-27/research/README.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-31/data/data-governance-agent.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/sales/README.md`
+- `plans/gw-out/67.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-022-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-065-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-005-S1.md`
 
 ## Замечания
 - нет

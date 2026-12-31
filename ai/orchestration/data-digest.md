@@ -1,8 +1,8 @@
-# Сводка данных для всех департаментов — 2026-12-31 13:33 МСК
+# Сводка данных для всех департаментов — 2026-12-31 13:54 МСК
 
 - Департаментов с ролями: 25
-- Ролей всего: 266
-- Последний цикл: {"at": "2026-12-31T13:04:27+03:00", "departments_ok": 25, "departments_total": 25, "roles_ok": 311, "roles_total": 311, "tasks_done": 311, "findings": 51, "files_checked": 5055, "lines_checked": 273643, "artifacts_written": 311, "cycle_report": "ai/memory/cycles/2026-12-31-1304.md"}
+- Ролей всего: 268
+- Последний цикл: {"at": "2026-12-31T13:33:37+03:00", "departments_ok": 25, "departments_total": 25, "roles_ok": 313, "roles_total": 313, "tasks_done": 313, "findings": 52, "files_checked": 5064, "lines_checked": 273946, "artifacts_written": 313, "cycle_report": "ai/memory/cycles/2026-12-31-1333.md"}
 
 ## Что даёт data каждому департаменту
 - ai-engineering: метрики качества ИИ-ответов, задержки, стоимость.

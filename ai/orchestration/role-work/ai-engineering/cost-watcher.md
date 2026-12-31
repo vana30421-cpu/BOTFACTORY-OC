@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher.md`
 - Строк в роли: 11
 - Проверено файлов: 17
-- Проверено строк: 249
-- Найдено замечаний: 0
+- Проверено строк: 419
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/casino-smoke-15min.yml`
-- `ai/agents/product/mvp-planning-agent.md`
-- `ai/rules/uzkie-vyvody-poiska.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-28/operations/batch-composer-agent.md`
-- `ai/work/2026-12-29/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/post-launch/deprecation-policy.md`
-- `plans/gw-out/500.md`
-- `starter-kits/robotics/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S1.md`
-- `tools/cycle-fast-check.cjs`
+- `.github/workflows/creator-24-7-verification-15min.yml`
+- `ai/agents/product/product-manager.md`
+- `ai/rules/wake-turn-limity.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/data/data-scientist-agent.md`
+- `ai/work/2026-12-27/executive/cto-agent.md`
+- `ai/work/2026-12-28/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-29/sales/deal-desk-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `plans/gw-out/546.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S2.md`
+- `tools/self_evolve.py`
 
 ## Замечания
-- нет
+- .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher

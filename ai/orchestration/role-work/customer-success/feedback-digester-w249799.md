@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249799.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 199
+- Проверено строк: 185
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249813.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/devops/speed-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `ai/work/2026-12-26/executive/MAIN-20.md`
-- `ai/work/2026-12-27/operations/self-improvement-agent.md`
-- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249769.md`
-- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/design/design-system.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/gw-out/583.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-035-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-009-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249822.md`
+- `ai/audits/2026-12-18-night-batch7-tests.md`
+- `ai/work/2026-12-22/documentation/README.md`
+- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-26/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249783.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/product/templates/README.md`
+- `plans/gw-out/611.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-057-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-032-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
 
 ## Замечания
 - нет

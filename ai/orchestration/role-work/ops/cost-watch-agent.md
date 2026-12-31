@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/ops/cost-watch-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 16
-- Проверено строк: 174
+- Проверено строк: 218
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cro-agent.md`
-- `ai/rules/check-status-before-task.md`
-- `ai/work/2026-12-23/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-24/finance/accounting-agent.md`
-- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/devops/release-engineer-agent.md`
-- `ai/work/2026-12-29/executive/cycle-metric.md`
-- `ai/work/2026-12-30/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-31/post-launch/dependency-update-agent.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/templates/department-template/roles.md`
-- `scripts/miniapp_smoke.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-070-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-118-S1.md`
+- `ai/rules/chistka-gotovyh.md`
+- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-24/growth/README.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-28/engineering/backend-engineer.md`
+- `ai/work/2026-12-29/growth/earnings-tasks-hunter.md`
+- `ai/work/2026-12-30/ops/cost-watch-agent.md`
+- `ai/work/2026-12-31/product/product-manager.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/templates/documents/research-report.md`
+- `starter-kits/consumer-app/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-053-S1.md`
+- `tasks/active/AUTO-data.md`
 
 ## Замечания
 - нет

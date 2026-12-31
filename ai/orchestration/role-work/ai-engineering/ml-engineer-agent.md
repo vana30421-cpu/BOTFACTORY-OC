@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
-- Проверено файлов: 17
-- Проверено строк: 200
+- Проверено файлов: 16
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/executive/legal-links.md`
-- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-29/sales/account-executive-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249743.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `plans/gw-out/538.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-098-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S1.md`
-- `tools/invoice-flows-check.cjs`
+- `.github/workflows/predeploy-live-check.yml`
+- `ai/agents/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-27/growth/README.md`
+- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-30/ai-engineering/README.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/post-launch/roles.md`
+- `plans/gw-out/56.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-126-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S2.md`
 
 ## Замечания
 - нет

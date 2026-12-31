@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 16
-- Проверено строк: 219
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249766.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-27/operations/README.md`
-- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/product/README.md`
-- `plans/gw-out/577.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-029-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-138-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-005-S2.md`
+- `ai/agents/ai-engineering/cost-watcher-w249783.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/executive/cfo-agent.md`
+- `ai/work/2026-12-27/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-28/strategy/README.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249773.md`
+- `handbook/departments/design/sops.md`
+- `handbook/departments/product/requirements.md`
+- `plans/gw-out/603.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-051-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-025-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S2.md`
 
 ## Замечания
 - нет

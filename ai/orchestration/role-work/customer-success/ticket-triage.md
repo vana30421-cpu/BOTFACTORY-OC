@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage.md`
 - Строк в роли: 9
 - Проверено файлов: 16
-- Проверено строк: 182
-- Найдено замечаний: 1
+- Проверено строк: 157
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder.md`
-- `ai/memory/alerts/2026-12-30-1936.md`
-- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-25/design/ux-research-agent.md`
-- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-29/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-30/customer-success/feedback-digester.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/research/innovation-framework.md`
-- `plans/gw-out/627.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-067-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-040-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-012-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249722.md`
+- `ai/memory/alerts/2026-12-31-0559.md`
+- `ai/work/2026-12-22/executive/cro-agent.md`
+- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-30/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-31/data/data-scientist-agent.md`
+- `handbook/departments/documentation/principles.md`
+- `handbook/departments/sales/agents.md`
+- `plans/gw-out/670.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-023-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-066-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md`
 
 ## Замечания
-- plans/gw-out/627.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage

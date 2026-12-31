@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249731.md`
 - Строк в роли: 8
-- Проверено файлов: 17
-- Проверено строк: 247
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 197
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/rich-ui-audit-15min.yml`
-- `ai/agents/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-22/ai-engineering/model-router.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/executive/security-text-guard.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-29/sales/prospecting-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `plans/gw-out/541.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-100-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-006-S1.md`
-- `tools/kanopy_wip_limit.py`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/hardware/README.md`
+- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/gw-out/562.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-020-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-128-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S2.md`
 
 ## Замечания
-- tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249731

@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 9
-- Проверено файлов: 17
-- Проверено строк: 281
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 264
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/README.md`
-- `ai/agents/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-28/qa/health-verifier-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249722.md`
-- `handbook/departments/data/principles.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `plans/gw-out/566.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-021-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S1.md`
-- `tools/widget-wm-check.cjs`
+- `ai/agents/PROMPTS-INDEX.md`
+- `ai/agents/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/operations/README.md`
+- `ai/work/2026-12-28/sales/README.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-31/customer-success/customer-health-agent.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `plans/gw-out/587.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-040-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-012-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-015-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/587.md: строка 22: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester

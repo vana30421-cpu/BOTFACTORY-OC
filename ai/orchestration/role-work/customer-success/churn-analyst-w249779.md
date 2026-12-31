@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249779.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 241
+- Проверено строк: 186
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ai-evaluation-agent.md`
-- `ai/audits/2026-12-18-day-smart-pick.md`
-- `ai/work/2026-12-22/devops/README.md`
-- `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/engineering/database-engineer.md`
-- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-28/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/post-launch/tools.md`
-- `plans/gw-out/573.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-134-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md`
+- `ai/agents/ai-engineering/cost-watcher-w249755.md`
+- `ai/audits/2026-12-18-day-submit-check.md`
+- `ai/work/2026-12-22/devops/cron-ops-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-28/security/penetration-testing-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249799.md`
+- `handbook/departments/design/principles.md`
+- `handbook/departments/product/organization.md`
+- `plans/gw-out/595.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-047-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-021-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
 
 ## Замечания
 - нет

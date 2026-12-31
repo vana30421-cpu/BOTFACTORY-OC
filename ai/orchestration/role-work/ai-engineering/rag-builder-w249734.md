@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249734.md`
 - Строк в роли: 8
-- Проверено файлов: 17
-- Проверено строк: 431
+- Проверено файлов: 16
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-30/ai-engineering/README.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249721.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `plans/gw-out/554.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-013-S2.md`
-- `tools/self_evolve.py`
+- `.github/workflows/workforce-activity-watch.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/data/data-scientist-agent.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-28/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249820.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/post-launch/versioning.md`
+- `plans/gw-out/576.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-030-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-001-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S2.md`
 
 ## Замечания
 - нет

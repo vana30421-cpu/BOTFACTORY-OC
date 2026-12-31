@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 174
-- Найдено замечаний: 0
+- Проверено строк: 188
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter-w249821.md`
-- `ai/memory/growth/2026-12-31.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/customer-success/feedback-digester.md`
-- `ai/work/2026-12-25/executive/cmo-agent.md`
-- `ai/work/2026-12-26/product/customer-journey-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249803.md`
-- `ai/work/2026-12-30/design/ui-designer-agent.md`
-- `ai/work/2026-12-31/engineering/README.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `plans/gw-out/92.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-048-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-089-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-027-S1.md`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-25/executive/release-gate.md`
+- `ai/work/2026-12-26/qa/README.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage.md`
+- `ai/work/2026-12-30/devops/site-reliability-agent.md`
+- `ai/work/2026-12-31/engineering/webhook-integrations-agent.md`
+- `handbook/departments/finance/decision-frameworks.md`
+- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
+- `runtime/companyos/memory/ledger.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-002-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-116-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-055-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/PROMPT

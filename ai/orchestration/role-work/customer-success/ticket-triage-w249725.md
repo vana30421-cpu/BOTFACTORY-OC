@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249725.md`
 - Строк в роли: 9
 - Проверено файлов: 16
-- Проверено строк: 163
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/memory/alerts/2026-12-29-0201.md`
-- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-23/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-25/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-27/product/mvp-planning-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2026-12-30/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249818.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `plans/gw-out/62.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-061-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-034-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
+- `ai/memory/alerts/2026-12-29-1608.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/dev/README.md`
+- `ai/work/2026-12-26/hr/culture-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-31/customer-success/vip-care.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/research/technology-readiness.md`
+- `plans/gw-out/660.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-017-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-060-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-034-S1.md`
 
 ## Замечания
 - нет

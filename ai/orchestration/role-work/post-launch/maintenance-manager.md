@@ -9,21 +9,21 @@
 
 ## Проверенные файлы
 - `ai/agents/finance/invoice-expiry-watchdog-agent.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/customer-success/vip-care.md`
-- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-28/engineering/backend-engineer.md`
-- `ai/work/2026-12-29/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-30/operations/self-improvement-agent.md`
-- `ai/work/2026-12-31/product/earnings-report-worker.md`
-- `handbook/departments/legal/dashboards.md`
-- `handbook/templates/documents/incident-report.md`
-- `starter-kits/ai-startup/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-012-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-039-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-130-S1.md`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/data/data-governance-agent.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage.md`
+- `ai/work/2026-12-28/engineering/software-architect.md`
+- `ai/work/2026-12-29/investor-relations/README.md`
+- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-31/qa/screen-smoke-agent.md`
+- `handbook/departments/marketing/agents.md`
+- `plans/creator-improvements.md`
+- `starter-kits/edtech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-036-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-065-S1.md`
+- `tasks/active/AUTO-legal.md`
 
 ## Замечания
 - нет

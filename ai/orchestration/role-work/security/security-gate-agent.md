@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 16
-- Проверено строк: 249
-- Найдено замечаний: 0
+- Проверено строк: 199
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `ai/rules/snachala-vebhuk-potom-knopki.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst.md`
-- `ai/work/2026-12-27/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-28/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-30/research/problem-discovery-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/operations/playbooks.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
-- `starter-kits/healthtech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-061-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
-- `tasks/active/T-011-dohod-op-v-zarabotok.md`
+- `ai/rules/speed-50.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner.md`
+- `ai/work/2026-12-27/engineering/mobile-engineer.md`
+- `ai/work/2026-12-28/legal/contract-agent.md`
+- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
+- `handbook/departments/ai-engineering/mission.md`
+- `handbook/departments/post-launch/continuous-improvement.md`
+- `plans/gw-out/497.md`
+- `starter-kits/robotics/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
-- нет
+- plans/gw-out/497.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: security/security-gate-agent

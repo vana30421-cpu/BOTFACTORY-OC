@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 186
-- Найдено замечаний: 0
+- Проверено строк: 232
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/sam-zahozhu-sam-proveryayu.md`
-- `ai/work/2026-12-23/engineering/frontend-engineer.md`
-- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-26/customer-success/README.md`
-- `ai/work/2026-12-27/devops/speed-agent.md`
-- `ai/work/2026-12-28/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
-- `findings/README.md`
-- `handbook/departments/operations/decision-frameworks.md`
-- `plans/from-buffy/sura-ai-coach-transfer.md`
-- `starter-kits/gaming/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-004-S1.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `ai/rules/self-initiated-global-tasks.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-26/customer-success/faq-builder.md`
+- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-28/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-29/product/earnings-report-worker.md`
+- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/gw-out/38.md`
+- `starter-kits/research-lab/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-021-S1.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/38.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: security/PROMPT

@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249757.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 276
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/dialog-designer-w249743.md`
-- `ai/audits/2026-12-18-redesign-ui-full.md`
-- `ai/work/2026-12-22/engineering/README.md`
-- `ai/work/2026-12-23/product/customer-journey-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-28/strategy/README.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/product/metrics.md`
-- `plans/gw-out/590.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-041-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-011-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S2.md`
+- `ai/audits/2026-12-18-redesign-ui.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-26/executive/cycle-metric.md`
+- `ai/work/2026-12-27/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-31/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/research/automation.md`
+- `plans/gw-out/620.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-064-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-039-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md`
 
 ## Замечания
 - нет
