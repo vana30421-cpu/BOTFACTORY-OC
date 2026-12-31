@@ -59,5 +59,5 @@ if (typeof __C2_gateActive !== 'undefined' && __C2_gateActive) {
 
 - Файл: bf-main/creatorbot_topup_fixed.js
 - Функция/строка: строка 73382 (фрагмент: /* auto-company cycle 22: проверка Цикл 20: Подписки: отчёт и каталог — проверка кнопок */)
-- SHA коммита: pending
+- SHA коммита: edcce3c6126d1074f894983cd8328cf3d6b749ef
 
