@@ -49,5 +49,5 @@ const subs = getSubscriptions().filter(s => s.status !== 'cancelled');
 
 - Файл: bf-main/creatorbot_topup_fixed.js
 - Функция/строка: строка 6376 (фрагмент: html += '<div class="list" style="margin-top:12px">' + items.map(function(t){)
-- SHA коммита: pending
+- SHA коммита: 53c1b70d1e05f4f27c3f1bc11528ca6f01eb3958
 
