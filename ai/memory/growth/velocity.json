@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-31T03:27:46.431552+00:00",
+  "checked_at": "2026-12-31T18:57:33.629144+00:00",
   "goal": 30,
   "goal_max": 50,
-  "tasks_last_hour": 305,
-  "cycles_last_hour": 1,
+  "tasks_last_hour": 652,
+  "cycles_last_hour": 2,
   "status": "OK",
   "source": "ai/orchestration/dept-reports/cycles.jsonl"
 }
