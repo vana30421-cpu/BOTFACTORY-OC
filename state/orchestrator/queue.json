@@ -1,26 +1,27 @@
 {
- "updated_at": "2026-12-31T10:12:14+03:00",
- "cycle": "2026-12-31T101214",
+ "updated_at": "2026-12-31T10:46:13+03:00",
+ "cycle": "2026-12-31T104602",
  "registry": {
   "departments": 25,
   "roles": 260
  },
  "totals": {
-  "planned": 23,
-  "done": 37,
-  "qa_pass": 37,
+  "planned": 34,
+  "done": 34,
+  "qa_pass": 34,
   "returned": 0,
-  "blocked": 1,
-  "depts_worked": 22,
-  "roles_worked": 22,
+  "blocked": 0,
+  "depts_worked": 25,
+  "roles_worked": 34,
   "parallel": 8,
-  "skipped_dups": 519
+  "skipped_dups": 462
  },
  "worked_departments": [
   "ai-engineering",
   "customer-success",
   "data",
   "design",
+  "dev",
   "devops",
   "documentation",
   "engineering",
@@ -31,38 +32,52 @@
   "hr",
   "investor-relations",
   "legal",
+  "marketing",
   "operations",
   "ops",
   "post-launch",
   "product",
   "qa",
   "research",
+  "sales",
   "security",
   "strategy"
  ],
  "worked_roles": [
-  "ai-engineering/ai-architect-agent",
-  "customer-success/churn-analyst-w249721",
-  "data/analytics-engineer-agent",
-  "design/accessibility-agent",
-  "devops/button-smoke-agent",
-  "documentation/api-documentation-agent",
-  "engineering/api-architect",
-  "executive/decision-office",
-  "finance/accounting-agent",
-  "growth/earnings-tasks-hunter",
-  "hardware/electrical-engineer-agent",
-  "hr/culture-agent",
-  "investor-relations/board-governance-agent",
-  "legal/compliance-agent",
-  "operations/ad-window-watchdog-agent",
-  "ops/cost-watch-agent",
-  "post-launch/api-compatibility-agent",
-  "product/customer-journey-agent",
-  "qa/callback-live-checker-agent",
-  "research/competitor-analysis-agent",
-  "security/compliance-privacy-agent",
-  "strategy/business-model-pricing-agent"
+  "ai-engineering/cost-watcher-w249755",
+  "customer-success/churn-analyst-w249722",
+  "data/d1-reads-reducer",
+  "design/inline-to-text-ui-agent",
+  "design/widget-watermark-qa-agent",
+  "dev/backup-verifier-agent",
+  "dev/deploy-runner-agent",
+  "devops/release-gate-agent",
+  "documentation/knowledge-base-agent",
+  "engineering/casino-text-guard-agent",
+  "executive/release-gate",
+  "finance/invoice-expiry-watchdog-agent",
+  "growth/retention-analyst-agent",
+  "hardware/firmware-engineer-agent",
+  "hr/onboarding-agent",
+  "investor-relations/cap-table-agent",
+  "legal/contract-agent",
+  "marketing/brand-communications-agent",
+  "marketing/content-marketing-agent",
+  "marketing/growth-marketing-agent",
+  "marketing/seo-agent",
+  "operations/batch-composer-agent",
+  "ops/growth-analyst-agent",
+  "post-launch/casino-live-check-agent",
+  "product/requests-screen-designer-agent",
+  "qa/earn-screens-qa-agent",
+  "qa/web-parity-auditor-agent",
+  "research/market-research-agent",
+  "research/opportunity-ranking-agent",
+  "sales/deal-desk-agent",
+  "sales/prospecting-agent",
+  "sales/sales-engineer-agent",
+  "security/penetration-testing-agent",
+  "strategy/business-strategy-agent"
  ],
  "assignments": [
   {
@@ -12236,420 +12251,1033 @@
     "state/orchestrator/results/2026-12-31T101214/A-101214-023-S1.md",
     "state/orchestrator/results/2026-12-31T101214/A-101214-023-S2.md"
    ]
+  },
+  {
+   "assignment_id": "A-104602-001",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "27d6da422528da8a",
+   "task": "Кабинет: экран «Тарифы»: добавить кнопку «Назад» без потери экрана",
+   "source": "kanopy:681",
+   "department": "marketing",
+   "role": "brand-communications-agent",
+   "priority": "P0",
+   "steps": [
+    "Кабинет: экран «Тарифы»: добавить кнопку «Назад» без потери экрана"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-001-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-002",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "e6e5fdad2f8a94b5",
+   "task": "Продвижение: экран «Статистика»: выровнять отступы и проверить на телефоне",
+   "source": "kanopy:682",
+   "department": "marketing",
+   "role": "content-marketing-agent",
+   "priority": "P0",
+   "steps": [
+    "Продвижение: экран «Статистика»: выровнять отступы и проверить на телефоне"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-002-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-003",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "e4a162da7ff074fe",
+   "task": "Информация: экран «Реквизиты»: добавить кнопку «Назад» без потери экрана",
+   "source": "kanopy:685",
+   "department": "sales",
+   "role": "deal-desk-agent",
+   "priority": "P0",
+   "steps": [
+    "Информация: экран «Реквизиты»: добавить кнопку «Назад» без потери экрана"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-003-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-004",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "42064f35bea9ce83",
+   "task": "Продвижение: экран «Каналы»: ускорить загрузку экрана на кэше",
+   "source": "kanopy:696",
+   "department": "marketing",
+   "role": "growth-marketing-agent",
+   "priority": "P0",
+   "steps": [
+    "Продвижение: экран «Каналы»: ускорить загрузку экрана на кэше"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-004-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-005",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "1925805bfdba8504",
+   "task": "Каталог шаблонов: карточка автопродаж: выровнять отступы и проверить на телефоне",
+   "source": "kanopy:704",
+   "department": "sales",
+   "role": "prospecting-agent",
+   "priority": "P0",
+   "steps": [
+    "Каталог шаблонов: карточка автопродаж: выровнять отступы и проверить на телефоне"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-005-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-006",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "6f83573ab7ebfd95",
+   "task": "Кабинет: экран «Рефералы»: проверить тексты и кнопки",
+   "source": "kanopy:683",
+   "department": "design",
+   "role": "inline-to-text-ui-agent",
+   "priority": "P2",
+   "steps": [
+    "Кабинет: экран «Рефералы»: проверить тексты и кнопки"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-007",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "56352a1dec18c17c",
+   "task": "Боты: экран «Настройки бота»: проверить тексты и кнопки",
+   "source": "kanopy:684",
+   "department": "dev",
+   "role": "deploy-runner-agent",
+   "priority": "P2",
+   "steps": [
+    "Боты: экран «Настройки бота»: проверить тексты и кнопки"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-007-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-008",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "bae5cd702b598b6e",
+   "task": "Заработок: интеграция Flowly: сделать читаемые подписи кнопок",
+   "source": "kanopy:686",
+   "department": "qa",
+   "role": "earn-screens-qa-agent",
+   "priority": "P2",
+   "steps": [
+    "Заработок: интеграция Flowly: сделать читаемые подписи кнопок"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-009",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "470199328e5e6b2f",
+   "task": "Информация: помощник владельца: ускорить загрузку экрана на кэше",
+   "source": "kanopy:687",
+   "department": "research",
+   "role": "market-research-agent",
+   "priority": "P2",
+   "steps": [
+    "Информация: помощник владельца: ускорить загрузку экрана на кэше"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-009-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-010",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "c5793e675c5e656d",
+   "task": "Казино #28: админ-меню: проверить ошибку при пустом ответе",
+   "source": "kanopy:688",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249755",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: админ-меню: проверить ошибку при пустом ответе"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-011",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "e79d5a4a3b4dad8b",
+   "task": "Каталог шаблонов: карточка инвест-бота: проверить пустое состояние экрана",
+   "source": "kanopy:689",
+   "department": "design",
+   "role": "widget-watermark-qa-agent",
+   "priority": "P2",
+   "steps": [
+    "Каталог шаблонов: карточка инвест-бота: проверить пустое состояние экрана"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-011-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-012",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "11af1a44d731a072",
+   "task": "Казино #28: игра Мины: сверить callback_data и убрать неиспользуемые",
+   "source": "kanopy:690",
+   "department": "customer-success",
+   "role": "churn-analyst-w249722",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: игра Мины: сверить callback_data и убрать неиспользуемые"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-012-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-013",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "930ccfb83529d4d3",
+   "task": "Информация: экран «Правила»: сделать читаемые подписи кнопок",
+   "source": "kanopy:693",
+   "department": "legal",
+   "role": "contract-agent",
+   "priority": "P2",
+   "steps": [
+    "Информация: экран «Правила»: сделать читаемые подписи кнопок"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-014",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "fe0ae5f7eaaed4a0",
+   "task": "Казино #28: экран «История игр»: сверить callback_data и убрать неиспользуемые",
+   "source": "kanopy:694",
+   "department": "data",
+   "role": "d1-reads-reducer",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: экран «История игр»: сверить callback_data и убрать неиспользуемые"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-014-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-015",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "8065e72b58e0ddc3",
+   "task": "Казино #28: экран «Лобби»: проверить, что данные из KV не теряются",
+   "source": "kanopy:695",
+   "department": "dev",
+   "role": "backup-verifier-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: экран «Лобби»: проверить, что данные из KV не теряются"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-015-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-016",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "e7e3eb0f94497992",
+   "task": "Казино #28: игра Баскетбол: проверить работу на трёх аккаунтах",
+   "source": "kanopy:697",
+   "department": "devops",
+   "role": "release-gate-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: игра Баскетбол: проверить работу на трёх аккаунтах"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-017",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "fed09c919f4a6e7a",
+   "task": "Кабинет: экран «Мой профиль»: добавить обработку ошибки сети",
+   "source": "kanopy:698",
+   "department": "documentation",
+   "role": "knowledge-base-agent",
+   "priority": "P2",
+   "steps": [
+    "Кабинет: экран «Мой профиль»: добавить обработку ошибки сети"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-018",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "ff9f9472a508a677",
+   "task": "Казино #28: игра Мины: ускорить загрузку экрана на кэше",
+   "source": "kanopy:699",
+   "department": "engineering",
+   "role": "casino-text-guard-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: игра Мины: ускорить загрузку экрана на кэше"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-018-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-019",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "3db88382349fe918",
+   "task": "Казино #28: игра Монетка: сделать читаемые подписи кнопок",
+   "source": "kanopy:700",
+   "department": "executive",
+   "role": "release-gate",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: игра Монетка: сделать читаемые подписи кнопок"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-019-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-020",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "0bdd3a3f5faaf3e1",
+   "task": "Заработок: экран «История»: проверить пустое состояние экрана",
+   "source": "kanopy:701",
+   "department": "finance",
+   "role": "invoice-expiry-watchdog-agent",
+   "priority": "P2",
+   "steps": [
+    "Заработок: экран «История»: проверить пустое состояние экрана"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-021",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "2d3bc34f0c09f203",
+   "task": "Казино #28: игра Дартс: проверить ошибку при пустом ответе",
+   "source": "kanopy:703",
+   "department": "growth",
+   "role": "retention-analyst-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: игра Дартс: проверить ошибку при пустом ответе"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-021-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-022",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "27d9a1f0b3244c48",
+   "task": "Казино #28: экран «Пополнение»: сделать читаемые подписи кнопок",
+   "source": "kanopy:705",
+   "department": "hardware",
+   "role": "firmware-engineer-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: экран «Пополнение»: сделать читаемые подписи кнопок"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-022-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-023",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "27fe4b161c0e84a0",
+   "task": "Казино #28: игра Дартс: сверить с эталоном в тест-боте",
+   "source": "kanopy:706",
+   "department": "qa",
+   "role": "web-parity-auditor-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: игра Дартс: сверить с эталоном в тест-боте"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-024",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "f185cb9f24c40ff1",
+   "task": "Кабинет: экран «Тарифы»: ускорить загрузку экрана на кэше",
+   "source": "kanopy:707",
+   "department": "hr",
+   "role": "onboarding-agent",
+   "priority": "P2",
+   "steps": [
+    "Кабинет: экран «Тарифы»: ускорить загрузку экрана на кэше"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-024-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-025",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "e465b14c882192a8",
+   "task": "Казино #28: экран «Игры»: проверить после возврата из другого экрана",
+   "source": "kanopy:708",
+   "department": "investor-relations",
+   "role": "cap-table-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: экран «Игры»: проверить после возврата из другого экрана"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-025-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-026",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "fa52871cbd314d51",
+   "task": "Казино #28: экран «Достижения»: проверить после возврата из другого экрана",
+   "source": "kanopy:709",
+   "department": "marketing",
+   "role": "seo-agent",
+   "priority": "P2",
+   "steps": [
+    "Казино #28: экран «Достижения»: проверить после возврата из другого экрана"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-026-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-027",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "a38a900c5540188f",
+   "task": "Кабинет: экран «Мои устройства»: сверить с эталоном в тест-боте",
+   "source": "kanopy:711",
+   "department": "operations",
+   "role": "batch-composer-agent",
+   "priority": "P2",
+   "steps": [
+    "Кабинет: экран «Мои устройства»: сверить с эталоном в тест-боте"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-028",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "9a45421aeeb7db40",
+   "task": "Информация: добавить экран и кнопку «Мои обращения»",
+   "source": "kanopy:1101",
+   "department": "ops",
+   "role": "growth-analyst-agent",
+   "priority": "P2",
+   "steps": [
+    "Информация: добавить экран и кнопку «Мои обращения»"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-028-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-029",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "ba3efce0ff194f31",
+   "task": "Информация: добавить кнопку «Согласие на ПДн» и сам экран",
+   "source": "kanopy:1102",
+   "department": "post-launch",
+   "role": "casino-live-check-agent",
+   "priority": "P2",
+   "steps": [
+    "Информация: добавить кнопку «Согласие на ПДн» и сам экран"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-029-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-030",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "08c7c2bed8f0b6c7",
+   "task": "Информация: добавить кнопку «Реквизиты» и сам экран",
+   "source": "kanopy:1103",
+   "department": "product",
+   "role": "requests-screen-designer-agent",
+   "priority": "P2",
+   "steps": [
+    "Информация: добавить кнопку «Реквизиты» и сам экран"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-030-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-031",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "600a0c32ba5383a9",
+   "task": "Кабинет: добавить кнопку «Тарифы» на экран «Личный кабинет»",
+   "source": "kanopy:1104",
+   "department": "research",
+   "role": "opportunity-ranking-agent",
+   "priority": "P2",
+   "steps": [
+    "Кабинет: добавить кнопку «Тарифы» на экран «Личный кабинет»"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-031-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-032",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "ee66720de02d7c89",
+   "task": "Кабинет: добавить кнопку «Рефералы» на экран «Личный кабинет»",
+   "source": "kanopy:1105",
+   "department": "sales",
+   "role": "sales-engineer-agent",
+   "priority": "P2",
+   "steps": [
+    "Кабинет: добавить кнопку «Рефералы» на экран «Личный кабинет»"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-032-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-033",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "a95d739cc16e32a0",
+   "task": "Кабинет: добавить кнопку «Мои устройства» на экран «Личный кабинет»",
+   "source": "kanopy:1106",
+   "department": "security",
+   "role": "penetration-testing-agent",
+   "priority": "P2",
+   "steps": [
+    "Кабинет: добавить кнопку «Мои устройства» на экран «Личный кабинет»"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-033-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-104602-034",
+   "cycle": "2026-12-31T104602",
+   "task_hash": "dcd26921edc9eb54",
+   "task": "Счета и заявки Creator",
+   "source": "kanopy:32",
+   "department": "strategy",
+   "role": "business-strategy-agent",
+   "priority": "P3",
+   "steps": [
+    "Счета и заявки Creator"
+   ],
+   "deadline": "2026-12-31T10:49:02+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T10:46:02+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T104602/A-104602-034-S1.md"
+   ]
   }
  ],
  "results": [
   {
-   "step_id": "A-101214-001-S1",
-   "task_hash": "68622fe20c719a41",
-   "dept": "documentation",
-   "role": "api-documentation-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-001-S1.md",
+   "step_id": "A-104602-001-S1",
+   "task_hash": "27d6da422528da8a",
+   "dept": "marketing",
+   "role": "brand-communications-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-001-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-001-S2",
-   "task_hash": "68622fe20c719a41",
-   "dept": "documentation",
-   "role": "api-documentation-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-001-S2.md",
+   "step_id": "A-104602-002-S1",
+   "task_hash": "e6e5fdad2f8a94b5",
+   "dept": "marketing",
+   "role": "content-marketing-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-002-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-002-S1",
-   "task_hash": "c7ac0d966c18e24f",
-   "dept": "security",
-   "role": "compliance-privacy-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-002-S1.md",
+   "step_id": "A-104602-003-S1",
+   "task_hash": "e4a162da7ff074fe",
+   "dept": "sales",
+   "role": "deal-desk-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-003-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-002-S2",
-   "task_hash": "c7ac0d966c18e24f",
-   "dept": "security",
-   "role": "compliance-privacy-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-002-S2.md",
+   "step_id": "A-104602-004-S1",
+   "task_hash": "42064f35bea9ce83",
+   "dept": "marketing",
+   "role": "growth-marketing-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-004-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-003-S1",
-   "task_hash": "a27cf4ffe40a8f6f",
-   "dept": "devops",
-   "role": "button-smoke-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-003-S1.md",
+   "step_id": "A-104602-005-S1",
+   "task_hash": "1925805bfdba8504",
+   "dept": "sales",
+   "role": "prospecting-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-005-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-003-S2",
-   "task_hash": "a27cf4ffe40a8f6f",
-   "dept": "devops",
-   "role": "button-smoke-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-004-S1",
-   "task_hash": "aca7b16d014b22e7",
-   "dept": "executive",
-   "role": "decision-office",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-004-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-004-S2",
-   "task_hash": "aca7b16d014b22e7",
-   "dept": "executive",
-   "role": "decision-office",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-004-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-005-S1",
-   "task_hash": "eb5fdae91693b6a9",
-   "dept": "finance",
-   "role": "accounting-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-005-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-005-S2",
-   "task_hash": "eb5fdae91693b6a9",
-   "dept": "finance",
-   "role": "accounting-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-005-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-006-S1",
-   "task_hash": "91befd68a1b6367a",
-   "dept": "ai-engineering",
-   "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-006-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-006-S2",
-   "task_hash": "91befd68a1b6367a",
-   "dept": "ai-engineering",
-   "role": "ai-architect-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-006-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-007-S1",
-   "task_hash": "3e404ec6d0e2fb22",
+   "step_id": "A-104602-006-S1",
+   "task_hash": "6f83573ab7ebfd95",
    "dept": "design",
-   "role": "accessibility-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-007-S1.md",
+   "role": "inline-to-text-ui-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-008-S1",
-   "task_hash": "52ea402238fd478b",
-   "dept": "post-launch",
-   "role": "api-compatibility-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-008-S1.md",
+   "step_id": "A-104602-007-S1",
+   "task_hash": "56352a1dec18c17c",
+   "dept": "dev",
+   "role": "deploy-runner-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-007-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-008-S2",
-   "task_hash": "52ea402238fd478b",
-   "dept": "post-launch",
-   "role": "api-compatibility-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-008-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-009-S1",
-   "task_hash": "98a8093391241521",
-   "dept": "product",
-   "role": "customer-journey-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-009-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-010-S1",
-   "task_hash": "f7564de9ad09a2ca",
+   "step_id": "A-104602-008-S1",
+   "task_hash": "bae5cd702b598b6e",
    "dept": "qa",
-   "role": "callback-live-checker-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-010-S1.md",
+   "role": "earn-screens-qa-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-011-S1",
-   "task_hash": "dcd3b52da002faf9",
-   "dept": "customer-success",
-   "role": "churn-analyst-w249721",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-011-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-011-S2",
-   "task_hash": "dcd3b52da002faf9",
-   "dept": "customer-success",
-   "role": "churn-analyst-w249721",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-011-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-012-S1",
-   "task_hash": "8f12d590ba129459",
-   "dept": "data",
-   "role": "analytics-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-012-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-012-S2",
-   "task_hash": "8f12d590ba129459",
-   "dept": "data",
-   "role": "analytics-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-012-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-013-S1",
-   "task_hash": "6efe915af1c9e67f",
-   "dept": "engineering",
-   "role": "api-architect",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-013-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-013-S2",
-   "task_hash": "6efe915af1c9e67f",
-   "dept": "engineering",
-   "role": "api-architect",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-013-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-014-S1",
-   "task_hash": "3386d7fdc789a522",
-   "dept": "hardware",
-   "role": "electrical-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-014-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-014-S2",
-   "task_hash": "3386d7fdc789a522",
-   "dept": "hardware",
-   "role": "electrical-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-014-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-015-S1",
-   "task_hash": "42e159c20ff416f9",
-   "dept": "hr",
-   "role": "culture-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-015-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-016-S1",
-   "task_hash": "d736362f3da10a20",
-   "dept": "investor-relations",
-   "role": "board-governance-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-016-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-016-S2",
-   "task_hash": "d736362f3da10a20",
-   "dept": "investor-relations",
-   "role": "board-governance-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-017-S1",
-   "task_hash": "447a2cfb7452a63d",
-   "dept": "legal",
-   "role": "compliance-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-017-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-019-S1",
-   "task_hash": "270fc69442989a69",
-   "dept": "operations",
-   "role": "ad-window-watchdog-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-019-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-019-S2",
-   "task_hash": "270fc69442989a69",
-   "dept": "operations",
-   "role": "ad-window-watchdog-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-019-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-020-S1",
-   "task_hash": "e4535092a1c7ea34",
-   "dept": "ops",
-   "role": "cost-watch-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-020-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-021-S1",
-   "task_hash": "d92604f7ca0a3c0e",
-   "dept": "growth",
-   "role": "earnings-tasks-hunter",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-021-S2",
-   "task_hash": "d92604f7ca0a3c0e",
-   "dept": "growth",
-   "role": "earnings-tasks-hunter",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-021-S2.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
-  },
-  {
-   "step_id": "A-101214-022-S1",
-   "task_hash": "1c8249fe065f4d75",
+   "step_id": "A-104602-009-S1",
+   "task_hash": "470199328e5e6b2f",
    "dept": "research",
-   "role": "competitor-analysis-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-022-S1.md",
+   "role": "market-research-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-009-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-023-S1",
-   "task_hash": "f83fac030932b927",
-   "dept": "strategy",
-   "role": "business-model-pricing-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-023-S1.md",
+   "step_id": "A-104602-010-S1",
+   "task_hash": "c5793e675c5e656d",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249755",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   },
   {
-   "step_id": "A-101214-023-S2",
-   "task_hash": "f83fac030932b927",
-   "dept": "strategy",
-   "role": "business-model-pricing-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T101214/A-101214-023-S2.md",
+   "step_id": "A-104602-011-S1",
+   "task_hash": "e79d5a4a3b4dad8b",
+   "dept": "design",
+   "role": "widget-watermark-qa-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-011-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:12:14+03:00",
-   "finished": "2026-12-31T10:12:14+03:00"
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-012-S1",
+   "task_hash": "11af1a44d731a072",
+   "dept": "customer-success",
+   "role": "churn-analyst-w249722",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-012-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-013-S1",
+   "task_hash": "930ccfb83529d4d3",
+   "dept": "legal",
+   "role": "contract-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-014-S1",
+   "task_hash": "fe0ae5f7eaaed4a0",
+   "dept": "data",
+   "role": "d1-reads-reducer",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-014-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-015-S1",
+   "task_hash": "8065e72b58e0ddc3",
+   "dept": "dev",
+   "role": "backup-verifier-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-015-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-016-S1",
+   "task_hash": "e7e3eb0f94497992",
+   "dept": "devops",
+   "role": "release-gate-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-017-S1",
+   "task_hash": "fed09c919f4a6e7a",
+   "dept": "documentation",
+   "role": "knowledge-base-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-018-S1",
+   "task_hash": "ff9f9472a508a677",
+   "dept": "engineering",
+   "role": "casino-text-guard-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-018-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-019-S1",
+   "task_hash": "3db88382349fe918",
+   "dept": "executive",
+   "role": "release-gate",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-019-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-020-S1",
+   "task_hash": "0bdd3a3f5faaf3e1",
+   "dept": "finance",
+   "role": "invoice-expiry-watchdog-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-021-S1",
+   "task_hash": "2d3bc34f0c09f203",
+   "dept": "growth",
+   "role": "retention-analyst-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-021-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-022-S1",
+   "task_hash": "27d9a1f0b3244c48",
+   "dept": "hardware",
+   "role": "firmware-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-022-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-023-S1",
+   "task_hash": "27fe4b161c0e84a0",
+   "dept": "qa",
+   "role": "web-parity-auditor-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-024-S1",
+   "task_hash": "f185cb9f24c40ff1",
+   "dept": "hr",
+   "role": "onboarding-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-024-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-025-S1",
+   "task_hash": "e465b14c882192a8",
+   "dept": "investor-relations",
+   "role": "cap-table-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-025-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-026-S1",
+   "task_hash": "fa52871cbd314d51",
+   "dept": "marketing",
+   "role": "seo-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-026-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-027-S1",
+   "task_hash": "a38a900c5540188f",
+   "dept": "operations",
+   "role": "batch-composer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-028-S1",
+   "task_hash": "9a45421aeeb7db40",
+   "dept": "ops",
+   "role": "growth-analyst-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-028-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-029-S1",
+   "task_hash": "ba3efce0ff194f31",
+   "dept": "post-launch",
+   "role": "casino-live-check-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-029-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-030-S1",
+   "task_hash": "08c7c2bed8f0b6c7",
+   "dept": "product",
+   "role": "requests-screen-designer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-030-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-031-S1",
+   "task_hash": "600a0c32ba5383a9",
+   "dept": "research",
+   "role": "opportunity-ranking-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-031-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-032-S1",
+   "task_hash": "ee66720de02d7c89",
+   "dept": "sales",
+   "role": "sales-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-032-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-033-S1",
+   "task_hash": "a95d739cc16e32a0",
+   "dept": "security",
+   "role": "penetration-testing-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-033-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
+  },
+  {
+   "step_id": "A-104602-034-S1",
+   "task_hash": "dcd26921edc9eb54",
+   "dept": "strategy",
+   "role": "business-strategy-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-034-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T10:46:13+03:00",
+   "finished": "2026-12-31T10:46:13+03:00"
   }
  ],
  "decisions": [
-  "Назначено 23 задач в 23 департаментов; заблокировано 1.",
-  "Потоки: 8 параллельно; QA принял 37, вернул 0.",
-  "Реально работали: 22/25 департаментов, 22/260 ролей."
+  "Назначено 34 задач в 25 департаментов; заблокировано 0.",
+  "Потоки: 8 параллельно; QA принял 34, вернул 0.",
+  "Реально работали: 25/25 департаментов, 34/260 ролей."
  ]
 }
