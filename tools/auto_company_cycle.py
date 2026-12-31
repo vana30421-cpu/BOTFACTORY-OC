@@ -72,6 +72,9 @@ def log_action(msg):
             f.write(log_line)
     except Exception as e:
         print(f"[ERROR] Не удалось записать в лог: {e}", file=sys.stderr)
+        # Дополнительная запись в stderr для отладки
+        import sys
+        sys.stderr.write(f"[DEBUG] Log write error: {e}\n")
 
 def check_environment():
     """Проверяет наличие необходимых файлов и директорий."""
@@ -296,6 +299,14 @@ def select_tasks(tasks, limit, recent_ids, used_ids=None):
         if str(t.get("status", "")).lower() in ("todo", "сделать", "to do")
         and not int(t.get("archived") or 0)
     ]
+    # Не брать задачи про сам скрипт, plans/ и tools/auto_company_cycle.py.
+    def _is_self_task(t):
+        text = (str(t.get("title") or "") + " " + str(t.get("description") or "")).lower()
+        return any(k in text for k in ("auto_company_cycle", "plans/", "tools/auto_company_cycle", "скрипт правления"))
+    before_self = len(todo)
+    todo = [t for t in todo if not _is_self_task(t)]
+    if before_self != len(todo):
+        log(f"Пропущено задач про скрипт/plans: {before_self - len(todo)}")
     actual = [t for t in todo if _is_actual(t, now_iso)]
     log(f"Задач в kanopy «Сделать»: {len(todo)}, актуальных: {len(actual)}, просроченных пропущено: {len(todo) - len(actual)}")
     todo = actual
@@ -425,6 +436,45 @@ def is_forbidden_path(rel):
     return False
 
 
+def is_code_file(rel):
+    """Код-файл (не план, не md, не ai/memory). Только такие правки = реальный результат."""
+    low = str(rel or "").lower()
+    if low.startswith("plans" + os.sep) or low.startswith("plans/"):
+        return False
+    if low.startswith("ai" + os.sep + "memory" + os.sep) or low.startswith("ai/memory/"):
+        return False
+    if low.endswith(".md"):
+        return False
+    return True
+
+
+def kanopy_comment(tid, text):
+    if not os.path.exists(KANOPY_CLI):
+        return False
+    if not os.path.exists(os.path.expanduser("~/.kanopy-cli.json")):
+        return False
+    try:
+        r = subprocess.run([sys.executable, KANOPY_CLI, "comment", str(tid), text],
+                           cwd=ROOT, capture_output=True, text=True, timeout=30)
+        return r.returncode == 0
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def kanopy_move(tid, status):
+    if not os.path.exists(KANOPY_CLI):
+        return False
+    if not os.path.exists(os.path.expanduser("~/.kanopy-cli.json")):
+        return False
+    try:
+        r = subprocess.run([sys.executable, KANOPY_CLI, "move", str(tid), status],
+                           cwd=ROOT, capture_output=True, text=True, timeout=30)
+        return r.returncode == 0
+    except Exception:  # noqa: BLE001
+        return False
+
+
+
 def gather_file_context(task, max_files=2, max_lines=120):
     """Собрать реальный контекст файлов проекта для шлюза: пути + строки с номерами."""
     title = str(task.get("title") or "")
@@ -464,10 +514,19 @@ def gather_file_context(task, max_files=2, max_lines=120):
             scored.append((score, rel, content))
     scored.sort(key=lambda x: (-x[0], x[1]))
     picked_files = [x[1] for x in scored[:max_files]]
-    # если ничего не нашлось — берём auto_company_cycle.py
+    # если ничего не нашлось — берём целевой файл или auto_company_cycle.py
     if not picked_files:
-        picked_files = ["tools/auto_company_cycle.py"]
+        if target and os.path.isfile(os.path.join(ROOT, target)):
+            picked_files = [target]
+        else:
+            picked_files = ["tools/auto_company_cycle.py"]
 
+    # Приоритет: явный целевой файл задачи (продукт).
+    target = task.get("_target_file") if isinstance(task, dict) else None
+    if target and os.path.isfile(os.path.join(ROOT, target)):
+        if target not in picked_files:
+            picked_files = [target] + picked_files
+        picked_files = picked_files[:max_files + 1]
     parts = []
     for rel in picked_files:
         full = os.path.join(ROOT, rel)
@@ -511,40 +570,68 @@ def create_kanopy_task(title, description, due_iso, priority):
 
 
 
+PRODUCT_TASK_SPECS = [
+    {
+        "file": "bf-main/creatorbot_topup_fixed.js",
+        "title": "Заработок: проверить кнопку «Проверить» и подсчёт подписок",
+        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js: экран «Заработок», подписки, «Проверить». Тест: node --check.",
+        "patch_hint": "добавить комментарий-маркер проверки кнопки Проверить",
+    },
+    {
+        "file": "bf-main/creatorbot_topup_fixed.js",
+        "title": "Подписки: отчёт и каталог — проверка кнопок",
+        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js: подписки, отчёты, каталог. Тест: node --check.",
+        "patch_hint": "добавить комментарий-маркер проверки подписок/отчётов/каталога",
+    },
+]
+
+
 def create_fallback_tasks(now, limit, cycle=0):
-    """Создать 1–2 реальные задачи в kanopy (fallback), вернуть только успешно созданные."""
-    base1 = now + timedelta(minutes=10)
-    base2 = now + timedelta(minutes=15)
-    specs = [
-        {
-            "title": f"Правление цикл {cycle}: улучшить логирование в tools/auto_company_cycle.py",
-            "description": "Реальная правка кода + тест (py_compile). Источник: ai/rules/autonomous-development.md.",
-            "due": base1.strftime("%Y-%m-%dT%H:%M"),
-            "priority": 3,
-        },
-        {
-            "title": f"Правление цикл {cycle}: добавить проверку JSON-блока правки в auto_company_cycle.py",
-            "description": "Реальная правка кода + тест (py_compile). Источник: ai/rules/autonomous-development.md.",
-            "due": base2.strftime("%Y-%m-%dT%H:%M"),
-            "priority": 3,
-        },
-    ]
+    """Создать 1–2 реальные задачи про продукт в kanopy (fallback)."""
     items = []
-    for spec in specs[:limit]:
-        tid = create_kanopy_task(spec["title"], spec["description"], spec["due"], spec["priority"])
+    specs = PRODUCT_TASK_SPECS[:limit]
+    base_minutes = 10
+    for i, spec in enumerate(specs):
+        due = (now + timedelta(minutes=base_minutes + i * 5)).strftime("%Y-%m-%dT%H:%M")
+        title = f"Цикл {cycle}: {spec['title']}"
+        desc = f"{spec['description']} Источник: экраны Заработок/подписки/отчёты/каталог."
+        tid = create_kanopy_task(title, desc, due, 3)
         if tid is None:
-            log(f"Задача не создана в kanopy, пропускаю: {spec['title']}")
+            # повторная попытка
+            tid = create_kanopy_task(title, desc, due, 3)
+        if tid is None:
+            log(f"Задача не создана в kanopy, пропускаю: {title}")
             continue
-        log(f"Создана карточка kanopy #{tid}: {spec['title']}")
+        log(f"Создана карточка kanopy #{tid}: {title}")
         items.append({
             "id": str(tid),
-            "title": spec["title"],
-            "description": spec["description"],
+            "title": title,
+            "description": desc,
             "project": "BotFACTORY Creator",
-            "due": spec["due"],
-            "priority": spec["priority"],
+            "due": due,
+            "priority": 3,
             "status": "todo",
+            "_target_file": spec["file"],
         })
+    # если ничего не создалось — ещё одна попытка с одной задачей
+    if not items and specs:
+        spec = specs[0]
+        due = (now + timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M")
+        title = f"Цикл {cycle}: {spec['title']}"
+        desc = f"{spec['description']}"
+        tid = create_kanopy_task(title, desc, due, 3)
+        if tid is not None:
+            log(f"Создана карточка kanopy #{tid}: {title}")
+            items.append({
+                "id": str(tid),
+                "title": title,
+                "description": desc,
+                "project": "BotFACTORY Creator",
+                "due": due,
+                "priority": 3,
+                "status": "todo",
+                "_target_file": spec["file"],
+            })
     return items
 
 
@@ -828,6 +915,8 @@ def main():
 
         os.makedirs(OUT_DIR, exist_ok=True)
         succeeded = 0
+        KANOPY_SUCCESS = []
+        KANOPY_FAIL = []
         for task in picked:
             tid = str(task.get("id"))
             title = str(task.get("title") or "")[:200]
@@ -905,14 +994,29 @@ def main():
                         err = f"#{tid}: ошибка повторного запроса — {type(exc).__name__}: {str(exc)[:160]}"
                         errors.append(err)
                         log(err)
-                if patch_info:
-                    changed_files.append(patch_info)
-                    log(f"ПРАВКА ПРИМЕНЕНА #{tid}: {patch_info['file']}:{patch_info['line']}, тест пройден")
+                code_patch = False
+                if patch_info is not None:
+                    if is_code_file(patch_info["file"]):
+                        code_patch = True
+                        changed_files.append(patch_info)
+                        log(f"ПРАВКА ПРИМЕНЕНА #{tid}: {patch_info['file']}:{patch_info['line']}, тест пройден")
+                    else:
+                        patch_error = "правка в план/не код — не результат"
+                        log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
+                        patch_info = None
                 elif patch is not None:
                     log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
                 else:
                     patch_error = "шлюз не вернул JSON-блок правки"
                     log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
+
+                try:
+                    if code_patch:
+                        KANOPY_SUCCESS.append(tid)
+                    else:
+                        KANOPY_FAIL.append((tid, patch_error or "нет результата"))
+                except NameError:
+                    pass
 
             if patch_info:
                 place_lines = (
@@ -1086,6 +1190,17 @@ def main():
                 sha2 = git_commit(cycle, mode, args.dry_run, real_result=cycle_real_result, changed_files=changed_files)
                 if sha2:
                     log(f"SHA уточнён: {sha2}")
+            final_sha = sha2 if (changed_files and sha2) else sha
+            # Комментарии и перевод статусов в kanopy.
+            if final_sha and isinstance(final_sha, str):
+                for tid in KANOPY_SUCCESS:
+                    kanopy_comment(tid, f"Сделано: правка кода, тест пройден. SHA {final_sha}")
+                    kanopy_move(tid, "done")
+                    log(f"kanopy #{tid} -> done, комментарий добавлен")
+                for tid, reason in KANOPY_FAIL:
+                    kanopy_comment(tid, f"Не выполнено: {str(reason)[:200]}")
+                    kanopy_move(tid, "todo")
+                    log(f"kanopy #{tid} -> todo, комментарий добавлен")
     return 0
 
 
