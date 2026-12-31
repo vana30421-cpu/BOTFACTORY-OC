@@ -195,6 +195,13 @@ def split_steps(text: str) -> list[str]:
     return steps[:6]
 
 
+def _dept_rank(dept: str | None, score, load: dict):
+    """Ключ выбора департамента: сначала меньше загрузка за сутки, потом лучше совпадение слов."""
+    if dept is None:
+        return (10 ** 9, 0)
+    return (load.get(f"dept:{dept}", 0), -score)
+
+
 def pick_dept_role(title: str, hint_dept: str | None, hint_role: str | None,
                    registry: dict, load: dict) -> tuple[str, str]:
     low = title.lower()
@@ -210,9 +217,8 @@ def pick_dept_role(title: str, hint_dept: str | None, hint_role: str | None,
             for r in registry[d][:60]:
                 score += len(tokens(title) & tokens(r["role"].replace("-", " "))) // 4
             # выравнивание загрузки: департамент с меньшей загрузкой получает приоритет,
-            # чтобы каждый цикл работало большинство департаментов
-            score -= 3 * load.get(f"dept:{d}", 0)
-            if score > best_score:
+            # чтобы каждый цикл работало большинство департаментов; совпадение по словам — тайбрейк
+            if best is None or _dept_rank(d, score, load) < _dept_rank(best, best_score, load):
                 best, best_score = d, score
         dept = best or sorted(registry)[0]
     roles = registry[dept]
