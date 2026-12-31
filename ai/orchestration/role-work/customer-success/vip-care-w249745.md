@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/vip-care-w249745.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 160
-- Найдено замечаний: 1
+- Проверено строк: 155
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/memory/alerts/2026-12-30-1936.md`
-- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-23/research/README.md`
-- `ai/work/2026-12-25/design/interaction-designer-agent.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/product/earnings-report-worker.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-30/customer-success/README.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249813.md`
-- `handbook/departments/design/workflows.md`
-- `handbook/departments/product/roles.md`
-- `plans/gw-out/60.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-015-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S1.md`
+- `ai/memory/alerts/2026-12-31-0131.md`
+- `ai/work/2026-12-22/executive/cmo-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-26/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249769.md`
+- `handbook/departments/devops/sops.md`
+- `handbook/departments/research/metrics.md`
+- `plans/gw-out/628.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-041-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md`
 
 ## Замечания
-- plans/gw-out/60.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/vip-care-w249745

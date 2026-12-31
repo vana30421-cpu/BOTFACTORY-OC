@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249820.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 198
-- Найдено замечаний: 0
+- Проверено строк: 201
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-26/executive/cto-agent.md`
-- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-31/customer-success/nps-runner-w249773.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `plans/gw-out/586.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-007-S1.md`
+- `ai/memory/ai-task-leases.template.json`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-25/data/data-scientist-agent.md`
+- `ai/work/2026-12-26/finance/accounting-agent.md`
+- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/product/workflows.md`
+- `plans/gw-out/614.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-057-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-002-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249820

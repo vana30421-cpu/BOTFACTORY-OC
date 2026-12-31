@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/executive/cycle-metric.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 481
+- Проверено строк: 259
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/dev/backup-verifier-agent.md`
+- `ai/agents/dev/README.md`
 - `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-25/hr/recruiting-agent.md`
-- `ai/work/2026-12-26/research/problem-discovery-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-29/data/data-engineer-agent.md`
-- `ai/work/2026-12-30/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-31/executive/chief-data-officer-agent.md`
-- `handbook/departments/finance/examples/budget-variance-example.md`
-- `handbook/departments/strategy/agents.md`
-- `runtime/companyos/cli.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-061-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-100-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-036-S1.md`
+- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-24/devops/README.md`
+- `ai/work/2026-12-25/legal/compliance-agent.md`
+- `ai/work/2026-12-26/security/penetration-testing-agent.md`
+- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-29/design/ux-research-agent.md`
+- `ai/work/2026-12-30/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-31/executive/legal-links.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/strategy/review-process.md`
+- `runtime/companyos/orchestration/prompts.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-013-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-126-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md`
 
 ## Замечания
 - нет

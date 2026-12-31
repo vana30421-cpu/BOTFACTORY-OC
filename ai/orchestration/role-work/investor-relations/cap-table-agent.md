@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 16
-- Проверено строк: 291
+- Проверено строк: 270
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/frontend-engineer.md`
+- `ai/agents/engineering/database-engineer.md`
 - `ai/orchestration/qa-reviewer.md`
-- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-29/documentation/README.md`
-- `ai/work/2026-12-30/executive/cmo-agent.md`
-- `ai/work/2026-12-31/hardware/hardware-test-agent.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/governance/decision-framework.md`
-- `runtime/companyos/purposes.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-022-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/engineering/software-architect.md`
+- `ai/work/2026-12-25/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-28/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-29/engineering/frontend-engineer.md`
+- `ai/work/2026-12-30/finance/financial-planning-agent.md`
+- `ai/work/2026-12-31/legal/ip-patent-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/playbooks/fundraising.md`
+- `runtime/tests/test_improvement_journal.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-044-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-093-S1.md`
 
 ## Замечания
 - нет

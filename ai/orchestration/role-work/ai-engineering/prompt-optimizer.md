@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
 - Проверено файлов: 17
-- Проверено строк: 17492
-- Найдено замечаний: 1
+- Проверено строк: 322
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/telegram-live-check.yml`
 - `ai/agents/sales/deal-desk-agent.md`
-- `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/dev/README.md`
-- `ai/work/2026-12-27/finance/accounting-agent.md`
-- `ai/work/2026-12-28/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-29/sales/deal-desk-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler.md`
-- `handbook/departments/customer-success/decision-frameworks.md`
-- `handbook/departments/post-launch/observability.md`
-- `plans/gw-out/532.md`
-- `state/orchestrator/queue.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md`
-- `tools/db-backup.cjs`
+- `ai/work/2026-12-22/data/README.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/devops/data-restore-agent.md`
+- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-28/product/earnings-report-worker.md`
+- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router.md`
+- `handbook/departments/customer-success/workflows.md`
+- `handbook/departments/post-launch/principles.md`
+- `plans/gw-out/553.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-112-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-013-S1.md`
+- `tools/seed-earn-tasks.cjs`
 
 ## Замечания
-- state/orchestrator/queue.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer

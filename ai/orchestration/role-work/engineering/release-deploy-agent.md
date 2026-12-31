@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/engineering/release-deploy-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 212
+- Проверено строк: 470
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/README.md`
+- `ai/agents/data/PROMPT.md`
 - `ai/memory/meetings/2026-12-21-1732.md`
-- `ai/work/2026-12-22/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-24/customer-success/support-agent.md`
-- `ai/work/2026-12-25/executive/security-text-guard.md`
-- `ai/work/2026-12-26/product/product-manager.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249769.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-30/design/ux-research-agent.md`
-- `ai/work/2026-12-31/engineering/api-architect.md`
-- `handbook/departments/engineering/principles.md`
-- `handbook/departments/security/automation.md`
-- `plans/gw-out/85.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-041-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-080-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-016-S1.md`
+- `ai/work/2026-12-22/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-24/customer-success/vip-care.md`
+- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-26/qa/health-verifier-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-30/devops/release-gate-agent.md`
+- `ai/work/2026-12-31/engineering/software-architect.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/security/workflows.md`
+- `runtime/companyos/cli.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-063-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-104-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-042-S1.md`
 
 ## Замечания
 - нет

@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/finance/revenue-billing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 379
+- Проверено строк: 328
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/release-gate-agent.md`
+- `ai/agents/devops/release-engineer-agent.md`
 - `ai/orchestration/approval-engine.md`
-- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-24/devops/release-gate-agent.md`
-- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-26/strategy/README.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-29/design/ux-research-agent.md`
-- `ai/work/2026-12-30/engineering/mobile-engineer.md`
-- `ai/work/2026-12-31/executive/cycle-metric.md`
-- `handbook/departments/finance/templates/README.md`
-- `handbook/departments/strategy/mission.md`
-- `runtime/companyos/observability/trace.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-003-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-113-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-048-S1.md`
+- `ai/work/2026-12-22/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-29/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-30/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-31/growth/earnings-tasks-hunter.md`
+- `handbook/departments/hardware/quality-gates.md`
+- `handbook/governance/communication-rules.md`
+- `runtime/companyos/registry/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-025-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-138-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-074-S1.md`
 
 ## Замечания
 - нет

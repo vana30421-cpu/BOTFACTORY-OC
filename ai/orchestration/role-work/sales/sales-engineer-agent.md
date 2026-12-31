@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 219
+- Проверено строк: 630
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ops/PROMPT.md`
+- `ai/agents/operations/vendor-management-agent.md`
 - `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/engineering/cloud-engineer.md`
-- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/executive/release-gate.md`
-- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-30/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-31/sales/prospecting-agent.md`
-- `handbook/departments/marketing/playbooks.md`
-- `plans/from-buffy/cloud-cycle.md`
-- `starter-kits/edtech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-033-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-058-S1.md`
-- `tasks/active/AUTO-devops.md`
+- `ai/work/2026-12-23/engineering/database-engineer.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-27/devops/site-reliability-agent.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-auditor-agent.md`
+- `docs/company-hierarchy.md`
+- `handbook/departments/operations/dashboards.md`
+- `plans/from-buffy/speed-brief.md`
+- `starter-kits/gaming/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S2.md`
+- `tasks/active/T-004-duckydice-parity-casino28.md`
 
 ## Замечания
 - нет

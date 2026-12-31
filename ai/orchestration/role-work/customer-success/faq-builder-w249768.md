@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 211
+- Проверено файлов: 16
+- Проверено строк: 201
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/post-launch/README.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-26/engineering/cloud-engineer.md`
-- `ai/work/2026-12-27/legal/contract-agent.md`
-- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249773.md`
-- `handbook/departments/data/mission.md`
-- `handbook/departments/post-launch/sla.md`
-- `plans/gw-out/558.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S2.md`
-- `tools/scan-placeholders.cjs`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst.md`
+- `ai/work/2026-12-26/engineering/qa-engineer.md`
+- `ai/work/2026-12-27/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-28/research/problem-discovery-agent.md`
+- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249764.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/product/agents.md`
+- `plans/gw-out/578.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-030-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-139-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S1.md`
 
 ## Замечания
 - нет

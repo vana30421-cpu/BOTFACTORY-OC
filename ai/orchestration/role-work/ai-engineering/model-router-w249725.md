@@ -3,31 +3,33 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 197
-- Найдено замечаний: 0
+- Проверено строк: 465
+- Найдено замечаний: 3
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
+- `.github/workflows/predeploy-live-check.yml`
 - `ai/agents/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-26/data/data-governance-agent.md`
-- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-28/operations/self-improvement-agent.md`
-- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
-- `handbook/departments/ai-engineering/review-process.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `plans/gw-out/495.md`
-- `starter-kits/research-lab/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S2.md`
-- `tools/ceo-gate.cjs`
+- `ai/work/2026-12-22/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/executive/release-gate.md`
+- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-29/sales/deal-desk-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
+- `handbook/departments/customer-success/metrics.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `plans/gw-out/540.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S2.md`
+- `tools/kanopy_cli.py`
 
 ## Замечания
-- нет
+- plans/gw-out/540.md: строка 15: хвостовые пробелы
+- tools/kanopy_cli.py: есть табуляция
+- tools/kanopy_cli.py: строка 13: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249725

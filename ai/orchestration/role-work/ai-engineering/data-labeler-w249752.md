@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 268
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator2-check.yml`
-- `ai/agents/product/user-story-agent.md`
+- `ai/agents/product/requests-screen-designer-agent.md`
 - `ai/rules/visible-product-only.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-27/engineering/software-architect.md`
-- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-29/product/mvp-planning-agent.md`
-- `ai/work/2026-12-30/security/security-gate-agent.md`
-- `handbook/departments/ai-engineering/dashboards.md`
-- `handbook/departments/operations/tools.md`
-- `plans/gw-out/104.md`
-- `starter-kits/iot/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
-- `tasks/active/T-011-dohod-op-v-zarabotok.md`
+- `ai/work/2026-12-23/executive/security-text-guard.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-26/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-27/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-28/operations/process-optimization-agent.md`
+- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249783.md`
+- `handbook/departments/ai-engineering/sops.md`
+- `handbook/departments/post-launch/examples/README.md`
+- `plans/gw-out/502.md`
+- `starter-kits/saas/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

@@ -8,22 +8,22 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/README.md`
+- `ai/agents/legal/PROMPT.md`
 - `ai/rules/master-directive-autonomous-ai-corporation.md`
-- `ai/work/2026-12-23/devops/button-smoke-agent.md`
-- `ai/work/2026-12-24/marketing/seo-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/data/README.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-31/qa/casino-smoke-agent.md`
-- `handbook/departments/legal/principles.md`
-- `handbook/templates/documents/prd.md`
-- `starter-kits/climate-tech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-013-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-038-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-127-S1.md`
+- `ai/work/2026-12-23/devops/cron-ops-agent.md`
+- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-29/marketing/README.md`
+- `ai/work/2026-12-30/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-31/research/market-research-agent.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `plans/from-buffy/botfactory-oc-protocol.md`
+- `starter-kits/edtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-035-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-062-S1.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 179
-- Найдено замечаний: 0
+- Проверено строк: 159
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/README.md`
 - `ai/memory/brain/ideas.md`
-- `ai/work/2026-12-22/executive/legal-links.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-29/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-30/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249821.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/research/agents.md`
-- `plans/gw-out/614.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-055-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-025-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
+- `ai/work/2026-12-22/executive/security-text-guard.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-31/customer-success/vip-care.md`
+- `handbook/departments/documentation/checklists/doc-publish-checklist.md`
+- `handbook/departments/research/review-process.md`
+- `plans/gw-out/647.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-009-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-050-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-022-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/647.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: data/data-engineer-agent

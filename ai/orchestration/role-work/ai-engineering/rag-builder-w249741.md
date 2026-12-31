@@ -3,32 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 953
-- Найдено замечаний: 2
+- Проверено строк: 278
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/workforce-activity-watch.yml`
 - `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-27/finance/financial-planning-agent.md`
-- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-29/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/post-launch/organization.md`
-- `plans/gw-out/534.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md`
-- `tools/department_orchestrator.py`
+- `ai/work/2026-12-22/data/data-engineer-agent.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/gw-out/555.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-115-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-014-S1.md`
+- `tools/speed-log.cjs`
 
 ## Замечания
-- plans/gw-out/534.md: строка 14: хвостовые пробелы
-- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/rag-builder-w249741

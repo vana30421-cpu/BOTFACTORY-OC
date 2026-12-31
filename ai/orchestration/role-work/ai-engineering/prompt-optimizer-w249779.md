@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 215
-- Найдено замечаний: 1
+- Проверено строк: 231
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/staging-selfcheck.yml`
 - `ai/agents/sales/README.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/executive/stub-hunter.md`
-- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-29/sales/README.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/mission.md`
-- `plans/gw-out/508.md`
-- `starter-kits/saas/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-087-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md`
-- `tools/cycle-log.cjs`
+- `ai/work/2026-12-22/customer-success/ticket-triage.md`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-29/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249787.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/post-launch/playbooks/security-breach.md`
+- `plans/gw-out/551.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-110-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S1.md`
+- `tools/preflight-all.sh`
 
 ## Замечания
-- plans/gw-out/508.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249779

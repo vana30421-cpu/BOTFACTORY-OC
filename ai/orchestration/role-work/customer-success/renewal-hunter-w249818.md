@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249818.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 221
-- Найдено замечаний: 0
+- Проверено строк: 178
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/model-router.md`
-- `ai/memory/README.md`
-- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-26/executive/cro-agent.md`
-- `ai/work/2026-12-27/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-28/strategy/fundraising-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-31/customer-success/nps-runner-w249741.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/product/examples/README.md`
-- `plans/gw-out/585.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-035-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S2.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-23/qa/health-verifier-agent.md`
+- `ai/work/2026-12-25/data/data-governance-agent.md`
+- `ai/work/2026-12-26/finance/README.md`
+- `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-31/customer-success/renewal-expansion-agent.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/product/vision.md`
+- `plans/gw-out/612.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-056-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-029-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-001-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/612.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249818

@@ -3,31 +3,30 @@
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249821.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 213
-- Найдено замечаний: 2
+- Проверено строк: 181
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/memory/ai-task-leases.template.json`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care.md`
-- `ai/work/2026-12-26/executive/cycle-metric.md`
-- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-29/ai-engineering/README.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-31/customer-success/nps-runner.md`
-- `handbook/departments/design/quality-gates.md`
-- `handbook/departments/product/examples/user-story-example.md`
-- `plans/gw-out/587.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S2.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S1.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/executive/README.md`
+- `ai/work/2026-12-23/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-27/product/earnings-report-worker.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/research/README.md`
+- `plans/gw-out/615.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-058-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-031-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-003-S1.md`
 
 ## Замечания
-- ai/memory/ai-task-leases.template.json: нет перевода строки в конце
-- plans/gw-out/587.md: строка 22: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249821

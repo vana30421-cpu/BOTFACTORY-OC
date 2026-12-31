@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 17
-- Проверено строк: 265
+- Проверено строк: 331
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
-- `ai/agents/post-launch/performance-monitoring-agent.md`
+- `ai/agents/post-launch/maintenance-manager.md`
 - `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/executive/cfo-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-29/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
-- `findings/README.md`
-- `handbook/departments/operations/checklists/initiative-kickoff-checklist.md`
-- `plans/from-buffy/queue-1130.md`
-- `starter-kits/fintech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-048-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-073-S1.md`
-- `tasks/active/AUTO-qa.md`
+- `ai/work/2026-12-23/executive/chief-designer-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `ai/work/2026-12-28/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-29/product/earnings-report-worker.md`
+- `ai/work/2026-12-30/security/security-architect-agent.md`
+- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
+- `handbook/departments/operations/vision.md`
+- `plans/gw-out/107.md`
+- `starter-kits/marketplace/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-071-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S1.md`
+- `tools/ai_model_worker.py`
 
 ## Замечания
 - нет

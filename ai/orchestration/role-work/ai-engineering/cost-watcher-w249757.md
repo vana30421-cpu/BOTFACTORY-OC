@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249757.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 236
+- Проверено строк: 272
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/feature_request.md`
-- `ai/agents/product/PROMPT.md`
+- `ai/agents/post-launch/technical-debt-agent.md`
 - `ai/rules/telegram-input-and-joins.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-28/hr/onboarding-agent.md`
-- `ai/work/2026-12-29/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-30/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/operations/metrics.md`
-- `plans/from-buffy/sura-ai-coach-transfer.md`
-- `starter-kits/gaming/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-052-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md`
-- `tasks/active/AUTO-strategy.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/qa/health-verifier-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-27/engineering/qa-engineer.md`
+- `ai/work/2026-12-28/legal/ip-patent-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
+- `handbook/departments/ai-engineering/evaluation-and-testing.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/gw-out/35.md`
+- `starter-kits/research-lab/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-075-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S1.md`
+- `tools/check-casino-games.cjs`
 
 ## Замечания
 - нет

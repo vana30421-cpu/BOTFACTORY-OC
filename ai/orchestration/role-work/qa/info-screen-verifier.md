@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/info-screen-verifier.md`
 - Строк в роли: 8
 - Проверено файлов: 16
-- Проверено строк: 258
+- Проверено строк: 234
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/compliance-agent.md`
+- `ai/agents/legal/README.md`
 - `ai/rules/ne-dublirovat-zadaniya.md`
-- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-24/operations/README.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/hr/performance-growth-agent.md`
-- `ai/work/2026-12-30/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-31/qa/earn-screens-qa-agent.md`
-- `handbook/departments/legal/quality-gates.md`
-- `handbook/templates/documents/qbr.md`
-- `starter-kits/climate-tech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-014-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-039-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-128-S1.md`
+- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/work/2026-12-24/operations/process-optimization-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-30/product/earnings-report-worker.md`
+- `ai/work/2026-12-31/research/opportunity-ranking-agent.md`
+- `handbook/departments/marketing/metrics.md`
+- `plans/from-buffy/casino-hub-spec.md`
+- `starter-kits/edtech/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-036-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-063-S1.md`
+- `tasks/active/AUTO-growth.md`
 
 ## Замечания
 - нет

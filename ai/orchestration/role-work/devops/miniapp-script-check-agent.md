@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/devops/miniapp-script-check-agent.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 150
+- Проверено строк: 168
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249795.md`
+- `ai/agents/customer-success/onboarding-coach-w249787.md`
 - `ai/memory/deploys/2026-12-30.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-25/engineering/mobile-engineer.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-29/customer-success/README.md`
-- `ai/work/2026-12-30/customer-success/support-agent.md`
-- `ai/work/2026-12-31/design/menu-entry-guardian-agent.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/research/workflows.md`
-- `plans/gw-out/660.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-013-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-022-S1.md`
+- `ai/work/2026-12-22/legal/compliance-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester-w249799.md`
+- `ai/work/2026-12-30/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-31/devops/kanopy-export-guard.md`
+- `handbook/departments/engineering/database-standards.md`
+- `handbook/departments/sales/review-process.md`
+- `plans/gw-out/74.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-035-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-076-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md`
 
 ## Замечания
 - нет

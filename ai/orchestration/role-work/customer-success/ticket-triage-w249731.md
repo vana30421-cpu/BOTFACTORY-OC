@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 158
+- Проверено строк: 174
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
-- `ai/memory/alerts/2026-12-29-0201.md`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
-- `ai/work/2026-12-23/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-25/data/data-governance-agent.md`
-- `ai/work/2026-12-26/executive/security-text-guard.md`
-- `ai/work/2026-12-27/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249766.md`
-- `handbook/departments/design/standards.md`
-- `handbook/departments/product/playbooks.md`
-- `plans/gw-out/591.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-040-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-008-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-011-S1.md`
+- `ai/memory/alerts/2026-12-29-0736.md`
+- `ai/work/2026-12-22/executive/chief-designer-agent.md`
+- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-25/design/interaction-designer-agent.md`
+- `ai/work/2026-12-26/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-27/product/product-manager.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-30/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249820.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/research/dashboards.md`
+- `plans/gw-out/620.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-062-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-035-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-007-S1.md`
 
 ## Замечания
 - нет

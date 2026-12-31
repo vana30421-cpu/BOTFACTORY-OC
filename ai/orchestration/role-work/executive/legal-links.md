@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/executive/legal-links.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 319
+- Проверено строк: 379
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/PROMPT.md`
+- `ai/agents/dev/deploy-runner-agent.md`
 - `ai/memory/retrieval.md`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-25/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-26/sales/account-executive-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-29/data/data-scientist-agent.md`
-- `ai/work/2026-12-30/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-31/executive/chief-legal-officer-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/strategy/business-model.md`
-- `runtime/companyos/errors.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-063-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-102-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-038-S1.md`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-25/legal/ip-patent-agent.md`
+- `ai/work/2026-12-26/security/security-gate-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-29/dev/README.md`
+- `ai/work/2026-12-30/engineering/refactoring-agent.md`
+- `ai/work/2026-12-31/executive/security-text-guard.md`
+- `handbook/departments/hardware/automation.md`
+- `handbook/departments/strategy/sops.md`
+- `runtime/companyos/orchestration/scheduler.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-015-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-064-S1.md`
 
 ## Замечания
 - нет
