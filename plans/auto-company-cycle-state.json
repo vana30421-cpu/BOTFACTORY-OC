@@ -1,49 +1,52 @@
 {
- "cycle": 1,
- "mode": "brainstorm",
- "updated": "2026-12-31T21:57:52+03:00",
- "dry_run": true,
+ "cycle": 2,
+ "mode": "go-no-go",
+ "updated": "2026-12-31T22:02:25+03:00",
+ "dry_run": false,
  "source": "kanopy-export.json",
  "task_ids": [
-  "57",
-  "508",
-  "533"
+  "535",
+  "536",
+  "538"
  ],
  "roles": {
-  "57": [
-   "ceo-bezos",
-   "research-thompson",
+  "535": [
+   "product-norman",
    "critic-munger",
-   "product-norman"
-  ],
-  "508": [
-   "product-norman",
-   "qa-bach",
    "research-thompson",
-   "ceo-bezos"
+   "cfo-campbell"
   ],
-  "533": [
+  "536": [
    "product-norman",
-   "ceo-bezos",
+   "critic-munger",
    "research-thompson",
-   "critic-munger"
+   "cfo-campbell"
+  ],
+  "538": [
+   "product-norman",
+   "critic-munger",
+   "research-thompson",
+   "cfo-campbell"
   ]
  },
  "progress": {
-  "cycle": 1,
+  "cycle": 2,
   "done": 3,
   "errors": []
  },
  "recent_task_ids": [
   "57",
   "508",
-  "533"
+  "533",
+  "535",
+  "536",
+  "538"
  ],
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 2: GO/NO-GO по задаче #57 «Казино #28: улучшать и добавлять разделы в параметры казино»",
- "last_next_action": "Цикл 2: GO/NO-GO по задаче #57 «Казино #28: улучшать и добавлять разделы в параметры казино»",
+ "written_next_action": "Цикл 3: реальный результат по задаче #535 «Боты: экран «Мои боты»: проверить работу на трёх аккаунтах»",
+ "last_next_action": "Цикл 3: реальный результат по задаче #535 «Боты: экран «Мои боты»: проверить работу на трёх аккаунтах»",
  "status": "OK",
- "seconds": 0.1
+ "seconds": 23.2
 }
