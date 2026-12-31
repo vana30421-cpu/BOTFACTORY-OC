@@ -1,5 +1,6 @@
 ## 2026-12-31 07:07 UTC
-Прогонов: 60, упало: 7
+Прогонов: 60, упало: 8
+- FAIL Workforce activity watch (15 min) #5 (2026-12-31T07:07:03Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52920885012)
 - FAIL Workforce activity watch (15 min) #4 (2026-12-31T06:06:54Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52913326421)
 - FAIL telegram-live-check #39 (2026-12-31T05:34:31Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52909480825)
 - FAIL staging-selfcheck #44 (2026-12-31T03:29:51Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52894240120)
