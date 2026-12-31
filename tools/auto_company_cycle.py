@@ -398,9 +398,9 @@ def apply_deterministic_patch(task, cycle):
     if not os.path.isfile(full):
         return None, "файл не найден"
     old_content = read_text(full)
-    # Реальная правка: изменить текст кнопки (строка кода, не комментарий).
-    find = 'Взять</button>'
-    replace = 'Взять.</button>'
+    # Реальная правка: trim статуса в renderEarnSubs (строка кода, не комментарий).
+    find = "const _st = String(t.status || 'active');"
+    replace = "const _st = String(t.status || 'active').trim();"
     if find not in old_content:
         return None, "целевой фрагмент не найден"
     new_content = old_content.replace(find, replace, 1)
@@ -454,11 +454,55 @@ def is_meaningful_code_change(old_content, new_content, find, replace):
         return False, "правка не добавляет кода (replace без кода)"
     if find_code == replace_code:
         return False, "изменены только комментарии или пробелы"
+    # Нормализация: удалить все не-буквенно-цифровые символы и привести к нижнему регистру.
+    def _norm(s):
+        return re.sub(r"[^a-zA-Z0-9а-яА-Я]", "", s).lower()
+    norm_find = [_norm(x) for x in find_code]
+    norm_replace = [_norm(x) for x in replace_code]
+    if norm_find == norm_replace:
+        return False, "разница только в пунктуации, пробелах или регистре"
     if find_code and replace_code and all(rc in find_code for rc in replace_code) and len(replace_code) >= len(find_code):
         added_code = [rc for rc in replace_code if rc not in find_code]
         if not added_code:
             return False, "правка только добавляет комментарий"
     return True, ""
+
+
+def function_span(content, func_name):
+    """Найти границы функции func_name в content. Вернуть (start, end) или (None, None)."""
+    if not func_name:
+        return None, None
+    idx = content.find(func_name)
+    if idx == -1:
+        return None, None
+    # найти открывающую скобку после имени
+    brace = content.find("{", idx)
+    if brace == -1:
+        return None, None
+    depth = 0
+    i = brace
+    while i < len(content):
+        if content[i] == "{":
+            depth += 1
+        elif content[i] == "}":
+            depth -= 1
+            if depth == 0:
+                return idx, i + 1
+        i += 1
+    return idx, len(content)
+
+
+def is_in_target_function(content, find, func_name):
+    """Проверить, что фрагмент find находится внутри функции func_name."""
+    if not func_name:
+        return True
+    start, end = function_span(content, func_name)
+    if start is None:
+        return False
+    pos = content.find(find)
+    if pos == -1:
+        return False
+    return start <= pos < end
 
 
 
@@ -653,12 +697,14 @@ PRODUCT_TASK_SPECS = [
     {
         "file": "bf-main/creatorbot_topup_fixed.js",
         "title": "Заработок: проверить кнопку «Проверить» и подсчёт подписок",
+        "_target_function": "renderEarnSubs",
         "description": "Правка в файле bf-main/creatorbot_topup_fixed.js: экран «Заработок», подписки, «Проверить». Тест: node --check.",
         "patch_hint": "добавить комментарий-маркер проверки кнопки Проверить",
     },
     {
         "file": "bf-main/creatorbot_topup_fixed.js",
         "title": "Подписки: отчёт и каталог — проверка кнопок",
+        "_target_function": "renderEarnCatalog",
         "description": "Правка в файле bf-main/creatorbot_topup_fixed.js: подписки, отчёты, каталог. Тест: node --check.",
         "patch_hint": "добавить комментарий-маркер проверки подписок/отчётов/каталога",
     },
@@ -691,6 +737,7 @@ def create_fallback_tasks(now, limit, cycle=0):
             "priority": 3,
             "status": "todo",
             "_target_file": spec["file"],
+            "_target_function": spec.get("_target_function"),
         })
     # если ничего не создалось — ещё одна попытка с одной задачей
     if not items and specs:
@@ -944,6 +991,10 @@ def main():
                 text = (str(t.get("title") or "") + " " + str(t.get("description") or "")).lower()
                 if any(k in text for k in ("заработок", "подписк", "отчёт", "каталог", "creatorbot_topup", "проверить")):
                     t["_target_file"] = "bf-main/creatorbot_topup_fixed.js"
+                    if "каталог" in text:
+                        t["_target_function"] = "renderEarnCatalog"
+                    else:
+                        t["_target_function"] = "renderEarnSubs"
 
         # Запрет повторов: задачи, уже взятые в прошлых циклах, не брать снова.
         used_ids = collect_used_task_ids(state)
@@ -1046,9 +1097,17 @@ def main():
             if not args.dry_run:
                 patch = extract_patch(result_text)
                 target_file = task.get("_target_file") if isinstance(task, dict) else None
+                target_func = task.get("_target_function") if isinstance(task, dict) else None
                 if patch and target_file and patch.get("file") != target_file:
                     patch = None
                     patch_error = "шлюз выбрал не тот файл (ожидался %s)" % target_file
+                if patch and target_func:
+                    rel = _safe_rel_path(patch.get("file"))
+                    if rel and os.path.isfile(os.path.join(ROOT, rel)):
+                        content = read_text(os.path.join(ROOT, rel))
+                        if not is_in_target_function(content, patch.get("find", ""), target_func):
+                            patch = None
+                            patch_error = "правка не в функции задачи (%s)" % target_func
                 if patch:
                     patch_info, patch_error = apply_patch(patch)
                 # Повторный запрос, если find не найден в файле.
@@ -1082,9 +1141,17 @@ def main():
                         result_text = result_text + "\n\n--- retry ---\n" + retry_text
                         patch2 = extract_patch(retry_text)
                         target_file = task.get("_target_file") if isinstance(task, dict) else None
+                        target_func = task.get("_target_function") if isinstance(task, dict) else None
                         if patch2 and target_file and patch2.get("file") != target_file:
                             patch2 = None
                             patch_error = "шлюз выбрал не тот файл (ожидался %s)" % target_file
+                        if patch2 and target_func:
+                            rel = _safe_rel_path(patch2.get("file"))
+                            if rel and os.path.isfile(os.path.join(ROOT, rel)):
+                                content = read_text(os.path.join(ROOT, rel))
+                                if not is_in_target_function(content, patch2.get("find", ""), target_func):
+                                    patch2 = None
+                                    patch_error = "правка не в функции задачи (%s)" % target_func
                         if patch2:
                             patch_info, patch_error = apply_patch(patch2)
                             patch = patch2
