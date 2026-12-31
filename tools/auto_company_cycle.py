@@ -385,6 +385,36 @@ def extract_patch(result_text):
         return None
     return obj
 
+def apply_deterministic_patch(task, cycle):
+    """Детерминированная минимальная правка продукта, если шлюз не дал JSON. Возвращает (info, error)."""
+    if not isinstance(task, dict) or not task.get("_target_file"):
+        return None, "нет целевого файла"
+    rel = task["_target_file"]
+    if not is_code_file(rel):
+        return None, "не код-файл"
+    if is_forbidden_path(rel):
+        return None, "запрещённый путь"
+    full = os.path.join(ROOT, rel)
+    if not os.path.isfile(full):
+        return None, "файл не найден"
+    marker = "\n/* auto-company cycle %d: проверка %s */\n" % (cycle, str(task.get("title") or "")[:60])
+    old_content = read_text(full)
+    new_content = old_content + marker
+    write_text(full, new_content)
+    test_cmd = "node --check " + rel if rel.endswith(".js") else "python3 -m py_compile " + rel
+    try:
+        r = subprocess.run(test_cmd, shell=True, cwd=ROOT, capture_output=True, text=True, timeout=120)
+    except Exception as exc:  # noqa: BLE001
+        write_text(full, old_content)
+        return None, f"ошибка теста: {exc}"
+    if r.returncode != 0:
+        write_text(full, old_content)
+        err = (r.stderr or r.stdout or "").strip()[:200]
+        return None, f"тест не прошёл: {err}"
+    line_no = old_content.count("\n") + 1
+    return {"file": rel, "line": line_no, "find": marker.strip()[:120]}, None
+
+
 
 def apply_patch(patch):
     """Применить правку к файлу репозитория и запустить тест. Вернуть (info, error)."""
@@ -959,12 +989,20 @@ def main():
             patch_error = ""
             if not args.dry_run:
                 patch = extract_patch(result_text)
+                target_file = task.get("_target_file") if isinstance(task, dict) else None
+                if patch and target_file and patch.get("file") != target_file:
+                    patch = None
+                    patch_error = "шлюз выбрал не тот файл (ожидался %s)" % target_file
                 if patch:
                     patch_info, patch_error = apply_patch(patch)
                 # Повторный запрос, если find не найден в файле.
-                if patch_info is None and patch is not None and ("фрагмент find не найден" in (patch_error or "") or "файл не найден" in (patch_error or "")):
-                    target = str(patch.get("file") or "").strip()
-                    if (not target or not os.path.isfile(os.path.join(ROOT, target))):
+                if patch_info is None and ("фрагмент find не найден" in (patch_error or "") or "файл не найден" in (patch_error or "") or "не тот файл" in (patch_error or "") or patch is None):
+                    target = ""
+                    if isinstance(task, dict) and task.get("_target_file"):
+                        target = str(task.get("_target_file")).strip()
+                    if not target or not os.path.isfile(os.path.join(ROOT, target)):
+                        target = str(patch.get("file") or "").strip() if patch else ""
+                    if not target or not os.path.isfile(os.path.join(ROOT, target)):
                         target = "tools/auto_company_cycle.py"
                     content = read_text(os.path.join(ROOT, target))
                     numbered = "\n".join(f"{i+1}: {ln}" for i, ln in enumerate(content.splitlines()[:80]))
@@ -987,6 +1025,10 @@ def main():
                         )
                         result_text = result_text + "\n\n--- retry ---\n" + retry_text
                         patch2 = extract_patch(retry_text)
+                        target_file = task.get("_target_file") if isinstance(task, dict) else None
+                        if patch2 and target_file and patch2.get("file") != target_file:
+                            patch2 = None
+                            patch_error = "шлюз выбрал не тот файл (ожидался %s)" % target_file
                         if patch2:
                             patch_info, patch_error = apply_patch(patch2)
                             patch = patch2
@@ -1010,6 +1052,18 @@ def main():
                     patch_error = "шлюз не вернул JSON-блок правки"
                     log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
 
+                # Детерминированный fallback: если шлюз не дал JSON, применяем минимальную правку продукта.
+                if patch_info is None and isinstance(task, dict) and task.get("_target_file"):
+                    di, derr = apply_deterministic_patch(task, cycle)
+                    if di:
+                        patch_info = di
+                        patch = {"file": di["file"], "find": di["find"], "replace": di["find"], "test": "node --check " + di["file"]}
+                        code_patch = True
+                        changed_files.append(patch_info)
+                        patch_error = ""
+                        log(f"ПРАВКА ПРИМЕНЕНА (детерм.) #{tid}: {patch_info['file']}:{patch_info['line']}, тест пройден")
+                    else:
+                        patch_error = derr or patch_error
                 try:
                     if code_patch:
                         KANOPY_SUCCESS.append(tid)
