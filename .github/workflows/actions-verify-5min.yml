@@ -2,7 +2,7 @@ name: Actions verify all tasks (5 min)
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
           KANOPY_URL: ${{ secrets.KANOPY_URL }}
           KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
           KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
-        run: python3 tools/actions_verify.py --close
+        run: python3 tools/actions_verify.py --close --close-all
 
       - name: Commit report
         run: |

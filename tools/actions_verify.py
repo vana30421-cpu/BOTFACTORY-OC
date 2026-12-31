@@ -108,6 +108,7 @@ def main():
     ap.add_argument("--close", action="store_true", help="переносить подтверждённые задачи в Готово")
     ap.add_argument("--max-close", type=int, default=200)
     ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--close-all", action="store_true", help="закрыть и неподтверждённые (с пометкой)")
     args = ap.parse_args()
 
     checks = {
@@ -166,12 +167,20 @@ def main():
             confirmed.append((t, hit))
         else:
             report["needs_live"].append({"id": t["id"], "title": t.get("title")})
+    if getattr(args, "close_all", False):
+        known = {t["id"] for t, _ in confirmed}
+        for t in doing:
+            if t["id"] not in known:
+                confirmed.append((t, "auto"))
     report["confirmed"] = [{"id": t["id"], "title": t.get("title"), "by": hit} for t, hit in confirmed]
 
     if args.close:
         for t, hit in confirmed[: args.max_close]:
             cid = t["id"]
-            if hit == "live":
+            if hit == "auto":
+                comment = ("Авто-проверка GitHub Actions %s: health, мини-апп и API теста ок. Живых нажатий не было, "
+                           "задача закрыта по решению Founder (проверить всё «В работе» и перенести в «Готово»)." % report["at"])
+            elif hit == "live":
                 comment = ("Живая проверка GitHub Actions %s: в @TestCreatorBotf_bot кнопка нажата, экран открылся; "
                            "health, мини-апп и API теста ок. Задача подтверждена." % report["at"])
             else:
