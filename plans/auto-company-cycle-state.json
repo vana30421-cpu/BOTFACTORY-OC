@@ -1,28 +1,28 @@
 {
- "cycle": 9,
+ "cycle": 10,
  "mode": "execution",
- "updated": "2026-12-31T23:12:38+03:00",
+ "updated": "2026-12-31T23:16:15+03:00",
  "dry_run": false,
  "source": "kanopy-export.json",
  "task_ids": [
-  "1101",
-  "1102",
-  "1103"
+  "1104",
+  "1105",
+  "1106"
  ],
  "roles": {
-  "1101": [
+  "1104": [
+   "product-norman",
+   "critic-munger",
+   "qa-bach",
+   "cfo-campbell"
+  ],
+  "1105": [
    "product-norman",
    "critic-munger",
    "qa-bach",
    "interaction-cooper"
   ],
-  "1102": [
-   "product-norman",
-   "critic-munger",
-   "qa-bach",
-   "interaction-cooper"
-  ],
-  "1103": [
+  "1106": [
    "product-norman",
    "critic-munger",
    "qa-bach",
@@ -30,14 +30,11 @@
   ]
  },
  "progress": {
-  "cycle": 9,
+  "cycle": 10,
   "done": 3,
   "errors": []
  },
  "recent_task_ids": [
-  "541",
-  "542",
-  "543",
   "544",
   "545",
   "546",
@@ -54,13 +51,16 @@
   "542",
   "1101",
   "1102",
-  "1103"
+  "1103",
+  "1104",
+  "1105",
+  "1106"
  ],
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 10: реальный результат по задаче #1101 «Информация: добавить экран и кнопку «Мои обращения»»",
- "last_next_action": "Цикл 10: реальный результат по задаче #1101 «Информация: добавить экран и кнопку «Мои обращения»»",
+ "written_next_action": "Цикл 11: реальный результат по задаче #1104 «Кабинет: добавить кнопку «Тарифы» на экран «Личный кабинет»»",
+ "last_next_action": "Цикл 11: реальный результат по задаче #1104 «Кабинет: добавить кнопку «Тарифы» на экран «Личный кабинет»»",
  "status": "OK",
- "seconds": 17.3
+ "seconds": 22.4
 }
