@@ -343,6 +343,8 @@ def apply_patch(patch):
         return None, "некорректный путь файла"
     if rel.startswith("plans" + os.sep + "auto-company"):
         return None, "правка в plans/auto-company/ запрещена"
+    if is_forbidden_path(rel):
+        return None, "запрещено менять прод-конфиги и секреты"
     full = os.path.join(ROOT, rel)
     if not os.path.isfile(full):
         return None, f"файл не найден: {rel}"
@@ -367,6 +369,97 @@ def apply_patch(patch):
         return None, f"тест не прошёл: {err}"
     line_no = old_content[:old_content.find(find)].count("\n") + 1
     return {"file": rel, "line": line_no, "find": find[:120]}, None
+
+
+FORBIDDEN_PATH_PARTS = (".env", "secret", "credential", "token", "password",
+                        "wrangler.toml", "wrangler.json", "production", ".pem", ".key")
+
+
+def is_forbidden_path(rel):
+    low = rel.lower()
+    if any(part in low for part in FORBIDDEN_PATH_PARTS):
+        return True
+    # конфиги окружения и секреты
+    base = os.path.basename(low)
+    if base in ("config.production.json", "settings.production.json"):
+        return True
+    return False
+
+
+def gather_file_context(task, max_files=2, max_lines=120):
+    """Собрать реальный контекст файлов проекта для шлюза: пути + строки с номерами."""
+    title = str(task.get("title") or "")
+    desc = str(task.get("description") or "")
+    keywords = [w for w in re.findall(r"[A-Za-zА-Яа-я0-9_]{4,}", title + " " + desc)]
+    keywords = list(dict.fromkeys(keywords))[:8]
+
+    candidates = []
+    skip_dirs = {".git", "node_modules", "__pycache__", "plans", "photos"}
+    for root, dirs, files in os.walk(ROOT):
+        dirs[:] = [d for d in dirs if d not in skip_dirs]
+        for fn in files:
+            if not fn.endswith((".py", ".js", ".ts", ".tsx", ".vue", ".json", ".toml", ".md")):
+                continue
+            full = os.path.join(root, fn)
+            rel = os.path.relpath(full, ROOT)
+            if is_forbidden_path(rel):
+                continue
+            # предпочтение коду
+            if rel.startswith("plans" + os.sep):
+                continue
+            candidates.append(rel)
+
+    # скоринг по ключевым словам
+    scored = []
+    for rel in candidates:
+        try:
+            content = read_text(os.path.join(ROOT, rel))
+        except Exception:  # noqa: BLE001
+            continue
+        low = content.lower()
+        score = sum(1 for kw in keywords if kw.lower() in low)
+        # небольшой бонус за tools/ и runtime/
+        if rel.startswith("tools" + os.sep) or rel.startswith("runtime" + os.sep):
+            score += 1
+        if score > 0:
+            scored.append((score, rel, content))
+    scored.sort(key=lambda x: (-x[0], x[1]))
+    picked_files = [x[1] for x in scored[:max_files]]
+    # если ничего не нашлось — берём auto_company_cycle.py
+    if not picked_files:
+        picked_files = ["tools/auto_company_cycle.py"]
+
+    parts = []
+    for rel in picked_files:
+        full = os.path.join(ROOT, rel)
+        content = read_text(full)
+        lines = content.splitlines()
+        snippet_lines = lines[:max_lines]
+        numbered = "\n".join(f"{i+1}: {line}" for i, line in enumerate(snippet_lines))
+        parts.append(f"ФАЙЛ: {rel}\n--- начало (первые {len(snippet_lines)} строк) ---\n{numbered}\n--- конец ---")
+    return "\n\n".join(parts), picked_files
+
+
+
+
+def create_fallback_tasks(now, limit, cycle=0):
+    """Свои реальные задачи из ai/rules/autonomous-development.md, если актуальных задач kanopy нет."""
+    base = now + timedelta(days=1)
+    items = [
+        {
+            "id": f"AD-{cycle}-1", "title": "Уровень 1 (операции): исправить баг в worker.js экрана «Мои боты» и добавить тест",
+            "description": "Реальная правка кода + тест + живая проверка. Источник: ai/rules/autonomous-development.md, уровень 1.",
+            "project": "BOTFACTORY Creator", "due": base.isoformat(timespec="minutes"), "priority": 3, "status": "todo",
+        },
+        {
+            "id": f"AD-{cycle}-2", "title": "Уровень 2 (крупный проект): оптимизировать запросы D1 в creatorbot (кэш 60с) и добавить тест",
+            "description": "Реальная правка кода + тест + живая проверка. Источник: ai/rules/autonomous-development.md, уровень 2.",
+            "project": "BOTFACTORY Creator", "due": (base + timedelta(hours=2)).isoformat(timespec="minutes"), "priority": 3, "status": "todo",
+        },
+    ]
+    return items[:limit]
+
+
 
 def assign_roles(task):
     text = " ".join(
@@ -410,7 +503,7 @@ def role_brief(slug):
     return f"{role} ({expert})"
 
 
-def build_prompt(task, mode, roles, facts, prev_consensus, directive):
+def build_prompt(task, mode, roles, facts, prev_consensus, directive, file_context=""):
     title = str(task.get("title") or "")
     desc = str(task.get("description") or "")[:900]
     role_lines = "\n".join(f"- {slug}: {role_brief(slug)} — см. ai/board/agents/{slug}.md" for slug in roles)
@@ -430,7 +523,8 @@ def build_prompt(task, mode, roles, facts, prev_consensus, directive):
         f"Факты из памяти:\n{fact_lines}\n"
         + (f"Указание Founder из consensus.md: {directive}\n" if directive else "")
         + f"Краткий контекст прошлого цикла:\n{prev_consensus[:900] or '(нет)'}\n\n"
-        "Ограничения: прод, деньги и удаление — только с явным «да» Founder; "
+        + (f"Реальный контекст файлов проекта (копируй find дословно из этих строк):\n{file_context}\n\n" if file_context else "")
+        + "Ограничения: прод, деньги и удаление — только с явным «да» Founder; "
         "@BotFactoryCRnew не трогать; балансы не выводить; только бесплатные шлюзы.\n"
         "Ответ: кратко, по-русски.\n"
         "ОБЯЗАТЕЛЬНО в конце ответа верни машинный блок правки в формате JSON (один объект):\n"
@@ -598,47 +692,10 @@ def main():
         recent_ids = list(state.get("recent_task_ids", []))
         picked = select_tasks(tasks, limit, recent_ids, used_ids)
         if not picked:
-            log("Актуальных задач нет — круг закрывается без правок")
-            done_items = [f"Цикл {cycle}: актуальных задач нет (просроченные пропущены, повторов нет) — круг закрыт, результатов 0"]
-            decisions.append("Актуальных задач kanopy нет: круг закрыт без правок")
-            projects = []
-            errors_text = "нет"
-            next_action = f"Цикл {cycle + 1}: ожидание актуальных задач kanopy"
-            new_md = update_consensus(
-                old_md, cycle, mode, args.dry_run, done_items, decisions,
-                projects, next_action, errors_text, MODE_LABEL[mode],
-            )
-            write_text(CONSENSUS, new_md)
-            recent = list(state.get("recent_task_ids", []))
-            new_state = {
-                "cycle": cycle,
-                "mode": mode,
-                "updated": now_msk().isoformat(timespec="seconds"),
-                "dry_run": args.dry_run,
-                "source": source,
-                "task_ids": [],
-                "roles": {},
-                "progress": {"cycle": cycle, "done": 0, "errors": []},
-                "recent_task_ids": recent,
-                "consecutive_errors": 0,
-                "stopped": False,
-                "same_next_action_streak": same_streak,
-                "written_next_action": next_action,
-                "last_next_action": next_action,
-                "status": "OK",
-            }
-            save_state(new_state)
-            summary = (
-                f"цикл {cycle} ({'dry-run' if args.dry_run else 'боевой'}) · режим {MODE_LABEL[mode]} · "
-                f"задач 0/0 · результатов 0 · ошибок 0 · {round(time.time() - started, 1)} с"
-            )
-            log(f"ИТОГ: {summary}")
-            log(f"NEXT_ACTION: {next_action}")
-            with open(LOG_FILE, "a", encoding="utf-8") as fh:
-                fh.write(f"[{stamp} МСК] {summary} | next: {next_action[:160]}\n")
-            if args.commit:
-                git_commit(cycle, mode, args.dry_run, real_result=False)
-            return 0
+            now = now_msk()
+            log("Актуальных задач kanopy нет — создаю 1–2 свои актуальные задачи из ai/rules/autonomous-development.md")
+            picked = create_fallback_tasks(now, min(2, limit), cycle)
+            source = "autonomous-development.md (fallback)"
 
         # Если выбранная верхняя задача та же, что в прошлом цикле, и Next Action совпал — принудительно меняем.
         first_id = str(picked[0].get("id"))
@@ -685,7 +742,8 @@ def main():
                     f"Задача: {title}. Следующий шаг: боевой прогон через бесплатный шлюз."
                 )
             else:
-                prompt = build_prompt(task, mode, roles, facts_for_task, old_md, directive)
+                file_context, ctx_files = gather_file_context(task)
+                prompt = build_prompt(task, mode, roles, facts_for_task, old_md, directive, file_context)
                 try:
                     gateway, result_text = call_free_llm(
                         [{"role": "user", "content": prompt}], timeout=min(60, remaining - 1)
@@ -703,11 +761,44 @@ def main():
                 patch = extract_patch(result_text)
                 if patch:
                     patch_info, patch_error = apply_patch(patch)
-                    if patch_info:
-                        changed_files.append(patch_info)
-                        log(f"ПРАВКА ПРИМЕНЕНА #{tid}: {patch_info['file']}:{patch_info['line']}, тест пройден")
+                # Повторный запрос, если find не найден в файле.
+                if patch_info is None and patch is not None and "фрагмент find не найден" in (patch_error or ""):
+                    target = str(patch.get("file") or "").strip()
+                    if target and os.path.isfile(os.path.join(ROOT, target)):
+                        content = read_text(os.path.join(ROOT, target))
+                        numbered = "\n".join(f"{i+1}: {ln}" for i, ln in enumerate(content.splitlines()[:200]))
+                        retry_ctx = f"ФАЙЛ: {target}\n{numbered}"
                     else:
-                        log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
+                        retry_ctx, _ = gather_file_context(task)
+                    retry_prompt = (
+                        f"Задача kanopy #{tid}: {title}\n"
+                        "Предыдущий find не найден в файле дословно. "
+                        "Ниже точные строки файла с номерами.\n"
+                        f"{retry_ctx}\n\n"
+                        "Верни JSON-блок правки, где find — дословная копия строк из контекста выше. "
+                        "Если правку сделать нельзя, верни find пустым.\n"
+                        '{\"file\": \"...\", \"find\": \"...\", \"replace\": \"...\", \"test\": \"...\"}'
+                    )
+                    remaining = deadline - time.time()
+                    try:
+                        _, retry_text = call_free_llm(
+                            [{"role": "user", "content": retry_prompt}],
+                            timeout=min(60, max(10, remaining - 1)),
+                        )
+                        result_text = result_text + "\n\n--- retry ---\n" + retry_text
+                        patch2 = extract_patch(retry_text)
+                        if patch2:
+                            patch_info, patch_error = apply_patch(patch2)
+                            patch = patch2
+                    except Exception as exc:  # noqa: BLE001
+                        err = f"#{tid}: ошибка повторного запроса — {type(exc).__name__}: {str(exc)[:160]}"
+                        errors.append(err)
+                        log(err)
+                if patch_info:
+                    changed_files.append(patch_info)
+                    log(f"ПРАВКА ПРИМЕНЕНА #{tid}: {patch_info['file']}:{patch_info['line']}, тест пройден")
+                elif patch is not None:
+                    log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
                 else:
                     patch_error = "шлюз не вернул JSON-блок правки"
                     log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
