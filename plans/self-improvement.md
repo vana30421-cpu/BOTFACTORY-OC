@@ -54,3 +54,8 @@
 - FAIL Pre-deploy live gate (15 min) #86 (2026-12-31T13:56:18Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52977116986)
 - FAIL Pre-deploy live gate (15 min) #85 (2026-12-31T13:56:17Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52977114429)
 - FAIL Actions verify all tasks (5 min) #6 (2026-12-31T12:30:23Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52964931266)
+
+## 2026-12-31 18:07 МСК — отменённые задания и MGRAM: правка в работе
+Что нашла: в каталоге теста 71 активное задание, из них 3 отменённых провайдером (mg_1363 MGRAM, pf_328974550 PiarFlow, db_s10 Darkboost) висят как доступные. MGRAM начисляет пользователю сразу после глобальной проверки /tasks/check, хотя провайдер деньги не подтверждает, из-за этого Creator в минусе. Boostly API с ключом отдаёт задания (1 шт.), но в каталог они не попадают. AdsGram в боте только кнопка, интеграции нет.
+Что делаю: задача в Code-чат botfactory-cloud (01762cf9) — отменённые задания уводить в inactive и исключать из выдачи, MGRAM переводить на pending_confirm до подтверждения провайдером. Деплой на тест и живая проверка — за мной.
+Доказательство: D1 botfactory-test-db, creator_earn_tasks / creator_earn_claims (запрос 31.12 18:00), curl Boostly /v1/tasks вернул 1 задание.
