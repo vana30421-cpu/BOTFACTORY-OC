@@ -44,7 +44,7 @@ jobs:
             if [ -z "$SESS" ]; then echo "SKIP $NAME: no session secret"; return 0; fi
             printf '%s' "$SESS" > "/tmp/${NAME}.session.txt"
             echo "=== $NAME ==="
-            timeout 360 python3 tools/earn_runner.py "/tmp/${NAME}.session.txt" "$LIMIT" || { echo "FAIL $NAME"; STATUS=1; }
+            timeout 360 python3 tools/earn_runner.py "/tmp/${NAME}.session.txt" providers "$LIMIT" || { echo "FAIL $NAME"; STATUS=1; }
           }
           run_one main "$TG_SESSION_MAIN"
           run_one sanya "$TG_SESSION_SANYA"

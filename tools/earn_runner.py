@@ -113,6 +113,72 @@ async def run(client, limit=30):
     return done, report
 
 
+
+async def take_one_from_provider(c, e, m, prov_text, done_report, limit=25):
+    """Клик по провайдеру в «Подписки» сразу открывает карточку задания: подписываемся и проверяем."""
+    n = 0
+    while n < limit:
+        mm = await press(c, e, m, prov_text)
+        if not mm:
+            return n, m
+        m = mm
+        f = find_btn(m, 'Взять')
+        if f:
+            await m.click(f[0], f[1])
+            m = await newmsg(c, e, m.id)
+        u = find_btn(m, 'Открыть задание')
+        url = btn_url(u[2]) if u else None
+        if url and re.search(r't\.me/\+[A-Za-z0-9_-]+', url):
+            st = await join_url(c, url)
+            m3 = await press(c, e, m, 'Проверить', wait=10)
+            done_report.append(f'{st} -> ' + ((m3.message or '').replace('\n', ' | ')[:110] if m3 else 'no_msg'))
+            n += 1
+            m = m3
+        elif url:
+            m3 = await press(c, e, m, 'Пропустить задание', wait=8)
+            done_report.append('skip_miniapp:' + str(url)[:60])
+            m = m3
+        else:
+            done_report.append('no_open_button')
+            return n, m
+        if not m:
+            return n, m
+        back = await press(c, e, m, 'Назад')
+        if not back:
+            back = await press(c, e, m, 'Заработок')
+            back = await press(c, e, back, 'Подписки') if back else None
+        if not back:
+            return n, m
+        m = back
+    return n, m
+
+
+async def run_providers(client, limit=25):
+    """Обход провайдеров из меню «Подписки»: клик по провайдеру сразу открывает задание."""
+    c = client
+    e = await c.get_entity('TestCreatorBotf_bot')
+    await c.send_message(e, '/start'); await asyncio.sleep(3)
+    m = (await c.get_messages(e, limit=1))[0]
+    m = await press(c, e, m, 'Заработок')
+    m = await press(c, e, m, 'Подписки')
+    if not m or not m.reply_markup: return 0, ['no_subs_menu']
+    provs = []
+    for r in m.reply_markup.rows:
+        for b in r.buttons:
+            t = b.text or ''
+            if ' · ' in t and 'Задания' not in t and not t.startswith('Все'):
+                provs.append(t.split(' · ')[0].strip())
+    total = 0; rep = []
+    for pv in provs:
+        n, m = await take_one_from_provider(c, e, m, pv, rep, limit=max(1, limit - total))
+        total += n
+        if total >= limit: break
+        mm = await press(c, e, m, 'Заработок') or m
+        mm = await press(c, e, mm, 'Подписки')
+        if mm: m = mm
+    return total, rep
+
+
 async def cleanup_taken(client, limit=25):
     """Пропускает взятые задания, где ссылка не invite-канал (мини-апп/бот), чтобы вернуть их в каталог."""
     c = client
@@ -145,7 +211,7 @@ async def cleanup_taken(client, limit=25):
 async def main():
     src = sys.argv[1]
     mode = sys.argv[2] if len(sys.argv) > 2 else ''
-    limit = int(mode) if mode.isdigit() else 30
+    limit = int(mode) if mode.isdigit() else (int(sys.argv[3]) if len(sys.argv) > 3 and sys.argv[3].isdigit() else 12)
     api_id = int(os.environ['TG_API_ID']); api_hash = os.environ['TG_API_HASH']
     if os.path.isfile(src) and open(src).read().strip().startswith('1'):
         c = TelegramClient(StringSession(open(src).read().strip()), api_id, api_hash)
@@ -154,6 +220,11 @@ async def main():
     await c.connect()
     me = await c.get_me()
     print('account:', me.id, me.username, me.first_name, 'auth:', await c.is_user_authorized())
+    if mode == 'providers':
+        n, rep = await run_providers(c, limit)
+        print('DONE', n)
+        for r in rep: print(' -', r)
+        await c.disconnect(); return
     if mode == 'cleanup':
         n, rep = await cleanup_taken(c)
         print('SKIPPED', n)
