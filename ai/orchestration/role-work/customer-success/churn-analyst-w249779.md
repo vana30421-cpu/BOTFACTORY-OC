@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249779.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 1480
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 206
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/legal/compliance-agent.md`
-- `ai/work/2026-12-24/strategy/fundraising-agent.md`
-- `ai/work/2026-12-26/data/data-governance-agent.md`
-- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-28/legal/README.md`
-- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-30/qa/screen-live-verifier-agent.md`
-- `handbook/departments/legal/organization.md`
-- `handbook/templates/documents/README.md`
-- `scripts/dept_runner.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-056-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S2.md`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/executive/cmo-agent.md`
+- `ai/work/2026-12-28/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
+- `handbook/departments/ai-engineering/README.md`
+- `handbook/departments/operations/metrics.md`
+- `plans/from-buffy/pending-creator-tasks.md`
+- `starter-kits/embedded/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-034-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-053-S1.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: customer-success/churn-analyst-w249779

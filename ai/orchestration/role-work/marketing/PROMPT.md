@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 15
-- Проверено строк: 263
-- Найдено замечаний: 0
+- Проверено строк: 280
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
 - `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-22/security/security-gate-agent.md`
-- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/sales/deal-desk-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-30/design/ui-designer-agent.md`
-- `handbook/departments/documentation/mission.md`
-- `handbook/departments/research/playbooks.md`
-- `plans/gw-out/620.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-052-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-012-S1.md`
-- `tools/subs-due.cjs`
+- `ai/work/2026-12-22/strategy/README.md`
+- `ai/work/2026-12-24/engineering/backend-engineer.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst.md`
+- `ai/work/2026-12-29/data/d1-reads-reducer.md`
+- `ai/work/2026-12-30/devops/release-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/release-deploy-agent.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/security/checklists/security-review-checklist.md`
+- `plans/gw-out/79.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-030-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-063-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/79.md: строка 21: хвостовые пробелы
 
 ## Задача роли
 - Владелец: marketing/PROMPT

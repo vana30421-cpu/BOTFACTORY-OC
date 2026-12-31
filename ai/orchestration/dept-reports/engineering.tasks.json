@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T01:41+03:00",
+ "at": "2026-12-31T06:06+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 18,
  "roles_ok": 18,
- "found": 12,
+ "found": 9,
  "files_changed": 18,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "engineering/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/PROMPT.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "engineering/casino-text-guard-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/casino-text-guard-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "engineering/cloud-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/cloud-engineer.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "engineering/company-requisites-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/engineering/company-requisites-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "engineering/copy-final-check-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/copy-final-check-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "engineering/database-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/database-engineer.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "engineering/frontend-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/frontend-engineer.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "engineering/qa-buttons-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/qa-buttons-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/qa-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/qa-engineer.md"
   },
   {
@@ -132,7 +132,7 @@
    "owner": "engineering/release-deploy-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/release-deploy-agent.md"
   },
   {
@@ -140,7 +140,7 @@
    "owner": "engineering/software-architect",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/software-architect.md"
   },
   {

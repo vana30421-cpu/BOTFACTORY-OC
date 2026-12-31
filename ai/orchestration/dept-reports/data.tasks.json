@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T01:41+03:00",
+ "at": "2026-12-31T06:06+03:00",
  "department": "data",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 0,
+ "found": 4,
  "files_changed": 7,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "data/analytics-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/analytics-engineer-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "data/d1-reads-reducer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/data/d1-reads-reducer.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "data/data-scientist-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/data-scientist-agent.md"
   }
  ]

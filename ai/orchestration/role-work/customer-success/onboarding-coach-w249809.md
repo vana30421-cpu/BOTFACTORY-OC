@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249809.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 195
+- Проверено файлов: 16
+- Проверено строк: 181
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer-w249799.md`
-- `ai/audits/2026-12-18-redesign-ui.md`
-- `ai/work/2026-12-22/documentation/README.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-28/post-launch/README.md`
-- `ai/work/2026-12-29/qa/info-screen-verifier.md`
-- `ai/work/2026-12-30/strategy/README.md`
-- `handbook/departments/marketing/playbooks.md`
-- `plans/ai-proposals.md`
-- `starter-kits/consumer-app/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-009-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-026-S1.md`
+- `ai/agents/ai-engineering/dialog-designer.md`
+- `ai/audits/README.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-26/documentation/README.md`
+- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-28/post-launch/regression-agent.md`
+- `ai/work/2026-12-29/sales/README.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/gw-out/32.md`
+- `starter-kits/iot/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-075-S1.md`
 
 ## Замечания
 - нет

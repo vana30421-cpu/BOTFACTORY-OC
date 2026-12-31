@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 254
+- Проверено файлов: 16
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,18 +11,19 @@
 - `.github/workflows/inline-text-audit-15min.yml`
 - `ai/agents/qa/health-verifier-agent.md`
 - `ai/rules/workforce-activity-control.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-28/executive/coo-agent.md`
-- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-30/post-launch/README.md`
-- `handbook/departments/hr/tools.md`
-- `handbook/playbooks/building-an-mvp.md`
-- `runtime/companyos/tools/policy.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-023-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-126-S1.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/customer-success/faq-builder.md`
+- `ai/work/2026-12-27/devops/speed-agent.md`
+- `ai/work/2026-12-28/finance/README.md`
+- `ai/work/2026-12-29/operations/README.md`
+- `ai/work/2026-12-30/product/README.md`
+- `ai/work/2026-12-31/qa/web-parity-live-agent.md`
+- `handbook/departments/legal/standards.md`
+- `handbook/templates/documents/one-pager.md`
+- `starter-kits/README.md`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-070-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S2.md`
 
 ## Замечания
 - нет

@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249737.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 329
+- Проверено файлов: 16
+- Проверено строк: 300
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,18 +11,19 @@
 - `CUSTOMIZE.md`
 - `ai/agents/security/penetration-testing-agent.md`
 - `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/hr/culture-agent.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-27/engineering/performance-engineer.md`
-- `ai/work/2026-12-28/hr/README.md`
-- `ai/work/2026-12-29/post-launch/README.md`
-- `ai/work/2026-12-30/product/user-story-agent.md`
-- `handbook/departments/legal/README.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `scripts/button_smoke.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-047-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-005-S2.md`
+- `ai/work/2026-12-23/hr/performance-growth-agent.md`
+- `ai/work/2026-12-24/security/security-gate-agent.md`
+- `ai/work/2026-12-26/data/README.md`
+- `ai/work/2026-12-27/executive/README.md`
+- `ai/work/2026-12-28/legal/compliance-agent.md`
+- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
+- `findings/README.md`
+- `handbook/departments/marketing/tools.md`
+- `plans/from-buffy/creator-miniapp-test.md`
+- `starter-kits/drone/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-043-S1.md`
 
 ## Замечания
 - нет

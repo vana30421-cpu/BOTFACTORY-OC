@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/data/data-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 147
+- Проверено файлов: 16
+- Проверено строк: 150
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249737.md`
-- `ai/memory/alerts/2026-12-31-0131.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-27/marketing/README.md`
-- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-29/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/operations/roles.md`
-- `plans/from-buffy/speed-brief.md`
-- `starter-kits/enterprise-b2b/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-035-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249818.md`
+- `ai/memory/alerts/README.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage.md`
+- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-27/operations/project-management-agent.md`
+- `ai/work/2026-12-28/research/README.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `plans/gw-out/541.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S2.md`
 
 ## Замечания
 - нет

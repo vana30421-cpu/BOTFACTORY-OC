@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 192
+- Проверено файлов: 16
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249787.md`
-- `ai/marketing/2026-12-30.md`
-- `ai/work/2026-12-22/engineering/frontend-engineer.md`
-- `ai/work/2026-12-23/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/engineering/README.md`
-- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-28/post-launch/regression-agent.md`
-- `ai/work/2026-12-29/research/opportunity-ranking-agent.md`
-- `handbook/company/mission.md`
-- `handbook/departments/marketing/workflows.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `starter-kits/drone/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-037-S1.md`
+- `ai/agents/ai-engineering/model-router.md`
+- `ai/memory/README.md`
+- `ai/work/2026-12-22/engineering/performance-engineer.md`
+- `ai/work/2026-12-23/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/legal/README.md`
+- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-29/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/mission.md`
+- `plans/gw-out/501.md`
+- `starter-kits/research-lab/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md`
 
 ## Замечания
 - нет

@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care-w249745.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 200
+- Проверено файлов: 16
+- Проверено строк: 165
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/memory/ai-task-queue.template.json`
-- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-23/product/earnings-report-worker.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `ai/work/2026-12-26/engineering/database-engineer.md`
-- `ai/work/2026-12-27/investor-relations/README.md`
-- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-29/sales/sales-engineer-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/operations/decision-frameworks.md`
-- `plans/from-buffy/night-2026-12-20.md`
-- `starter-kits/edtech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-043-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer.md`
+- `ai/memory/alerts/2026-12-29-0201.md`
+- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-23/product/product-manager.md`
+- `ai/work/2026-12-25/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-26/engineering/software-architect.md`
+- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-28/qa/full-suite-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/playbooks/README.md`
+- `plans/gw-out/508.md`
+- `starter-kits/robotics/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-075-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- plans/gw-out/508.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/vip-care-w249745

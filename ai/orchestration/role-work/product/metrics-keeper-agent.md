@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/product/metrics-keeper-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 14
-- Проверено строк: 184
+- Проверено файлов: 15
+- Проверено строк: 330
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
 - `ai/rules/executive-directive-5x10x.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/finance/accounting-agent.md`
-- `ai/work/2026-12-25/qa/README.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-29/devops/speed-agent.md`
-- `ai/work/2026-12-30/executive/MAIN-20.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/security/automation.md`
-- `plans/gw-out/74.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-025-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-056-S1.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-28/design/accessibility-agent.md`
+- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
+- `ai/work/2026-12-30/executive/cro-agent.md`
+- `ai/work/2026-12-31/hr/culture-agent.md`
+- `handbook/departments/hardware/quality-gates.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-104-S1.md`
 
 ## Замечания
 - нет

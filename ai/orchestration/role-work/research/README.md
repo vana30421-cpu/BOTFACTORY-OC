@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
-- Проверено файлов: 14
-- Проверено строк: 246
+- Проверено файлов: 15
+- Проверено строк: 361
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/seo-agent.md`
 - `ai/rules/ponytail-minimalnaya-pravka.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-28/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-30/executive/stub-hunter.md`
-- `handbook/departments/finance/roles.md`
-- `handbook/departments/strategy/automation.md`
-- `plans/offers-g1-g2-draft.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-077-S1.md`
+- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/security/security-gate-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-28/devops/release-gate-agent.md`
+- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-30/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-31/operations/knowledge-management-agent.md`
+- `handbook/departments/hr/principles.md`
+- `handbook/guides/okrs.md`
+- `runtime/companyos/status.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-022-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-127-S1.md`
 
 ## Замечания
 - нет

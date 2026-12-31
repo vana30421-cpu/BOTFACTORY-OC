@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
-- Проверено файлов: 15
-- Проверено строк: 392
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 654
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/speed-audit-15min.yml`
 - `ai/agents/research/market-research-agent.md`
 - `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-29/operations/README.md`
-- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/templates/department-template/README.md`
-- `runtime/tests/test_memory.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-035-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-138-S1.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-27/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-29/post-launch/README.md`
+- `ai/work/2026-12-30/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-31/security/compliance-privacy-agent.md`
+- `handbook/departments/marketing/metrics.md`
+- `plans/actions-verify-report.json`
+- `starter-kits/consumer-app/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-012-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-031-S1.md`
 
 ## Замечания
-- нет
+- plans/actions-verify-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249721

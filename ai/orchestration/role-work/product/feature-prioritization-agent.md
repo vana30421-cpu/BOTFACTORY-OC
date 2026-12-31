@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/product/feature-prioritization-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 14
-- Проверено строк: 202
+- Проверено файлов: 15
+- Проверено строк: 263
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/PROMPT.md`
 - `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/finance/README.md`
-- `ai/work/2026-12-25/product/user-story-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage.md`
-- `ai/work/2026-12-29/devops/site-reliability-agent.md`
-- `ai/work/2026-12-30/engineering/webhook-integrations-agent.md`
-- `handbook/departments/engineering/standards.md`
-- `handbook/departments/security/agents.md`
-- `plans/gw-out/73.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-055-S1.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage.md`
+- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-25/qa/health-verifier-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-28/design/README.md`
+- `ai/work/2026-12-29/engineering/cloud-engineer.md`
+- `ai/work/2026-12-30/executive/cpo-agent.md`
+- `ai/work/2026-12-31/hr/README.md`
+- `handbook/departments/hardware/principles.md`
+- `handbook/departments/strategy/standards.md`
+- `runtime/companyos/orchestration/aggregator.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
 
 ## Замечания
 - нет

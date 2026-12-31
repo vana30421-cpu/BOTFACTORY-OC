@@ -2,30 +2,32 @@
 
 - Файл роли: `ai/agents/engineering/company-requisites-agent.md`
 - Строк в роли: 11
-- Проверено файлов: 15
-- Проверено строк: 12071
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 198
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249787.md`
-- `ai/memory/growth/README.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
-- `handbook/departments/data/mission.md`
-- `handbook/departments/post-launch/playbooks/slow-api.md`
-- `plans/gw-out/542.md`
-- `state/orchestrator/queue.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
-- `tasks/active/AUTO-product.md`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-25/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-26/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-27/research/README.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-30/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/gw-out/587.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-031-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-132-S1.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
-- state/orchestrator/queue.json: нет перевода строки в конце
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
+- plans/gw-out/587.md: строка 22: хвостовые пробелы
 
 ## Задача роли
 - Владелец: engineering/company-requisites-agent

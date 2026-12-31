@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/executive/decision-office.md`
 - Строк в роли: 17
-- Проверено файлов: 15
-- Проверено строк: 209
+- Проверено файлов: 16
+- Проверено строк: 256
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/deploy-runner-agent.md`
 - `ai/memory/project-registry.json`
-- `ai/work/2026-12-22/product/README.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/executive/cpo-agent.md`
-- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249795.md`
-- `handbook/departments/design/roles.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/gw-out/573.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-111-S1.md`
-- `tools/check-casino-texts.cjs`
+- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/executive/release-gate.md`
+- `ai/work/2026-12-26/product/customer-journey-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-29/customer-success/faq-builder-w249768.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-31/design/ui-designer-agent.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/research/research-framework.md`
+- `plans/gw-out/628.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-060-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-024-S1.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
 - нет

@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/devops/release-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 169
+- Проверено файлов: 16
+- Проверено строк: 153
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249787.md`
-- `ai/memory/deploys/2026-12-26.md`
-- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-27/post-launch/regression-agent.md`
-- `ai/work/2026-12-28/strategy/README.md`
-- `ai/work/2026-12-30/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/gw-out/500.md`
-- `starter-kits/marketplace/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
-- `tasks/active/AUTO-data.md`
+- `ai/agents/customer-success/onboarding-coach-w249795.md`
+- `ai/memory/deploys/2026-12-27.md`
+- `ai/work/2026-12-22/hr/README.md`
+- `ai/work/2026-12-24/README.md`
+- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-27/product/mvp-planning-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249741.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/product/agents.md`
+- `plans/gw-out/57.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-112-S1.md`
+- `tasks/active/AUTO-investor-relations.md`
 
 ## Замечания
 - нет

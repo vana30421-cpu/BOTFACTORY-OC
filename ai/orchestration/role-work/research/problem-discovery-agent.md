@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/research/problem-discovery-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 14
-- Проверено строк: 584
+- Проверено файлов: 15
+- Проверено строк: 301
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
 - `ai/rules/prompt-framework.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/security/penetration-testing-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-29/executive/README.md`
-- `ai/work/2026-12-30/finance/financial-planning-agent.md`
-- `handbook/departments/finance/tools.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `runtime/README.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-050-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-081-S1.md`
+- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-29/executive/cpo-agent.md`
+- `ai/work/2026-12-30/hr/onboarding-agent.md`
+- `ai/work/2026-12-31/operations/telegram-tasks-agent.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/playbooks/brainstorming-ideas.md`
+- `runtime/docs/architecture-assessment.md`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-026-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-131-S1.md`
 
 ## Замечания
 - нет

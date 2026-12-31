@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/documentation/README.md`
 - Строк в роли: 15
-- Проверено файлов: 15
-- Проверено строк: 464
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 385
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249722.md`
-- `ai/memory/growth/2026-12-18.md`
-- `ai/work/2026-12-22/investor-relations/README.md`
-- `ai/work/2026-12-24/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-25/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-26/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-27/product/earnings-report-worker.md`
-- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `plans/gw-out/508.md`
-- `starter-kits/robotics/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-071-S1.md`
-- `tasks/active/AUTO-finance.md`
+- `ai/agents/customer-success/renewal-hunter-w249729.md`
+- `ai/memory/growth/2026-12-19.md`
+- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-24/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-25/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-27/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249783.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `plans/gw-out/577.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-120-S1.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
-- plans/gw-out/508.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: documentation/README

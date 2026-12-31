@@ -2,31 +2,31 @@
 
 - Файл роли: `ai/agents/growth/earnings-tasks-hunter.md`
 - Строк в роли: 50
-- Проверено файлов: 15
-- Проверено строк: 899
-- Найдено замечаний: 2
+- Проверено файлов: 16
+- Проверено строк: 342
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/speed-agent.md`
 - `ai/orchestration/ai-modes.config.json`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/design/interaction-designer-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-29/customer-success/faq-builder.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249731.md`
-- `handbook/departments/devops/dashboards.md`
-- `handbook/departments/product/requirements.md`
-- `plans/gw-out/586.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
-- `tools/department_orchestrator.py`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-26/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-30/data/data-engineer-agent.md`
+- `ai/work/2026-12-31/devops/platform-engineer-agent.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/sales/channels.md`
+- `plans/gw-out/659.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-038-S1.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - ai/orchestration/ai-modes.config.json: нет перевода строки в конце
-- tools/department_orchestrator.py: строка 324: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: growth/earnings-tasks-hunter

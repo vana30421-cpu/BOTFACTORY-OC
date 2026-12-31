@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/engineering/casino-text-guard-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 15
-- Проверено строк: 370
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 208
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249769.md`
-- `ai/memory/growth/2026-12-23.md`
-- `ai/work/2026-12-22/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/data/examples/metric-definition-example.md`
-- `handbook/departments/post-launch/playbooks/rollback.md`
-- `plans/gw-out/540.md`
-- `starter-kits/saas/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-079-S1.md`
-- `tasks/active/AUTO-ops.md`
+- `ai/memory/growth/2026-12-31.md`
+- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-26/marketing/README.md`
+- `ai/work/2026-12-27/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/gw-out/585.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-029-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-130-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
-- plans/gw-out/540.md: строка 15: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: engineering/casino-text-guard-agent

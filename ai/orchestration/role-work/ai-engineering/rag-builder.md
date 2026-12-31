@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 678
+- Проверено файлов: 16
+- Проверено строк: 523
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,18 +11,19 @@
 - `AGENTS.md`
 - `ai/agents/security/PROMPT.md`
 - `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-27/engineering/database-engineer.md`
-- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-29/ops/README.md`
-- `ai/work/2026-12-30/product/mvp-planning-agent.md`
-- `handbook/departments/investor-relations/tools.md`
-- `handbook/templates/department-template/organization.md`
-- `runtime/tests/test_tools.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-044-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S1.md`
+- `ai/work/2026-12-23/hr/README.md`
+- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-26/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-27/engineering/software-architect.md`
+- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-30/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-31/strategy/go-to-market-agent.md`
+- `handbook/departments/marketing/sops.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `starter-kits/drone/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-021-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-040-S1.md`
 
 ## Замечания
 - нет

@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/investor-relations/board-governance-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 298
+- Проверено файлов: 16
+- Проверено строк: 327
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/database-engineer.md`
 - `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-22/sales/README.md`
-- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-25/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-30/data/data-scientist-agent.md`
-- `handbook/departments/devops/workflows.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `plans/gw-out/608.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-043-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
-- `tools/memory_guard.py`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/devops/speed-agent.md`
+- `ai/work/2026-12-25/legal/ip-patent-agent.md`
+- `ai/work/2026-12-26/sales/account-executive-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249787.md`
+- `ai/work/2026-12-30/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-31/engineering/company-requisites-agent.md`
+- `handbook/departments/engineering/performance-standards.md`
+- `handbook/departments/sales/sops.md`
+- `plans/gw-out/682.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-021-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-054-S1.md`
+- `tools/task_generator.py`
 
 ## Замечания
-- plans/gw-out/608.md: строка 17: хвостовые пробелы
+- tools/task_generator.py: строка 5: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: investor-relations/board-governance-agent

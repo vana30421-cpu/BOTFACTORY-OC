@@ -3,26 +3,26 @@
 - Файл роли: `ai/agents/operations/ad-window-watchdog-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 15
-- Проверено строк: 281
+- Проверено строк: 211
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
 - `ai/rules/ai-company-law.md`
-- `ai/work/2026-12-23/README.md`
-- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-26/security/security-gate-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-30/devops/button-smoke-agent.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/research/sops.md`
-- `plans/gw-out/629.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-059-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-021-S1.md`
-- `tools/webhook-delivery-check.cjs`
+- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/ops/README.md`
+- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-29/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-30/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-31/executive/chief-data-officer-agent.md`
+- `handbook/departments/finance/README.md`
+- `handbook/departments/security/playbooks.md`
+- `plans/gw-out/88.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-037-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-070-S1.md`
 
 ## Замечания
 - нет

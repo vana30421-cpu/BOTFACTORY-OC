@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T01:41+03:00",
+ "at": "2026-12-31T06:06+03:00",
  "department": "post-launch",
  "ok": true,
  "roles": 15,
@@ -12,7 +12,7 @@
    "owner": "post-launch/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/PROMPT.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "post-launch/maintenance-manager",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/post-launch/maintenance-manager.md"
   },
   {

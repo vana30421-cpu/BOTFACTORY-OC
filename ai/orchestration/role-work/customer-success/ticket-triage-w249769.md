@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249769.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 220
+- Проверено файлов: 16
+- Проверено строк: 183
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249805.md`
-- `ai/marketing/README.md`
-- `ai/work/2026-12-22/engineering/mobile-engineer.md`
-- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst.md`
-- `ai/work/2026-12-26/engineering/api-architect.md`
-- `ai/work/2026-12-27/hr/README.md`
-- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-29/research/problem-discovery-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/operations/README.md`
-- `plans/from-buffy/creator-new-base.md`
-- `starter-kits/drone/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-021-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-038-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/memory/ai-task-leases.json`
+- `ai/work/2026-12-22/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-23/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/engineering/performance-engineer.md`
+- `ai/work/2026-12-27/legal/compliance-agent.md`
+- `ai/work/2026-12-28/product/user-story-agent.md`
+- `ai/work/2026-12-29/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/post-launch/monitoring.md`
+- `plans/gw-out/502.md`
+- `starter-kits/research-lab/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-070-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
 
 ## Замечания
 - нет

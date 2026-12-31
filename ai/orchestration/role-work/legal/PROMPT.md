@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 15
-- Проверено строк: 342
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 247
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
 - `ai/orchestration/owner-requirements.md`
-- `ai/work/2026-12-22/sales/prospecting-agent.md`
-- `ai/work/2026-12-24/devops/site-reliability-agent.md`
-- `ai/work/2026-12-25/legal/README.md`
-- `ai/work/2026-12-26/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-30/design/design-system-agent.md`
-- `handbook/departments/documentation/automation.md`
-- `handbook/departments/research/ideation.md`
-- `plans/gw-out/612.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-006-S1.md`
-- `tools/predeploy_live_check.py`
+- `ai/work/2026-12-22/security/README.md`
+- `ai/work/2026-12-24/documentation/README.md`
+- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-26/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/README.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-30/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/frontend-engineer.md`
+- `handbook/departments/engineering/quality-gates.md`
+- `handbook/departments/sales/tools.md`
+- `plans/gw-out/70.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-057-S1.md`
+- `tools/velocity.cjs`
 
 ## Замечания
-- plans/gw-out/612.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: legal/PROMPT

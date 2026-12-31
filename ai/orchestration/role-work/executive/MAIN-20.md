@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 118
-- Проверено файлов: 15
-- Проверено строк: 241
+- Проверено файлов: 16
+- Проверено строк: 428
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-engineer-agent.md`
-- `ai/memory/meeting-memory.md`
-- `ai/work/2026-12-22/operations/vendor-management-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-25/engineering/qa-engineer.md`
-- `ai/work/2026-12-26/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-27/research/market-research-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/post-launch/technical-debt/README.md`
-- `plans/gw-out/554.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-093-S1.md`
-- `tasks/active/T-006-casino28-duckydice-batch1.md`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `ai/work/2026-12-22/ops/cost-watch-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-25/executive/README.md`
+- `ai/work/2026-12-26/ops/README.md`
+- `ai/work/2026-12-27/security/penetration-testing-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249752.md`
+- `handbook/departments/devops/review-process.md`
+- `handbook/departments/research/README.md`
+- `plans/gw-out/604.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
+- `tools/actions_verify.py`
 
 ## Замечания
 - нет

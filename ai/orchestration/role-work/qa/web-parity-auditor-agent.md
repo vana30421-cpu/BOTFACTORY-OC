@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 14
-- Проверено строк: 206
+- Проверено файлов: 15
+- Проверено строк: 305
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/brand-communications-agent.md`
 - `ai/rules/night-shift.md`
-- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-24/investor-relations/README.md`
-- `ai/work/2026-12-25/sales/README.md`
-- `ai/work/2026-12-27/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-28/design/ux-research-agent.md`
-- `ai/work/2026-12-29/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-30/executive/legal-links.md`
-- `handbook/departments/finance/principles.md`
-- `handbook/departments/security/workflows.md`
-- `plans/gw-out/99.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-043-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-074-S1.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner.md`
+- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-29/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-30/hardware/README.md`
+- `ai/work/2026-12-31/operations/README.md`
+- `handbook/departments/hr/mission.md`
+- `handbook/guides/README.md`
+- `runtime/companyos/registry/definition.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-019-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-123-S1.md`
 
 ## Замечания
 - нет

@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/devops/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 15
-- Проверено строк: 179
+- Проверено файлов: 16
+- Проверено строк: 187
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner-w249734.md`
-- `ai/memory/decisions/README.md`
-- `ai/work/2026-12-22/finance/financial-planning-agent.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/design/interaction-designer-agent.md`
-- `ai/work/2026-12-26/executive/legal-links.md`
-- `ai/work/2026-12-27/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-28/sales/deal-desk-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/gw-out/35.md`
-- `starter-kits/iot/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-054-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-071-S1.md`
+- `ai/agents/customer-success/nps-runner-w249741.md`
+- `ai/memory/department-memory.md`
+- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-27/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-28/strategy/fundraising-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-31/customer-success/customer-health-agent.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `plans/gw-out/56.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-103-S1.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

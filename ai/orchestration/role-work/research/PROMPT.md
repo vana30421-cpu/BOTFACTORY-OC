@@ -2,30 +2,30 @@
 
 - Файл роли: `ai/agents/research/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 14
-- Проверено строк: 145393
-- Найдено замечаний: 2
+- Проверено файлов: 15
+- Проверено строк: 496
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/growth-marketing-agent.md`
 - `ai/rules/podpiski-tri-integracii.md`
-- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-25/sales/deal-desk-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/dev/README.md`
-- `ai/work/2026-12-29/engineering/refactoring-agent.md`
-- `ai/work/2026-12-30/executive/security-text-guard.md`
-- `handbook/departments/finance/review-process.md`
-- `handbook/departments/strategy/agents.md`
-- `plans/kanopy-export.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-045-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-076-S1.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/legal/contract-agent.md`
+- `ai/work/2026-12-25/security/security-architect-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-28/devops/release-engineer-agent.md`
+- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-30/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-31/operations/batch-composer-agent.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/guides/example-company.md`
+- `runtime/companyos/registry/registry.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-021-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-126-S1.md`
 
 ## Замечания
-- plans/kanopy-export.json: нет перевода строки в конце
-- plans/kanopy-export.json: строка 149: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: research/PROMPT

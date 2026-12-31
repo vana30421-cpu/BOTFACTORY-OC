@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 14
-- Проверено строк: 206
+- Проверено файлов: 15
+- Проверено строк: 345
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
 - `ai/rules/sam-zahozhu-sam-proveryayu.md`
-- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-24/operations/process-optimization-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-28/documentation/README.md`
-- `ai/work/2026-12-29/executive/coo-agent.md`
-- `ai/work/2026-12-30/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/hardware/mission.md`
-- `handbook/departments/strategy/principles.md`
-- `runtime/companyos/memory/scratch.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-061-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-092-S1.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/operations/vendor-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-28/engineering/database-engineer.md`
+- `ai/work/2026-12-29/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-30/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-31/post-launch/dependency-update-agent.md`
+- `handbook/departments/investor-relations/decision-frameworks.md`
+- `handbook/standards/README.md`
+- `runtime/tests/test_memory.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-037-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md`
 
 ## Замечания
 - нет

@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 14
-- Проверено строк: 184
-- Найдено замечаний: 1
+- Проверено файлов: 15
+- Проверено строк: 275
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
 - `ai/rules/posle-pravki-bf-main.md`
-- `ai/work/2026-12-23/devops/README.md`
-- `ai/work/2026-12-24/legal/README.md`
-- `ai/work/2026-12-25/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester.md`
-- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-29/engineering/software-architect.md`
-- `ai/work/2026-12-30/finance/README.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/strategy/business-model.md`
-- `plans/queue-1920.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-078-S1.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-28/devops/site-reliability-agent.md`
+- `ai/work/2026-12-29/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-30/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-31/operations/process-optimization-agent.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/guides/onboarding-paths.md`
+- `runtime/companyos/tools/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-023-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: research/competitor-analysis-agent

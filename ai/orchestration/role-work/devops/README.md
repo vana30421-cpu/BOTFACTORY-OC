@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/devops/README.md`
 - Строк в роли: 16
-- Проверено файлов: 15
-- Проверено строк: 154
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 215
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner-w249741.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-25/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-26/executive/release-gate.md`
-- `ai/work/2026-12-27/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249792.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/post-launch/examples/README.md`
-- `plans/gw-out/37.md`
-- `starter-kits/iot/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-072-S1.md`
+- `ai/agents/customer-success/nps-runner-w249773.md`
+- `ai/memory/deploy-log.md`
+- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/dev/README.md`
+- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-27/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
+- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
+- `handbook/departments/design/agents.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `plans/gw-out/561.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
+- `tasks/active/AUTO-devops.md`
 
 ## Замечания
-- plans/gw-out/37.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: devops/README

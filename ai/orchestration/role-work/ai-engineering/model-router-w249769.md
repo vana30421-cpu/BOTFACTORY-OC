@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249769.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 262
+- Проверено файлов: 16
+- Проверено строк: 177
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,18 +11,19 @@
 - `.github/workflows/rich-ui-audit-15min.yml`
 - `ai/agents/qa/web-parity-auditor-agent.md`
 - `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-27/devops/site-reliability-agent.md`
-- `ai/work/2026-12-28/executive/release-gate.md`
-- `ai/work/2026-12-29/marketing/README.md`
-- `ai/work/2026-12-30/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/investor-relations/dashboards.md`
-- `handbook/playbooks/running-a-sprint.md`
-- `runtime/tests/test_config.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-030-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
+- `ai/work/2026-12-23/finance/README.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-27/engineering/README.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-30/product/mvp-planning-agent.md`
+- `ai/work/2026-12-31/sales/account-executive-agent.md`
+- `handbook/departments/marketing/automation.md`
+- `handbook/templates/documents/security-review.md`
+- `starter-kits/climate-tech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-007-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-026-S1.md`
 
 ## Замечания
 - нет

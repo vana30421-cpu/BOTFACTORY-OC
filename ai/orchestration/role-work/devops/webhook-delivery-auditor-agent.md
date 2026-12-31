@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/devops/webhook-delivery-auditor-agent.md`
 - Строк в роли: 27
-- Проверено файлов: 15
-- Проверено строк: 193
+- Проверено файлов: 16
+- Проверено строк: 266
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach.md`
-- `ai/memory/deploys/README.md`
-- `ai/work/2026-12-22/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/ai-engineering/README.md`
-- `ai/work/2026-12-25/devops/data-restore-agent.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-29/ai-engineering/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/post-launch/playbooks/README.md`
-- `plans/gw-out/505.md`
-- `starter-kits/research-lab/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/agents/customer-success/renewal-expansion-agent.md`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/investor-relations/README.md`
+- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-25/devops/speed-agent.md`
+- `ai/work/2026-12-26/hr/recruiting-agent.md`
+- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/product/customer-journey.md`
+- `plans/gw-out/575.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-118-S1.md`
+- `tasks/active/AUTO-post-launch.md`
 
 ## Замечания
 - нет

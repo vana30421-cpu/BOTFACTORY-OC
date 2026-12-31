@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/engineering/README.md`
 - Строк в роли: 49
-- Проверено файлов: 15
-- Проверено строк: 533
+- Проверено файлов: 16
+- Проверено строк: 267
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/support-agent.md`
-- `ai/memory/growth/2026-12-21.md`
-- `ai/work/2026-12-22/legal/compliance-agent.md`
-- `ai/work/2026-12-24/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-25/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
-- `handbook/departments/data/checklists/data-quality-checklist.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `plans/gw-out/535.md`
-- `starter-kits/saas/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `tasks/active/AUTO-legal.md`
+- `ai/memory/growth/2026-12-22-postmortem.md`
+- `ai/work/2026-12-22/legal/ip-patent-agent.md`
+- `ai/work/2026-12-24/ai-engineering/model-router.md`
+- `ai/work/2026-12-25/engineering/README.md`
+- `ai/work/2026-12-26/legal/contract-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249813.md`
+- `handbook/departments/design/usability-testing.md`
+- `handbook/departments/product/metrics.md`
+- `plans/gw-out/582.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

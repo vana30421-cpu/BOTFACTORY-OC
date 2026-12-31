@@ -2,26 +2,27 @@
 
 - Файл роли: `ai/agents/qa/label-collision-checker-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 14
-- Проверено строк: 207
+- Проверено файлов: 15
+- Проверено строк: 503
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/contract-agent.md`
 - `ai/rules/keepalive.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/research/README.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-28/design/interaction-designer-agent.md`
-- `ai/work/2026-12-29/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-30/executive/cpo-agent.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/security/sops.md`
-- `plans/gw-out/92.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-038-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-069-S1.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/sales/account-executive-agent.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-28/devops/README.md`
+- `ai/work/2026-12-29/executive/README.md`
+- `ai/work/2026-12-30/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-31/marketing/README.md`
+- `handbook/departments/hr/dashboards.md`
+- `handbook/governance/founder-report-template.md`
+- `runtime/companyos/providers/mock.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-014-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
 
 ## Замечания
 - нет

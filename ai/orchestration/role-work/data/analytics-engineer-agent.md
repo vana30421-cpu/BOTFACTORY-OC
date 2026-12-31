@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 15
-- Проверено строк: 139
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 249
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249722.md`
-- `ai/memory/alerts/2026-12-30-1141.md`
-- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-23/qa/README.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-27/legal/ip-patent-agent.md`
-- `ai/work/2026-12-28/product/user-story-agent.md`
-- `ai/work/2026-12-29/strategy/README.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/operations/quality-gates.md`
-- `plans/from-buffy/quiet-mode.md`
-- `starter-kits/embedded/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-033-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-050-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249737.md`
+- `ai/memory/alerts/2026-12-31-0131.md`
+- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-23/qa/full-suite-agent.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-26/executive/chief-designer-agent.md`
+- `ai/work/2026-12-27/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-28/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/gw-out/538.md`
+- `state/orchestrator/history.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S2.md`
 
 ## Замечания
-- нет
+- state/orchestrator/history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: data/analytics-engineer-agent

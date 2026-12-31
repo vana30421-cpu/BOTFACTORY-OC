@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/engineering/frontend-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 15
+- Проверено файлов: 16
 - Проверено строк: 163
-- Найдено замечаний: 0
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249745.md`
-- `ai/memory/growth/creator2-check.json`
-- `ai/work/2026-12-22/marketing/seo-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/engineering/backend-engineer.md`
-- `ai/work/2026-12-26/legal/contract-agent.md`
-- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249737.md`
-- `handbook/departments/data/principles.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `plans/gw-out/545.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
-- `tasks/active/AUTO-sales.md`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-25/engineering/mobile-engineer.md`
+- `ai/work/2026-12-26/operations/README.md`
+- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-31/customer-success/support-agent.md`
+- `handbook/departments/devops/dashboards.md`
+- `handbook/departments/product/roadmap.md`
+- `plans/gw-out/590.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-034-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-135-S1.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/frontend-engineer

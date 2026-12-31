@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/executive/ai-cofounder-agent.md`
 - Строк в роли: 48
-- Проверено файлов: 15
-- Проверено строк: 178
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 188
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/meetings/README.md`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-25/engineering/software-architect.md`
-- `ai/work/2026-12-26/operations/process-optimization-agent.md`
-- `ai/work/2026-12-27/sales/README.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
-- `ai/work/2026-12-30/customer-success/faq-builder-w249768.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `plans/gw-out/557.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-096-S1.md`
-- `tasks/active/T-010-casino-28-1to1.md`
+- `ai/memory/metrics/2026-12-18.md`
+- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-24/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-26/post-launch/README.md`
+- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-31/customer-success/vip-care.md`
+- `handbook/departments/devops/standards.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `plans/gw-out/608.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-045-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-007-S1.md`
+- `tools/block-report.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/608.md: строка 17: хвостовые пробелы
 
 ## Задача роли
 - Владелец: executive/ai-cofounder-agent

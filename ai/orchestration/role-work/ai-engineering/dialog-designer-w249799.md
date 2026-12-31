@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249799.md`
 - Строк в роли: 7
-- Проверено файлов: 15
-- Проверено строк: 323
+- Проверено файлов: 16
+- Проверено строк: 297
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,18 +11,19 @@
 - `.github/workflows/docs-check.yml`
 - `ai/agents/qa/earn-screens-qa-agent.md`
 - `ai/rules/wake-turn-limity.md`
-- `ai/work/2026-12-23/executive/cmo-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/customer-success/README.md`
-- `ai/work/2026-12-27/devops/README.md`
-- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-29/investor-relations/README.md`
-- `ai/work/2026-12-30/ops/cost-watch-agent.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/playbooks/README.md`
-- `runtime/companyos/tools/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-021-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-123-S1.md`
+- `ai/work/2026-12-23/executive/cpo-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/devops/release-gate-agent.md`
+- `ai/work/2026-12-28/executive/security-text-guard.md`
+- `ai/work/2026-12-29/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/templates/documents/offer-letter.md`
+- `scripts/speed_audit.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-068-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-020-S1.md`
 
 ## Замечания
 - нет

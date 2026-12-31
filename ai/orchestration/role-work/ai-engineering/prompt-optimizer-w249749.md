@@ -2,8 +2,8 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 8
-- Проверено файлов: 15
-- Проверено строк: 423
+- Проверено файлов: 16
+- Проверено строк: 323
 - Найдено замечаний: 0
 - Статус: OK
 
@@ -11,18 +11,19 @@
 - `.github/workflows/speed-plus-10-15min.yml`
 - `ai/agents/research/problem-discovery-agent.md`
 - `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-24/research/README.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-29/operations/batch-composer-agent.md`
-- `ai/work/2026-12-30/product/README.md`
-- `handbook/departments/investor-relations/principles.md`
-- `handbook/templates/department-template/automation.md`
-- `runtime/tests/test_providers.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-037-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-140-S1.md`
+- `ai/work/2026-12-23/growth/README.md`
+- `ai/work/2026-12-24/research/problem-discovery-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `ai/work/2026-12-28/hr/README.md`
+- `ai/work/2026-12-29/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-30/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-31/security/security-architect-agent.md`
+- `handbook/departments/marketing/organization.md`
+- `plans/autonomous-portfolio-2026-12-30.md`
+- `starter-kits/consumer-app/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-014-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-033-S1.md`
 
 ## Замечания
 - нет

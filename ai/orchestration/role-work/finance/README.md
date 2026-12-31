@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
-- Проверено файлов: 15
-- Проверено строк: 285
+- Проверено файлов: 16
+- Проверено строк: 324
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cron-ops-agent.md`
 - `ai/memory/retrieval.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-25/executive/legal-links.md`
-- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-30/customer-success/renewal-expansion-agent.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `plans/gw-out/578.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
-- `tools/check-url-style.cjs`
+- `ai/work/2026-12-22/product/mvp-planning-agent.md`
+- `ai/work/2026-12-24/design/README.md`
+- `ai/work/2026-12-25/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-28/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-29/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-30/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
+- `handbook/departments/documentation/sops.md`
+- `handbook/departments/research/technology-readiness.md`
+- `plans/gw-out/638.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-065-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
+- `tools/endpoint-check.cjs`
 
 ## Замечания
 - нет
