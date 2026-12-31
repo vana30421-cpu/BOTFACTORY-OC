@@ -5,7 +5,7 @@
 Порядок: Заработок -> Подписки -> Все подписки -> Взять -> Открыть задание (invite-ссылка) ->
 вступить через Telethon -> Проверить -> назад в список. Держать 72 ч (отписка потом).
 """
-import asyncio, os, sys, re
+import asyncio, datetime, os, sys, re
 from telethon import TelegramClient
 from telethon.sessions import StringSession
 from telethon.tl.functions.messages import ImportChatInviteRequest, CheckChatInviteRequest
@@ -32,6 +32,26 @@ async def newmsg(c, e, after, wait=8):
         m = (await c.get_messages(e, limit=1))[0]
         if m.id > after and not m.out: return m
     return (await c.get_messages(e, limit=1))[0]
+
+SUBS_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'telegram', 'botfactory_subs.json')
+
+def record_sub(account, provider, title, url, hours=72):
+    """Записать подписку для будущих автоотписок (+72 ч)."""
+    try:
+        data = {"subscriptions": []}
+        if os.path.exists(SUBS_PATH):
+            data = json.load(open(SUBS_PATH))
+        now = datetime.datetime.utcnow()
+        data.setdefault("subscriptions", []).append({
+            "account": account, "provider": provider, "title": title, "url": url,
+            "joined_at": now.isoformat() + "Z",
+            "unsub_at": (now + datetime.timedelta(hours=hours)).isoformat() + "Z",
+            "unsubscribed_at": None,
+        })
+        os.makedirs(os.path.dirname(SUBS_PATH), exist_ok=True)
+        json.dump(data, open(SUBS_PATH, 'w'), ensure_ascii=False, indent=1)
+    except Exception:
+        pass
 
 async def press(c, e, m, needle, wait=8):
     f = find_btn(m, needle)
@@ -140,6 +160,8 @@ async def take_one_from_provider(c, e, m, prov_text, done_report, limit=25):
                 done_report.append('skip_request:' + str(url)[:60])
                 m = m3
             else:
+                if st in ('joined', 'already'):
+                    record_sub(os.environ.get('EARN_ACCOUNT', '?'), prov_text, '', url)
                 m3 = await press(c, e, m, 'Проверить', wait=10)
                 done_report.append(f'{st} -> ' + ((m3.message or '').replace('\n', ' | ')[:110] if m3 else 'no_msg'))
                 n += 1
