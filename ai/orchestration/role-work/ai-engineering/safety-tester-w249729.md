@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
-- Проверено файлов: 17
-- Проверено строк: 332
-- Найдено замечаний: 1
+- Проверено файлов: 18
+- Проверено строк: 302
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
+- `CONTRIBUTING.md`
+- `ai/agents/security/compliance-privacy-agent.md`
 - `ai/work/2026-12-22/design/README.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/growth/README.md`
-- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-29/security/security-architect-agent.md`
-- `ai/work/2026-12-31/ai-engineering/eval-runner.md`
-- `handbook/departments/customer-success/principles.md`
-- `handbook/departments/post-launch/playbooks/broken-deployment.md`
-- `plans/gw-out/540.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S2.md`
-- `tools/errors-watch.cjs`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-26/devops/site-reliability-agent.md`
+- `ai/work/2026-12-27/hr/culture-agent.md`
+- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/roles.md`
+- `plans/gw-out/557.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-127-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-128-S1.md`
 
 ## Замечания
-- plans/gw-out/540.md: строка 15: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249729

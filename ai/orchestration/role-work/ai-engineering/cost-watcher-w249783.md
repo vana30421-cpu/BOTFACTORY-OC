@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 298
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 224
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
-- `ai/agents/product/daily-metrics-reporter-agent.md`
+- `ai/agents/product/customer-journey-agent.md`
 - `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/qa/full-suite-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-27/engineering/database-engineer.md`
-- `ai/work/2026-12-28/investor-relations/README.md`
-- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-30/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/operations/playbooks.md`
-- `plans/from-buffy/sura-video-spec-2.md`
-- `starter-kits/gaming/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S2.md`
-- `tasks/active/T-002-techmode-admin.md`
+- `ai/work/2026-12-23/executive/coo-agent.md`
+- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-27/engineering/software-architect.md`
+- `ai/work/2026-12-28/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-29/qa/README.md`
+- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
+- `handbook/departments/ai-engineering/mission.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `plans/gw-out/38.md`
+- `starter-kits/research-lab/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-077-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-088-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-088-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/38.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249783

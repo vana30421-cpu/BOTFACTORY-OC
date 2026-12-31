@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/qa/web-parity-auditor-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 16
-- Проверено строк: 228
+- Проверено файлов: 17
+- Проверено строк: 178
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/brand-communications-agent.md`
+- `ai/agents/marketing/README.md`
 - `ai/rules/posle-pravki-bf-main.md`
-- `ai/work/2026-12-23/devops/release-gate-agent.md`
-- `ai/work/2026-12-24/operations/self-improvement-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-27/design/design-system-agent.md`
-- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-29/legal/README.md`
-- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-31/qa/screen-smoke-agent.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/templates/documents/status-report.md`
-- `starter-kits/consumer-app/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-045-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-134-S1.md`
+- `ai/work/2026-12-23/devops/speed-agent.md`
+- `ai/work/2026-12-24/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-28/executive/cycle-metric.md`
+- `ai/work/2026-12-29/operations/batch-composer-agent.md`
+- `ai/work/2026-12-30/product/user-story-agent.md`
+- `ai/work/2026-12-31/sales/sales-engineer-agent.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `plans/from-buffy/creator-new-base.md`
+- `starter-kits/embedded/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-041-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-068-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-053-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-053-S1.md`
 
 ## Замечания
 - нет

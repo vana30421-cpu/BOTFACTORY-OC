@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 248
+- Проверено файлов: 18
+- Проверено строк: 259
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-health-15min.yml`
-- `ai/agents/sales/PROMPT.md`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
 - `ai/work/2026-12-22/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/README.md`
-- `ai/work/2026-12-26/design/ui-designer-agent.md`
-- `ai/work/2026-12-27/executive/security-text-guard.md`
-- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-29/research/problem-discovery-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249752.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/gw-out/506.md`
-- `starter-kits/saas/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S1.md`
-- `tools/cycle-fast-check.cjs`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-26/devops/README.md`
+- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-28/product/README.md`
+- `ai/work/2026-12-29/strategy/README.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249769.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `plans/gw-out/549.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-118-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-119-S1.md`
 
 ## Замечания
 - нет

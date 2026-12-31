@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 215
-- Найдено замечаний: 1
+- Проверено файлов: 18
+- Проверено строк: 211
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/README.md`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/PROMPT.md`
 - `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/executive/stub-hunter.md`
-- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-29/sales/README.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/mission.md`
-- `plans/gw-out/508.md`
-- `starter-kits/saas/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-087-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md`
-- `tools/cycle-log.cjs`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/growth/README.md`
+- `ai/work/2026-12-28/product/customer-journey-agent.md`
+- `ai/work/2026-12-29/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249780.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `plans/gw-out/55.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-010-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-108-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-119-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-120-S1.md`
 
 ## Замечания
-- plans/gw-out/508.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249779

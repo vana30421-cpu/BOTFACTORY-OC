@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T13:04+03:00",
+ "at": "2026-12-31T16:05+03:00",
  "department": "research",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 3,
+ "found": 1,
  "files_changed": 6,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "research/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/research/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "research/competitor-analysis-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/research/competitor-analysis-agent.md"
   },
   {

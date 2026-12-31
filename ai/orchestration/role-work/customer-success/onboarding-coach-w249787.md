@@ -2,28 +2,30 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249787.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 210
+- Проверено файлов: 18
+- Проверено строк: 246
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/eval-runner-w249768.md`
 - `ai/marketing/2026-12-21.md`
-- `ai/work/2026-12-22/engineering/backend-engineer.md`
-- `ai/work/2026-12-23/product/customer-journey-agent.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-26/executive/cfo-agent.md`
-- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `ai/work/2026-12-30/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249779.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/post-launch/workflows.md`
-- `plans/gw-out/574.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-131-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S1.md`
+- `ai/work/2026-12-22/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-23/product/earnings-report-worker.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-26/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-27/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-28/strategy/fundraising-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-31/customer-success/nps-runner.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/gw-out/593.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-043-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-014-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-002-S1.md`
+- `tasks/active/AUTO-product.md`
 
 ## Замечания
 - нет

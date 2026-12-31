@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249722.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 304
+- Проверено файлов: 18
+- Проверено строк: 337
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
+- `CHANGELOG.md`
+- `ai/agents/security/README.md`
 - `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-29/security/penetration-testing-agent.md`
-- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `plans/gw-out/538.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-094-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S1.md`
-- `tools/endpoint-check.cjs`
+- `ai/work/2026-12-23/marketing/README.md`
+- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/hr/README.md`
+- `ai/work/2026-12-28/product/product-manager.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249764.md`
+- `handbook/departments/data/checklists/data-quality-checklist.md`
+- `handbook/departments/post-launch/review-process.md`
+- `plans/gw-out/556.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-116-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-126-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-127-S1.md`
 
 ## Замечания
 - нет

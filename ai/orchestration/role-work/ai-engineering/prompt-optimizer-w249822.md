@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 412
-- Найдено замечаний: 1
+- Проверено файлов: 18
+- Проверено строк: 242
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/account-executive-agent.md`
+- `.github/workflows/staging-selfcheck.yml`
+- `ai/agents/sales/README.md`
 - `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-26/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-27/finance/README.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-29/sales/account-executive-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249792.md`
-- `handbook/departments/customer-success/dashboards.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/gw-out/531.md`
-- `state/orchestrator/history.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md`
-- `tools/cycle-proof.cjs`
+- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-29/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249787.md`
+- `handbook/departments/customer-success/tools.md`
+- `handbook/departments/post-launch/playbooks/security-breach.md`
+- `plans/gw-out/550.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-120-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-121-S1.md`
 
 ## Замечания
-- state/orchestrator/history.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249822
