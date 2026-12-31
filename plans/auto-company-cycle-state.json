@@ -1,0 +1,49 @@
+{
+ "cycle": 1,
+ "mode": "brainstorm",
+ "updated": "2026-12-31T21:57:52+03:00",
+ "dry_run": true,
+ "source": "kanopy-export.json",
+ "task_ids": [
+  "57",
+  "508",
+  "533"
+ ],
+ "roles": {
+  "57": [
+   "ceo-bezos",
+   "research-thompson",
+   "critic-munger",
+   "product-norman"
+  ],
+  "508": [
+   "product-norman",
+   "qa-bach",
+   "research-thompson",
+   "ceo-bezos"
+  ],
+  "533": [
+   "product-norman",
+   "ceo-bezos",
+   "research-thompson",
+   "critic-munger"
+  ]
+ },
+ "progress": {
+  "cycle": 1,
+  "done": 3,
+  "errors": []
+ },
+ "recent_task_ids": [
+  "57",
+  "508",
+  "533"
+ ],
+ "consecutive_errors": 0,
+ "stopped": false,
+ "same_next_action_streak": 0,
+ "written_next_action": "Цикл 2: GO/NO-GO по задаче #57 «Казино #28: улучшать и добавлять разделы в параметры казино»",
+ "last_next_action": "Цикл 2: GO/NO-GO по задаче #57 «Казино #28: улучшать и добавлять разделы в параметры казино»",
+ "status": "OK",
+ "seconds": 0.1
+}
