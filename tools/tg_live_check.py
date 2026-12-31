@@ -19,6 +19,16 @@ from telethon.sessions import StringSession
 from telethon.tl.custom import Message
 
 
+async def press(client, entity, msg, b):
+    """Press an inline button via Message.click (KeyboardInlineButton has no .click()/.data here)."""
+    rows = getattr(getattr(msg, "reply_markup", None), "rows", None) or []
+    for i, row in enumerate(rows):
+        for j, btn in enumerate(row.buttons):
+            if btn is b or (getattr(btn, "text", None) == getattr(b, "text", None)):
+                return await msg.click(i, j)
+    raise RuntimeError("button not found on message: " + str(getattr(b, "text", "")))
+
+
 def buttons_of(msg: Message):
     if not msg or not msg.reply_markup:
         return []
@@ -75,15 +85,16 @@ async def main() -> int:
             print("FAIL button not found:", label, "have:", [t for t, _ in btns])
             return 1
         try:
-            res = await pick[1].click()
+            res = await press(client, entity, cur, pick[1])
         except Exception as e:  # noqa
             print("FAIL click error:", label, repr(e)[:200])
             return 1
         await asyncio.sleep(3)
-        ans = res if isinstance(res, Message) else None
+        m = await client.get_messages(entity, limit=1)
+        ans = m[0] if m else None
         if ans is None:
-            m = await client.get_messages(entity, limit=1)
-            ans = m[0] if m else None
+            print("FAIL no message after press:", pick[0])
+            return 1
         text = (ans.raw_text or "") if ans else ""
         print("PRESSED", pick[0], "->", text[:200].replace("\n", " | "))
         if not text.strip():
@@ -102,7 +113,7 @@ async def main() -> int:
                     break
         if back is not None:
             try:
-                await back.click()
+                await press(client, entity, ans, back)
                 await asyncio.sleep(2)
             except Exception:
                 pass
