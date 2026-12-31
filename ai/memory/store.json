@@ -617,6 +617,14 @@
    "text": "FAIL .github/workflows/new-tasks-watch-5min.yml #1 (2026-12-31T15:26:42Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52990462378)",
    "tags": [],
    "created": "2026-12-31T20:56:24+03:00"
+  },
+  {
+   "id": "d2c92593779e",
+   "text": "2026-12-31 — 2026-12-31 14:39 UTC — цикл самоулучшения (повторов: 4, источник: self-improvement)",
+   "tags": [
+    "auto-lesson"
+   ],
+   "created": "2026-12-31T17:57:47Z"
   }
  ]
 }

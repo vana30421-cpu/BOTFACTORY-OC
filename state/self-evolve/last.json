@@ -1,19 +1,20 @@
 {
- "at": "2026-12-31T10:12:50Z",
+ "at": "2026-12-31T17:57:47Z",
  "remember": {
-  "facts": 98,
+  "facts": 103,
   "rules": 5
  },
  "reflect": {
-  "lessons": 19
+  "lessons": 25
  },
  "promote": {
-  "promoted": 0
+  "promoted": 1
  },
  "verify": {
   "ok": true,
   "files": {
-   "brief.md": 4290
+   "brief.md": 3642,
+   "auto-lessons.md": 252
   }
  }
 }
