@@ -2,33 +2,32 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage.md`
 - Строк в роли: 9
-- Проверено файлов: 18
-- Проверено строк: 253
-- Найдено замечаний: 1
+- Проверено файлов: 17
+- Проверено строк: 188
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249729.md`
-- `ai/memory/alerts/2026-12-31-0559.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-27/research/README.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-31/data/data-governance-agent.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/sales/README.md`
-- `plans/gw-out/668.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-021-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-064-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-054-S1.md`
-- `tools/kanopy_wip_limit.py`
+- `ai/agents/ai-engineering/safety-tester-w249737.md`
+- `ai/memory/alerts/2026-12-31-1304.md`
+- `ai/work/2026-12-22/executive/cycle-metric.md`
+- `ai/work/2026-12-23/security/security-architect-agent.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-30/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/sales/sops.md`
+- `plans/gw-out/82.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-044-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-089-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-028-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-083-S1.md`
 
 ## Замечания
-- tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage

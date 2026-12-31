@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249813.md`
 - Строк в роли: 9
 - Проверено файлов: 18
-- Проверено строк: 252
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/button-smoke-15min.yml`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `ai/rules/uzkie-vyvody-poiska.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/sales/README.md`
-- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `ai/work/2026-12-28/post-launch/README.md`
-- `ai/work/2026-12-29/research/problem-discovery-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249743.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `plans/gw-out/542.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-105-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-120-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-123-S1.md`
+- `ai/rules/verify-before-report.md`
+- `ai/work/2026-12-23/finance/accounting-agent.md`
+- `ai/work/2026-12-24/security/README.md`
+- `ai/work/2026-12-26/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-27/executive/stub-hunter.md`
+- `ai/work/2026-12-28/post-launch/regression-agent.md`
+- `ai/work/2026-12-29/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router.md`
+- `handbook/departments/data/README.md`
+- `handbook/departments/post-launch/roles.md`
+- `plans/gw-out/561.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-021-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-131-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-007-S1.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

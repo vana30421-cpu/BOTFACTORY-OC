@@ -1,11 +1,11 @@
 # Отчёт департамента qa
 
-- Время (МСК): 2026-12-31 16:48
+- Время (МСК): 2026-12-31 17:01
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 255
-- Проверено строк: 4114
-- Замечаний: 0
+- Проверено строк: 4044
+- Замечаний: 2
 - Артефактов ролей: 15
 
 ## Роли
@@ -18,12 +18,12 @@
 - health-verifier-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/health-verifier-agent.md`
 - info-screen-verifier: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/info-screen-verifier.md`
 - label-collision-checker-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/label-collision-checker-agent.md`
-- screen-live-verifier-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/screen-live-verifier-agent.md`
-- screen-smoke-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/screen-smoke-agent.md`
+- screen-live-verifier-agent: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/qa/screen-live-verifier-agent.md`
+- screen-smoke-agent: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/qa/screen-smoke-agent.md`
 - selfcheck-watcher-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/selfcheck-watcher-agent.md`
 - web-login-qa-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/web-login-qa-agent.md`
 - web-parity-auditor-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/web-parity-auditor-agent.md`
 - web-parity-live-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/web-parity-live-agent.md`
 
 ## Итог цикла
-Департамент qa: отработало ролей 15/15, проверено файлов 255, замечаний 0.
+Департамент qa: отработало ролей 15/15, проверено файлов 255, замечаний 2.

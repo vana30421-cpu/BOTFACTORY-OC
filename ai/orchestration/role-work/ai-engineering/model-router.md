@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 287
+- Проверено строк: 274
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/self-improve-15min.yml`
 - `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-26/devops/data-restore-agent.md`
-- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-28/product/product-manager.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249734.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/post-launch/support.md`
-- `plans/gw-out/565.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-130-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-002-S2.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-002-S1.md`
-- `tasks/active/AUTO-data.md`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-23/legal/README.md`
+- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-28/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/product/checklists/README.md`
+- `plans/gw-out/584.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-039-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-010-S1.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет

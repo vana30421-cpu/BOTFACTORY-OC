@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 327
-- Найдено замечаний: 1
+- Проверено строк: 281
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/stale.yml`
 - `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/data/README.md`
-- `ai/work/2026-12-23/legal/ip-patent-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-26/devops/speed-agent.md`
-- `ai/work/2026-12-27/hr/recruiting-agent.md`
-- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249737.md`
-- `handbook/departments/data/review-process.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `plans/gw-out/571.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-136-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-005-S2.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-008-S1.md`
-- `tasks/active/AUTO-executive.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-26/engineering/README.md`
+- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-28/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-30/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/product/examples/README.md`
+- `plans/gw-out/590.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-045-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-021-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-022-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-016-S1.md`
+- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
 
 ## Замечания
-- plans/gw-out/571.md: строка 10: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249822

@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 17
-- Проверено строк: 214
+- Проверено строк: 274
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-24/operations/README.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- `ai/work/2026-12-28/executive/coo-agent.md`
-- `ai/work/2026-12-29/operations/README.md`
-- `ai/work/2026-12-30/product/user-story-agent.md`
-- `ai/work/2026-12-31/sales/sales-engineer-agent.md`
-- `handbook/departments/marketing/roles.md`
-- `plans/from-buffy/morning-20261219.md`
-- `starter-kits/enterprise-b2b/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-049-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-065-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-067-S1.md`
+- `ai/rules/integrations-cycle-15min.md`
+- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/work/2026-12-24/operations/project-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-28/finance/accounting-agent.md`
+- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-30/research/README.md`
+- `findings/findings.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/gw-out/100.md`
+- `starter-kits/iot/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-073-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-092-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-096-S1.md`
 
 ## Замечания
 - нет

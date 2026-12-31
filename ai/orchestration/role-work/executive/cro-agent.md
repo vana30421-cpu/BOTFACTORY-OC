@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/executive/cro-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 444
+- Проверено строк: 297
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-24/devops/cron-ops-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/strategy/fundraising-agent.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-29/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-30/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-31/growth/retention-analyst-agent.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/governance/founder-report-template.md`
-- `runtime/companyos/tools/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-033-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S2.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-015-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-136-S1.md`
+- `ai/memory/research-memory.md`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/devops/release-gate-agent.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-29/engineering/api-architect.md`
+- `ai/work/2026-12-30/finance/README.md`
+- `ai/work/2026-12-31/legal/README.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `runtime/tests/test_selector.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-056-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-007-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-016-S2.md`
 
 ## Замечания
 - нет

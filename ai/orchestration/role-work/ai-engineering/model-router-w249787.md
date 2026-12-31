@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249787.md`
 - Строк в роли: 9
 - Проверено файлов: 18
-- Проверено строк: 295
+- Проверено строк: 268
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/security-audit.yml`
 - `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/devops/button-smoke-agent.md`
-- `ai/work/2026-12-27/hardware/README.md`
-- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/post-launch/sla.md`
-- `plans/gw-out/561.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-020-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-139-S1.md`
-- `tasks/README.md`
+- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `ai/work/2026-12-28/qa/health-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249823.md`
+- `handbook/departments/data/vision.md`
+- `handbook/departments/product/agents.md`
+- `plans/gw-out/581.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S2.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-010-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-007-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
 - нет

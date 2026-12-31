@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
 - Проверено файлов: 18
-- Проверено строк: 387
+- Проверено строк: 287
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CUSTOMIZE.md`
-- `ai/agents/security/penetration-testing-agent.md`
-- `ai/work/2026-12-22/design/design-system-agent.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-26/engineering/README.md`
-- `ai/work/2026-12-27/legal/contract-agent.md`
-- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-31/customer-success/README.md`
-- `handbook/departments/data/workflows.md`
-- `handbook/departments/product/README.md`
-- `plans/gw-out/578.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-032-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-010-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-015-S1.md`
-- `tasks/active/AUTO-marketing.md`
+- `GLOSSARY.md`
+- `ai/agents/security/security-architect-agent.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/operations/process-optimization-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/operations/batch-composer-agent.md`
+- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/gw-out/603.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-024-S1.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

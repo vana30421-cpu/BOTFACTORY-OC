@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/qa/health-verifier-agent.md`
 - Строк в роли: 13
 - Проверено файлов: 17
-- Проверено строк: 188
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/PROMPT.md`
-- `ai/rules/ne-dublirovat-zadaniya.md`
-- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-28/executive/security-text-guard.md`
-- `ai/work/2026-12-29/operations/vendor-management-agent.md`
-- `ai/work/2026-12-30/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-31/strategy/business-model-pricing-agent.md`
-- `handbook/departments/operations/agents.md`
-- `plans/from-buffy/quiet-mode.md`
-- `starter-kits/gaming/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-073-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-075-S1.md`
+- `ai/rules/never-old-code.md`
+- `ai/work/2026-12-23/devops/site-reliability-agent.md`
+- `ai/work/2026-12-24/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-27/devops/release-engineer-agent.md`
+- `ai/work/2026-12-28/hardware/README.md`
+- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-30/sales/prospecting-agent.md`
+- `handbook/departments/README.md`
+- `handbook/departments/operations/tools.md`
+- `plans/gw-out/32.md`
+- `starter-kits/research-lab/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-100-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-104-S1.md`
 
 ## Замечания
 - нет

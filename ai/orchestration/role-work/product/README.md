@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
 - Проверено файлов: 17
-- Проверено строк: 250
+- Проверено строк: 227
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/PROMPT.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-24/legal/compliance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/data/README.md`
-- `ai/work/2026-12-28/executive/cfo-agent.md`
-- `ai/work/2026-12-29/legal/compliance-agent.md`
-- `ai/work/2026-12-30/product/customer-journey-agent.md`
-- `ai/work/2026-12-31/research/README.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `plans/from-buffy/casino-hub-spec.md`
-- `starter-kits/edtech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-040-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-069-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-056-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-058-S1.md`
+- `ai/rules/executive-directive-5x10x.md`
+- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/executive/cro-agent.md`
+- `ai/work/2026-12-29/operations/process-optimization-agent.md`
+- `ai/work/2026-12-30/qa/health-verifier-agent.md`
+- `ai/work/2026-12-31/security/vulnerability-management-agent.md`
+- `handbook/departments/operations/agents.md`
+- `plans/from-buffy/speed-brief.md`
+- `starter-kits/healthtech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-083-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-087-S1.md`
 
 ## Замечания
 - нет

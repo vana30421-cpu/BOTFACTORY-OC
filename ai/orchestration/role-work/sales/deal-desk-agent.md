@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 252
-- Найдено замечаний: 0
+- Проверено строк: 254
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/self-improvement-agent.md`
-- `ai/rules/render-deploy.md`
-- `ai/work/2026-12-23/engineering/frontend-engineer.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-27/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-28/hr/onboarding-agent.md`
-- `ai/work/2026-12-29/product/README.md`
-- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/operations/vision.md`
-- `plans/gw-out/31.md`
-- `starter-kits/marketplace/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-091-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-093-S1.md`
+- `ai/rules/retro-every-15min.md`
+- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-27/engineering/mobile-engineer.md`
+- `ai/work/2026-12-28/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-29/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `plans/gw-out/508.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-118-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-123-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/508.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: sales/deal-desk-agent

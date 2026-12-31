@@ -1,4 +1,4 @@
-# AUTO dev — задачи на 31.12.2026 16:48 МСК
+# AUTO dev — задачи на 31.12.2026 17:01 МСК
 
 - [ ] backup-verifier-agent: Задача разработки (31.12): починить зачёт рекламы @Exchange_BotFactoryBot в Telegram Web. Действие backup-verifier-agent: правка в botfactory + зелёный тест. Срок: 23.12 06:00 МСК.
   - срок: следующий цикл (dev)

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T16:48+03:00",
+ "at": "2026-12-31T17:01+03:00",
  "department": "devops",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 4,
+ "found": 0,
  "files_changed": 15,
  "tasks": [
   {
@@ -60,7 +60,7 @@
    "owner": "devops/kanopy-export-guard",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/kanopy-export-guard.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "devops/miniapp-script-check-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/miniapp-script-check-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "devops/release-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/release-engineer-agent.md"
   },
   {

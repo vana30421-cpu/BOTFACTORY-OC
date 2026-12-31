@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 17
-- Проверено строк: 262
+- Проверено строк: 233
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/ego-browser.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
-- `ai/work/2026-12-24/legal/README.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `ai/work/2026-12-28/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-29/legal/README.md`
-- `ai/work/2026-12-30/product/README.md`
-- `ai/work/2026-12-31/qa/web-parity-live-agent.md`
-- `handbook/departments/marketing/decision-frameworks.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `starter-kits/edtech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-039-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-068-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-055-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-057-S1.md`
+- `ai/rules/even-projects.md`
+- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-24/marketing/README.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/executive/cpo-agent.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-30/qa/full-suite-agent.md`
+- `ai/work/2026-12-31/security/security-gate-agent.md`
+- `handbook/departments/operations/README.md`
+- `plans/from-buffy/rule-many-features.md`
+- `starter-kits/gaming/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-082-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-086-S1.md`
 
 ## Замечания
 - нет

@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 8
 - Проверено файлов: 18
-- Проверено строк: 264
-- Найдено замечаний: 1
+- Проверено строк: 267
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SECURITY.md`
 - `ai/agents/product/README.md`
-- `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/executive/cro-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-27/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-28/operations/self-improvement-agent.md`
-- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher.md`
-- `handbook/departments/customer-success/README.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/gw-out/534.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-006-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-114-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-117-S1.md`
+- `ai/rules/tg-bot-rate-limit.md`
+- `ai/work/2026-12-23/executive/decision-office.md`
+- `ai/work/2026-12-24/research/problem-discovery-agent.md`
+- `ai/work/2026-12-26/data/data-engineer-agent.md`
+- `ai/work/2026-12-27/executive/cto-agent.md`
+- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `plans/gw-out/555.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-124-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-001-S1.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
-- plans/gw-out/534.md: строка 14: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249766
