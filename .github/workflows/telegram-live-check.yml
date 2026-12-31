@@ -1,9 +1,8 @@
 name: telegram-live-check
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
-    - cron: "7,22,37,52 * * * *"
+  # Автозаходы остановлены 31.12.2026: частые заходы из Actions с другого IP выбивали сессию Telegram Web у Егора.
+  # Живые проверки запускаются только вручную (workflow_dispatch), пока сессия не будет сохранена в одном месте.
   workflow_dispatch: {}
 
 concurrency:
