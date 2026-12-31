@@ -888,6 +888,12 @@ def main():
         tasks, source = fetch_tasks(args.dry_run, args.offline)
         if not tasks:
             raise RuntimeError("нет задач kanopy (ни kanopy_cli, ни kanopy-export.json)")
+        # Все задачи про продукт привязываем к реальному файлу бота.
+        for t in tasks:
+            if isinstance(t, dict) and not t.get("_target_file"):
+                text = (str(t.get("title") or "") + " " + str(t.get("description") or "")).lower()
+                if any(k in text for k in ("заработок", "подписк", "отчёт", "каталог", "creatorbot_topup", "проверить")):
+                    t["_target_file"] = "bf-main/creatorbot_topup_fixed.js"
 
         # Запрет повторов: задачи, уже взятые в прошлых циклах, не брать снова.
         used_ids = collect_used_task_ids(state)
