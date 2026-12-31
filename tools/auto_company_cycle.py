@@ -250,7 +250,7 @@ def _is_actual(task, now_iso):
     return due[:16] >= now_iso
 
 
-def select_tasks(tasks, limit, recent_ids):
+def select_tasks(tasks, limit, recent_ids, used_ids=None):
     now_iso = datetime.now(timezone(timedelta(hours=3))).strftime("%Y-%m-%dT%H:%M")
     todo = [
         t for t in tasks
@@ -260,6 +260,11 @@ def select_tasks(tasks, limit, recent_ids):
     actual = [t for t in todo if _is_actual(t, now_iso)]
     log(f"Задач в kanopy «Сделать»: {len(todo)}, актуальных: {len(actual)}, просроченных пропущено: {len(todo) - len(actual)}")
     todo = actual
+    if used_ids:
+        before = len(todo)
+        todo = [t for t in todo if str(t.get("id")) not in used_ids]
+        if before != len(todo):
+            log(f"Пропущено уже взятых задач (повторы): {before - len(todo)}")
 
     def sort_key(t):
         due = str(t.get("due") or "9999-12-31T23:59")
@@ -275,6 +280,93 @@ def select_tasks(tasks, limit, recent_ids):
         picked = todo[:limit]
     return picked
 
+
+
+def collect_used_task_ids(state):
+    """Задачи, уже взятые в прошлых циклах (по журналу и файлам plans/auto-company/)."""
+    used = set(str(x) for x in (state.get("recent_task_ids") or []))
+    used |= set(str(x) for x in (state.get("task_ids") or []))
+    if os.path.isdir(OUT_DIR):
+        for name in os.listdir(OUT_DIR):
+            m = re.match(r"cycle-\d+-task-(.+)\.md", name)
+            if m:
+                used.add(m.group(1))
+    return used
+
+
+def _safe_rel_path(path):
+    p = str(path or "").strip()
+    if not p or os.path.isabs(p):
+        return None
+    norm = os.path.normpath(p)
+    if norm.startswith("..") or norm.startswith(os.sep):
+        return None
+    if ".." in norm.split(os.sep):
+        return None
+    return norm
+
+
+def extract_patch(result_text):
+    """Извлечь JSON-блок правки из ответа шлюза. None, если блока нет."""
+    text = result_text or ""
+    start = text.find("{")
+    end = text.rfind("}")
+    if start == -1 or end == -1 or end <= start:
+        return None
+    candidate = text[start:end + 1]
+    obj = None
+    try:
+        obj = json.loads(candidate)
+    except (json.JSONDecodeError, ValueError):
+        m = re.search(r"\{.*\}", text, re.S)
+        if m:
+            try:
+                obj = json.loads(m.group(0))
+            except (json.JSONDecodeError, ValueError):
+                obj = None
+    if not isinstance(obj, dict):
+        return None
+    required = ("file", "find", "replace", "test")
+    if not all(k in obj for k in required):
+        return None
+    if not isinstance(obj["file"], str) or not isinstance(obj["find"], str) or not isinstance(obj["replace"], str):
+        return None
+    if not obj["find"]:
+        return None
+    return obj
+
+
+def apply_patch(patch):
+    """Применить правку к файлу репозитория и запустить тест. Вернуть (info, error)."""
+    rel = _safe_rel_path(patch.get("file"))
+    if not rel:
+        return None, "некорректный путь файла"
+    if rel.startswith("plans" + os.sep + "auto-company"):
+        return None, "правка в plans/auto-company/ запрещена"
+    full = os.path.join(ROOT, rel)
+    if not os.path.isfile(full):
+        return None, f"файл не найден: {rel}"
+    old_content = read_text(full)
+    find = patch["find"]
+    replace = patch["replace"]
+    test_cmd = str(patch.get("test") or "").strip()
+    if find not in old_content:
+        return None, "фрагмент find не найден в файле"
+    if not test_cmd:
+        return None, "нет команды теста"
+    new_content = old_content.replace(find, replace, 1)
+    write_text(full, new_content)
+    try:
+        r = subprocess.run(test_cmd, shell=True, cwd=ROOT, capture_output=True, text=True, timeout=120)
+    except Exception as exc:  # noqa: BLE001
+        write_text(full, old_content)
+        return None, f"ошибка запуска теста: {exc}"
+    if r.returncode != 0:
+        write_text(full, old_content)
+        err = (r.stderr or r.stdout or "").strip()[:300]
+        return None, f"тест не прошёл: {err}"
+    line_no = old_content[:old_content.find(find)].count("\n") + 1
+    return {"file": rel, "line": line_no, "find": find[:120]}, None
 
 def assign_roles(task):
     text = " ".join(
@@ -340,7 +432,13 @@ def build_prompt(task, mode, roles, facts, prev_consensus, directive):
         + f"Краткий контекст прошлого цикла:\n{prev_consensus[:900] or '(нет)'}\n\n"
         "Ограничения: прод, деньги и удаление — только с явным «да» Founder; "
         "@BotFactoryCRnew не трогать; балансы не выводить; только бесплатные шлюзы.\n"
-        "Ответ: кратко, по-русски, с конкретными шагами и проверкой."
+        "Ответ: кратко, по-русски.\n"
+        "ОБЯЗАТЕЛЬНО в конце ответа верни машинный блок правки в формате JSON (один объект):\n"
+        '{"file": "путь/к/файлу/в/репозитории", "find": "точный старый фрагмент кода", '
+        '"replace": "новый фрагмент кода", "test": "команда теста (например python3 -m py_compile путь)"}\n'
+        "Правка должна быть в реальном файле проекта (не в plans/auto-company/), например creatorbot_topup_fixed.js в bf-main для задач Creator.\n"
+        "Если правку сделать нельзя — не выдумывай советы; верни тот же JSON с пустым find (тогда результат не засчитается).\n"
+        "Ответ без этого JSON-блока считается ПЛАНОМ, НЕ РЕЗУЛЬТАТОМ."
     )
 
 
@@ -419,13 +517,20 @@ def update_consensus(old_md, cycle, mode, dry_run, done_items, decisions, projec
     return "\n".join(lines)
 
 
-def git_commit(cycle, mode, dry_run):
-    msg = f"auto-company cycle {cycle}: {MODE_LABEL[mode]}" + (" (dry-run)" if dry_run else "")
-    subprocess.run(
-        ["git", "add", "ai/memory/consensus.md", "plans/auto-company-cycle.log",
-         "plans/auto-company", "plans/auto-company-cycle-state.json"],
-        cwd=ROOT, check=False,
-    )
+def git_commit(cycle, mode, dry_run, real_result=False, changed_files=None):
+    if real_result:
+        msg = f"auto-company cycle {cycle}: {MODE_LABEL[mode]}"
+    else:
+        msg = f"auto-company cycle {cycle}: план (не результат)"
+    msg += " (dry-run)" if dry_run else ""
+    files_to_add = ["ai/memory/consensus.md", "plans/auto-company-cycle.log",
+                    "plans/auto-company", "plans/auto-company-cycle-state.json"]
+    if changed_files:
+        for cf in changed_files:
+            fpath = cf["file"] if isinstance(cf, dict) else str(cf)
+            if fpath not in files_to_add:
+                files_to_add.append(fpath)
+    subprocess.run(["git", "add", *files_to_add], cwd=ROOT, check=False)
     chk = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT, check=False)
     if chk.returncode == 0:
         log("Нечего коммитить.")
@@ -436,8 +541,10 @@ def git_commit(cycle, mode, dry_run):
          "commit", "-m", msg],
         cwd=ROOT, check=False,
     )
-    log(f"Коммит: {msg}")
-    return True
+    sha_res = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, capture_output=True, text=True, check=False)
+    sha = sha_res.stdout.strip() if sha_res.returncode == 0 else ""
+    log(f"Коммит: {msg}" + (f" ({sha})" if sha else ""))
+    return sha or True
 
 
 def main():
@@ -473,6 +580,7 @@ def main():
     next_action = ""
     picked = []
     used_roles = {}
+    changed_files = []
     stopped = False
 
     try:
@@ -480,12 +588,57 @@ def main():
         if not tasks:
             raise RuntimeError("нет задач kanopy (ни kanopy_cli, ни kanopy-export.json)")
 
+        # Запрет повторов: задачи, уже взятые в прошлых циклах, не брать снова.
+        used_ids = collect_used_task_ids(state)
+        if used_ids:
+            log(f"Уже взятых задач в истории: {len(used_ids)}")
+
         # Защита: Next Action совпал два раза подряд -> сменить направление.
         same_streak = int(state.get("same_next_action_streak", 0) or 0)
         recent_ids = list(state.get("recent_task_ids", []))
-        picked = select_tasks(tasks, limit, recent_ids)
+        picked = select_tasks(tasks, limit, recent_ids, used_ids)
         if not picked:
-            raise RuntimeError("в kanopy нет задач в статусе «Сделать»")
+            log("Актуальных задач нет — круг закрывается без правок")
+            done_items = [f"Цикл {cycle}: актуальных задач нет (просроченные пропущены, повторов нет) — круг закрыт, результатов 0"]
+            decisions.append("Актуальных задач kanopy нет: круг закрыт без правок")
+            projects = []
+            errors_text = "нет"
+            next_action = f"Цикл {cycle + 1}: ожидание актуальных задач kanopy"
+            new_md = update_consensus(
+                old_md, cycle, mode, args.dry_run, done_items, decisions,
+                projects, next_action, errors_text, MODE_LABEL[mode],
+            )
+            write_text(CONSENSUS, new_md)
+            recent = list(state.get("recent_task_ids", []))
+            new_state = {
+                "cycle": cycle,
+                "mode": mode,
+                "updated": now_msk().isoformat(timespec="seconds"),
+                "dry_run": args.dry_run,
+                "source": source,
+                "task_ids": [],
+                "roles": {},
+                "progress": {"cycle": cycle, "done": 0, "errors": []},
+                "recent_task_ids": recent,
+                "consecutive_errors": 0,
+                "stopped": False,
+                "same_next_action_streak": same_streak,
+                "written_next_action": next_action,
+                "last_next_action": next_action,
+                "status": "OK",
+            }
+            save_state(new_state)
+            summary = (
+                f"цикл {cycle} ({'dry-run' if args.dry_run else 'боевой'}) · режим {MODE_LABEL[mode]} · "
+                f"задач 0/0 · результатов 0 · ошибок 0 · {round(time.time() - started, 1)} с"
+            )
+            log(f"ИТОГ: {summary}")
+            log(f"NEXT_ACTION: {next_action}")
+            with open(LOG_FILE, "a", encoding="utf-8") as fh:
+                fh.write(f"[{stamp} МСК] {summary} | next: {next_action[:160]}\n")
+            if args.commit:
+                git_commit(cycle, mode, args.dry_run, real_result=False)
+            return 0
 
         # Если выбранная верхняя задача та же, что в прошлом цикле, и Next Action совпал — принудительно меняем.
         first_id = str(picked[0].get("id"))
@@ -543,6 +696,35 @@ def main():
                     log(err)
                     continue
 
+            # Попытка применить машинную правку из ответа шлюза (только боевой режим).
+            patch_info = None
+            patch_error = ""
+            if not args.dry_run:
+                patch = extract_patch(result_text)
+                if patch:
+                    patch_info, patch_error = apply_patch(patch)
+                    if patch_info:
+                        changed_files.append(patch_info)
+                        log(f"ПРАВКА ПРИМЕНЕНА #{tid}: {patch_info['file']}:{patch_info['line']}, тест пройден")
+                    else:
+                        log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
+                else:
+                    patch_error = "шлюз не вернул JSON-блок правки"
+                    log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
+
+            if patch_info:
+                place_lines = (
+                    f"- Файл: {patch_info['file']}\n"
+                    f"- Функция/строка: строка {patch_info['line']} (фрагмент: {patch_info['find']})\n"
+                    f"- SHA коммита: pending\n"
+                )
+            else:
+                place_lines = (
+                    "- Файл: правка не внесена\n"
+                    "- Функция/строка: —\n"
+                    f"- SHA коммита: — ({patch_error})\n"
+                )
+
             artifact = os.path.join(OUT_DIR, f"cycle-{cycle}-task-{tid}.md")
             body = (
                 f"# Правление · цикл {cycle} ({MODE_LABEL[mode]}) · задача #{tid}\n\n"
@@ -554,15 +736,20 @@ def main():
                 f"- Департамент-исполнитель: {dept}\n"
                 f"- Шлюз: {gateway}\n"
                 f"- Режим: {'dry-run' if args.dry_run else 'боевой'}\n\n"
-                f"## Результат\n\n{result_text.strip()}\n"
+                f"## Результат\n\n{result_text.strip()}\n\n"
+                f"## Место правки\n\n{place_lines}\n"
             )
             write_text(artifact, body)
             rel_artifact = os.path.relpath(artifact, ROOT)
-            done_items.append(
-                f"Цикл {cycle} · задача #{tid} «{title[:100]}»: {MODE_LABEL[mode]}, роли {', '.join(roles)}, "
-                f"департамент {dept}, шлюз {gateway} → `{rel_artifact}`"
-            )
-            projects.append(f"#{tid} {title[:100]}: {MODE_LABEL[mode]} выполнен ({rel_artifact}) — следующий шаг по Next Action")
+            if patch_info:
+                done_items.append(
+                    f"Цикл {cycle} · задача #{tid} «{title[:100]}»: РЕАЛЬНЫЙ РЕЗУЛЬТАТ — правка {patch_info['file']}:{patch_info['line']}, тест пройден → `{rel_artifact}`"
+                )
+            else:
+                done_items.append(
+                    f"Цикл {cycle} · задача #{tid} «{title[:100]}»: ПЛАН, НЕ РЕЗУЛЬТАТ — {patch_error} → `{rel_artifact}`"
+                )
+            projects.append(f"#{tid} {title[:100]}: {MODE_LABEL[mode]} ({'правка применена' if patch_info else 'план'}) ({rel_artifact})")
             succeeded += 1
             log(f"OK #{tid} [{MODE_LABEL[mode]}] роли={','.join(roles)} деп={dept} шлюз={gateway} → {rel_artifact}")
 
@@ -594,6 +781,11 @@ def main():
             phase_mode_ok = True
         else:
             next_action = candidate_next
+        if not changed_files:
+            task_ids_str = ", ".join(str(t.get("id")) for t in picked)
+            done_items = [f"Цикл {cycle}: ПЛАН, НЕ РЕЗУЛЬТАТ — {MODE_LABEL[mode]}, текстовый ответ шлюза, правки кода нет (0 результатов)"]
+            projects = [f"Задачи {task_ids_str}: план, не результат (правки кода нет)"]
+            decisions.append("ПЛАН, НЕ РЕЗУЛЬТАТ: код не изменён, тест не пройден")
         if not done_items:
             done_items.append(
                 f"Цикл {cycle} ({MODE_LABEL[mode]}): задач выполнено 0, ошибок {len(errors)} — причина записана ниже"
@@ -631,9 +823,10 @@ def main():
         }
         save_state(new_state)
 
+        result_count = len(changed_files)
         summary = (
             f"цикл {cycle} ({'dry-run' if args.dry_run else 'боевой'}) · режим {MODE_LABEL[mode]} · "
-            f"задач {succeeded}/{len(picked)} · ошибок {len(errors)} · "
+            f"задач {succeeded}/{len(picked)} · результатов {result_count} · ошибок {len(errors)} · "
             f"задачи {','.join(str(t.get('id')) for t in picked)} · {round(time.time() - started, 1)} с"
         )
         with open(LOG_FILE, "a", encoding="utf-8") as fh:
@@ -671,13 +864,26 @@ def main():
             log(f"Не удалось записать consensus.md: {wexc}")
         log(f"ОШИБКА цикла {cycle}: {err}")
         if args.commit:
-            git_commit(cycle, mode, args.dry_run)
+            git_commit(cycle, mode, args.dry_run, real_result=False)
         return 2 if stopped else 1
 
     log(f"ИТОГ: {summary}")
     log(f"NEXT_ACTION: {next_action}")
+    cycle_real_result = len(changed_files) > 0
     if args.commit:
-        git_commit(cycle, mode, args.dry_run)
+        sha = git_commit(cycle, mode, args.dry_run, real_result=cycle_real_result, changed_files=changed_files)
+        if sha and isinstance(sha, str):
+            for task in picked:
+                tid = str(task.get("id"))
+                artifact = os.path.join(OUT_DIR, f"cycle-{cycle}-task-{tid}.md")
+                if os.path.exists(artifact):
+                    content = read_text(artifact)
+                    content = content.replace("SHA коммита: pending", f"SHA коммита: {sha}")
+                    write_text(artifact, content)
+            if changed_files:
+                sha2 = git_commit(cycle, mode, args.dry_run, real_result=cycle_real_result, changed_files=changed_files)
+                if sha2:
+                    log(f"SHA уточнён: {sha2}")
     return 0
 
 
