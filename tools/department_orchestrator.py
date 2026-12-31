@@ -44,6 +44,7 @@ MAX_DEADLINE_MINUTES = 20
 MAX_WORKERS = 8
 MAX_TASKS_PER_CYCLE = int(os.environ.get("MAX_TASKS_PER_CYCLE", "140"))
 DEDUP_HOURS = float(os.environ.get("DEDUP_HOURS", "24"))
+IDLE_ROLE_TASKS = int(os.environ.get("IDLE_ROLE_TASKS", "160"))
 LOG_LOCK = threading.Lock()
 
 # Ключевые слова компетенций по департаментам (маршрутизация задач).
@@ -373,11 +374,26 @@ def load_tasks(registry: dict) -> list[dict]:
                 add(title, source="kanopy:%s" % t.get("id"))
     except Exception:
         pass
+    # 6. Очередь кончилась — сами даём работу простаивающим ролям (правило автономного
+    # развития: «кончилась очередь — сам ищет новую работу, без искусственной занятости»).
+    busy_roles = {t.get("hint_role") for t in tasks if t.get("hint_role")}
+    if True:
+        stamp = now_msk().strftime("%d.%m")
+        added = 0
+        for dept, roles in registry.items():
+            for r in roles:
+                if r["role"] in busy_roles or added >= IDLE_ROLE_TASKS:
+                    continue
+                line = " ".join((r.get("text") or "").split("\n")[:1]).strip()
+                add(f"Действие ({stamp}) {r['role']}: {dept} — {line[:160]}",
+                    dept=dept, role=r["role"], source="auto/idle-roles")
+                added += 1
     for t in tasks:
         t["priority"] = priority_of(t["title"])
     order = {"P0": 0, "P1": 1, "P2": 2, "P3": 3, "P4": 4}
     # AUTO-задачи первыми (покрывают все 25 департаментов), затем по приоритету.
-    tasks.sort(key=lambda t: (0 if "/AUTO-" in t["source"] else 1, order[t["priority"]]))
+    # hash в ключе перемешивает департаменты, иначе первые 140 задач покрывают только начало реестра
+    tasks.sort(key=lambda t: (0 if "/AUTO-" in t["source"] else 1, order[t["priority"]], t["hash"]))
     return tasks
 
 
