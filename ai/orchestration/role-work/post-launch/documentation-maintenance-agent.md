@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/post-launch/documentation-maintenance-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 321
+- Проверено файлов: 16
+- Проверено строк: 240
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/cost-optimization-agent.md`
-- `ai/rules/deploy-delayu-sama.md`
-- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-24/marketing/README.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-28/executive/release-gate.md`
-- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-30/research/README.md`
-- `findings/findings.md`
-- `handbook/departments/operations/quality-gates.md`
-- `plans/gw-out/106.md`
-- `starter-kits/research-lab/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-057-S1.md`
-- `tools/predeploy_live_check.py`
+- `ai/rules/dva-sposoba-skorosti.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/devops/cron-ops-agent.md`
+- `ai/work/2026-12-28/hardware/README.md`
+- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-30/strategy/README.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/gw-out/506.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-106-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-014-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-085-S1.md`
 
 ## Замечания
 - нет

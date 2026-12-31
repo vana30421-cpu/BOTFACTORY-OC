@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/executive/security-text-guard.md`
 - Строк в роли: 10
 - Проверено файлов: 17
-- Проверено строк: 269
-- Найдено замечаний: 0
+- Проверено строк: 350
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/orchestration/active-roles.json`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/engineering/cloud-engineer.md`
-- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-28/design/interaction-designer-agent.md`
-- `ai/work/2026-12-29/executive/chief-designer-agent.md`
-- `ai/work/2026-12-30/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-31/post-launch/api-compatibility-agent.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/templates/documents/README.md`
-- `starter-kits/ai-startup/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-019-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-005-S1.md`
-- `tasks/active/AUTO-qa.md`
+- `ai/orchestration/ai-operating-modes.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-29/executive/release-gate.md`
+- `ai/work/2026-12-30/operations/project-management-agent.md`
+- `ai/work/2026-12-31/product/earn-antifraud-agent.md`
+- `handbook/departments/legal/principles.md`
+- `plans/actions-live-report.json`
+- `starter-kits/edtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-043-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-023-S2.md`
+- `tools/check-earn-screens.cjs`
 
 ## Замечания
-- нет
+- plans/actions-live-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/security-text-guard

@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249803.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 288
+- Проверено строк: 562
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/ml-engineer-agent.md`
-- `ai/marketing/2026-12-28.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-26/hr/recruiting-agent.md`
-- `ai/work/2026-12-27/research/market-research-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-31/design/ui-designer-agent.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/sales/roles.md`
-- `plans/gw-out/84.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-048-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-095-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-051-S1.md`
+- `ai/marketing/2026-12-29.md`
+- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-27/security/security-architect-agent.md`
+- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-30/data/data-scientist-agent.md`
+- `ai/work/2026-12-31/devops/release-gate-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/security/quality-gates.md`
+- `runtime/companyos/cli.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-121-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-080-S1.md`
 
 ## Замечания
 - нет

@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 214
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SECURITY.md`
 - `ai/agents/product/README.md`
-- `ai/rules/tupik-v-chate-3-minuty.md`
-- `ai/work/2026-12-23/finance/README.md`
-- `ai/work/2026-12-24/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-28/product/earnings-report-worker.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/data/principles.md`
-- `handbook/departments/post-launch/templates/README.md`
-- `plans/gw-out/578.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-011-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-017-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-124-S1.md`
+- `ai/rules/uzkie-vyvody-poiska.md`
+- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-26/devops/README.md`
+- `ai/work/2026-12-27/hr/README.md`
+- `ai/work/2026-12-28/qa/health-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249764.md`
+- `handbook/departments/design/decision-frameworks.md`
+- `handbook/departments/product/metrics.md`
+- `plans/gw-out/603.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-057-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-038-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-018-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-007-S2.md`
 
 ## Замечания
 - нет

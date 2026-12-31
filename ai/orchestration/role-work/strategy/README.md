@@ -9,21 +9,21 @@
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-live-check-agent.md`
-- `ai/rules/speed-x3-cloud.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care.md`
-- `ai/work/2026-12-27/executive/cro-agent.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-29/security/security-gate-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249780.md`
-- `handbook/departments/customer-success/workflows.md`
-- `handbook/departments/post-launch/rollback.md`
-- `plans/gw-out/566.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-139-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-010-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-112-S1.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/executive/cro-agent.md`
+- `ai/work/2026-12-24/sales/README.md`
+- `ai/work/2026-12-26/design/design-system-agent.md`
+- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-28/product/earnings-report-worker.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249783.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249722.md`
+- `handbook/departments/data/sops.md`
+- `handbook/departments/product/agents.md`
+- `plans/gw-out/586.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-045-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-025-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-001-S1.md`
 
 ## Замечания
 - нет

@@ -2,29 +2,28 @@
 
 - Файл роли: `ai/agents/product/daily-metrics-reporter-agent.md`
 - Строк в роли: 17
-- Проверено файлов: 17
-- Проверено строк: 371
+- Проверено файлов: 16
+- Проверено строк: 251
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/electrical-engineer-agent.md`
-- `ai/rules/github-actions-ai-model.md`
-- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-27/devops/cron-ops-agent.md`
-- `ai/work/2026-12-28/growth/README.md`
-- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-30/security/README.md`
-- `handbook/departments/ai-engineering/agents.md`
-- `handbook/departments/post-launch/agents.md`
-- `plans/gw-out/495.md`
-- `starter-kits/saas/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-092-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-067-S1.md`
-- `tools/tg_live_check.py`
+- `ai/rules/github-actions-operations.md`
+- `ai/work/2026-12-23/devops/cron-ops-agent.md`
+- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `ai/work/2026-12-28/investor-relations/README.md`
+- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/metrics.md`
+- `plans/gw-out/541.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-010-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-095-S1.md`
 
 ## Замечания
 - нет

@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/faq-builder-w249816.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 187
+- Проверено строк: 195
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249813.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-23/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-26/finance/accounting-agent.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-29/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-31/customer-success/vip-care-w249792.md`
-- `handbook/departments/documentation/metrics.md`
-- `handbook/departments/sales/agents.md`
-- `plans/gw-out/677.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-031-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-078-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-022-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-034-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249822.md`
+- `ai/audits/2026-12-18-night-batch7-tests.md`
+- `ai/work/2026-12-22/engineering/api-architect.md`
+- `ai/work/2026-12-23/product/user-story-agent.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-31/design/miniapp-creator-agent.md`
+- `handbook/departments/engineering/automation.md`
+- `handbook/departments/sales/standards.md`
+- `plans/gw-out/90.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-054-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-049-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-063-S1.md`
 
 ## Замечания
 - нет

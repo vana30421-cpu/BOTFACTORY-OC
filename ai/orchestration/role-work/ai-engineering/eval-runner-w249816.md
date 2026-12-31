@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249816.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 194
-- Найдено замечаний: 1
+- Проверено строк: 235
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/memory-guard-15min.yml`
-- `ai/agents/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/investor-relations/README.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-27/legal/README.md`
-- `ai/work/2026-12-28/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-30/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-31/customer-success/customer-health-agent.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/product/mission.md`
-- `plans/gw-out/60.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-054-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-033-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-011-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-002-S2.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-27/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-28/security/penetration-testing-agent.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/devops/README.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `plans/gw-out/629.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-009-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-058-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-004-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-020-S2.md`
 
 ## Замечания
-- plans/gw-out/60.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner-w249816

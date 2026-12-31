@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/operations/ad-window-watchdog-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 17
-- Проверено строк: 877
-- Найдено замечаний: 1
+- Проверено строк: 301
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-data-officer-agent.md`
-- `ai/rules/backup-rotation.md`
-- `ai/work/2026-12-23/customer-success/faq-builder.md`
-- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-25/security/README.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/legal/compliance-agent.md`
-- `ai/work/2026-12-30/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-31/research/problem-discovery-agent.md`
-- `handbook/departments/marketing/review-process.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `starter-kits/gaming/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-061-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-011-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-036-S1.md`
-- `tools/department_orchestrator.py`
+- `ai/rules/balances-refresh.md`
+- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-24/hr/README.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `ai/work/2026-12-28/executive/cmo-agent.md`
+- `ai/work/2026-12-29/operations/project-management-agent.md`
+- `ai/work/2026-12-30/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-31/strategy/go-to-market-agent.md`
+- `handbook/departments/operations/playbooks.md`
+- `plans/gw-out/106.md`
+- `starter-kits/research-lab/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-065-S1.md`
+- `tools/tg_live_check.py`
 
 ## Замечания
-- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: operations/ad-window-watchdog-agent

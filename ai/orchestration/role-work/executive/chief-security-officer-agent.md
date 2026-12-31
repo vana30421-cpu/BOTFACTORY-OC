@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/executive/chief-security-officer-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 473
+- Проверено строк: 310
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/request-ledger.schema.json`
-- `ai/work/2026-12-22/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/operations/vendor-management-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-28/customer-success/vip-care.md`
-- `ai/work/2026-12-29/engineering/qa-engineer.md`
-- `ai/work/2026-12-30/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-31/operations/knowledge-management-agent.md`
-- `handbook/departments/investor-relations/dashboards.md`
-- `handbook/templates/department-template/principles.md`
-- `scripts/scaffold.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-009-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-042-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md`
-- `tasks/active/AUTO-growth.md`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-24/engineering/README.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-28/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-30/marketing/README.md`
+- `ai/work/2026-12-31/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/templates/documents/prd.md`
+- `starter-kits/developer-tools/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-033-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-068-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-017-S1.md`
+- `tasks/active/T-016-moi-podpiski-pustye.md`
 
 ## Замечания
 - нет

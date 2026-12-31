@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/hr/recruiting-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 17
-- Проверено строк: 422
-- Найдено замечаний: 0
+- Проверено строк: 248
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/casino-text-guard-agent.md`
-- `ai/orchestration/reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-24/executive/cmo-agent.md`
-- `ai/work/2026-12-25/qa/full-suite-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/documentation/README.md`
-- `ai/work/2026-12-29/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-30/post-launch/README.md`
-- `ai/work/2026-12-31/product/user-story-agent.md`
-- `handbook/departments/legal/standards.md`
-- `plans/autonomous-portfolio-2026-12-30.md`
-- `starter-kits/edtech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-042-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-075-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-021-S1.md`
-- `tools/ai_memory.py`
+- `ai/orchestration/security-reviewer.md`
+- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-24/executive/decision-office.md`
+- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-28/engineering/mobile-engineer.md`
+- `ai/work/2026-12-29/investor-relations/README.md`
+- `ai/work/2026-12-30/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-31/research/competitor-analysis-agent.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `plans/from-buffy/pending-creator-tasks.md`
+- `starter-kits/gaming/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-046-S1.md`
+- `tools/kanopy_wip_limit.py`
 
 ## Замечания
-- нет
+- tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: hr/recruiting-agent

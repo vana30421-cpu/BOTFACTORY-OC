@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249787.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 273
+- Проверено строк: 259
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/marketing/README.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-27/marketing/seo-agent.md`
-- `ai/work/2026-12-28/sales/prospecting-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/product/sops.md`
-- `plans/gw-out/614.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-063-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-042-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-007-S2.md`
+- `.github/workflows/speed-audit-15min.yml`
+- `ai/agents/research/market-research-agent.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/operations/README.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-26/engineering/refactoring-agent.md`
+- `ai/work/2026-12-27/ops/cost-watch-agent.md`
+- `ai/work/2026-12-29/ai-engineering/README.md`
+- `ai/work/2026-12-30/customer-success/README.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/research/opportunity-scoring.md`
+- `plans/gw-out/65.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-018-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-067-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-013-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-027-S1.md`
 
 ## Замечания
 - нет

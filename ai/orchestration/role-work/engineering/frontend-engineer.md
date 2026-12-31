@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/engineering/frontend-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 330
+- Проверено строк: 245
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249745.md`
-- `ai/memory/meetings/2026-12-19-company-meeting.md`
-- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-25/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-26/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-29/devops/site-reliability-agent.md`
-- `ai/work/2026-12-30/executive/cto-agent.md`
-- `ai/work/2026-12-31/hr/onboarding-agent.md`
-- `handbook/departments/hr/examples/interview-debrief-example.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `runtime/tests/test_selector.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-023-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-119-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-134-S1.md`
+- `ai/memory/meetings/README.md`
+- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-24/dev/README.md`
+- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-29/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-30/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-31/marketing/seo-agent.md`
+- `handbook/departments/investor-relations/automation.md`
+- `handbook/templates/department-template/principles.md`
+- `scripts/self_improve_cycle.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-013-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-048-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-004-S1.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

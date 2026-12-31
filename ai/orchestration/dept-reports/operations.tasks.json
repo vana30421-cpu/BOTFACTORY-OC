@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T15:05+03:00",
+ "at": "2026-12-31T15:47+03:00",
  "department": "operations",
  "ok": true,
  "roles": 9,
  "roles_ok": 9,
- "found": 1,
+ "found": 3,
  "files_changed": 9,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "operations/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/operations/README.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "operations/ad-window-watchdog-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/operations/ad-window-watchdog-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "operations/telegram-tasks-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/operations/telegram-tasks-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "operations/vendor-management-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/operations/vendor-management-agent.md"
   }
  ]

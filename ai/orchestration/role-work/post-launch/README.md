@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 319
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 22820
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/decision-office.md`
-- `ai/rules/corporate-documentation-system.md`
-- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/design/README.md`
-- `ai/work/2026-12-28/executive/coo-agent.md`
-- `ai/work/2026-12-29/operations/process-optimization-agent.md`
-- `ai/work/2026-12-30/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-31/strategy/business-model-pricing-agent.md`
-- `handbook/departments/operations/decision-frameworks.md`
-- `plans/full-bot-audit.md`
-- `starter-kits/iot/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-075-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-050-S1.md`
-- `tools/legal-links.cjs`
+- `ai/rules/d1-kesh-polnyh-skanov.md`
+- `ai/work/2026-12-23/design/README.md`
+- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-29/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
+- `handbook/departments/ai-engineering/README.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/gw-out/498.md`
+- `state/orchestrator/queue.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-078-S1.md`
 
 ## Замечания
-- нет
+- state/orchestrator/queue.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: post-launch/README

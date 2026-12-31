@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/security/compliance-privacy-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 168
+- Проверено строк: 205
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/cost-watch-agent.md`
-- `ai/rules/speed-50.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-26/customer-success/support-agent.md`
-- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-28/post-launch/README.md`
-- `ai/work/2026-12-29/sales/prospecting-agent.md`
-- `ai/work/2026-12-31/ai-engineering/eval-runner.md`
-- `handbook/departments/customer-success/roles.md`
-- `handbook/departments/post-launch/principles.md`
-- `plans/gw-out/559.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-021-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-133-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-105-S1.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-27/executive/legal-links.md`
+- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249823.md`
+- `handbook/departments/data/organization.md`
+- `handbook/departments/post-launch/templates/README.md`
+- `plans/gw-out/580.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-039-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-019-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-134-S1.md`
 
 ## Замечания
 - нет

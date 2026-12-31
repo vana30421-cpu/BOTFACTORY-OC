@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249725.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 184
-- Найдено замечаний: 1
+- Проверено строк: 303
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer.md`
-- `ai/memory/alerts/2026-12-30-1141.md`
-- `ai/work/2026-12-22/executive/cro-agent.md`
-- `ai/work/2026-12-23/security/security-architect-agent.md`
-- `ai/work/2026-12-25/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-26/operations/README.md`
-- `ai/work/2026-12-27/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder.md`
-- `ai/work/2026-12-30/data/data-scientist-agent.md`
-- `ai/work/2026-12-31/devops/release-gate-agent.md`
-- `handbook/departments/engineering/performance-standards.md`
-- `handbook/departments/security/mission.md`
-- `plans/queue-1920.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-063-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-111-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-054-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-066-S1.md`
+- `ai/agents/ai-engineering/rag-builder-w249734.md`
+- `ai/memory/alerts/2026-12-31-0131.md`
+- `ai/work/2026-12-22/executive/legal-links.md`
+- `ai/work/2026-12-23/strategy/fundraising-agent.md`
+- `ai/work/2026-12-25/engineering/backend-engineer.md`
+- `ai/work/2026-12-26/ops/cost-watch-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249795.md`
+- `ai/work/2026-12-30/devops/button-smoke-agent.md`
+- `ai/work/2026-12-31/engineering/database-engineer.md`
+- `handbook/departments/finance/automation.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-017-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-138-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-082-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-098-S1.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage-w249725

@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
 - Проверено файлов: 17
-- Проверено строк: 288
-- Найдено замечаний: 0
+- Проверено строк: 295
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/PROMPT.md`
-- `ai/orchestration/README.md`
-- `ai/work/2026-12-22/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-28/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-29/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-30/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-31/post-launch/README.md`
-- `handbook/departments/investor-relations/review-process.md`
-- `handbook/templates/department-template/workflows.md`
-- `starter-kits/ai-startup/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-018-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-051-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-004-S2.md`
-- `tasks/active/AUTO-product.md`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-28/devops/button-smoke-agent.md`
+- `ai/work/2026-12-29/executive/legal-links.md`
+- `ai/work/2026-12-30/operations/process-optimization-agent.md`
+- `ai/work/2026-12-31/product/daily-metrics-reporter-agent.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/workflows/sdlc.md`
+- `starter-kits/edtech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-042-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-023-S1.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/release-gate

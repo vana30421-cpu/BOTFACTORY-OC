@@ -2,32 +2,32 @@
 
 - Файл роли: `ai/agents/post-launch/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 180
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 407
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cycle-metric.md`
-- `ai/rules/company-goals.md`
-- `ai/work/2026-12-23/data/README.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/executive/cmo-agent.md`
-- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-30/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/strategy/README.md`
-- `handbook/departments/operations/dashboards.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
-- `starter-kits/iot/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-074-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-049-S1.md`
-- `tools/leak-scan.cjs`
+- `ai/rules/creator-24-7-verification.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `ai/work/2026-12-28/finance/accounting-agent.md`
+- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-30/sales/prospecting-agent.md`
+- `handbook/departments/README.md`
+- `handbook/departments/post-launch/agents.md`
+- `plans/gw-out/497.md`
+- `state/orchestrator/history.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-098-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-077-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/497.md: строка 5: хвостовые пробелы
+- state/orchestrator/history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: post-launch/PROMPT

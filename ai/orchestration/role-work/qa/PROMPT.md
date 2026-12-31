@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 16
-- Проверено строк: 360
+- Проверено строк: 255
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/recruiting-agent.md`
-- `ai/rules/management-reporting-system.md`
-- `ai/work/2026-12-23/devops/release-gate-agent.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-28/hr/onboarding-agent.md`
-- `ai/work/2026-12-29/product/earnings-report-worker.md`
-- `ai/work/2026-12-30/strategy/fundraising-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `plans/gw-out/505.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-076-S1.md`
+- `ai/rules/ne-dublirovat-zadaniya.md`
+- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-24/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-27/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-28/marketing/README.md`
+- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/550.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-128-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-104-S1.md`
 
 ## Замечания
 - нет

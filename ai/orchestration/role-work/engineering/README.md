@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/engineering/README.md`
 - Строк в роли: 49
 - Проверено файлов: 17
-- Проверено строк: 297
+- Проверено строк: 1420
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/support-agent.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-26/sales/deal-desk-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester.md`
-- `ai/work/2026-12-29/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-30/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-31/growth/retention-analyst-agent.md`
-- `handbook/departments/hardware/vision.md`
-- `handbook/guides/okrs.md`
-- `runtime/tests/test_improvement_journal.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-050-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-017-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-125-S1.md`
+- `ai/memory/growth/speed-log-2026-12-19.md`
+- `ai/work/2026-12-22/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-24/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-25/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-28/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-29/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-30/finance/accounting-agent.md`
+- `ai/work/2026-12-31/legal/compliance-agent.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/templates/department-template/checklists/README.md`
+- `scripts/dept_runner.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-040-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md`
+- `tasks/active/AUTO-hr.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: engineering/README

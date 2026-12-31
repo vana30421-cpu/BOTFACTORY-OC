@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/post-launch/infrastructure-health-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 260
-- Найдено замечаний: 0
+- Проверено файлов: 16
+- Проверено строк: 252
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/financial-planning-agent.md`
-- `ai/rules/deploy-posle-chata.md`
-- `ai/work/2026-12-23/design/interaction-designer-agent.md`
-- `ai/work/2026-12-24/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-27/design/ui-designer-agent.md`
-- `ai/work/2026-12-28/executive/security-text-guard.md`
-- `ai/work/2026-12-29/post-launch/README.md`
-- `ai/work/2026-12-30/research/competitor-analysis-agent.md`
-- `handbook/README.md`
-- `handbook/departments/operations/review-process.md`
-- `plans/gw-out/107.md`
-- `starter-kits/research-lab/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-083-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-058-S1.md`
-- `tools/preflight-all.sh`
+- `ai/rules/ego-browser.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-29/product/README.md`
+- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
+- `handbook/departments/ai-engineering/evaluation-and-testing.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/gw-out/508.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-086-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/508.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: post-launch/infrastructure-health-agent

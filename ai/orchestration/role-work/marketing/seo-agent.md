@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 310
+- Проверено строк: 236
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-29/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-30/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-31/research/market-research-agent.md`
-- `handbook/departments/marketing/psychology.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `starter-kits/fintech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-059-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-034-S1.md`
-- `tools/db-backup.cjs`
+- `ai/rules/backup-rotation.md`
+- `ai/work/2026-12-23/customer-success/nps-runner.md`
+- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `ai/work/2026-12-27/data/README.md`
+- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-30/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-31/strategy/business-strategy-agent.md`
+- `handbook/departments/operations/mission.md`
+- `plans/gw-out/104.md`
+- `starter-kits/research-lab/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-063-S1.md`
+- `tools/subs-report.cjs`
 
 ## Замечания
 - нет

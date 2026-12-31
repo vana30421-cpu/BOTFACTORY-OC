@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
 - Проверено файлов: 17
-- Проверено строк: 240
+- Проверено строк: 209
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/company-requisites-agent.md`
-- `ai/orchestration/security-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-24/executive/cpo-agent.md`
-- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester.md`
-- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-29/growth/earnings-tasks-hunter.md`
-- `ai/work/2026-12-30/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-31/qa/callback-live-checker-agent.md`
-- `handbook/departments/legal/tools.md`
-- `plans/creator-improvements.md`
-- `starter-kits/edtech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-044-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-022-S1.md`
-- `tools/block-report.cjs`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-24/executive/release-gate.md`
+- `ai/work/2026-12-25/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-27/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-30/product/earnings-report-worker.md`
+- `ai/work/2026-12-31/research/opportunity-ranking-agent.md`
+- `handbook/departments/marketing/roles.md`
+- `plans/from-buffy/queue-1130.md`
+- `starter-kits/healthtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-048-S1.md`
+- `tools/legal-links.cjs`
 
 ## Замечания
 - нет

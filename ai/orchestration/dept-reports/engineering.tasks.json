@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T15:05+03:00",
+ "at": "2026-12-31T15:47+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 18,
  "roles_ok": 18,
- "found": 7,
+ "found": 5,
  "files_changed": 18,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "engineering/backend-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/backend-engineer.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "engineering/casino-text-guard-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/casino-text-guard-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "engineering/cloud-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/cloud-engineer.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "engineering/company-requisites-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/company-requisites-agent.md"
   },
   {
@@ -140,7 +140,7 @@
    "owner": "engineering/software-architect",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/software-architect.md"
   },
   {
@@ -148,7 +148,7 @@
    "owner": "engineering/webhook-integrations-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/webhook-integrations-agent.md"
   }
  ]

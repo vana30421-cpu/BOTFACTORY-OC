@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249822.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 265
+- Проверено строк: 283
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/dept-parallel-cycle.yml`
-- `ai/agents/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-27/hr/performance-growth-agent.md`
-- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249722.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/gw-out/591.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-048-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-026-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-005-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-137-S1.md`
+- `.github/workflows/docs-check.yml`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-23/hr/recruiting-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-27/marketing/README.md`
+- `ai/work/2026-12-28/sales/account-executive-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/product/user-personas.md`
+- `plans/gw-out/621.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-002-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-032-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-017-S1.md`
 
 ## Замечания
 - нет

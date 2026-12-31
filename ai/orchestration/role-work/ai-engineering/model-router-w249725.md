@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 241
-- Найдено замечаний: 1
+- Проверено строк: 274
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/runtime-tests.yml`
-- `ai/agents/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-23/legal/compliance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-27/marketing/README.md`
-- `ai/work/2026-12-28/research/problem-discovery-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249780.md`
-- `ai/work/2026-12-31/customer-success/faq-builder.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/product/requirements.md`
-- `plans/gw-out/608.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-059-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-038-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
-- `state/orchestrator/results/2026-12-31T145114/A-145114-005-S1.md`
+- `.github/workflows/security-audit.yml`
+- `ai/agents/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-22/customer-success/support-agent.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249803.md`
+- `handbook/departments/devops/decision-frameworks.md`
+- `handbook/departments/research/ideation.md`
+- `plans/gw-out/639.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-014-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-063-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-009-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-023-S1.md`
 
 ## Замечания
-- plans/gw-out/608.md: строка 17: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249725

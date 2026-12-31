@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 228
+- Проверено строк: 455
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/rich-ui-auditor-agent.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-28/data/README.md`
-- `ai/work/2026-12-29/engineering/refactoring-agent.md`
-- `ai/work/2026-12-30/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-31/operations/process-optimization-agent.md`
-- `handbook/departments/investor-relations/decision-frameworks.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `scripts/security_gate_scan.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-043-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-140-S1.md`
-- `tasks/active/AUTO-hardware.md`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-24/engineering/api-architect.md`
+- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-29/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-30/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-31/post-launch/infrastructure-health-agent.md`
+- `handbook/departments/legal/automation.md`
+- `handbook/templates/documents/qbr.md`
+- `starter-kits/developer-tools/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-034-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-069-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-018-S1.md`
+- `tools/actions_live_close.py`
 
 ## Замечания
 - нет

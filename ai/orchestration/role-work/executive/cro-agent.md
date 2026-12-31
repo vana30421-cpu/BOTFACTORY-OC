@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/executive/cro-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 190
+- Проверено строк: 330
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/widget-watermark-qa-agent.md`
-- `ai/memory/self-improvement/README.md`
-- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-25/post-launch/README.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-28/data/data-governance-agent.md`
-- `ai/work/2026-12-29/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-30/hr/onboarding-agent.md`
-- `ai/work/2026-12-31/operations/telegram-tasks-agent.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/templates/department-template/sops.md`
-- `scripts/velocity_check.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-013-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-046-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-002-S1.md`
-- `tasks/active/AUTO-legal.md`
+- `ai/memory/session-memory.md`
+- `ai/work/2026-12-22/research/market-research-agent.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-29/executive/cpo-agent.md`
+- `ai/work/2026-12-30/marketing/seo-agent.md`
+- `ai/work/2026-12-31/post-launch/regression-agent.md`
+- `handbook/departments/legal/decision-frameworks.md`
+- `handbook/templates/documents/rfc.md`
+- `starter-kits/drone/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-037-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-072-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-019-S2.md`
+- `tools/ai_model_worker.py`
 
 ## Замечания
 - нет

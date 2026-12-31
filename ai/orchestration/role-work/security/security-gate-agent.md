@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/security/security-gate-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 16
-- Проверено строк: 208
+- Проверено строк: 202
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `ai/rules/speed-self-acceleration-log.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage.md`
-- `ai/work/2026-12-27/executive/cmo-agent.md`
-- `ai/work/2026-12-28/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249725.md`
-- `handbook/departments/customer-success/templates/README.md`
-- `handbook/departments/post-launch/release-management.md`
-- `plans/gw-out/562.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-136-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-108-S1.md`
+- `ai/rules/speed-x2-and-understanding.md`
+- `ai/work/2026-12-23/executive/cmo-agent.md`
+- `ai/work/2026-12-24/research/market-research-agent.md`
+- `ai/work/2026-12-26/data/data-scientist-agent.md`
+- `ai/work/2026-12-27/executive/stub-hunter.md`
+- `ai/work/2026-12-28/product/customer-journey-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder-w249741.md`
+- `handbook/departments/data/quality-gates.md`
+- `handbook/departments/post-launch/vision.md`
+- `plans/gw-out/583.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-022-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-003-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-137-S1.md`
 
 ## Замечания
 - нет

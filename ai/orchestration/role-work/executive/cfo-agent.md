@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/executive/cfo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 334
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/PROMPT.md`
-- `ai/memory/metrics/2026-12-31.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
-- `ai/work/2026-12-30/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-31/marketing/brand-communications-agent.md`
-- `handbook/departments/hr/tools.md`
-- `handbook/templates/department-template/dashboards.md`
-- `scripts/dept_real_work.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-002-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-035-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-132-S1.md`
-- `tasks/active/AUTO-design.md`
+- `ai/memory/project-context-cache.md`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/devops/speed-agent.md`
+- `ai/work/2026-12-25/ops/README.md`
+- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-28/data/data-scientist-agent.md`
+- `ai/work/2026-12-29/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-30/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-31/post-launch/README.md`
+- `handbook/departments/investor-relations/sops.md`
+- `handbook/templates/documents/dpa.md`
+- `starter-kits/climate-tech/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-061-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-013-S1.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - нет

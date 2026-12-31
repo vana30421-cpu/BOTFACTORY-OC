@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T15:05+03:00",
+ "at": "2026-12-31T15:47+03:00",
  "department": "product",
  "ok": true,
  "roles": 12,
  "roles_ok": 12,
- "found": 5,
+ "found": 2,
  "files_changed": 12,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "product/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/PROMPT.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "product/metrics-keeper-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/metrics-keeper-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "product/mvp-planning-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/product/mvp-planning-agent.md"
   },
   {

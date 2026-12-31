@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249822.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 251
-- Найдено замечаний: 0
+- Проверено строк: 233
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/casino-smoke-15min.yml`
 - `ai/agents/product/mvp-planning-agent.md`
-- `ai/rules/workforce-activity-control.md`
-- `ai/work/2026-12-23/growth/README.md`
-- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-28/qa/README.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249813.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249818.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/product/analytics.md`
-- `plans/gw-out/585.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-020-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-131-S1.md`
+- `ai/work/2026-12-22/README.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-28/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-31/customer-success/faq-builder-w249768.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/product/review-process.md`
+- `plans/gw-out/612.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-064-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-045-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-025-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-012-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/612.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249822

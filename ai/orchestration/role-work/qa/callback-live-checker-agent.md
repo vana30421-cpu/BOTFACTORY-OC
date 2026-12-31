@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 16
-- Проверено строк: 201
-- Найдено замечаний: 1
+- Проверено строк: 174
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/README.md`
-- `ai/rules/ne-dublirovat-zadaniya.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-28/hr/recruiting-agent.md`
-- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-31/ai-engineering/README.md`
-- `handbook/departments/ai-engineering/organization.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/gw-out/508.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-103-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-078-S1.md`
+- `ai/rules/night-shift.md`
+- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-24/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `ai/work/2026-12-28/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-29/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `plans/gw-out/552.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-130-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-005-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-106-S1.md`
 
 ## Замечания
-- plans/gw-out/508.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: qa/callback-live-checker-agent

@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 291
-- Найдено замечаний: 1
+- Проверено строк: 208
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/README.md`
-- `ai/memory/metrics/2026-12-25.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-25/marketing/README.md`
-- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-29/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-30/finance/README.md`
-- `ai/work/2026-12-31/legal/README.md`
-- `handbook/departments/hr/quality-gates.md`
-- `handbook/standards/README.md`
-- `scripts/check-conventions.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-065-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-029-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-126-S1.md`
-- `state/self-evolve/brief.md`
+- `ai/memory/metrics/2026-12-27.md`
+- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-24/devops/data-restore-agent.md`
+- `ai/work/2026-12-25/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249776.md`
+- `ai/work/2026-12-29/engineering/refactoring-agent.md`
+- `ai/work/2026-12-30/hr/culture-agent.md`
+- `ai/work/2026-12-31/operations/self-improvement-agent.md`
+- `handbook/departments/investor-relations/organization.md`
+- `handbook/templates/department-template/tools.md`
+- `starter-kits/ai-startup/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-055-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-008-S1.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: engineering/software-architect

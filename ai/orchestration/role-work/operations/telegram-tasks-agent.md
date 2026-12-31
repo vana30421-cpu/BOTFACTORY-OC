@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 17
-- Проверено строк: 261
-- Найдено замечаний: 0
+- Проверено строк: 338
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-security-officer-agent.md`
-- `ai/rules/chek-list-pered-otvetom.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/strategy/README.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-28/executive/chief-designer-agent.md`
-- `ai/work/2026-12-29/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-30/qa/README.md`
-- `ai/work/2026-12-31/security/README.md`
-- `handbook/departments/marketing/vision.md`
-- `plans/from-buffy/speed-brief.md`
-- `starter-kits/healthtech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-067-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-043-S1.md`
-- `tools/free_llm.py`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/executive/decision-office.md`
+- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-30/research/market-research-agent.md`
+- `handbook/company/README.md`
+- `handbook/departments/operations/standards.md`
+- `plans/gw-out/37.md`
+- `starter-kits/robotics/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-092-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-006-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-071-S1.md`
+- `tools/workforce_activity_watch.py`
 
 ## Замечания
-- нет
+- plans/gw-out/37.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: operations/telegram-tasks-agent

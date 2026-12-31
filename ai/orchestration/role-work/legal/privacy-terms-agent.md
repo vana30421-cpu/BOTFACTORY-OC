@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/legal/privacy-terms-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 173
+- Проверено строк: 210
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/rules/ai-hiring-every-cycle.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-24/finance/README.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-28/engineering/frontend-engineer.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/post-launch/regression-agent.md`
-- `ai/work/2026-12-31/qa/selfcheck-watcher-agent.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `plans/from-buffy/creator-new-base.md`
-- `starter-kits/enterprise-b2b/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-053-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-028-S1.md`
-- `tools/check-url-style.cjs`
+- `ai/rules/anti-tupizm.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-28/executive/cfo-agent.md`
+- `ai/work/2026-12-29/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-31/security/penetration-testing-agent.md`
+- `handbook/departments/operations/automation.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `starter-kits/marketplace/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-078-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-057-S1.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
 - нет

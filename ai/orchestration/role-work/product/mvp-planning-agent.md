@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/product/mvp-planning-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 22800
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 188
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/rules/kanban-v-realnom-vremeni.md`
-- `ai/work/2026-12-23/devops/data-restore-agent.md`
-- `ai/work/2026-12-24/ops/cost-watch-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-27/devops/release-gate-agent.md`
-- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-29/product/README.md`
-- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `plans/gw-out/501.md`
-- `state/orchestrator/queue.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-097-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-008-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-072-S1.md`
-- `tools/widget-wm-check.cjs`
+- `ai/rules/kanopy-vedu-ya.md`
+- `ai/work/2026-12-23/devops/release-gate-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/customer-success/README.md`
+- `ai/work/2026-12-27/engineering/api-architect.md`
+- `ai/work/2026-12-28/legal/compliance-agent.md`
+- `ai/work/2026-12-29/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/post-launch/organization.md`
+- `plans/gw-out/546.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-123-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-002-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-100-S1.md`
 
 ## Замечания
-- state/orchestrator/queue.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: product/mvp-planning-agent

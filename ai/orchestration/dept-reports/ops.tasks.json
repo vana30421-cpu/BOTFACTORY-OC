@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T15:05+03:00",
+ "at": "2026-12-31T15:47+03:00",
  "department": "ops",
  "ok": true,
  "roles": 4,
  "roles_ok": 4,
- "found": 4,
+ "found": 0,
  "files_changed": 4,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "ops/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ops/PROMPT.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "ops/cost-watch-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ops/cost-watch-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "ops/growth-analyst-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ops/growth-analyst-agent.md"
   }
  ]

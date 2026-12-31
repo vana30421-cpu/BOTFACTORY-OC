@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/product/customer-journey-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 358
+- Проверено файлов: 16
+- Проверено строк: 215
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/README.md`
-- `ai/rules/freeze-manage-my-bots.md`
-- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-24/operations/process-optimization-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router.md`
-- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-28/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/post-launch/README.md`
-- `plans/gw-out/494.md`
-- `starter-kits/saas/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-066-S1.md`
-- `tools/task_generator.py`
+- `ai/rules/github-actions-command.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/ops/cost-watch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-28/hr/recruiting-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249757.md`
+- `handbook/departments/ai-engineering/quality-gates.md`
+- `handbook/departments/post-launch/maintenance.md`
+- `plans/gw-out/540.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-116-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-021-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-094-S1.md`
 
 ## Замечания
-- tools/task_generator.py: строка 5: пометка-заглушка todo
+- plans/gw-out/540.md: строка 15: хвостовые пробелы
 
 ## Задача роли
 - Владелец: product/customer-journey-agent

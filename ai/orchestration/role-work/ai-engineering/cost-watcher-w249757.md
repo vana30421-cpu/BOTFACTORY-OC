@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249757.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 260
+- Проверено строк: 256
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/feature_request.md`
 - `ai/agents/post-launch/technical-debt-agent.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/data/organization.md`
-- `handbook/departments/post-launch/technical-debt/review-process.md`
-- `plans/gw-out/576.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-034-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-009-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-122-S1.md`
+- `ai/rules/tupik-v-chate-3-minuty.md`
+- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249792.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249722.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `plans/gw-out/599.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-055-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-036-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-006-S1.md`
 
 ## Замечания
 - нет

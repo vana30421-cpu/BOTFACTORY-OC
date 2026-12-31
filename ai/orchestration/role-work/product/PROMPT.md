@@ -2,32 +2,31 @@
 
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 245
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 232
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/finish-tasks-yourself.md`
-- `ai/work/2026-12-23/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-24/operations/batch-composer-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-27/devops/README.md`
-- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-29/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-30/sales/deal-desk-agent.md`
-- `handbook/company/vision.md`
-- `handbook/departments/operations/vision.md`
-- `plans/gw-out/38.md`
-- `starter-kits/robotics/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-064-S1.md`
-- `tools/subs-due.cjs`
+- `ai/rules/freeze-manage-my-bots.md`
+- `ai/work/2026-12-23/devops/README.md`
+- `ai/work/2026-12-24/operations/vendor-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-27/devops/speed-agent.md`
+- `ai/work/2026-12-28/hr/onboarding-agent.md`
+- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `plans/gw-out/536.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-008-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-092-S1.md`
 
 ## Замечания
-- plans/gw-out/38.md: строка 9: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: product/PROMPT
