@@ -1,210 +1,129 @@
 {
- "date": "2026-12-30T21:50",
- "seconds": 70.1,
- "tasks": 32,
- "errors": 10,
+ "date": "2026-12-31T15:38",
+ "seconds": 53.5,
+ "tasks": 24,
+ "errors": 0,
  "done": [
   {
-   "id": 608,
-   "gw": "pollinations",
-   "sec": 6.3
+   "id": 38,
+   "gw": "apisfreellm",
+   "sec": 10.7
   },
   {
-   "id": 615,
-   "gw": "kilo",
+   "id": 35,
+   "gw": "apisfreellm",
    "sec": 11.0
   },
   {
-   "id": 605,
-   "gw": "apisfreellm",
-   "sec": 11.2
-  },
-  {
-   "id": 585,
-   "gw": "apisfreellm",
-   "sec": 13.3
-  },
-  {
-   "id": 555,
+   "id": 84,
    "gw": "kilo",
-   "sec": 13.7
+   "sec": 12.4
   },
   {
-   "id": 550,
+   "id": 82,
+   "gw": "kilo",
+   "sec": 14.0
+  },
+  {
+   "id": 40,
+   "gw": "kilo",
+   "sec": 14.5
+  },
+  {
+   "id": 37,
    "gw": "kilo",
    "sec": 15.4
   },
   {
-   "id": 623,
+   "id": 103,
    "gw": "apisfreellm",
-   "sec": 17.1
+   "sec": 18.2
   },
   {
-   "id": 632,
+   "id": 101,
    "gw": "apisfreellm",
-   "sec": 19.0
+   "sec": 18.4
   },
   {
-   "id": 616,
+   "id": 684,
+   "gw": "apisfreellm",
+   "sec": 24.6
+  },
+  {
+   "id": 105,
+   "gw": "apisfreellm",
+   "sec": 26.0
+  },
+  {
+   "id": 104,
    "gw": "kilo",
-   "sec": 19.9
+   "sec": 26.1
   },
   {
-   "id": 630,
-   "gw": "pollinations",
-   "sec": 22.3
-  },
-  {
-   "id": 633,
+   "id": 107,
    "gw": "kilo",
-   "sec": 26.2
+   "sec": 28.0
   },
   {
-   "id": 639,
-   "gw": "apisfreellm",
-   "sec": 30.9
-  },
-  {
-   "id": 638,
-   "gw": "apisfreellm",
-   "sec": 31.3
-  },
-  {
-   "id": 640,
+   "id": 106,
    "gw": "kilo",
-   "sec": 33.5
+   "sec": 29.8
   },
   {
-   "id": 647,
+   "id": 685,
    "gw": "kilo",
-   "sec": 38.2
+   "sec": 34.0
   },
   {
-   "id": 651,
+   "id": 686,
    "gw": "apisfreellm",
-   "sec": 39.3
+   "sec": 34.3
   },
   {
-   "id": 654,
+   "id": 687,
    "gw": "apisfreellm",
-   "sec": 39.4
+   "sec": 34.5
   },
   {
-   "id": 659,
+   "id": 689,
    "gw": "kilo",
-   "sec": 42.4
+   "sec": 37.3
   },
   {
-   "id": 661,
+   "id": 690,
    "gw": "kilo",
-   "sec": 43.4
+   "sec": 42.6
   },
   {
-   "id": 660,
+   "id": 693,
+   "gw": "apisfreellm",
+   "sec": 46.6
+  },
+  {
+   "id": 694,
+   "gw": "apisfreellm",
+   "sec": 47.2
+  },
+  {
+   "id": 695,
    "gw": "kilo",
-   "sec": 45.3
+   "sec": 48.8
   },
   {
-   "id": 664,
-   "gw": "apisfreellm",
-   "sec": 47.8
-  },
-  {
-   "id": 665,
-   "gw": "apisfreellm",
-   "sec": 48.0
-  },
-  {
-   "id": 670,
-   "gw": "apisfreellm",
-   "sec": 54.7
-  },
-  {
-   "id": 672,
-   "gw": "apisfreellm",
-   "sec": 56.3
-  },
-  {
-   "id": 668,
+   "id": 696,
    "gw": "kilo",
-   "sec": 56.6
+   "sec": 49.2
   },
   {
-   "id": 674,
+   "id": 701,
    "gw": "kilo",
-   "sec": 58.9
+   "sec": 49.9
   },
   {
-   "id": 675,
+   "id": 704,
    "gw": "apisfreellm",
-   "sec": 61.4
-  },
-  {
-   "id": 679,
-   "gw": "apisfreellm",
-   "sec": 63.5
-  },
-  {
-   "id": 677,
-   "gw": "kilo",
-   "sec": 66.2
-  },
-  {
-   "id": 682,
-   "gw": "apisfreellm",
-   "sec": 69.0
-  },
-  {
-   "id": 681,
-   "gw": "kilo",
-   "sec": 69.4
-  },
-  {
-   "id": 683,
-   "gw": "apisfreellm",
-   "sec": 70.1
+   "sec": 53.5
   }
  ],
- "fails": [
-  {
-   "id": 634,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 641,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 642,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 645,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 649,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 662,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 669,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 671,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 673,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  },
-  {
-   "id": 676,
-   "err": "RuntimeError: все шлюзы недоступны: apisfreellm: HTTP Error 429: Too Many Requests | kilo: HTTP Error 404: Not Found | g"
-  }
- ]
+ "fails": []
 }
