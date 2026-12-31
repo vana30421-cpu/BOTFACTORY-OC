@@ -1,0 +1,673 @@
+#!/usr/bin/env python3
+"""Автономный цикл BOTFACTORY-OC «Правление» (executive board) по модели nicepkg/auto-company.
+
+Один круг работы:
+1. Читает ai/memory/consensus.md (память-эстафета), ai/memory/store.json и ai/board/PROMPT.md.
+2. Берёт 1–3 задачи из kanopy «Сделать» по сроку и приоритету (kanopy_cli.py export,
+   при недоступности — локальный kanopy-export.json).
+3. Назначает роли Правления (ai/board/agents) и департамент-исполнителя под задачу.
+4. Выполняет через бесплатные шлюзы tools/free_llm.py (без ключей и без платных API).
+   Круг 1 — брейншторм, круг 2 — GO/NO-GO, круг 3+ — только реальный результат (файл).
+5. Обновляет consensus.md, пишет результат в plans/auto-company/, строку в
+   plans/auto-company-cycle.log и состояние в plans/auto-company-cycle-state.json.
+6. С флагом --commit коммитит изменения (push делает workflow).
+
+Защиты:
+- Next Action совпал два раза подряд -> смена направления (берём другую задачу).
+- 5 ошибок подряд -> стоп, причина пишется в consensus.md.
+- Лимит времени шага (AC_STEP_TIMEOUT, по умолчанию 150 с).
+- При сбое причина пишется в consensus.md и лог, молчаливых падений нет.
+
+Запуск:
+  python3 tools/auto_company_cycle.py --dry-run          # без сети и без записи? нет: пишет consensus и лог
+  python3 tools/auto_company_cycle.py --dry-run --commit # плюс коммит
+  python3 tools/auto_company_cycle.py                    # боевой прогон через бесплатные шлюзы
+"""
+import argparse
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import time
+from datetime import datetime, timedelta, timezone
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TOOLS = os.path.join(ROOT, "tools")
+CONSENSUS = os.path.join(ROOT, "ai", "memory", "consensus.md")
+STORE = os.path.join(ROOT, "ai", "memory", "store.json")
+PROMPT_FILE = os.path.join(ROOT, "ai", "board", "PROMPT.md")
+AGENTS_DIR = os.path.join(ROOT, "ai", "board", "agents")
+OUT_DIR = os.path.join(ROOT, "plans", "auto-company")
+LOG_FILE = os.path.join(ROOT, "plans", "auto-company-cycle.log")
+STATE_FILE = os.path.join(ROOT, "plans", "auto-company-cycle-state.json")
+EXPORT_CACHE = os.path.join(ROOT, "kanopy-export.json")
+KANOPY_CLI = os.path.join(TOOLS, "kanopy_cli.py")
+MSK = timezone(timedelta(hours=3))
+
+STEP_TIMEOUT = int(os.environ.get("AC_STEP_TIMEOUT", "150"))
+MAX_ERRORS = int(os.environ.get("AC_MAX_ERRORS", "5"))
+DEFAULT_TASKS = int(os.environ.get("AC_TASKS", "3"))
+
+# 14 ролей Правления: слаг -> (роль, эксперт)
+BOARD_ROLES = {
+    "ceo-bezos": ("CEO", "Джефф Безос"),
+    "cto-vogels": ("CTO", "Вернер Фогельс"),
+    "critic-munger": ("Обратное мышление", "Чарли Мангер"),
+    "product-norman": ("Продуктовый дизайн", "Дон Норман"),
+    "ui-duarte": ("UI-дизайн", "Матиас Дуарте"),
+    "interaction-cooper": ("Взаимодействие", "Алан Купер"),
+    "fullstack-dhh": ("Фулстек", "DHH"),
+    "qa-bach": ("QA", "Джеймс Бах"),
+    "devops-hightower": ("DevOps/SRE", "Келси Хайтауэр"),
+    "marketing-godin": ("Маркетинг", "Сет Годин"),
+    "operations-pg": ("Операции", "Пол Грэм"),
+    "sales-ross": ("Продажи", "Аарон Росс"),
+    "cfo-campbell": ("CFO", "Патрик Кэмпбелл"),
+    "research-thompson": ("Исследования", "Бен Томпсон"),
+}
+
+ROLE_KEYWORDS = {
+    "ceo-bezos": r"стратег|бизнес|приоритет|идея|запуск|выручк|рост|ценност|таргет|цель",
+    "cto-vogels": r"архитектур|api|надёжн|надежн|масштаб|техдолг|инфраструктур|производительн|безопасн",
+    "critic-munger": r"риск|pre-?mortem|критик|аудит|баг|ошибк|проверк|сбой|утечк",
+    "product-norman": r"экран|пользовател|удобн|ux|онбординг|меню|кнопк|опыт|кабинет",
+    "ui-duarte": r"\bui\b|дизайн|стил|цвет|шрифт|типограф|вёрстк|верстк|макет|анимац",
+    "interaction-cooper": r"сценари|навигац|переход|поток|персон|взаимодейств|кнопк",
+    "fullstack-dhh": r"код|функц|исправ|рефактор|реализ|\bapi\b|javascript|python|worker|воркер|монолит",
+    "qa-bach": r"тест|qa|регресс|смоук|smoke|качество|проверк",
+    "devops-hightower": r"деплой|\bci\b|\bcd\b|github|actions|мониторинг|алерт|webhook|cloudflare|\bd1\b|инфраструктур",
+    "marketing-godin": r"маркетинг|контент|seo|бренд|позиционир|продвижен|реклам|канал",
+    "operations-pg": r"удержан|активн|сообществ|операц|процесс|задач|план",
+    "sales-ross": r"продаж|лид|конверси|воронк|клиент|партнёр|партнер",
+    "cfo-campbell": r"цена|тариф|оплат|доход|финанс|юнит|затрат|баланс|прибыл|подписк|монетиз",
+    "research-thompson": r"исследован|рынок|конкурент|тренд|аналитик|спрос|новый продукт",
+}
+
+DEPT_KEYWORDS = {
+    "engineering": r"код|баг|исправ|воркер|worker|api|рефактор",
+    "qa": r"тест|qa|регресс|смоук|smoke|проверк",
+    "design": r"\bui\b|дизайн|экран|кнопк|вёрстк|верстк|макет",
+    "product": r"продукт|функц|меню|кабинет|сценари|онбординг",
+    "devops": r"деплой|actions|мониторинг|webhook|cloudflare|d1|инфраструктур",
+    "marketing": r"маркетинг|seo|реклам|контент|бренд|продвижен",
+    "finance": r"цена|тариф|оплат|доход|финанс|баланс|подписк|юнит",
+    "sales": r"продаж|лид|воронк|конверси|партнёр",
+    "research": r"исследован|конкурент|рынок|тренд|аналитик",
+    "security": r"безопасн|утечк|секрет|доступ",
+    "customer-success": r"клиент|поддержк|жалоб|отзыв",
+    "operations": r"операц|процесс|задач|план",
+}
+
+MODE_ROLES = {
+    "brainstorm": ["ceo-bezos", "research-thompson", "critic-munger", "product-norman"],
+    "go-no-go": ["critic-munger", "research-thompson", "cfo-campbell", "ceo-bezos"],
+    "execution": ["fullstack-dhh", "qa-bach", "devops-hightower"],
+}
+
+MODE_LABEL = {
+    "brainstorm": "брейншторм",
+    "go-no-go": "GO/NO-GO",
+    "execution": "реальный результат",
+}
+
+
+def now_msk():
+    return datetime.now(MSK)
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def read_text(path, default=""):
+    try:
+        with open(path, encoding="utf-8", errors="replace") as fh:
+            return fh.read()
+    except OSError:
+        return default
+
+
+def write_text(path, text):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(text)
+
+
+def parse_section(md, name):
+    """Вернуть содержимое раздела '## <name>' до следующего '## '."""
+    rx = re.compile(r"^##\s+" + re.escape(name) + r"\s*$", re.M)
+    m = rx.search(md)
+    if not m:
+        return ""
+    rest = md[m.end():]
+    nxt = re.search(r"^##\s+", rest, re.M)
+    return (rest[: nxt.start()] if nxt else rest).strip()
+
+
+def list_items(section_text):
+    items = []
+    for line in section_text.splitlines():
+        line = line.strip()
+        if line.startswith("- "):
+            item = line[2:].strip()
+            if item and item not in ("нет", "-"):
+                items.append(item)
+    return items
+
+
+def parse_cycle(md, state):
+    sec = parse_section(md, "Cycle").strip()
+    m = re.search(r"\d+", sec)
+    if m:
+        return int(m.group(0))
+    return int(state.get("cycle", 0) or 0)
+
+
+def load_state():
+    try:
+        with open(STATE_FILE, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def save_state(state):
+    write_text(STATE_FILE, json.dumps(state, ensure_ascii=False, indent=1) + "\n")
+
+
+def load_store_facts():
+    try:
+        with open(STORE, encoding="utf-8") as fh:
+            data = json.load(fh)
+        facts = data.get("facts", []) if isinstance(data, dict) else []
+        out = []
+        for f in facts:
+            if isinstance(f, dict) and f.get("text"):
+                out.append({"text": str(f["text"]), "created": str(f.get("created", ""))})
+            elif isinstance(f, str):
+                out.append({"text": f, "created": ""})
+        return out
+    except (OSError, ValueError):
+        return []
+
+
+def pick_facts(facts, query, limit=3):
+    tokens = [t for t in re.findall(r"[а-яa-z0-9]{4,}", query.lower())]
+    scored = []
+    for idx, f in enumerate(facts):
+        text = f["text"].lower()
+        score = sum(1 for t in tokens if t in text)
+        scored.append((score, f.get("created", ""), idx, f["text"]))
+    scored.sort(key=lambda x: (x[0], x[1], x[2]), reverse=True)
+    if scored and scored[0][0] > 0:
+        return [x[3][:300] for x in scored[:limit]]
+    return [x[3][:300] for x in scored[-limit:]] if scored else []
+
+
+def fetch_tasks(dry_run, offline=False):
+    """Задачи kanopy: свежий export через kanopy_cli.py, иначе локальный kanopy-export.json."""
+    sources = []
+    if not offline:
+        conf = os.path.expanduser("~/.kanopy-cli.json")
+        if os.path.exists(conf) and os.path.exists(KANOPY_CLI) and not dry_run:
+            tmp = os.path.join(tempfile.gettempdir(), "kanopy-ac-cycle.json")
+            try:
+                r = subprocess.run(
+                    [sys.executable, KANOPY_CLI, "export", tmp],
+                    cwd=ROOT, capture_output=True, timeout=30,
+                )
+                if r.returncode == 0 and os.path.exists(tmp):
+                    raw = read_text(tmp)
+                    if raw.strip():
+                        data = json.loads(raw)
+                        tasks = data if isinstance(data, list) else data.get("tasks", [])
+                        if tasks:
+                            sources.append(("kanopy_cli", tasks))
+            except Exception as exc:  # noqa: BLE001
+                log(f"kanopy_cli export не сработал: {exc}")
+    if os.path.exists(EXPORT_CACHE):
+        try:
+            with open(EXPORT_CACHE, encoding="utf-8") as fh:
+                data = json.load(fh)
+            tasks = data if isinstance(data, list) else data.get("tasks", [])
+            if tasks:
+                sources.append(("kanopy-export.json", tasks))
+        except Exception as exc:  # noqa: BLE001
+            log(f"kanopy-export.json не читается: {exc}")
+    if not sources:
+        return [], "none"
+    name, tasks = sources[0]
+    return tasks, name
+
+
+def select_tasks(tasks, limit, recent_ids):
+    todo = [
+        t for t in tasks
+        if str(t.get("status", "")).lower() in ("todo", "сделать", "to do")
+        and not int(t.get("archived") or 0)
+    ]
+
+    def sort_key(t):
+        due = str(t.get("due") or "9999-12-31T23:59")
+        prio = int(t.get("priority") or 0)
+        return (due, -prio, int(t.get("id") or 0))
+
+    todo.sort(key=sort_key)
+    recent = set(str(x) for x in recent_ids[-12:])
+    fresh = [t for t in todo if str(t.get("id")) not in recent]
+    pool = fresh or todo
+    picked = pool[:limit]
+    if not picked and todo:
+        picked = todo[:limit]
+    return picked
+
+
+def assign_roles(task):
+    text = " ".join(
+        str(x or "") for x in (
+            task.get("title"), task.get("description"), task.get("project"),
+            " ".join(task.get("labels") or []) if isinstance(task.get("labels"), list) else "",
+        )
+    ).lower()
+    scores = {}
+    for slug, pattern in ROLE_KEYWORDS.items():
+        hits = len(re.findall(pattern, text))
+        if hits:
+            scores[slug] = hits
+    ranked = sorted(scores.items(), key=lambda kv: (-kv[1], kv[0]))
+    return [slug for slug, _ in ranked]
+
+
+def assign_dept(task):
+    text = " ".join(str(task.get(k) or "") for k in ("title", "description", "project")).lower()
+    best, best_hits = "operations", 0
+    for dept, pattern in DEPT_KEYWORDS.items():
+        hits = len(re.findall(pattern, text))
+        if hits > best_hits:
+            best, best_hits = dept, hits
+    return best
+
+
+def roles_for_task(task, mode):
+    relevant = assign_roles(task)
+    chosen = []
+    for slug in relevant + MODE_ROLES[mode]:
+        if slug not in chosen:
+            chosen.append(slug)
+        if len(chosen) >= 4:
+            break
+    return chosen
+
+
+def role_brief(slug):
+    role, expert = BOARD_ROLES[slug]
+    return f"{role} ({expert})"
+
+
+def build_prompt(task, mode, roles, facts, prev_consensus, directive):
+    title = str(task.get("title") or "")
+    desc = str(task.get("description") or "")[:900]
+    role_lines = "\n".join(f"- {slug}: {role_brief(slug)} — см. ai/board/agents/{slug}.md" for slug in roles)
+    fact_lines = "\n".join(f"- {f}" for f in facts) or "- фактов по теме нет"
+    mode_task = {
+        "brainstorm": "Круг 1 (брейншторм): каждая роль даёт по 1 идее, в конце выбери топ-3 варианта.",
+        "go-no-go": "Круг 2 (GO/NO-GO): critic-munger делает pre-mortem, research-thompson проверяет рынок, cfo-campbell считает деньги. Дай явный вердикт GO или NO-GO и почему.",
+        "execution": "Круг 3+ (реальный результат): запрещено просто обсуждать. Дай конкретный минимальный результат: файл, правка, тест, команда проверки. До 200 слов, без воды.",
+    }[mode]
+    return (
+        "Ты — Правление BOTFACTORY-OC (14 экспертов, модель auto-company).\n"
+        f"Режим: {mode_task}\n"
+        f"Задача kanopy #{task.get('id')}: {title}\n"
+        f"Проект: {task.get('project') or 'BOTFACTORY'}\n"
+        f"Описание: {desc or '(нет)'}\n"
+        f"Роли на задачу:\n{role_lines}\n"
+        f"Факты из памяти:\n{fact_lines}\n"
+        + (f"Указание Founder из consensus.md: {directive}\n" if directive else "")
+        + f"Краткий контекст прошлого цикла:\n{prev_consensus[:900] or '(нет)'}\n\n"
+        "Ограничения: прод, деньги и удаление — только с явным «да» Founder; "
+        "@BotFactoryCRnew не трогать; балансы не выводить; только бесплатные шлюзы.\n"
+        "Ответ: кратко, по-русски, с конкретными шагами и проверкой."
+    )
+
+
+def call_free_llm(messages, timeout):
+    """Бесплатный шлюз без ключей. Импорт внутри функции, чтобы --dry-run не трогал сеть."""
+    if TOOLS not in sys.path:
+        sys.path.insert(0, TOOLS)
+    import free_llm  # noqa: PLC0415
+    return free_llm.chat(messages, max_tokens=450, timeout=max(10, int(timeout)))
+
+
+def update_consensus(old_md, cycle, mode, dry_run, done_items, decisions, projects,
+                     next_action, errors_text, phase):
+    what_old = list_items(parse_section(old_md, "What We Did This Cycle"))
+    dec_old = list_items(parse_section(old_md, "Key Decisions Made"))
+    proj_old = list_items(parse_section(old_md, "Active Projects"))
+    q_old = list_items(parse_section(old_md, "Open Questions"))
+
+    def merge(new_items, old_items, keep=8):
+        out = []
+        for it in new_items + old_items:
+            if it and it not in out:
+                out.append(it)
+        return out[:keep]
+
+    what = merge(done_items, what_old, 8)
+    dec = merge(decisions, dec_old, 8)
+    proj = merge(projects, proj_old, 8)
+    questions = merge(
+        ["Какие 1–3 задачи kanopy «Сделать» дают наибольший эффект для BOTFACTORY Creator?"]
+        if cycle == 1 else [],
+        q_old, 5,
+    )
+    stamp = now_msk().strftime("%Y-%m-%d %H:%M")
+    phase_line = {
+        "brainstorm": "Cycle 1: Brainstorm (брейншторм)",
+        "go-no-go": "Cycle 2: GO/NO-GO",
+        "execution": "Cycle 3+: Execution (реальный результат)",
+    }[mode]
+    if errors_text.startswith("STOP"):
+        phase_line = "STOP: 5 ошибок подряд — нужен Founder"
+    lines = [
+        "# BOTFACTORY-OC Consensus",
+        "",
+        "> Общая память-эстафета автономного цикла «Правление». Каждый цикл читает файл в начале и обновляет в конце.",
+        "> Founder может менять `## Next Action`, чтобы задать направление.",
+        "",
+        "## Last Updated",
+        f"- {stamp} МСК · цикл {cycle} · режим: {MODE_LABEL[mode]}" + (" · dry-run" if dry_run else ""),
+        "",
+        "## Current Phase",
+        f"- {phase_line}",
+        "",
+        "## Cycle",
+        str(cycle),
+        "",
+        "## What We Did This Cycle",
+    ]
+    lines += [f"- {x}" for x in what] or ["- нет"]
+    lines += ["", "## Key Decisions Made"]
+    lines += [f"- {x}" for x in dec] or ["- нет"]
+    lines += ["", "## Active Projects"]
+    lines += [f"- {x}" for x in proj] or ["- нет"]
+    lines += ["", "## Next Action", f"- {next_action}", "", "## Company State"]
+    lines += [
+        "- Product: BOTFACTORY Creator (25 департаментов, 262 роли + 14 ролей Правления = 276 ролей)",
+        "- Tech Stack: Python, GitHub Actions, бесплатные шлюзы tools/free_llm.py",
+        "- Revenue: см. ai/memory/store.json (только проверенные факты)",
+        "- Users: см. ai/memory/store.json",
+        "- Board: 14 ролей, ai/board/agents/",
+        "",
+        "## Open Questions",
+    ]
+    lines += [f"- {x}" for x in questions] or ["- нет"]
+    lines += ["", "## Errors / Stop", f"- {errors_text}", ""]
+    return "\n".join(lines)
+
+
+def git_commit(cycle, mode, dry_run):
+    msg = f"auto-company cycle {cycle}: {MODE_LABEL[mode]}" + (" (dry-run)" if dry_run else "")
+    subprocess.run(
+        ["git", "add", "ai/memory/consensus.md", "plans/auto-company-cycle.log",
+         "plans/auto-company", "plans/auto-company-cycle-state.json"],
+        cwd=ROOT, check=False,
+    )
+    chk = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT, check=False)
+    if chk.returncode == 0:
+        log("Нечего коммитить.")
+        return False
+    subprocess.run(
+        ["git", "-c", "user.name=BOTFACTORY auto-company",
+         "-c", "user.email=auto-company@users.noreply.github.com",
+         "commit", "-m", msg],
+        cwd=ROOT, check=False,
+    )
+    log(f"Коммит: {msg}")
+    return True
+
+
+def main():
+    ap = argparse.ArgumentParser(description="Автономный цикл Правления BOTFACTORY-OC")
+    ap.add_argument("--dry-run", action="store_true", help="без вызова шлюзов и без сети")
+    ap.add_argument("--commit", action="store_true", help="закоммитить результат")
+    ap.add_argument("--tasks", type=int, default=DEFAULT_TASKS, help="сколько задач взять (1–3)")
+    ap.add_argument("--timeout", type=int, default=STEP_TIMEOUT, help="лимит времени цикла, сек")
+    ap.add_argument("--offline", action="store_true", help="не вызывать kanopy_cli, взять локальный экспорт")
+    args = ap.parse_args()
+
+    started = time.time()
+    deadline = started + max(20, args.timeout)
+    limit = max(1, min(3, args.tasks))
+    stamp = now_msk().strftime("%Y-%m-%d %H:%M:%S")
+
+    old_md = read_text(CONSENSUS)
+    state = load_state()
+    cycle = parse_cycle(old_md, state) + 1
+    mode = "brainstorm" if cycle <= 1 else ("go-no-go" if cycle == 2 else "execution")
+
+    # Указание Founder: он мог поменять Next Action руками в consensus.md.
+    prev_next = " ".join(list_items(parse_section(old_md, "Next Action"))).strip()
+    directive = ""
+    if state.get("written_next_action") and prev_next and prev_next != state.get("written_next_action"):
+        directive = prev_next
+
+    prompt_text = read_text(PROMPT_FILE)
+    facts = load_store_facts()
+
+    done_items, decisions, projects, errors = [], [], [], []
+    errors_text = "нет"
+    next_action = ""
+    picked = []
+    used_roles = {}
+    stopped = False
+
+    try:
+        tasks, source = fetch_tasks(args.dry_run, args.offline)
+        if not tasks:
+            raise RuntimeError("нет задач kanopy (ни kanopy_cli, ни kanopy-export.json)")
+
+        # Защита: Next Action совпал два раза подряд -> сменить направление.
+        same_streak = int(state.get("same_next_action_streak", 0) or 0)
+        recent_ids = list(state.get("recent_task_ids", []))
+        picked = select_tasks(tasks, limit, recent_ids)
+        if not picked:
+            raise RuntimeError("в kanopy нет задач в статусе «Сделать»")
+
+        # Если выбранная верхняя задача та же, что в прошлом цикле, и Next Action совпал — принудительно меняем.
+        first_id = str(picked[0].get("id"))
+        candidate_next = f"Цикл {cycle + 1}: {MODE_LABEL['go-no-go' if cycle == 1 else ('execution' if cycle == 2 else 'execution')]} по задаче #{first_id} «{str(picked[0].get('title') or '')[:120]}»"
+        changed_direction = False
+        if prev_next and candidate_next == prev_next:
+            same_streak += 1
+            if same_streak >= 1:
+                rest = [t for t in tasks if str(t.get("id")) not in set(str(x.get("id")) for x in picked)
+                        and str(t.get("status", "")).lower() in ("todo", "сделать", "to do")]
+                if rest:
+                    rest.sort(key=lambda t: (str(t.get("due") or "9999-12-31T23:59"), -int(t.get("priority") or 0)))
+                    picked = [rest[0]] + picked[1:]
+                    first_id = str(picked[0].get("id"))
+                    changed_direction = True
+                    decisions.append(f"Next Action совпал 2 раза подряд → направление изменено на задачу #{first_id}")
+        else:
+            same_streak = 0
+
+        if changed_direction:
+            decisions.append("Защита сходимости: смена направления, взята другая задача из kanopy «Сделать»")
+        if directive:
+            decisions.append(f"Указание Founder из consensus.md принято: {directive[:160]}")
+
+        os.makedirs(OUT_DIR, exist_ok=True)
+        succeeded = 0
+        for task in picked:
+            tid = str(task.get("id"))
+            title = str(task.get("title") or "")[:200]
+            roles = roles_for_task(task, mode)
+            dept = assign_dept(task)
+            used_roles[tid] = roles
+            facts_for_task = pick_facts(facts, title + " " + str(task.get("description") or ""))
+
+            remaining = deadline - time.time()
+            if remaining <= 3:
+                errors.append(f"#{tid}: лимит времени шага ({args.timeout} с) — задача не выполнена")
+                break
+
+            if args.dry_run:
+                gateway, result_text = "dry-run", (
+                    f"DRY-RUN: шлюз не вызывался. Режим «{MODE_LABEL[mode]}». "
+                    f"Роли: {', '.join(roles)}. Департамент: {dept}. "
+                    f"Задача: {title}. Следующий шаг: боевой прогон через бесплатный шлюз."
+                )
+            else:
+                prompt = build_prompt(task, mode, roles, facts_for_task, old_md, directive)
+                try:
+                    gateway, result_text = call_free_llm(
+                        [{"role": "user", "content": prompt}], timeout=min(60, remaining - 1)
+                    )
+                except Exception as exc:  # noqa: BLE001
+                    err = f"#{tid}: ошибка шлюза — {type(exc).__name__}: {str(exc)[:160]}"
+                    errors.append(err)
+                    log(err)
+                    continue
+
+            artifact = os.path.join(OUT_DIR, f"cycle-{cycle}-task-{tid}.md")
+            body = (
+                f"# Правление · цикл {cycle} ({MODE_LABEL[mode]}) · задача #{tid}\n\n"
+                f"- Время (МСК): {now_msk().strftime('%Y-%m-%d %H:%M')}\n"
+                f"- Задача: {title}\n"
+                f"- Проект: {task.get('project') or 'BOTFACTORY'}\n"
+                f"- Срок: {task.get('due') or 'нет'} · приоритет: {task.get('priority') if task.get('priority') is not None else 'нет'}\n"
+                f"- Роли Правления: {', '.join(f'{s} ({BOARD_ROLES[s][0]})' for s in roles)}\n"
+                f"- Департамент-исполнитель: {dept}\n"
+                f"- Шлюз: {gateway}\n"
+                f"- Режим: {'dry-run' if args.dry_run else 'боевой'}\n\n"
+                f"## Результат\n\n{result_text.strip()}\n"
+            )
+            write_text(artifact, body)
+            rel_artifact = os.path.relpath(artifact, ROOT)
+            done_items.append(
+                f"Цикл {cycle} · задача #{tid} «{title[:100]}»: {MODE_LABEL[mode]}, роли {', '.join(roles)}, "
+                f"департамент {dept}, шлюз {gateway} → `{rel_artifact}`"
+            )
+            projects.append(f"#{tid} {title[:100]}: {MODE_LABEL[mode]} выполнен ({rel_artifact}) — следующий шаг по Next Action")
+            succeeded += 1
+            log(f"OK #{tid} [{MODE_LABEL[mode]}] роли={','.join(roles)} деп={dept} шлюз={gateway} → {rel_artifact}")
+
+        # Ошибки и предохранитель: 5 ошибок подряд -> стоп.
+        if errors:
+            errors_text = "; ".join(e[:200] for e in errors[:3])
+            if len(errors) > 3:
+                errors_text += f" (+ ещё {len(errors) - 3})"
+        if succeeded == 0:
+            consecutive = int(state.get("consecutive_errors", 0) or 0) + max(1, len(errors))
+            if consecutive >= MAX_ERRORS:
+                stopped = True
+                errors_text = f"STOP: {consecutive} ошибок подряд — цикл остановлен. Причина: {errors_text}"
+        else:
+            consecutive = 0
+            if errors:
+                decisions.append(f"Были ошибки по части задач: {errors_text[:180]}")
+        if changed_direction and picked:
+            candidate_next = f"Цикл {cycle + 1}: следующая задача по приоритету и сроку"
+        elif picked:
+            next_cycle = cycle + 1
+            next_mode = "go-no-go" if cycle == 1 else "execution"
+            next_action_task = picked[0]
+            next_id = str(next_action_task.get("id"))
+            next_title = str(next_action_task.get("title") or "")[:120]
+            candidate_next = f"Цикл {next_cycle}: {MODE_LABEL[next_mode]} по задаче #{next_id} «{next_title}»"
+        if stopped:
+            next_action = f"STOP: {MAX_ERRORS} ошибок подряд. Причина: {errors_text[:200]}. Нужен Founder: проверить шлюзы и логи."
+            phase_mode_ok = True
+        else:
+            next_action = candidate_next
+        if not done_items:
+            done_items.append(
+                f"Цикл {cycle} ({MODE_LABEL[mode]}): задач выполнено 0, ошибок {len(errors)} — причина записана ниже"
+            )
+
+        new_md = update_consensus(
+            old_md, cycle, mode, args.dry_run, done_items, decisions,
+            projects, next_action, errors_text, MODE_LABEL[mode],
+        )
+        write_text(CONSENSUS, new_md)
+
+        recent = list(state.get("recent_task_ids", []))
+        recent += [str(t.get("id")) for t in picked]
+        new_state = {
+            "cycle": cycle,
+            "mode": mode,
+            "updated": now_msk().isoformat(timespec="seconds"),
+            "dry_run": args.dry_run,
+            "source": source,
+            "task_ids": [str(t.get("id")) for t in picked],
+            "roles": used_roles,
+            "progress": {
+                "cycle": cycle,
+                "done": succeeded,
+                "errors": [{"text": e} for e in errors],
+            },
+            "recent_task_ids": recent[-20:],
+            "consecutive_errors": consecutive,
+            "stopped": stopped,
+            "same_next_action_streak": same_streak,
+            "written_next_action": next_action,
+            "last_next_action": next_action,
+            "status": "STOP" if stopped else ("OK" if succeeded else "ERROR"),
+            "seconds": round(time.time() - started, 1),
+        }
+        save_state(new_state)
+
+        summary = (
+            f"цикл {cycle} ({'dry-run' if args.dry_run else 'боевой'}) · режим {MODE_LABEL[mode]} · "
+            f"задач {succeeded}/{len(picked)} · ошибок {len(errors)} · "
+            f"задачи {','.join(str(t.get('id')) for t in picked)} · {round(time.time() - started, 1)} с"
+        )
+        with open(LOG_FILE, "a", encoding="utf-8") as fh:
+            fh.write(f"[{stamp} МСК] {summary} | next: {next_action[:160]}\n")
+
+        step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
+        if step_summary:
+            with open(step_summary, "a", encoding="utf-8") as fh:
+                fh.write(f"### Auto Company cycle {cycle}\n\n- {summary}\n- Next Action: {next_action[:200]}\n"
+                         f"- Consensus: `ai/memory/consensus.md`\n- Лог: `plans/auto-company-cycle.log`\n")
+    except Exception as exc:  # noqa: BLE001
+        # Не падать молча: причина в consensus.md, лог и stderr.
+        err = f"{type(exc).__name__}: {str(exc)[:300]}"
+        prev_errors = int(state.get("consecutive_errors", 0) or 0) + 1
+        stopped = prev_errors >= MAX_ERRORS
+        errors_text = f"STOP: {prev_errors} ошибок подряд — {err}" if stopped else f"ошибка цикла: {err}"
+        next_action = f"Повтор после ошибки: {err[:160]}" if not stopped else f"STOP: {MAX_ERRORS} ошибок подряд. Нужен Founder."
+        try:
+            new_md = update_consensus(
+                old_md, cycle, mode, args.dry_run,
+                [f"Цикл {cycle}: сбой — {err}"], [f"Сбой цикла: {err}"],
+                [], next_action, errors_text, MODE_LABEL[mode],
+            )
+            write_text(CONSENSUS, new_md)
+            save_state({
+                "cycle": cycle, "mode": mode, "updated": now_msk().isoformat(timespec="seconds"),
+                "dry_run": args.dry_run, "consecutive_errors": prev_errors, "stopped": stopped,
+                "status": "STOP" if stopped else "ERROR", "written_next_action": next_action,
+                "last_next_action": next_action, "last_error": err,
+                "recent_task_ids": state.get("recent_task_ids", []),
+            })
+            with open(LOG_FILE, "a", encoding="utf-8") as fh:
+                fh.write(f"[{stamp} МСК] цикл {cycle} ОШИБКА: {err} (подряд {prev_errors}/{MAX_ERRORS})\n")
+        except Exception as wexc:  # noqa: BLE001
+            log(f"Не удалось записать consensus.md: {wexc}")
+        log(f"ОШИБКА цикла {cycle}: {err}")
+        if args.commit:
+            git_commit(cycle, mode, args.dry_run)
+        return 2 if stopped else 1
+
+    log(f"ИТОГ: {summary}")
+    log(f"NEXT_ACTION: {next_action}")
+    if args.commit:
+        git_commit(cycle, mode, args.dry_run)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

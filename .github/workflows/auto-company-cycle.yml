@@ -1,0 +1,74 @@
+name: Auto Company cycle (Правление, 15 min)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Один цикл за раз: второй ждёт первый.
+concurrency:
+  group: auto-company-cycle
+  cancel-in-progress: false
+
+jobs:
+  cycle:
+    name: auto-company-cycle
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Syntax check
+        run: python -m py_compile tools/auto_company_cycle.py
+
+      - name: Run auto company cycle
+        id: cycle
+        env:
+          AC_STEP_TIMEOUT: "420"
+          AC_TASKS: "3"
+        run: |
+          set +e
+          python3 tools/auto_company_cycle.py --commit
+          code=$?
+          echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+          exit 0
+
+      - name: Push consensus and log to main
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "BOTFACTORY auto-company"
+          git config user.email "auto-company@users.noreply.github.com"
+          git add ai/memory/consensus.md plans/auto-company-cycle.log plans/auto-company plans/auto-company-cycle-state.json || true
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "auto-company cycle: consensus + log ($(date -u +%H:%MZ))"
+          fi
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "push failed"
+          exit 1
+
+      - name: Step summary
+        if: always()
+        run: |
+          echo "### Auto Company cycle" >> "$GITHUB_STEP_SUMMARY"
+          echo "" >> "$GITHUB_STEP_SUMMARY"
+          echo "- exit code: ${{ steps.cycle.outputs.exit_code }}" >> "$GITHUB_STEP_SUMMARY"
+          echo "- consensus: ai/memory/consensus.md" >> "$GITHUB_STEP_SUMMARY"
+          echo "- log: plans/auto-company-cycle.log" >> "$GITHUB_STEP_SUMMARY"
+          tail -3 plans/auto-company-cycle.log >> "$GITHUB_STEP_SUMMARY" || true

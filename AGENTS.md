@@ -363,3 +363,10 @@ DEPARTMENT ORCHESTRATOR (30.12.2026, приказ Founder): центральна
 В «Заработок → Подписки» у всех провайдеров только актуальные задания: законченные, нерабочие, недоступные и отменённые скрывать. Кнопка «✅ Проверить» работает везде. GitHub Actions работает без остановок, подписки и задачи параллельно. Buffy выполняет подписки с мини-аппами через Telegram Web. Правило: ai/rules/aktualnye-zadaniya-i-proverit.md.
 
 - 31.12.2026: Actions verify (cron */5) сам проверяет все задачи kanopy «В работе» и переносит их в «Готово» (tools/actions_verify.py --close --close-all), без участия Founder.
+
+## Правление (executive board, из auto-company) — 31.12.2026, обязательно
+
+- Добавлен отряд «Правление» из 14 ролей-экспертов (модель nicepkg/auto-company). 25 департаментов и их роли не меняются. Всего ролей: 262 + 14 = 276.
+- Автономный цикл 24/7: `.github/workflows/auto-company-cycle.yml` каждые 15 минут + ручной запуск, скрипт `tools/auto_company_cycle.py`, память-эстафета `ai/memory/consensus.md`.
+- Агенты и скиллы: `ai/board/agents/` (14), `ai/board/skills/` (35), `ai/board/CHARTER.md`, `ai/board/PROMPT.md`. Только бесплатные шлюзы `tools/free_llm.py`, без платных ключей.
+- Полное правило: `ai/rules/auto-company-board.md`.

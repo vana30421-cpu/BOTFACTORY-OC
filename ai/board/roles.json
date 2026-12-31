@@ -1,0 +1,26 @@
+{
+  "squad": "Правление",
+  "squad_en": "executive board",
+  "source": "nicepkg/auto-company",
+  "mark": "Правление, из auto-company",
+  "departments_roles_before": 262,
+  "board_roles": 14,
+  "total_roles": 276,
+  "note": "Существующие 25 департаментов и 262 роли не меняются. 14 ролей добавлены отдельным отрядом.",
+  "roles": [
+    {"slug": "ceo-bezos", "role": "CEO", "expert": "Джефф Безос", "mindset": "PR/FAQ, маховик, Day 1", "file": "ai/board/agents/ceo-bezos.md"},
+    {"slug": "cto-vogels", "role": "CTO", "expert": "Вернер Фогельс", "mindset": "проектирование под сбои, API first", "file": "ai/board/agents/cto-vogels.md"},
+    {"slug": "critic-munger", "role": "Обратное мышление", "expert": "Чарли Мангер", "mindset": "pre-mortem, ошибки мышления", "file": "ai/board/agents/critic-munger.md"},
+    {"slug": "product-norman", "role": "Продуктовый дизайн", "expert": "Дон Норман", "mindset": "affordance, ментальные модели", "file": "ai/board/agents/product-norman.md"},
+    {"slug": "ui-duarte", "role": "UI-дизайн", "expert": "Матиас Дуарте", "mindset": "Material, типографика", "file": "ai/board/agents/ui-duarte.md"},
+    {"slug": "interaction-cooper", "role": "Взаимодействие", "expert": "Алан Купер", "mindset": "goal-directed design, персоны", "file": "ai/board/agents/interaction-cooper.md"},
+    {"slug": "fullstack-dhh", "role": "Фулстек", "expert": "DHH", "mindset": "convention over configuration, монолит", "file": "ai/board/agents/fullstack-dhh.md"},
+    {"slug": "qa-bach", "role": "QA", "expert": "Джеймс Бах", "mindset": "исследовательское тестирование", "file": "ai/board/agents/qa-bach.md"},
+    {"slug": "devops-hightower", "role": "DevOps/SRE", "expert": "Келси Хайтауэр", "mindset": "serverless, автоматизация всего", "file": "ai/board/agents/devops-hightower.md"},
+    {"slug": "marketing-godin", "role": "Маркетинг", "expert": "Сет Годин", "mindset": "фиолетовая корова, разрешающий маркетинг", "file": "ai/board/agents/marketing-godin.md"},
+    {"slug": "operations-pg", "role": "Операции", "expert": "Пол Грэм", "mindset": "do things that don't scale, рамен-прибыль", "file": "ai/board/agents/operations-pg.md"},
+    {"slug": "sales-ross", "role": "Продажи", "expert": "Аарон Росс", "mindset": "предсказуемая выручка, воронка", "file": "ai/board/agents/sales-ross.md"},
+    {"slug": "cfo-campbell", "role": "CFO", "expert": "Патрик Кэмпбелл", "mindset": "ценностное ценообразование, юнит-экономика", "file": "ai/board/agents/cfo-campbell.md"},
+    {"slug": "research-thompson", "role": "Исследования", "expert": "Бен Томпсон", "mindset": "aggregation theory, цепочка ценности", "file": "ai/board/agents/research-thompson.md"}
+  ]
+}

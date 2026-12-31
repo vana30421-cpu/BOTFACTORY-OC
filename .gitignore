@@ -23,6 +23,7 @@ dist/
 build/
 coverage/
 *.log
+!plans/auto-company-cycle.log
 
 # Python / runtime
 __pycache__/

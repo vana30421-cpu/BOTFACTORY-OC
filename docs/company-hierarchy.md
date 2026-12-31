@@ -1,6 +1,6 @@
 # BOTFACTORY-OC: иерархия компании
 
-Живая карта: кто кому подчиняется, какие 25 департаментов и 253 ролей работают, как идёт работа. Обновляется по файлам `ai/agents/`.
+Живая карта: кто кому подчиняется, какие 25 департаментов и 276 ролей работают (262 роли департаментов + 14 ролей отряда «Правление» из auto-company), как идёт работа. Обновляется по файлам `ai/agents/` и `ai/board/`.
 
 ## Верхний уровень
 
@@ -399,4 +399,23 @@ flowchart LR
 - fundraising-agent
 - go-to-market-agent
 
-Всего ролей: 253. Департаментов: 25. Источник: https://github.com/vana30421-cpu/BOTFACTORY-OC/tree/main/ai/agents
+Всего ролей: 276 = 262 роли департаментов + 14 ролей отряда «Правление» (executive board, из auto-company). Департаментов: 25 (не менялись). Источник: https://github.com/vana30421-cpu/BOTFACTORY-OC/tree/main/ai/agents
+
+### Правление (executive board): 14 — Правление, из auto-company
+
+Роли лежат в `ai/board/agents/`, реестр: `ai/board/roles.json`. Департаменты не меняются.
+
+- ceo-bezos — CEO (Джефф Безос) — Правление, из auto-company
+- cto-vogels — CTO (Вернер Фогельс) — Правление, из auto-company
+- critic-munger — Обратное мышление (Чарли Мангер) — Правление, из auto-company
+- product-norman — Продуктовый дизайн (Дон Норман) — Правление, из auto-company
+- ui-duarte — UI-дизайн (Матиас Дуарте) — Правление, из auto-company
+- interaction-cooper — Взаимодействие (Алан Купер) — Правление, из auto-company
+- fullstack-dhh — Фулстек (DHH) — Правление, из auto-company
+- qa-bach — QA (Джеймс Бах) — Правление, из auto-company
+- devops-hightower — DevOps/SRE (Келси Хайтауэр) — Правление, из auto-company
+- marketing-godin — Маркетинг (Сет Годин) — Правление, из auto-company
+- operations-pg — Операции (Пол Грэм) — Правление, из auto-company
+- sales-ross — Продажи (Аарон Росс) — Правление, из auto-company
+- cfo-campbell — CFO (Патрик Кэмпбелл) — Правление, из auto-company
+- research-thompson — Исследования (Бен Томпсон) — Правление, из auto-company

@@ -136,6 +136,10 @@ Legend: ✅ spec written · 🧭 planned (write from the [template](agent-templa
 ### Investor Relations Division → [investor-relations/](investor-relations/) ✅
 [Investor Reporting](investor-relations/investor-reporting-agent.md) · [Board Governance](investor-relations/board-governance-agent.md) · [Cap Table](investor-relations/cap-table-agent.md)
 
+### Правление (executive board, из auto-company) → [../board/agents/](../board/agents/) ✅
+Отдельный отряд из 14 ролей-экспертов (не департамент, 25 департаментов не меняются). Всего ролей: 262 + 14 = 276. Реестр: [../board/roles.json](../board/roles.json).
+[CEO (Безос)](../board/agents/ceo-bezos.md) · [CTO (Фогельс)](../board/agents/cto-vogels.md) · [Критик (Мангер)](../board/agents/critic-munger.md) · [Продукт (Норман)](../board/agents/product-norman.md) · [UI (Дуарте)](../board/agents/ui-duarte.md) · [Взаимодействие (Купер)](../board/agents/interaction-cooper.md) · [Фулстек (DHH)](../board/agents/fullstack-dhh.md) · [QA (Бах)](../board/agents/qa-bach.md) · [DevOps/SRE (Хайтауэр)](../board/agents/devops-hightower.md) · [Маркетинг (Годин)](../board/agents/marketing-godin.md) · [Операции (Грэм)](../board/agents/operations-pg.md) · [Продажи (Росс)](../board/agents/sales-ross.md) · [CFO (Кэмпбелл)](../board/agents/cfo-campbell.md) · [Исследования (Томпсон)](../board/agents/research-thompson.md) — все с пометкой «Правление, из auto-company».
+
 ---
 
 ## Collaboration rules

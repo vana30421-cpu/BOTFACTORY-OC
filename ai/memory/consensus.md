@@ -41,7 +41,6 @@
 
 ## Open Questions
 - Какие 1–3 задачи kanopy «Сделать» дают наибольший эффект для BOTFACTORY Creator?
-- Какие 1–3 задачи kanopy «Сделать» дают наибольший эффект для Creator?
 
 ## Errors / Stop
 - нет
