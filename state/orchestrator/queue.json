@@ -1,20 +1,20 @@
 {
- "updated_at": "2026-12-31T10:46:13+03:00",
- "cycle": "2026-12-31T104602",
+ "updated_at": "2026-12-31T11:05:16+03:00",
+ "cycle": "2026-12-31T110515",
  "registry": {
   "departments": 25,
   "roles": 260
  },
  "totals": {
-  "planned": 34,
-  "done": 34,
-  "qa_pass": 34,
+  "planned": 140,
+  "done": 140,
+  "qa_pass": 140,
   "returned": 0,
   "blocked": 0,
-  "depts_worked": 25,
-  "roles_worked": 34,
+  "depts_worked": 9,
+  "roles_worked": 129,
   "parallel": 8,
-  "skipped_dups": 462
+  "skipped_dups": 487
  },
  "worked_departments": [
   "ai-engineering",
@@ -25,59 +25,138 @@
   "devops",
   "documentation",
   "engineering",
-  "executive",
-  "finance",
-  "growth",
-  "hardware",
-  "hr",
-  "investor-relations",
-  "legal",
-  "marketing",
-  "operations",
-  "ops",
-  "post-launch",
-  "product",
-  "qa",
-  "research",
-  "sales",
-  "security",
-  "strategy"
+  "executive"
  ],
  "worked_roles": [
+  "ai-engineering/ai-evaluation-agent",
   "ai-engineering/cost-watcher-w249755",
+  "ai-engineering/cost-watcher-w249757",
+  "ai-engineering/cost-watcher-w249760",
+  "ai-engineering/cost-watcher-w249766",
+  "ai-engineering/cost-watcher-w249787",
+  "ai-engineering/cost-watcher-w249795",
+  "ai-engineering/cost-watcher-w249803",
+  "ai-engineering/cost-watcher-w249809",
+  "ai-engineering/cost-watcher-w249813",
+  "ai-engineering/data-labeler-w249745",
+  "ai-engineering/data-labeler-w249752",
+  "ai-engineering/data-labeler-w249776",
+  "ai-engineering/data-labeler-w249792",
+  "ai-engineering/dialog-designer-w249743",
+  "ai-engineering/dialog-designer-w249799",
+  "ai-engineering/eval-runner-w249768",
+  "ai-engineering/llm-engineer-agent",
+  "ai-engineering/ml-engineer-agent",
+  "ai-engineering/model-router-w249725",
+  "ai-engineering/model-router-w249731",
+  "ai-engineering/model-router-w249769",
+  "ai-engineering/model-router-w249780",
+  "ai-engineering/model-router-w249787",
+  "ai-engineering/model-router-w249805",
+  "ai-engineering/prompt-optimizer-w249721",
+  "ai-engineering/prompt-optimizer-w249749",
+  "ai-engineering/prompt-optimizer-w249764",
+  "ai-engineering/prompt-optimizer-w249779",
+  "ai-engineering/rag-builder-w249734",
+  "ai-engineering/rag-builder-w249741",
+  "ai-engineering/rag-builder-w249773",
+  "ai-engineering/safety-tester-w249722",
+  "ai-engineering/safety-tester-w249729",
+  "ai-engineering/safety-tester-w249737",
+  "ai-engineering/safety-tester-w249740",
+  "ai-engineering/safety-tester-w249818",
+  "ai-engineering/safety-tester-w249820",
+  "customer-success/churn-analyst-w249721",
   "customer-success/churn-analyst-w249722",
+  "customer-success/churn-analyst-w249749",
+  "customer-success/churn-analyst-w249764",
+  "customer-success/churn-analyst-w249779",
+  "customer-success/customer-health-agent",
+  "customer-success/customer-onboarding-agent",
+  "customer-success/faq-builder-w249768",
+  "customer-success/faq-builder-w249816",
+  "customer-success/feedback-digester-w249743",
+  "customer-success/feedback-digester-w249799",
+  "customer-success/nps-runner-w249734",
+  "customer-success/nps-runner-w249741",
+  "customer-success/onboarding-coach-w249755",
+  "customer-success/onboarding-coach-w249757",
+  "customer-success/onboarding-coach-w249760",
+  "customer-success/onboarding-coach-w249766",
+  "customer-success/onboarding-coach-w249783",
+  "customer-success/onboarding-coach-w249787",
+  "customer-success/onboarding-coach-w249803",
+  "customer-success/onboarding-coach-w249809",
+  "customer-success/onboarding-coach-w249813",
+  "customer-success/renewal-hunter-w249722",
+  "customer-success/renewal-hunter-w249729",
+  "customer-success/renewal-hunter-w249737",
+  "customer-success/renewal-hunter-w249740",
+  "customer-success/renewal-hunter-w249818",
+  "customer-success/renewal-hunter-w249820",
+  "customer-success/support-agent",
+  "customer-success/ticket-triage-w249725",
+  "customer-success/ticket-triage-w249731",
+  "customer-success/ticket-triage-w249769",
+  "customer-success/ticket-triage-w249780",
+  "customer-success/ticket-triage-w249787",
+  "customer-success/ticket-triage-w249805",
+  "customer-success/vip-care-w249752",
+  "customer-success/vip-care-w249776",
+  "customer-success/vip-care-w249792",
   "data/d1-reads-reducer",
+  "data/data-engineer-agent",
+  "data/data-governance-agent",
+  "data/data-scientist-agent",
+  "design/design-system-agent",
   "design/inline-to-text-ui-agent",
+  "design/interaction-designer-agent",
+  "design/menu-entry-guardian-agent",
+  "design/miniapp-creator-agent",
+  "design/rich-ui-auditor-agent",
+  "design/ui-designer-agent",
+  "design/ux-research-agent",
   "design/widget-watermark-qa-agent",
-  "dev/backup-verifier-agent",
   "dev/deploy-runner-agent",
+  "devops/cicd-engineer-agent",
+  "devops/cron-ops-agent",
+  "devops/data-restore-agent",
+  "devops/kanopy-export-guard",
+  "devops/miniapp-script-check-agent",
+  "devops/platform-engineer-agent",
+  "devops/release-engineer-agent",
   "devops/release-gate-agent",
+  "devops/site-reliability-agent",
+  "devops/telegram-callback-doctor-agent",
+  "devops/webhook-delivery-auditor-agent",
   "documentation/knowledge-base-agent",
+  "documentation/technical-writer-agent",
+  "engineering/backend-engineer",
   "engineering/casino-text-guard-agent",
-  "executive/release-gate",
-  "finance/invoice-expiry-watchdog-agent",
-  "growth/retention-analyst-agent",
-  "hardware/firmware-engineer-agent",
-  "hr/onboarding-agent",
-  "investor-relations/cap-table-agent",
-  "legal/contract-agent",
-  "marketing/brand-communications-agent",
-  "marketing/content-marketing-agent",
-  "marketing/growth-marketing-agent",
-  "marketing/seo-agent",
-  "operations/batch-composer-agent",
-  "ops/growth-analyst-agent",
-  "post-launch/casino-live-check-agent",
-  "product/requests-screen-designer-agent",
-  "qa/earn-screens-qa-agent",
-  "qa/web-parity-auditor-agent",
-  "research/market-research-agent",
-  "research/opportunity-ranking-agent",
-  "sales/deal-desk-agent",
-  "sales/prospecting-agent",
-  "sales/sales-engineer-agent",
-  "security/penetration-testing-agent",
-  "strategy/business-strategy-agent"
+  "engineering/cloud-engineer",
+  "engineering/company-requisites-agent",
+  "engineering/database-engineer",
+  "engineering/frontend-engineer",
+  "engineering/mobile-engineer",
+  "engineering/qa-engineer",
+  "engineering/release-deploy-agent",
+  "engineering/webhook-integrations-agent",
+  "executive/MAIN-20",
+  "executive/ai-cofounder-agent",
+  "executive/cfo-agent",
+  "executive/chief-data-officer-agent",
+  "executive/chief-designer-agent",
+  "executive/chief-legal-officer-agent",
+  "executive/chief-of-staff-agent",
+  "executive/chief-people-officer-agent",
+  "executive/chief-scientist-agent",
+  "executive/chief-security-officer-agent",
+  "executive/cmo-agent",
+  "executive/coo-agent",
+  "executive/cpo-agent",
+  "executive/cro-agent",
+  "executive/cycle-metric",
+  "executive/decision-office"
  ],
  "assignments": [
   {
@@ -12897,387 +12976,4213 @@
    "result_artifacts": [
     "state/orchestrator/results/2026-12-31T104602/A-104602-034-S1.md"
    ]
+  },
+  {
+   "assignment_id": "A-110515-001",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "06194cf52f8b9aae",
+   "task": "Действие (31.12) ui-designer-agent: design — # Agent: UI Designer Agent",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "ui-designer-agent",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) ui-designer-agent: design — # Agent: UI Designer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-001-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-002",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "0d985128d41595e1",
+   "task": "Действие (31.12) faq-builder-w249816: customer-success — # Роль: faq-builder-w249816 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "faq-builder-w249816",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) faq-builder-w249816: customer-success — # Роль: faq-builder-w249816 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-002-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-003",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "11c0934bd0ad28c9",
+   "task": "Действие (31.12) rag-builder-w249734: ai-engineering — # Роль: rag-builder-w249734 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "rag-builder-w249734",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) rag-builder-w249734: ai-engineering — # Роль: rag-builder-w249734 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-003-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-004",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "15c11a4ce64c4ac9",
+   "task": "Действие (31.12) faq-builder: customer-success — # Роль: faq-builder (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "faq-builder-w249768",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) faq-builder: customer-success — # Роль: faq-builder (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-004-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-005",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "42ca52ebe312aeb4",
+   "task": "Действие (31.12) ux-research-agent: design — # Agent: UX Research Agent",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "ux-research-agent",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) ux-research-agent: design — # Agent: UX Research Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-005-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-006",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "6b84ce52e951789b",
+   "task": "Действие (31.12) rich-ui-auditor-agent: design — # Agent: 124 · Rich UI Auditor Agent",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "rich-ui-auditor-agent",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) rich-ui-auditor-agent: design — # Agent: 124 · Rich UI Auditor Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-007",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "77c198324147e11f",
+   "task": "Действие (31.12) faq-builder-w249768: customer-success — # Роль: faq-builder-w249768 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "faq-builder-w249768",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) faq-builder-w249768: customer-success — # Роль: faq-builder-w249768 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-007-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-008",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "a113a72260f980e0",
+   "task": "Действие (31.12) rag-builder-w249741: ai-engineering — # Роль: rag-builder-w249741 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "rag-builder-w249741",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) rag-builder-w249741: ai-engineering — # Роль: rag-builder-w249741 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-008-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-009",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "ab06660d6851dbe7",
+   "task": "Действие (31.12) inline-to-text-ui-agent: design — # Agent: 120 · Inline-to-Text UI Agent",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "inline-to-text-ui-agent",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) inline-to-text-ui-agent: design — # Agent: 120 · Inline-to-Text UI Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-009-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-010",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "b69f286df31aeaf6",
+   "task": "Действие (31.12) rag-builder: ai-engineering — # Роль: rag-builder (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "rag-builder-w249734",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) rag-builder: ai-engineering — # Роль: rag-builder (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-010-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-011",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "ce2123c06ded8613",
+   "task": "Действие (31.12) company-requisites-agent: engineering — # Company Requisites Agent (engineering)",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "company-requisites-agent",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) company-requisites-agent: engineering — # Company Requisites Agent (engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-011-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-012",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "fdb272844774c125",
+   "task": "Действие (31.12) rag-builder-w249773: ai-engineering — # Роль: rag-builder-w249773 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "rag-builder-w249773",
+   "priority": "P2",
+   "steps": [
+    "Действие (31.12) rag-builder-w249773: ai-engineering — # Роль: rag-builder-w249773 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-013",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "006f8f5fb8e58cbc",
+   "task": "Действие (31.12) onboarding-coach-w249783: customer-success — # Роль: onboarding-coach-w249783 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249783",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249783: customer-success — # Роль: onboarding-coach-w249783 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-013-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-014",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "02210fcba0453337",
+   "task": "Действие (31.12) release-engineer-agent: devops — # Agent: Release Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "release-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) release-engineer-agent: devops — # Agent: Release Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-015",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "05bc447935b72342",
+   "task": "Действие (31.12) technical-writer-agent: documentation — # Agent: Technical Writer Agent",
+   "source": "auto/idle-roles",
+   "department": "documentation",
+   "role": "technical-writer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) technical-writer-agent: documentation — # Agent: Technical Writer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-015-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-016",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "0894d271bf92a994",
+   "task": "Действие (31.12) qa-engineer: engineering — # QA Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "qa-engineer",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) qa-engineer: engineering — # QA Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-016-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-017",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "0bd16696d9ce1e5d",
+   "task": "Действие (31.12) webhook-integrations-agent: engineering — # Agent: Роль 118: Webhook Integrations Agent (engineering)",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "webhook-integrations-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) webhook-integrations-agent: engineering — # Agent: Роль 118: Webhook Integrations Agent (engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-017-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-018",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "111c44d89bd5eae4",
+   "task": "Действие (31.12) churn-analyst-w249749: customer-success — # Роль: churn-analyst-w249749 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "churn-analyst-w249749",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) churn-analyst-w249749: customer-success — # Роль: churn-analyst-w249749 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-018-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-019",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "116746f606597210",
+   "task": "Действие (31.12) ticket-triage-w249769: customer-success — # Роль: ticket-triage-w249769 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "ticket-triage-w249769",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ticket-triage-w249769: customer-success — # Роль: ticket-triage-w249769 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-019-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-020",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "127edef088c56e30",
+   "task": "Действие (31.12) renewal-hunter-w249737: customer-success — # Роль: renewal-hunter-w249737 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "renewal-hunter-w249737",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) renewal-hunter-w249737: customer-success — # Роль: renewal-hunter-w249737 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-020-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-021",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "136de23ed2a4d6b1",
+   "task": "Действие (31.12) data-scientist-agent: data — # Agent: Data Scientist Agent",
+   "source": "auto/idle-roles",
+   "department": "data",
+   "role": "data-scientist-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-scientist-agent: data — # Agent: Data Scientist Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-021-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-022",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "138ebbcda4e481bd",
+   "task": "Действие (31.12) cpo-agent: executive — # CPO Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "cpo-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cpo-agent: executive — # CPO Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-022-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-023",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "13b6582fd7db40c4",
+   "task": "Действие (31.12) data-labeler-w249752: ai-engineering — # Роль: data-labeler-w249752 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "data-labeler-w249752",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-labeler-w249752: ai-engineering — # Роль: data-labeler-w249752 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-024",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "141fcb9ad934a1a6",
+   "task": "Действие (31.12) dialog-designer-w249799: ai-engineering — # Роль: dialog-designer-w249799 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "dialog-designer-w249799",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) dialog-designer-w249799: ai-engineering — # Роль: dialog-designer-w249799 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-024-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-025",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "16100190c7f4deac",
+   "task": "Действие (31.12) ticket-triage: customer-success — # Роль: ticket-triage (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "ticket-triage-w249725",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ticket-triage: customer-success — # Роль: ticket-triage (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-025-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-026",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "1b2accdcc775ad6b",
+   "task": "Действие (31.12) onboarding-coach-w249760: customer-success — # Роль: onboarding-coach-w249760 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249760",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249760: customer-success — # Роль: onboarding-coach-w249760 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-027",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "1b68195d973ada73",
+   "task": "Действие (31.12) cycle-metric: executive — # Роль 25: Cycle Metric Keeper (COO Operations)",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "cycle-metric",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cycle-metric: executive — # Роль 25: Cycle Metric Keeper (COO Operations)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-027-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-028",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "1eba5e193cbfa5ba",
+   "task": "Действие (31.12) model-router-w249769: ai-engineering — # Роль: model-router-w249769 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "model-router-w249769",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) model-router-w249769: ai-engineering — # Роль: model-router-w249769 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-028-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-029",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "1fc5b40d5ab9fd2d",
+   "task": "Действие (31.12) model-router-w249787: ai-engineering — # Роль: model-router-w249787 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "model-router-w249787",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) model-router-w249787: ai-engineering — # Роль: model-router-w249787 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-030",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "213f6042080e459e",
+   "task": "Действие (31.12) support-agent: customer-success — # Agent: Support Agent",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "support-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) support-agent: customer-success — # Agent: Support Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-030-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-031",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "21797166d6a1e2c5",
+   "task": "Действие (31.12) ticket-triage-w249780: customer-success — # Роль: ticket-triage-w249780 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "ticket-triage-w249780",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ticket-triage-w249780: customer-success — # Роль: ticket-triage-w249780 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-031-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-032",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "2277cf8b6aba772e",
+   "task": "Действие (31.12) ml-engineer-agent: ai-engineering — # Agent: ML Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "ml-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ml-engineer-agent: ai-engineering — # Agent: ML Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-032-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-033",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "228e37ea33771235",
+   "task": "Действие (31.12) chief-scientist-agent: executive — # Chief Scientist Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "chief-scientist-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) chief-scientist-agent: executive — # Chief Scientist Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-033-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-034",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "231032eaa2995645",
+   "task": "Действие (31.12) database-engineer: engineering — # Database Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "database-engineer",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) database-engineer: engineering — # Database Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-034-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-035",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "239537a9cedf1050",
+   "task": "Действие (31.12) renewal-hunter-w249722: customer-success — # Роль: renewal-hunter-w249722 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "renewal-hunter-w249722",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) renewal-hunter-w249722: customer-success — # Роль: renewal-hunter-w249722 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-035-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-036",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "2798569848a0ba4a",
+   "task": "Действие (31.12) model-router-w249731: ai-engineering — # Роль: model-router-w249731 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "model-router-w249731",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) model-router-w249731: ai-engineering — # Роль: model-router-w249731 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-036-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-037",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "29d1718c71993143",
+   "task": "Действие (31.12) cost-watcher: ai-engineering — # Роль: cost-watcher (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249755",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher: ai-engineering — # Роль: cost-watcher (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-037-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-038",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "2bc755fa46d09aab",
+   "task": "Действие (31.12) llm-engineer-agent: ai-engineering — # Agent: LLM Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "llm-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) llm-engineer-agent: ai-engineering — # Agent: LLM Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-038-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-039",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "2d3cb63eb31d04a8",
+   "task": "Действие (31.12) safety-tester-w249737: ai-engineering — # Роль: safety-tester-w249737 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "safety-tester-w249737",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) safety-tester-w249737: ai-engineering — # Роль: safety-tester-w249737 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-040",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "2e24cd3941191d9e",
+   "task": "Действие (31.12) eval-runner: ai-engineering — # Роль: eval-runner (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "eval-runner-w249768",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) eval-runner: ai-engineering — # Роль: eval-runner (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-040-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-041",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "30d995783b322400",
+   "task": "Действие (31.12) data-governance-agent: data — # Agent: Data Governance Agent",
+   "source": "auto/idle-roles",
+   "department": "data",
+   "role": "data-governance-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-governance-agent: data — # Agent: Data Governance Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-041-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-042",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "355f782d352ae7dc",
+   "task": "Действие (31.12) data-labeler-w249776: ai-engineering — # Роль: data-labeler-w249776 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "data-labeler-w249776",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-labeler-w249776: ai-engineering — # Роль: data-labeler-w249776 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-042-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-043",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "382f5f0ce95ab19b",
+   "task": "Действие (31.12) miniapp-script-check-agent: devops — # Miniapp Script Check Agent",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "miniapp-script-check-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) miniapp-script-check-agent: devops — # Miniapp Script Check Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-043-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-044",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "38d9ec29b30d1585",
+   "task": "Действие (31.12) chief-security-officer-agent: executive — # Chief Security Officer Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "chief-security-officer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) chief-security-officer-agent: executive — # Chief Security Officer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-044-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-045",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "3969c2590aaa532a",
+   "task": "Действие (31.12) interaction-designer-agent: design — # Agent: Interaction Designer Agent",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "interaction-designer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) interaction-designer-agent: design — # Agent: Interaction Designer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-046",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "398a235bafaaef1a",
+   "task": "Действие (31.12) deploy-runner-agent: dev — # Deploy Runner (dev)",
+   "source": "auto/idle-roles",
+   "department": "dev",
+   "role": "deploy-runner-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) deploy-runner-agent: dev — # Deploy Runner (dev)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-046-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-047",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "3d08d15703bab7b1",
+   "task": "Действие (31.12) cmo-agent: executive — # CMO Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "cmo-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cmo-agent: executive — # CMO Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-047-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-048",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "3e3eced96db13fe4",
+   "task": "Действие (31.12) renewal-hunter-w249820: customer-success — # Роль: renewal-hunter-w249820 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "renewal-hunter-w249820",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) renewal-hunter-w249820: customer-success — # Роль: renewal-hunter-w249820 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-048-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-049",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "3edce61c7adbd6d9",
+   "task": "Действие (31.12) backend-engineer: engineering — # Backend Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "backend-engineer",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) backend-engineer: engineering — # Backend Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-049-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-050",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "408050a60dc72651",
+   "task": "Действие (31.12) prompt-optimizer-w249779: ai-engineering — # Роль: prompt-optimizer-w249779 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "prompt-optimizer-w249779",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) prompt-optimizer-w249779: ai-engineering — # Роль: prompt-optimizer-w249779 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-050-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-051",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "412c52224c75e71b",
+   "task": "Действие (31.12) data-engineer-agent: data — # Agent: Data Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "data",
+   "role": "data-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-engineer-agent: data — # Agent: Data Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-051-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-052",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "420aed80dc39aacb",
+   "task": "Действие (31.12) vip-care-w249776: customer-success — # Роль: vip-care-w249776 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "vip-care-w249776",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) vip-care-w249776: customer-success — # Роль: vip-care-w249776 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-052-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-053",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "42f11ab793ef2eba",
+   "task": "Действие (31.12) model-router-w249725: ai-engineering — # Роль: model-router-w249725 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "model-router-w249725",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) model-router-w249725: ai-engineering — # Роль: model-router-w249725 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-053-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-054",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "442a13e6b5df1783",
+   "task": "Действие (31.12) feedback-digester-w249743: customer-success — # Роль: feedback-digester-w249743 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "feedback-digester-w249743",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) feedback-digester-w249743: customer-success — # Роль: feedback-digester-w249743 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-054-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-055",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "45f40ec3cf31747f",
+   "task": "Действие (31.12) model-router-w249805: ai-engineering — # Роль: model-router-w249805 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "model-router-w249805",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) model-router-w249805: ai-engineering — # Роль: model-router-w249805 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-055-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-056",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "4a5a80e5b8b3b145",
+   "task": "Действие (31.12) feedback-digester: customer-success — # Роль: feedback-digester (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "feedback-digester-w249743",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) feedback-digester: customer-success — # Роль: feedback-digester (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-056-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-057",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "4bd8deb03fe2406d",
+   "task": "Действие (31.12) chief-data-officer-agent: executive — # Chief Data Officer Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "chief-data-officer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) chief-data-officer-agent: executive — # Chief Data Officer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-058",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "4c726f8dd8941cea",
+   "task": "Действие (31.12) model-router-w249780: ai-engineering — # Роль: model-router-w249780 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "model-router-w249780",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) model-router-w249780: ai-engineering — # Роль: model-router-w249780 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-058-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-059",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "4da8924fd497e6e6",
+   "task": "Действие (31.12) nps-runner: customer-success — # Роль: nps-runner (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "nps-runner-w249734",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) nps-runner: customer-success — # Роль: nps-runner (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-059-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-060",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "5220e782a57b3e36",
+   "task": "Действие (31.12) kanopy-export-guard: devops — # kanopy-export-guard (devops)",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "kanopy-export-guard",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) kanopy-export-guard: devops — # kanopy-export-guard (devops)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-060-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-061",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "52c0d9ab1f339b00",
+   "task": "Действие (31.12) onboarding-coach-w249813: customer-success — # Роль: onboarding-coach-w249813 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249813",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249813: customer-success — # Роль: onboarding-coach-w249813 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-061-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-062",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "564407f74b329aff",
+   "task": "Действие (31.12) customer-onboarding-agent: customer-success — # Agent: Customer Onboarding Agent",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "customer-onboarding-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) customer-onboarding-agent: customer-success — # Agent: Customer Onboarding Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-063",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "57ebf088ef40355f",
+   "task": "Действие (31.12) menu-entry-guardian-agent: design — # Agent: Роль 119: Menu Entry Guardian Agent (design)",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "menu-entry-guardian-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) menu-entry-guardian-agent: design — # Agent: Роль 119: Menu Entry Guardian Agent (design)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-063-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-064",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "5a53787f19aaa8f3",
+   "task": "Действие (31.12) cicd-engineer-agent: devops — # Agent: CI/CD Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "cicd-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cicd-engineer-agent: devops — # Agent: CI/CD Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-064-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-065",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "5cf7edee0a94f472",
+   "task": "Действие (31.12) churn-analyst: customer-success — # Роль: churn-analyst (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "churn-analyst-w249721",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) churn-analyst: customer-success — # Роль: churn-analyst (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-065-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-066",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "5dd37d8e1270287e",
+   "task": "Действие (31.12) cost-watcher-w249755: ai-engineering — # Роль: cost-watcher-w249755 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249755",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249755: ai-engineering — # Роль: cost-watcher-w249755 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-067",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "606e9c24e172df99",
+   "task": "Действие (31.12) ticket-triage-w249805: customer-success — # Роль: ticket-triage-w249805 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "ticket-triage-w249805",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ticket-triage-w249805: customer-success — # Роль: ticket-triage-w249805 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-068",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "6207f797ebc1aabc",
+   "task": "Действие (31.12) prompt-optimizer-w249721: ai-engineering — # Роль: prompt-optimizer-w249721 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "prompt-optimizer-w249721",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) prompt-optimizer-w249721: ai-engineering — # Роль: prompt-optimizer-w249721 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-068-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-069",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "62f2e45ab9f0ebfd",
+   "task": "Действие (31.12) ticket-triage-w249731: customer-success — # Роль: ticket-triage-w249731 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "ticket-triage-w249731",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ticket-triage-w249731: customer-success — # Роль: ticket-triage-w249731 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-069-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-070",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "638135e7e9754672",
+   "task": "Действие (31.12) miniapp-creator-agent: design — # Agent: 123 · Creator Mini App Agent",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "miniapp-creator-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) miniapp-creator-agent: design — # Agent: 123 · Creator Mini App Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-070-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-071",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "65236b54634d4396",
+   "task": "Действие (31.12) cost-watcher-w249795: ai-engineering — # Роль: cost-watcher-w249795 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249795",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249795: ai-engineering — # Роль: cost-watcher-w249795 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-071-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-072",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "66acf7bc9fa95ad2",
+   "task": "Действие (31.12) ticket-triage-w249725: customer-success — # Роль: ticket-triage-w249725 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "ticket-triage-w249725",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ticket-triage-w249725: customer-success — # Роль: ticket-triage-w249725 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-072-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-073",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "66fef667097c0baa",
+   "task": "Действие (31.12) cfo-agent: executive — # CFO Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "cfo-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cfo-agent: executive — # CFO Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-073-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-074",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "674e7bac92ed3864",
+   "task": "Действие (31.12) dialog-designer-w249743: ai-engineering — # Роль: dialog-designer-w249743 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "dialog-designer-w249743",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) dialog-designer-w249743: ai-engineering — # Роль: dialog-designer-w249743 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-074-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-075",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "697edaa1227bf7c2",
+   "task": "Действие (31.12) renewal-hunter-w249729: customer-success — # Роль: renewal-hunter-w249729 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "renewal-hunter-w249729",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) renewal-hunter-w249729: customer-success — # Роль: renewal-hunter-w249729 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-075-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-076",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "69b57986fa6dcda0",
+   "task": "Действие (31.12) onboarding-coach-w249803: customer-success — # Роль: onboarding-coach-w249803 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249803",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249803: customer-success — # Роль: onboarding-coach-w249803 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-076-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-077",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "6a4f5107beec612c",
+   "task": "Действие (31.12) prompt-optimizer-w249764: ai-engineering — # Роль: prompt-optimizer-w249764 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "prompt-optimizer-w249764",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) prompt-optimizer-w249764: ai-engineering — # Роль: prompt-optimizer-w249764 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-077-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-078",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "6ad6c76f8028da9b",
+   "task": "Действие (31.12) coo-agent: executive — # COO Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "coo-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) coo-agent: executive — # COO Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-078-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-079",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "6b5c6fc1c3ed1493",
+   "task": "Действие (31.12) vip-care-w249792: customer-success — # Роль: vip-care-w249792 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "vip-care-w249792",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) vip-care-w249792: customer-success — # Роль: vip-care-w249792 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-079-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-080",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "6fd153e34afd7bab",
+   "task": "Действие (31.12) cost-watcher-w249813: ai-engineering — # Роль: cost-watcher-w249813 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249813",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249813: ai-engineering — # Роль: cost-watcher-w249813 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-080-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-081",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "702c221edb1243e1",
+   "task": "Действие (31.12) frontend-engineer: engineering — # Frontend Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "frontend-engineer",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) frontend-engineer: engineering — # Frontend Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-081-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-082",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "74bc7589f178f410",
+   "task": "Действие (31.12) ai-evaluation-agent: ai-engineering — # Agent: AI Evaluation Agent",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "ai-evaluation-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ai-evaluation-agent: ai-engineering — # Agent: AI Evaluation Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-082-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-083",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "76b7c444474487c0",
+   "task": "Действие (31.12) knowledge-base-agent: documentation — # Agent: Knowledge Base Agent",
+   "source": "auto/idle-roles",
+   "department": "documentation",
+   "role": "knowledge-base-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) knowledge-base-agent: documentation — # Agent: Knowledge Base Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-083-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-084",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "7bffe04d89ca8e4c",
+   "task": "Действие (31.12) data-labeler-w249792: ai-engineering — # Роль: data-labeler-w249792 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "data-labeler-w249792",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-labeler-w249792: ai-engineering — # Роль: data-labeler-w249792 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-084-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-085",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "7d4c304d0945e6e7",
+   "task": "Действие (31.12) cost-watcher-w249787: ai-engineering — # Роль: cost-watcher-w249787 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249787",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249787: ai-engineering — # Роль: cost-watcher-w249787 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-085-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-086",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "7fab9c27f033917e",
+   "task": "Действие (31.12) data-labeler: ai-engineering — # Роль: data-labeler (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "data-labeler-w249745",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-labeler: ai-engineering — # Роль: data-labeler (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-086-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-087",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "829ac08d621b999f",
+   "task": "Действие (31.12) renewal-hunter-w249818: customer-success — # Роль: renewal-hunter-w249818 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "renewal-hunter-w249818",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) renewal-hunter-w249818: customer-success — # Роль: renewal-hunter-w249818 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-087-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-088",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "8334db2934d12b66",
+   "task": "Действие (31.12) safety-tester-w249729: ai-engineering — # Роль: safety-tester-w249729 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "safety-tester-w249729",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) safety-tester-w249729: ai-engineering — # Роль: safety-tester-w249729 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-088-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-089",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "836cf6ae8067ae75",
+   "task": "Действие (31.12) release-deploy-agent: engineering — # Release Deploy Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "release-deploy-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) release-deploy-agent: engineering — # Release Deploy Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-089-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-090",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "8527853fa223ae2a",
+   "task": "Действие (31.12) chief-designer-agent: executive — # Chief Designer Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "chief-designer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) chief-designer-agent: executive — # Chief Designer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-090-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-091",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "8582064981322383",
+   "task": "Действие (31.12) ticket-triage-w249787: customer-success — # Роль: ticket-triage-w249787 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "ticket-triage-w249787",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ticket-triage-w249787: customer-success — # Роль: ticket-triage-w249787 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-091-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-092",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "85cddbfb6d9079c2",
+   "task": "Действие (31.12) chief-people-officer-agent: executive — # Chief People Officer Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "chief-people-officer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) chief-people-officer-agent: executive — # Chief People Officer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-092-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-093",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "8a991f329085f28c",
+   "task": "Действие (31.12) onboarding-coach-w249809: customer-success — # Роль: onboarding-coach-w249809 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249809",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249809: customer-success — # Роль: onboarding-coach-w249809 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-093-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-094",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "8f4bd51898a6f936",
+   "task": "Действие (31.12) churn-analyst-w249764: customer-success — # Роль: churn-analyst-w249764 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "churn-analyst-w249764",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) churn-analyst-w249764: customer-success — # Роль: churn-analyst-w249764 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-094-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-095",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "9176fadb62f63e1a",
+   "task": "Действие (31.12) cost-watcher-w249760: ai-engineering — # Роль: cost-watcher-w249760 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249760",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249760: ai-engineering — # Роль: cost-watcher-w249760 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-095-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-096",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "92b4673cafbd51e9",
+   "task": "Действие (31.12) cron-ops-agent: devops — # Agent: Cron Ops Agent (DevOps)",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "cron-ops-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cron-ops-agent: devops — # Agent: Cron Ops Agent (DevOps)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-096-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-097",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "93516501302a8506",
+   "task": "Действие (31.12) chief-of-staff-agent: executive — # Chief of Staff Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "chief-of-staff-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) chief-of-staff-agent: executive — # Chief of Staff Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-097-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-098",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "9476607c04b6fd7e",
+   "task": "Действие (31.12) safety-tester-w249722: ai-engineering — # Роль: safety-tester-w249722 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "safety-tester-w249722",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) safety-tester-w249722: ai-engineering — # Роль: safety-tester-w249722 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-098-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-099",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "95e8a9fa9f3a103d",
+   "task": "Действие (31.12) mobile-engineer: engineering — # Mobile Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "mobile-engineer",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) mobile-engineer: engineering — # Mobile Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-099-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-100",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "982c6fdcb39c20b1",
+   "task": "Действие (31.12) customer-health-agent: customer-success — # Agent: Customer Health Agent",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "customer-health-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) customer-health-agent: customer-success — # Agent: Customer Health Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-100-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-101",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "99dff343a27bf4f1",
+   "task": "Действие (31.12) cost-watcher-w249803: ai-engineering — # Роль: cost-watcher-w249803 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249803",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249803: ai-engineering — # Роль: cost-watcher-w249803 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-101-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-102",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "9a17e180afc9a54b",
+   "task": "Действие (31.12) churn-analyst-w249779: customer-success — # Роль: churn-analyst-w249779 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "churn-analyst-w249779",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) churn-analyst-w249779: customer-success — # Роль: churn-analyst-w249779 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-102-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-103",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "9cff1fa77141391e",
+   "task": "Действие (31.12) cost-watcher-w249809: ai-engineering — # Роль: cost-watcher-w249809 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249809",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249809: ai-engineering — # Роль: cost-watcher-w249809 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-103-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-104",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "a2d44c32ba357128",
+   "task": "Действие (31.12) renewal-hunter: customer-success — # Роль: renewal-hunter (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "renewal-hunter-w249722",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) renewal-hunter: customer-success — # Роль: renewal-hunter (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-104-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-105",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "a44180908a15bad8",
+   "task": "Действие (31.12) cro-agent: executive — # CRO Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "cro-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cro-agent: executive — # CRO Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-105-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-106",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "a56ae09487450391",
+   "task": "Действие (31.12) data-restore-agent: devops — # Agent: Data Restore Agent",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "data-restore-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-restore-agent: devops — # Agent: Data Restore Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-106-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-107",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "a7a7bb2998c27693",
+   "task": "Действие (31.12) safety-tester-w249740: ai-engineering — # Роль: safety-tester-w249740 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "safety-tester-w249740",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) safety-tester-w249740: ai-engineering — # Роль: safety-tester-w249740 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-107-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-108",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "a844a1e09357ae5c",
+   "task": "Действие (31.12) nps-runner-w249741: customer-success — # Роль: nps-runner-w249741 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "nps-runner-w249741",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) nps-runner-w249741: customer-success — # Роль: nps-runner-w249741 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-108-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-109",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "a89096ba28bad63b",
+   "task": "Действие (31.12) webhook-delivery-auditor-agent: devops — # Webhook Delivery Auditor (devops)",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "webhook-delivery-auditor-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) webhook-delivery-auditor-agent: devops — # Webhook Delivery Auditor (devops)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-109-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-110",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "aa5d37855081b47d",
+   "task": "Действие (31.12) vip-care-w249752: customer-success — # Роль: vip-care-w249752 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "vip-care-w249752",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) vip-care-w249752: customer-success — # Роль: vip-care-w249752 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-110-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-111",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "b4c7f229eb439ef8",
+   "task": "Действие (31.12) widget-watermark-qa-agent: design — # Widget Watermark QA Agent (design)",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "widget-watermark-qa-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) widget-watermark-qa-agent: design — # Widget Watermark QA Agent (design)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-112",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "b5302e9ef6946124",
+   "task": "Действие (31.12) onboarding-coach-w249787: customer-success — # Роль: onboarding-coach-w249787 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249787",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249787: customer-success — # Роль: onboarding-coach-w249787 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-112-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-113",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "b5f9f45f5238e31b",
+   "task": "Действие (31.12) chief-legal-officer-agent: executive — # Chief Legal Officer Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "chief-legal-officer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) chief-legal-officer-agent: executive — # Chief Legal Officer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-113-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-114",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "b9354abc68a09fbf",
+   "task": "Действие (31.12) safety-tester: ai-engineering — # Роль: safety-tester (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "safety-tester-w249722",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) safety-tester: ai-engineering — # Роль: safety-tester (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-114-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-115",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "ba9daad15af2c0df",
+   "task": "Действие (31.12) eval-runner-w249768: ai-engineering — # Роль: eval-runner-w249768 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "eval-runner-w249768",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) eval-runner-w249768: ai-engineering — # Роль: eval-runner-w249768 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-115-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-116",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "bd9a9cfeb1c875b1",
+   "task": "Действие (31.12) cost-watcher-w249766: ai-engineering — # Роль: cost-watcher-w249766 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249766",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249766: ai-engineering — # Роль: cost-watcher-w249766 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-116-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-117",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "c4a37ed66b5f0af6",
+   "task": "Действие (31.12) d1-reads-reducer: data — # d1-reads-reducer (data)",
+   "source": "auto/idle-roles",
+   "department": "data",
+   "role": "d1-reads-reducer",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) d1-reads-reducer: data — # d1-reads-reducer (data)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-117-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-118",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "c75a4ef444fe4e8d",
+   "task": "Действие (31.12) safety-tester-w249820: ai-engineering — # Роль: safety-tester-w249820 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "safety-tester-w249820",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) safety-tester-w249820: ai-engineering — # Роль: safety-tester-w249820 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-118-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-119",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "c9618daf6b9ed074",
+   "task": "Действие (31.12) ai-cofounder-agent: executive — # AI Co-Founder Agent",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "ai-cofounder-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) ai-cofounder-agent: executive — # AI Co-Founder Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-119-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-120",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "ca6345fa38399807",
+   "task": "Действие (31.12) telegram-callback-doctor-agent: devops — # Telegram Callback Doctor (devops)",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "telegram-callback-doctor-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) telegram-callback-doctor-agent: devops — # Telegram Callback Doctor (devops)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-121",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "cc511a5bebda3773",
+   "task": "Действие (31.12) design-system-agent: design — # Agent: Design System Agent",
+   "source": "auto/idle-roles",
+   "department": "design",
+   "role": "design-system-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) design-system-agent: design — # Agent: Design System Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-121-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-122",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "ccb4015279b3c1ba",
+   "task": "Действие (31.12) decision-office: executive — # Decision Office (Institutional Memory) — основная роль #21",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "decision-office",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) decision-office: executive — # Decision Office (Institutional Memory) — основная роль #21"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-122-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-123",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "ccea92309ad5e85e",
+   "task": "Действие (31.12) prompt-optimizer: ai-engineering — # Роль: prompt-optimizer (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "prompt-optimizer-w249721",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) prompt-optimizer: ai-engineering — # Роль: prompt-optimizer (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-123-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-124",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "cd77f10c550af6bd",
+   "task": "Действие (31.12) prompt-optimizer-w249749: ai-engineering — # Роль: prompt-optimizer-w249749 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "prompt-optimizer-w249749",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) prompt-optimizer-w249749: ai-engineering — # Роль: prompt-optimizer-w249749 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-124-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-125",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "cedc02588b869b2c",
+   "task": "Действие (31.12) model-router: ai-engineering — # Роль: model-router (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "model-router-w249725",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) model-router: ai-engineering — # Роль: model-router (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-125-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-126",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "cf13519c1644642c",
+   "task": "Действие (31.12) platform-engineer-agent: devops — # Agent: Platform Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "platform-engineer-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) platform-engineer-agent: devops — # Agent: Platform Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-126-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-127",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "cf18e2f9416b14a4",
+   "task": "Действие (31.12) casino-text-guard-agent: engineering — # Casino Text Guard Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "casino-text-guard-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) casino-text-guard-agent: engineering — # Casino Text Guard Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-127-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-128",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d091ea1548e5a8ac",
+   "task": "Действие (31.12) MAIN-20: executive — # Оргструктура BOTFACTORY — все роли из MAIN-20",
+   "source": "auto/idle-roles",
+   "department": "executive",
+   "role": "MAIN-20",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) MAIN-20: executive — # Оргструктура BOTFACTORY — все роли из MAIN-20"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-128-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-129",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d16b2fa9f2f29a3a",
+   "task": "Действие (31.12) data-labeler-w249745: ai-engineering — # Роль: data-labeler-w249745 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "data-labeler-w249745",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) data-labeler-w249745: ai-engineering — # Роль: data-labeler-w249745 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-129-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-130",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d1d0ee0b6f8f04fa",
+   "task": "Действие (31.12) cloud-engineer: engineering — # Cloud Engineer Agent",
+   "source": "auto/idle-roles",
+   "department": "engineering",
+   "role": "cloud-engineer",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cloud-engineer: engineering — # Cloud Engineer Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-130-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-131",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d3f526c46d832e39",
+   "task": "Действие (31.12) site-reliability-agent: devops — # Agent: Site Reliability Agent",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "site-reliability-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) site-reliability-agent: devops — # Agent: Site Reliability Agent"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-131-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-132",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d45d9e77fed28dc9",
+   "task": "Действие (31.12) onboarding-coach-w249757: customer-success — # Роль: onboarding-coach-w249757 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249757",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249757: customer-success — # Роль: onboarding-coach-w249757 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-132-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-133",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d663ca057efa28df",
+   "task": "Действие (31.12) release-gate-agent: devops — # Agent: Роль 116: Release Gate Agent (devops)",
+   "source": "auto/idle-roles",
+   "department": "devops",
+   "role": "release-gate-agent",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) release-gate-agent: devops — # Agent: Роль 116: Release Gate Agent (devops)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-133-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-134",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d6c654b707791365",
+   "task": "Действие (31.12) onboarding-coach-w249755: customer-success — # Роль: onboarding-coach-w249755 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249755",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249755: customer-success — # Роль: onboarding-coach-w249755 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-134-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-135",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "d930412cf3e3d6bd",
+   "task": "Действие (31.12) renewal-hunter-w249740: customer-success — # Роль: renewal-hunter-w249740 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "renewal-hunter-w249740",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) renewal-hunter-w249740: customer-success — # Роль: renewal-hunter-w249740 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-135-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-136",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "dbd455b58a5037a0",
+   "task": "Действие (31.12) cost-watcher-w249757: ai-engineering — # Роль: cost-watcher-w249757 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "cost-watcher-w249757",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) cost-watcher-w249757: ai-engineering — # Роль: cost-watcher-w249757 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-136-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-137",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "dbddaf8d3fdc54ea",
+   "task": "Действие (31.12) churn-analyst-w249722: customer-success — # Роль: churn-analyst-w249722 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "churn-analyst-w249722",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) churn-analyst-w249722: customer-success — # Роль: churn-analyst-w249722 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-137-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-138",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "dc19dcd4963e2bb6",
+   "task": "Действие (31.12) feedback-digester-w249799: customer-success — # Роль: feedback-digester-w249799 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "feedback-digester-w249799",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) feedback-digester-w249799: customer-success — # Роль: feedback-digester-w249799 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-138-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-139",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "dc1c9257b1115e9f",
+   "task": "Действие (31.12) onboarding-coach-w249766: customer-success — # Роль: onboarding-coach-w249766 (customer-success)",
+   "source": "auto/idle-roles",
+   "department": "customer-success",
+   "role": "onboarding-coach-w249766",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) onboarding-coach-w249766: customer-success — # Роль: onboarding-coach-w249766 (customer-success)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md"
+   ]
+  },
+  {
+   "assignment_id": "A-110515-140",
+   "cycle": "2026-12-31T110515",
+   "task_hash": "de3bfd2c18c0063a",
+   "task": "Действие (31.12) safety-tester-w249818: ai-engineering — # Роль: safety-tester-w249818 (ai-engineering)",
+   "source": "auto/idle-roles",
+   "department": "ai-engineering",
+   "role": "safety-tester-w249818",
+   "priority": "P3",
+   "steps": [
+    "Действие (31.12) safety-tester-w249818: ai-engineering — # Роль: safety-tester-w249818 (ai-engineering)"
+   ],
+   "deadline": "2026-12-31T11:08:15+03:00",
+   "status": "done",
+   "created_at": "2026-12-31T11:05:15+03:00",
+   "result_artifacts": [
+    "state/orchestrator/results/2026-12-31T110515/A-110515-140-S1.md"
+   ]
   }
  ],
  "results": [
   {
-   "step_id": "A-104602-001-S1",
-   "task_hash": "27d6da422528da8a",
-   "dept": "marketing",
-   "role": "brand-communications-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-001-S1.md",
+   "step_id": "A-110515-001-S1",
+   "task_hash": "06194cf52f8b9aae",
+   "dept": "design",
+   "role": "ui-designer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-001-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-002-S1",
-   "task_hash": "e6e5fdad2f8a94b5",
-   "dept": "marketing",
-   "role": "content-marketing-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-002-S1.md",
+   "step_id": "A-110515-002-S1",
+   "task_hash": "0d985128d41595e1",
+   "dept": "customer-success",
+   "role": "faq-builder-w249816",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-002-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-003-S1",
-   "task_hash": "e4a162da7ff074fe",
-   "dept": "sales",
-   "role": "deal-desk-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-003-S1.md",
+   "step_id": "A-110515-003-S1",
+   "task_hash": "11c0934bd0ad28c9",
+   "dept": "ai-engineering",
+   "role": "rag-builder-w249734",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-003-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-004-S1",
-   "task_hash": "42064f35bea9ce83",
-   "dept": "marketing",
-   "role": "growth-marketing-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-004-S1.md",
+   "step_id": "A-110515-004-S1",
+   "task_hash": "15c11a4ce64c4ac9",
+   "dept": "customer-success",
+   "role": "faq-builder-w249768",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-004-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-005-S1",
-   "task_hash": "1925805bfdba8504",
-   "dept": "sales",
-   "role": "prospecting-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-005-S1.md",
+   "step_id": "A-110515-005-S1",
+   "task_hash": "42ca52ebe312aeb4",
+   "dept": "design",
+   "role": "ux-research-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-005-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-006-S1",
-   "task_hash": "6f83573ab7ebfd95",
+   "step_id": "A-110515-006-S1",
+   "task_hash": "6b84ce52e951789b",
+   "dept": "design",
+   "role": "rich-ui-auditor-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-007-S1",
+   "task_hash": "77c198324147e11f",
+   "dept": "customer-success",
+   "role": "faq-builder-w249768",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-007-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-008-S1",
+   "task_hash": "a113a72260f980e0",
+   "dept": "ai-engineering",
+   "role": "rag-builder-w249741",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-008-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-009-S1",
+   "task_hash": "ab06660d6851dbe7",
    "dept": "design",
    "role": "inline-to-text-ui-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-009-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-007-S1",
-   "task_hash": "56352a1dec18c17c",
-   "dept": "dev",
-   "role": "deploy-runner-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-007-S1.md",
+   "step_id": "A-110515-010-S1",
+   "task_hash": "b69f286df31aeaf6",
+   "dept": "ai-engineering",
+   "role": "rag-builder-w249734",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-010-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-008-S1",
-   "task_hash": "bae5cd702b598b6e",
-   "dept": "qa",
-   "role": "earn-screens-qa-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md",
+   "step_id": "A-110515-011-S1",
+   "task_hash": "ce2123c06ded8613",
+   "dept": "engineering",
+   "role": "company-requisites-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-011-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-009-S1",
-   "task_hash": "470199328e5e6b2f",
-   "dept": "research",
-   "role": "market-research-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-009-S1.md",
+   "step_id": "A-110515-012-S1",
+   "task_hash": "fdb272844774c125",
+   "dept": "ai-engineering",
+   "role": "rag-builder-w249773",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-010-S1",
-   "task_hash": "c5793e675c5e656d",
+   "step_id": "A-110515-013-S1",
+   "task_hash": "006f8f5fb8e58cbc",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249783",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-013-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-014-S1",
+   "task_hash": "02210fcba0453337",
+   "dept": "devops",
+   "role": "release-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-015-S1",
+   "task_hash": "05bc447935b72342",
+   "dept": "documentation",
+   "role": "technical-writer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-015-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-016-S1",
+   "task_hash": "0894d271bf92a994",
+   "dept": "engineering",
+   "role": "qa-engineer",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-016-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-017-S1",
+   "task_hash": "0bd16696d9ce1e5d",
+   "dept": "engineering",
+   "role": "webhook-integrations-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-017-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-018-S1",
+   "task_hash": "111c44d89bd5eae4",
+   "dept": "customer-success",
+   "role": "churn-analyst-w249749",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-018-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-019-S1",
+   "task_hash": "116746f606597210",
+   "dept": "customer-success",
+   "role": "ticket-triage-w249769",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-019-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-020-S1",
+   "task_hash": "127edef088c56e30",
+   "dept": "customer-success",
+   "role": "renewal-hunter-w249737",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-020-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-021-S1",
+   "task_hash": "136de23ed2a4d6b1",
+   "dept": "data",
+   "role": "data-scientist-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-021-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-022-S1",
+   "task_hash": "138ebbcda4e481bd",
+   "dept": "executive",
+   "role": "cpo-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-022-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-023-S1",
+   "task_hash": "13b6582fd7db40c4",
+   "dept": "ai-engineering",
+   "role": "data-labeler-w249752",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-024-S1",
+   "task_hash": "141fcb9ad934a1a6",
+   "dept": "ai-engineering",
+   "role": "dialog-designer-w249799",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-024-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-025-S1",
+   "task_hash": "16100190c7f4deac",
+   "dept": "customer-success",
+   "role": "ticket-triage-w249725",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-025-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-026-S1",
+   "task_hash": "1b2accdcc775ad6b",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249760",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-027-S1",
+   "task_hash": "1b68195d973ada73",
+   "dept": "executive",
+   "role": "cycle-metric",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-027-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-028-S1",
+   "task_hash": "1eba5e193cbfa5ba",
+   "dept": "ai-engineering",
+   "role": "model-router-w249769",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-028-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-029-S1",
+   "task_hash": "1fc5b40d5ab9fd2d",
+   "dept": "ai-engineering",
+   "role": "model-router-w249787",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-030-S1",
+   "task_hash": "213f6042080e459e",
+   "dept": "customer-success",
+   "role": "support-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-030-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-031-S1",
+   "task_hash": "21797166d6a1e2c5",
+   "dept": "customer-success",
+   "role": "ticket-triage-w249780",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-031-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-032-S1",
+   "task_hash": "2277cf8b6aba772e",
+   "dept": "ai-engineering",
+   "role": "ml-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-032-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-033-S1",
+   "task_hash": "228e37ea33771235",
+   "dept": "executive",
+   "role": "chief-scientist-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-033-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-034-S1",
+   "task_hash": "231032eaa2995645",
+   "dept": "engineering",
+   "role": "database-engineer",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-034-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-035-S1",
+   "task_hash": "239537a9cedf1050",
+   "dept": "customer-success",
+   "role": "renewal-hunter-w249722",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-035-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-036-S1",
+   "task_hash": "2798569848a0ba4a",
+   "dept": "ai-engineering",
+   "role": "model-router-w249731",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-036-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-037-S1",
+   "task_hash": "29d1718c71993143",
    "dept": "ai-engineering",
    "role": "cost-watcher-w249755",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-037-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-011-S1",
-   "task_hash": "e79d5a4a3b4dad8b",
-   "dept": "design",
-   "role": "widget-watermark-qa-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-011-S1.md",
+   "step_id": "A-110515-038-S1",
+   "task_hash": "2bc755fa46d09aab",
+   "dept": "ai-engineering",
+   "role": "llm-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-038-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-012-S1",
-   "task_hash": "11af1a44d731a072",
-   "dept": "customer-success",
-   "role": "churn-analyst-w249722",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-012-S1.md",
+   "step_id": "A-110515-039-S1",
+   "task_hash": "2d3cb63eb31d04a8",
+   "dept": "ai-engineering",
+   "role": "safety-tester-w249737",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-013-S1",
-   "task_hash": "930ccfb83529d4d3",
-   "dept": "legal",
-   "role": "contract-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md",
+   "step_id": "A-110515-040-S1",
+   "task_hash": "2e24cd3941191d9e",
+   "dept": "ai-engineering",
+   "role": "eval-runner-w249768",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-040-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-014-S1",
-   "task_hash": "fe0ae5f7eaaed4a0",
+   "step_id": "A-110515-041-S1",
+   "task_hash": "30d995783b322400",
    "dept": "data",
-   "role": "d1-reads-reducer",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-014-S1.md",
+   "role": "data-governance-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-041-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-015-S1",
-   "task_hash": "8065e72b58e0ddc3",
-   "dept": "dev",
-   "role": "backup-verifier-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-015-S1.md",
+   "step_id": "A-110515-042-S1",
+   "task_hash": "355f782d352ae7dc",
+   "dept": "ai-engineering",
+   "role": "data-labeler-w249776",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-042-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-016-S1",
-   "task_hash": "e7e3eb0f94497992",
+   "step_id": "A-110515-043-S1",
+   "task_hash": "382f5f0ce95ab19b",
    "dept": "devops",
-   "role": "release-gate-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md",
+   "role": "miniapp-script-check-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-043-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-017-S1",
-   "task_hash": "fed09c919f4a6e7a",
+   "step_id": "A-110515-044-S1",
+   "task_hash": "38d9ec29b30d1585",
+   "dept": "executive",
+   "role": "chief-security-officer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-044-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-045-S1",
+   "task_hash": "3969c2590aaa532a",
+   "dept": "design",
+   "role": "interaction-designer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-046-S1",
+   "task_hash": "398a235bafaaef1a",
+   "dept": "dev",
+   "role": "deploy-runner-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-046-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-047-S1",
+   "task_hash": "3d08d15703bab7b1",
+   "dept": "executive",
+   "role": "cmo-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-047-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-048-S1",
+   "task_hash": "3e3eced96db13fe4",
+   "dept": "customer-success",
+   "role": "renewal-hunter-w249820",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-048-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-049-S1",
+   "task_hash": "3edce61c7adbd6d9",
+   "dept": "engineering",
+   "role": "backend-engineer",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-049-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-050-S1",
+   "task_hash": "408050a60dc72651",
+   "dept": "ai-engineering",
+   "role": "prompt-optimizer-w249779",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-050-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-051-S1",
+   "task_hash": "412c52224c75e71b",
+   "dept": "data",
+   "role": "data-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-051-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-052-S1",
+   "task_hash": "420aed80dc39aacb",
+   "dept": "customer-success",
+   "role": "vip-care-w249776",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-052-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-053-S1",
+   "task_hash": "42f11ab793ef2eba",
+   "dept": "ai-engineering",
+   "role": "model-router-w249725",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-053-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-054-S1",
+   "task_hash": "442a13e6b5df1783",
+   "dept": "customer-success",
+   "role": "feedback-digester-w249743",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-054-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-055-S1",
+   "task_hash": "45f40ec3cf31747f",
+   "dept": "ai-engineering",
+   "role": "model-router-w249805",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-055-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-056-S1",
+   "task_hash": "4a5a80e5b8b3b145",
+   "dept": "customer-success",
+   "role": "feedback-digester-w249743",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-056-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-057-S1",
+   "task_hash": "4bd8deb03fe2406d",
+   "dept": "executive",
+   "role": "chief-data-officer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-058-S1",
+   "task_hash": "4c726f8dd8941cea",
+   "dept": "ai-engineering",
+   "role": "model-router-w249780",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-058-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-059-S1",
+   "task_hash": "4da8924fd497e6e6",
+   "dept": "customer-success",
+   "role": "nps-runner-w249734",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-059-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-060-S1",
+   "task_hash": "5220e782a57b3e36",
+   "dept": "devops",
+   "role": "kanopy-export-guard",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-060-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-061-S1",
+   "task_hash": "52c0d9ab1f339b00",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249813",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-061-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-062-S1",
+   "task_hash": "564407f74b329aff",
+   "dept": "customer-success",
+   "role": "customer-onboarding-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-063-S1",
+   "task_hash": "57ebf088ef40355f",
+   "dept": "design",
+   "role": "menu-entry-guardian-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-063-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-064-S1",
+   "task_hash": "5a53787f19aaa8f3",
+   "dept": "devops",
+   "role": "cicd-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-064-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-065-S1",
+   "task_hash": "5cf7edee0a94f472",
+   "dept": "customer-success",
+   "role": "churn-analyst-w249721",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-065-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-066-S1",
+   "task_hash": "5dd37d8e1270287e",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249755",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-067-S1",
+   "task_hash": "606e9c24e172df99",
+   "dept": "customer-success",
+   "role": "ticket-triage-w249805",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-068-S1",
+   "task_hash": "6207f797ebc1aabc",
+   "dept": "ai-engineering",
+   "role": "prompt-optimizer-w249721",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-068-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-069-S1",
+   "task_hash": "62f2e45ab9f0ebfd",
+   "dept": "customer-success",
+   "role": "ticket-triage-w249731",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-069-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-070-S1",
+   "task_hash": "638135e7e9754672",
+   "dept": "design",
+   "role": "miniapp-creator-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-070-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-071-S1",
+   "task_hash": "65236b54634d4396",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249795",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-071-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-072-S1",
+   "task_hash": "66acf7bc9fa95ad2",
+   "dept": "customer-success",
+   "role": "ticket-triage-w249725",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-072-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-073-S1",
+   "task_hash": "66fef667097c0baa",
+   "dept": "executive",
+   "role": "cfo-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-073-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-074-S1",
+   "task_hash": "674e7bac92ed3864",
+   "dept": "ai-engineering",
+   "role": "dialog-designer-w249743",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-074-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-075-S1",
+   "task_hash": "697edaa1227bf7c2",
+   "dept": "customer-success",
+   "role": "renewal-hunter-w249729",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-075-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-076-S1",
+   "task_hash": "69b57986fa6dcda0",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249803",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-076-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-077-S1",
+   "task_hash": "6a4f5107beec612c",
+   "dept": "ai-engineering",
+   "role": "prompt-optimizer-w249764",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-077-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-078-S1",
+   "task_hash": "6ad6c76f8028da9b",
+   "dept": "executive",
+   "role": "coo-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-078-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-079-S1",
+   "task_hash": "6b5c6fc1c3ed1493",
+   "dept": "customer-success",
+   "role": "vip-care-w249792",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-079-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-080-S1",
+   "task_hash": "6fd153e34afd7bab",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249813",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-080-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-081-S1",
+   "task_hash": "702c221edb1243e1",
+   "dept": "engineering",
+   "role": "frontend-engineer",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-081-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-082-S1",
+   "task_hash": "74bc7589f178f410",
+   "dept": "ai-engineering",
+   "role": "ai-evaluation-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-082-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-083-S1",
+   "task_hash": "76b7c444474487c0",
    "dept": "documentation",
    "role": "knowledge-base-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-083-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
   },
   {
-   "step_id": "A-104602-018-S1",
-   "task_hash": "ff9f9472a508a677",
+   "step_id": "A-110515-084-S1",
+   "task_hash": "7bffe04d89ca8e4c",
+   "dept": "ai-engineering",
+   "role": "data-labeler-w249792",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-084-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-085-S1",
+   "task_hash": "7d4c304d0945e6e7",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249787",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-085-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-086-S1",
+   "task_hash": "7fab9c27f033917e",
+   "dept": "ai-engineering",
+   "role": "data-labeler-w249745",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-086-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-087-S1",
+   "task_hash": "829ac08d621b999f",
+   "dept": "customer-success",
+   "role": "renewal-hunter-w249818",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-087-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-088-S1",
+   "task_hash": "8334db2934d12b66",
+   "dept": "ai-engineering",
+   "role": "safety-tester-w249729",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-088-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-089-S1",
+   "task_hash": "836cf6ae8067ae75",
+   "dept": "engineering",
+   "role": "release-deploy-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-089-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-090-S1",
+   "task_hash": "8527853fa223ae2a",
+   "dept": "executive",
+   "role": "chief-designer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-090-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-091-S1",
+   "task_hash": "8582064981322383",
+   "dept": "customer-success",
+   "role": "ticket-triage-w249787",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-091-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-092-S1",
+   "task_hash": "85cddbfb6d9079c2",
+   "dept": "executive",
+   "role": "chief-people-officer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-092-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-093-S1",
+   "task_hash": "8a991f329085f28c",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249809",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-093-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-094-S1",
+   "task_hash": "8f4bd51898a6f936",
+   "dept": "customer-success",
+   "role": "churn-analyst-w249764",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-094-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-095-S1",
+   "task_hash": "9176fadb62f63e1a",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249760",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-095-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-096-S1",
+   "task_hash": "92b4673cafbd51e9",
+   "dept": "devops",
+   "role": "cron-ops-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-096-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-097-S1",
+   "task_hash": "93516501302a8506",
+   "dept": "executive",
+   "role": "chief-of-staff-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-097-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-098-S1",
+   "task_hash": "9476607c04b6fd7e",
+   "dept": "ai-engineering",
+   "role": "safety-tester-w249722",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-098-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-099-S1",
+   "task_hash": "95e8a9fa9f3a103d",
+   "dept": "engineering",
+   "role": "mobile-engineer",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-099-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-100-S1",
+   "task_hash": "982c6fdcb39c20b1",
+   "dept": "customer-success",
+   "role": "customer-health-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-100-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-101-S1",
+   "task_hash": "99dff343a27bf4f1",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249803",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-101-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-102-S1",
+   "task_hash": "9a17e180afc9a54b",
+   "dept": "customer-success",
+   "role": "churn-analyst-w249779",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-102-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-103-S1",
+   "task_hash": "9cff1fa77141391e",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249809",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-103-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-104-S1",
+   "task_hash": "a2d44c32ba357128",
+   "dept": "customer-success",
+   "role": "renewal-hunter-w249722",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-104-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-105-S1",
+   "task_hash": "a44180908a15bad8",
+   "dept": "executive",
+   "role": "cro-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-105-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-106-S1",
+   "task_hash": "a56ae09487450391",
+   "dept": "devops",
+   "role": "data-restore-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-106-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-107-S1",
+   "task_hash": "a7a7bb2998c27693",
+   "dept": "ai-engineering",
+   "role": "safety-tester-w249740",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-107-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-108-S1",
+   "task_hash": "a844a1e09357ae5c",
+   "dept": "customer-success",
+   "role": "nps-runner-w249741",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-108-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-109-S1",
+   "task_hash": "a89096ba28bad63b",
+   "dept": "devops",
+   "role": "webhook-delivery-auditor-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-109-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-110-S1",
+   "task_hash": "aa5d37855081b47d",
+   "dept": "customer-success",
+   "role": "vip-care-w249752",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-110-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-111-S1",
+   "task_hash": "b4c7f229eb439ef8",
+   "dept": "design",
+   "role": "widget-watermark-qa-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-112-S1",
+   "task_hash": "b5302e9ef6946124",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249787",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-112-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-113-S1",
+   "task_hash": "b5f9f45f5238e31b",
+   "dept": "executive",
+   "role": "chief-legal-officer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-113-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-114-S1",
+   "task_hash": "b9354abc68a09fbf",
+   "dept": "ai-engineering",
+   "role": "safety-tester-w249722",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-114-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-115-S1",
+   "task_hash": "ba9daad15af2c0df",
+   "dept": "ai-engineering",
+   "role": "eval-runner-w249768",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-115-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-116-S1",
+   "task_hash": "bd9a9cfeb1c875b1",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249766",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-116-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-117-S1",
+   "task_hash": "c4a37ed66b5f0af6",
+   "dept": "data",
+   "role": "d1-reads-reducer",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-117-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-118-S1",
+   "task_hash": "c75a4ef444fe4e8d",
+   "dept": "ai-engineering",
+   "role": "safety-tester-w249820",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-118-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-119-S1",
+   "task_hash": "c9618daf6b9ed074",
+   "dept": "executive",
+   "role": "ai-cofounder-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-119-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-120-S1",
+   "task_hash": "ca6345fa38399807",
+   "dept": "devops",
+   "role": "telegram-callback-doctor-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-121-S1",
+   "task_hash": "cc511a5bebda3773",
+   "dept": "design",
+   "role": "design-system-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-121-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:15+03:00"
+  },
+  {
+   "step_id": "A-110515-122-S1",
+   "task_hash": "ccb4015279b3c1ba",
+   "dept": "executive",
+   "role": "decision-office",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-122-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
+  },
+  {
+   "step_id": "A-110515-123-S1",
+   "task_hash": "ccea92309ad5e85e",
+   "dept": "ai-engineering",
+   "role": "prompt-optimizer-w249721",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-123-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
+  },
+  {
+   "step_id": "A-110515-124-S1",
+   "task_hash": "cd77f10c550af6bd",
+   "dept": "ai-engineering",
+   "role": "prompt-optimizer-w249749",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-124-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
+  },
+  {
+   "step_id": "A-110515-125-S1",
+   "task_hash": "cedc02588b869b2c",
+   "dept": "ai-engineering",
+   "role": "model-router-w249725",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-125-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
+  },
+  {
+   "step_id": "A-110515-126-S1",
+   "task_hash": "cf13519c1644642c",
+   "dept": "devops",
+   "role": "platform-engineer-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-126-S1.md",
+   "qa": "PASS",
+   "reason": "",
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
+  },
+  {
+   "step_id": "A-110515-127-S1",
+   "task_hash": "cf18e2f9416b14a4",
    "dept": "engineering",
    "role": "casino-text-guard-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-018-S1.md",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-127-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-019-S1",
-   "task_hash": "3db88382349fe918",
+   "step_id": "A-110515-128-S1",
+   "task_hash": "d091ea1548e5a8ac",
    "dept": "executive",
-   "role": "release-gate",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-019-S1.md",
+   "role": "MAIN-20",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-128-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-020-S1",
-   "task_hash": "0bdd3a3f5faaf3e1",
-   "dept": "finance",
-   "role": "invoice-expiry-watchdog-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md",
+   "step_id": "A-110515-129-S1",
+   "task_hash": "d16b2fa9f2f29a3a",
+   "dept": "ai-engineering",
+   "role": "data-labeler-w249745",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-129-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:15+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-021-S1",
-   "task_hash": "2d3bc34f0c09f203",
-   "dept": "growth",
-   "role": "retention-analyst-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-021-S1.md",
+   "step_id": "A-110515-130-S1",
+   "task_hash": "d1d0ee0b6f8f04fa",
+   "dept": "engineering",
+   "role": "cloud-engineer",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-130-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-022-S1",
-   "task_hash": "27d9a1f0b3244c48",
-   "dept": "hardware",
-   "role": "firmware-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-022-S1.md",
+   "step_id": "A-110515-131-S1",
+   "task_hash": "d3f526c46d832e39",
+   "dept": "devops",
+   "role": "site-reliability-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-131-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-023-S1",
-   "task_hash": "27fe4b161c0e84a0",
-   "dept": "qa",
-   "role": "web-parity-auditor-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md",
+   "step_id": "A-110515-132-S1",
+   "task_hash": "d45d9e77fed28dc9",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249757",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-132-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-024-S1",
-   "task_hash": "f185cb9f24c40ff1",
-   "dept": "hr",
-   "role": "onboarding-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-024-S1.md",
+   "step_id": "A-110515-133-S1",
+   "task_hash": "d663ca057efa28df",
+   "dept": "devops",
+   "role": "release-gate-agent",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-133-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-025-S1",
-   "task_hash": "e465b14c882192a8",
-   "dept": "investor-relations",
-   "role": "cap-table-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-025-S1.md",
+   "step_id": "A-110515-134-S1",
+   "task_hash": "d6c654b707791365",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249755",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-134-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-026-S1",
-   "task_hash": "fa52871cbd314d51",
-   "dept": "marketing",
-   "role": "seo-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-026-S1.md",
+   "step_id": "A-110515-135-S1",
+   "task_hash": "d930412cf3e3d6bd",
+   "dept": "customer-success",
+   "role": "renewal-hunter-w249740",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-135-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-027-S1",
-   "task_hash": "a38a900c5540188f",
-   "dept": "operations",
-   "role": "batch-composer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md",
+   "step_id": "A-110515-136-S1",
+   "task_hash": "dbd455b58a5037a0",
+   "dept": "ai-engineering",
+   "role": "cost-watcher-w249757",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-136-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-028-S1",
-   "task_hash": "9a45421aeeb7db40",
-   "dept": "ops",
-   "role": "growth-analyst-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-028-S1.md",
+   "step_id": "A-110515-137-S1",
+   "task_hash": "dbddaf8d3fdc54ea",
+   "dept": "customer-success",
+   "role": "churn-analyst-w249722",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-137-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-029-S1",
-   "task_hash": "ba3efce0ff194f31",
-   "dept": "post-launch",
-   "role": "casino-live-check-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-029-S1.md",
+   "step_id": "A-110515-138-S1",
+   "task_hash": "dc19dcd4963e2bb6",
+   "dept": "customer-success",
+   "role": "feedback-digester-w249799",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-138-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-030-S1",
-   "task_hash": "08c7c2bed8f0b6c7",
-   "dept": "product",
-   "role": "requests-screen-designer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-030-S1.md",
+   "step_id": "A-110515-139-S1",
+   "task_hash": "dc1c9257b1115e9f",
+   "dept": "customer-success",
+   "role": "onboarding-coach-w249766",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   },
   {
-   "step_id": "A-104602-031-S1",
-   "task_hash": "600a0c32ba5383a9",
-   "dept": "research",
-   "role": "opportunity-ranking-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-031-S1.md",
+   "step_id": "A-110515-140-S1",
+   "task_hash": "de3bfd2c18c0063a",
+   "dept": "ai-engineering",
+   "role": "safety-tester-w249818",
+   "artifact": "state/orchestrator/results/2026-12-31T110515/A-110515-140-S1.md",
    "qa": "PASS",
    "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
-  },
-  {
-   "step_id": "A-104602-032-S1",
-   "task_hash": "ee66720de02d7c89",
-   "dept": "sales",
-   "role": "sales-engineer-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-032-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
-  },
-  {
-   "step_id": "A-104602-033-S1",
-   "task_hash": "a95d739cc16e32a0",
-   "dept": "security",
-   "role": "penetration-testing-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-033-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
-  },
-  {
-   "step_id": "A-104602-034-S1",
-   "task_hash": "dcd26921edc9eb54",
-   "dept": "strategy",
-   "role": "business-strategy-agent",
-   "artifact": "state/orchestrator/results/2026-12-31T104602/A-104602-034-S1.md",
-   "qa": "PASS",
-   "reason": "",
-   "started": "2026-12-31T10:46:13+03:00",
-   "finished": "2026-12-31T10:46:13+03:00"
+   "started": "2026-12-31T11:05:16+03:00",
+   "finished": "2026-12-31T11:05:16+03:00"
   }
  ],
  "decisions": [
-  "Назначено 34 задач в 25 департаментов; заблокировано 0.",
-  "Потоки: 8 параллельно; QA принял 34, вернул 0.",
-  "Реально работали: 25/25 департаментов, 34/260 ролей."
+  "Назначено 140 задач в 9 департаментов; заблокировано 0.",
+  "Потоки: 8 параллельно; QA принял 140, вернул 0.",
+  "Реально работали: 9/25 департаментов, 129/260 ролей."
  ]
 }
