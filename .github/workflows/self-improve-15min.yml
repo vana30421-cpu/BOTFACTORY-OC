@@ -17,6 +17,25 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/self_improve_cycle.py
+      - name: Append cycle summary to plans/self-improvement.md
+        run: |
+          python3 - <<'PY'
+          import datetime, pathlib, re
+          latest = pathlib.Path("ai/memory/self-improvement/latest.md")
+          log = pathlib.Path("plans/self-improvement.md")
+          if not latest.exists():
+              raise SystemExit(0)
+          text = latest.read_text(encoding="utf-8").strip()
+          m = re.search(r"^## (.+)$", text, re.M)
+          stamp = m.group(1) if m else datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+          fails = [l for l in text.splitlines() if l.startswith("- FAIL")]
+          head = [l for l in text.splitlines() if l.startswith("Прогонов")]
+          lines = ["", f"## {stamp} — цикл самоулучшения", (head[0] if head else ""), "Упавшие прогоны: " + (str(len(fails)) if fails else "0")]
+          lines += fails[:5]
+          lines.append("")
+          with log.open("a", encoding="utf-8") as fh:
+              fh.write("\n".join(lines))
+          PY
       - name: Commit report
         run: |
           git config user.email "bot@botfactory"
