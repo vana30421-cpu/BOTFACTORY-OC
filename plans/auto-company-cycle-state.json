@@ -1,30 +1,14 @@
 {
- "cycle": 32,
+ "cycle": 33,
  "mode": "execution",
- "updated": "2027-01-01T00:30:44+03:00",
+ "updated": "2027-01-01T00:35:54+03:00",
  "dry_run": false,
  "source": "autonomous-development.md (fallback)",
- "task_ids": [
-  "1137",
-  "1138"
- ],
- "roles": {
-  "1137": [
-   "fullstack-dhh",
-   "operations-pg",
-   "qa-bach",
-   "devops-hightower"
-  ],
-  "1138": [
-   "fullstack-dhh",
-   "product-norman",
-   "qa-bach",
-   "devops-hightower"
-  ]
- },
+ "task_ids": [],
+ "roles": {},
  "progress": {
-  "cycle": 32,
-  "done": 2,
+  "cycle": 33,
+  "done": 0,
   "errors": []
  },
  "recent_task_ids": [
@@ -52,17 +36,7 @@
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 33: реальный результат по задаче #1137 «Цикл 32: renderEarnCatalog: подсчёт наград только активных»",
- "last_next_action": "Цикл 33: реальный результат по задаче #1137 «Цикл 32: renderEarnCatalog: подсчёт наград только активных»",
- "status": "OK",
- "seconds": 52.1,
- "rejection_reasons": {
-  "1137": "шлюз не вернул JSON-блок правки",
-  "1138": "правка не в функции задачи (renderEarnSubs)"
- },
- "followup_task_ids": [],
- "topic_streak": {
-  "topic": null,
-  "count": 0
- }
+ "written_next_action": "Цикл 34: повторная попытка",
+ "last_next_action": "Цикл 34: повторная попытка",
+ "status": "OK"
 }
