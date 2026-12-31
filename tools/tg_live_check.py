@@ -124,6 +124,13 @@ async def main() -> int:
                 pass
 
     print("OK pressed", ok, "buttons")
+    try:
+        import json, time
+        os.makedirs("plans", exist_ok=True)
+        with open("plans/live-buttons-report.json", "w") as f:
+            json.dump({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "ok": True, "pressed": targets, "bot": bot}, f, ensure_ascii=False)
+    except Exception as _e:
+        print("report write failed", repr(_e)[:120])
     await client.disconnect()
     return 0
 

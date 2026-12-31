@@ -33,3 +33,12 @@ jobs:
           if [ -z "$TG_SESSION_MAIN" ]; then echo "no TG session secret, skipping"; exit 0; fi
           pip install --quiet telethon
           python tools/tg_live_check.py
+
+      - name: Commit live-buttons report
+        if: always()
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY live check"
+          git add plans/live-buttons-report.json || true
+          git diff --cached --quiet || git commit -m "live-buttons report $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push || true

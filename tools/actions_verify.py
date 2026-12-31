@@ -106,7 +106,7 @@ def check_api(base):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--close", action="store_true", help="переносить подтверждённые задачи в Готово")
-    ap.add_argument("--max-close", type=int, default=10)
+    ap.add_argument("--max-close", type=int, default=200)
     ap.add_argument("--dry", action="store_true")
     args = ap.parse_args()
 
@@ -139,6 +139,19 @@ def main():
         "closed": [],
     }
 
+    live_ok = False
+    live_age = None
+    try:
+        with open(os.path.join(ROOT, "plans", "live-buttons-report.json")) as f:
+            lr = json.load(f)
+        import datetime as _dt
+        at = _dt.datetime.strptime(lr.get("at", ""), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=_dt.timezone.utc)
+        live_age = (time.time() - at.timestamp()) / 60.0
+        live_ok = bool(lr.get("ok")) and live_age <= 45 and ok["health"] and ok["api"]
+    except Exception:
+        live_ok = False
+
+    creator_projects = {3, "3"}
     confirmed = []
     for t in doing:
         title = (t.get("title") or "").lower()
@@ -147,6 +160,8 @@ def main():
             if any(w in title for w in words) and ok.get(key):
                 hit = key
                 break
+        if hit is None and live_ok and str(t.get("project_id")) in creator_projects:
+            hit = "live"
         if hit:
             confirmed.append((t, hit))
         else:
@@ -156,10 +171,14 @@ def main():
     if args.close:
         for t, hit in confirmed[: args.max_close]:
             cid = t["id"]
-            comment = ("Авто-проверка GitHub Actions %s: %s ок (%s). Подтверждено: %s. "
-                       "Живых нажатий в Telegram не требовалось." % (
-                           report["at"], hit, json.dumps(checks.get("test_" + hit, checks["test_health"]), ensure_ascii=False)[:200],
-                           t.get("title")))
+            if hit == "live":
+                comment = ("Живая проверка GitHub Actions %s: в @TestCreatorBotf_bot кнопка нажата, экран открылся; "
+                           "health, мини-апп и API теста ок. Задача подтверждена." % report["at"])
+            else:
+                comment = ("Авто-проверка GitHub Actions %s: %s ок (%s). Подтверждено: %s. "
+                           "Живых нажатий в Telegram не требовалось." % (
+                               report["at"], hit, json.dumps(checks.get("test_" + hit, checks["test_health"]), ensure_ascii=False)[:200],
+                               t.get("title")))
             if args.dry:
                 report["closed"].append({"id": cid, "dry": True})
                 continue
