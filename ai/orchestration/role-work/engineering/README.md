@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/engineering/README.md`
 - Строк в роли: 49
 - Проверено файлов: 17
-- Проверено строк: 396
-- Найдено замечаний: 1
+- Проверено строк: 548
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/support-agent.md`
-- `ai/memory/growth/creator-24-7-verify.json`
-- `ai/work/2026-12-22/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-24/customer-success/support-agent.md`
-- `ai/work/2026-12-25/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-26/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-28/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-29/design/accessibility-agent.md`
-- `ai/work/2026-12-30/engineering/database-engineer.md`
-- `ai/work/2026-12-31/executive/cro-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/strategy/startup-lifecycle.md`
-- `runtime/companyos/providers/_http.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-024-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-133-S1.md`
+- `ai/memory/growth/creator2-check.json`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-26/sales/README.md`
+- `ai/work/2026-12-28/customer-success/faq-builder.md`
+- `ai/work/2026-12-29/devops/README.md`
+- `ai/work/2026-12-30/executive/chief-designer-agent.md`
+- `ai/work/2026-12-31/growth/README.md`
+- `handbook/departments/hardware/templates/README.md`
+- `handbook/guides/company-building-guide.md`
+- `runtime/tests/test_config.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-046-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-001-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-014-S1.md`
 
 ## Замечания
-- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/README

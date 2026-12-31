@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249823.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 266
+- Проверено строк: 280
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-evolve-5min.yml`
-- `ai/agents/research/README.md`
-- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-26/devops/speed-agent.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2026-12-31/customer-success/README.md`
-- `handbook/departments/design/README.md`
-- `handbook/departments/product/automation.md`
-- `plans/gw-out/583.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-038-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-012-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-016-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-009-S1.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `.github/workflows/self-improve-15min.yml`
+- `ai/agents/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-26/engineering/api-architect.md`
+- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-28/sales/account-executive-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249799.md`
+- `handbook/departments/design/review-process.md`
+- `handbook/departments/product/roadmap.md`
+- `plans/gw-out/609.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-059-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-038-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-036-S1.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

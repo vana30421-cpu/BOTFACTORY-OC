@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/operations/vendor-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 1151
+- Проверено строк: 198
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cmo-agent.md`
-- `ai/rules/ceo-cikl-15-min.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-28/engineering/performance-engineer.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-31/qa/screen-live-verifier-agent.md`
-- `handbook/departments/marketing/automation.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `starter-kits/edtech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-042-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-073-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-062-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-066-S1.md`
+- `ai/rules/check-status-before-task.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-30/product/user-story-agent.md`
+- `ai/work/2026-12-31/sales/sales-engineer-agent.md`
+- `handbook/departments/marketing/tools.md`
+- `plans/from-buffy/quiet-mode.md`
+- `starter-kits/gaming/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-064-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-088-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-094-S1.md`
 
 ## Замечания
 - нет

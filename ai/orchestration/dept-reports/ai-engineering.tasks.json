@@ -1,11 +1,11 @@
 {
- "at": "2026-12-31T17:01+03:00",
+ "at": "2026-12-31T17:32+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 57,
- "roles_ok": 57,
- "found": 9,
- "files_changed": 57,
+ "roles": 58,
+ "roles_ok": 58,
+ "found": 15,
+ "files_changed": 58,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -28,7 +28,7 @@
    "owner": "ai-engineering/ai-architect-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/ai-architect-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "ai-engineering/ai-evaluation-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/ai-evaluation-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "ai-engineering/cost-watcher-w249803",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/cost-watcher-w249803.md"
   },
   {
@@ -164,7 +164,7 @@
    "owner": "ai-engineering/data-labeler",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler.md"
   },
   {
@@ -188,7 +188,7 @@
    "owner": "ai-engineering/dialog-designer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/dialog-designer.md"
   },
   {
@@ -208,11 +208,19 @@
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner-w249816.md"
   },
   {
+   "title": "Роль ai-engineering/eval-runner-w249824: цикл выполнен",
+   "owner": "ai-engineering/eval-runner-w249824",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner-w249824.md"
+  },
+  {
    "title": "Роль ai-engineering/eval-runner: цикл выполнен",
    "owner": "ai-engineering/eval-runner",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/eval-runner.md"
   },
   {
@@ -236,7 +244,7 @@
    "owner": "ai-engineering/model-router-w249725",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249725.md"
   },
   {
@@ -252,7 +260,7 @@
    "owner": "ai-engineering/model-router-w249769",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249769.md"
   },
   {
@@ -276,7 +284,7 @@
    "owner": "ai-engineering/model-router-w249805",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/model-router-w249805.md"
   },
   {
@@ -300,7 +308,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249721",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249721.md"
   },
   {
@@ -308,7 +316,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249722",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249722.md"
   },
   {
@@ -316,7 +324,7 @@
    "owner": "ai-engineering/prompt-optimizer-w249749",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/prompt-optimizer-w249749.md"
   },
   {
@@ -372,7 +380,7 @@
    "owner": "ai-engineering/rag-builder-w249741",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder-w249741.md"
   },
   {
@@ -388,7 +396,7 @@
    "owner": "ai-engineering/rag-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 3,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder.md"
   },
   {
@@ -428,7 +436,7 @@
    "owner": "ai-engineering/safety-tester-w249818",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249818.md"
   },
   {
@@ -436,7 +444,7 @@
    "owner": "ai-engineering/safety-tester-w249820",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249820.md"
   },
   {
@@ -460,7 +468,7 @@
    "owner": "ai-engineering/safety-tester",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester.md"
   }
  ]

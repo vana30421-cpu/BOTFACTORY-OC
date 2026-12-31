@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
 - Проверено файлов: 17
-- Проверено строк: 267
+- Проверено строк: 271
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/rabotat-parallelno-vsegda.md`
-- `ai/work/2026-12-23/engineering/frontend-engineer.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-28/legal/compliance-agent.md`
-- `ai/work/2026-12-29/product/user-story-agent.md`
-- `ai/work/2026-12-31/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/gw-out/504.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-096-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-006-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-115-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-120-S1.md`
+- `ai/rules/real-work-not-ok.md`
+- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-27/engineering/software-architect.md`
+- `ai/work/2026-12-28/operations/batch-composer-agent.md`
+- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249792.md`
+- `handbook/departments/customer-success/dashboards.md`
+- `handbook/departments/post-launch/playbooks/critical-outage.md`
+- `plans/gw-out/549.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-119-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-001-S1.md`
+- `tasks/active/AUTO-devops.md`
 
 ## Замечания
 - нет

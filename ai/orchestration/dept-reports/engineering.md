@@ -1,23 +1,23 @@
 # Отчёт департамента engineering
 
-- Время (МСК): 2026-12-31 17:01
+- Время (МСК): 2026-12-31 17:32
 - Роль-файлов: 18
 - Ролей OK: 18/18
 - Проверено файлов: 306
-- Проверено строк: 6066
-- Замечаний: 7
+- Проверено строк: 6719
+- Замечаний: 6
 - Артефактов ролей: 18
 
 ## Роли
 - PROMPT: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/PROMPT.md`
-- README: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/README.md`
-- api-architect: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/api-architect.md`
+- README: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/README.md`
+- api-architect: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/api-architect.md`
 - backend-engineer: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/backend-engineer.md`
 - casino-text-guard-agent: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/casino-text-guard-agent.md`
-- cloud-engineer: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/cloud-engineer.md`
-- company-requisites-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/company-requisites-agent.md`
+- cloud-engineer: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/cloud-engineer.md`
+- company-requisites-agent: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/company-requisites-agent.md`
 - copy-final-check-agent: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/copy-final-check-agent.md`
-- database-engineer: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/engineering/database-engineer.md`
+- database-engineer: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/database-engineer.md`
 - frontend-engineer: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/frontend-engineer.md`
 - mobile-engineer: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/mobile-engineer.md`
 - performance-engineer: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/performance-engineer.md`
@@ -29,4 +29,4 @@
 - webhook-integrations-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/engineering/webhook-integrations-agent.md`
 
 ## Итог цикла
-Департамент engineering: отработало ролей 18/18, проверено файлов 306, замечаний 7.
+Департамент engineering: отработало ролей 18/18, проверено файлов 306, замечаний 6.

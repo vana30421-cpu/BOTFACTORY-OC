@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 118
 - Проверено файлов: 17
-- Проверено строк: 425
+- Проверено строк: 244
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/d1-reads-reducer.md`
-- `ai/memory/metrics/2026-12-24.md`
-- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-25/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-26/security/security-architect-agent.md`
-- `ai/work/2026-12-28/customer-success/nps-runner.md`
-- `ai/work/2026-12-29/devops/data-restore-agent.md`
-- `ai/work/2026-12-30/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-31/growth/retention-analyst-agent.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/governance/universal-output-format.md`
-- `runtime/tests/support.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-041-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-005-S2.md`
+- `ai/memory/metrics/2026-12-25.md`
+- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-24/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-25/marketing/README.md`
+- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-29/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-30/finance/README.md`
+- `ai/work/2026-12-31/legal/README.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/standards/README.md`
+- `scripts/button_smoke.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-063-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-018-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-024-S1.md`
 
 ## Замечания
 - нет

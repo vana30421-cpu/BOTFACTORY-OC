@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 215
+- Проверено строк: 201
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/refactoring-agent.md`
-- `ai/rules/actions-auto-verify.md`
-- `ai/work/2026-12-23/ai-engineering/model-router.md`
-- `ai/work/2026-12-24/executive/cro-agent.md`
-- `ai/work/2026-12-25/qa/health-verifier-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-28/devops/speed-agent.md`
-- `ai/work/2026-12-29/finance/accounting-agent.md`
-- `ai/work/2026-12-30/operations/project-management-agent.md`
-- `ai/work/2026-12-31/product/earn-antifraud-agent.md`
-- `handbook/departments/legal/metrics.md`
-- `handbook/templates/documents/release-checklist.md`
-- `starter-kits/consumer-app/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-057-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-046-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-050-S1.md`
+- `ai/rules/active-memory.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-24/executive/release-gate.md`
+- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-28/engineering/cloud-engineer.md`
+- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
+- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
+- `plans/from-buffy/cloud-cycle.md`
+- `starter-kits/embedded/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-048-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-072-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-078-S1.md`
 
 ## Замечания
 - нет

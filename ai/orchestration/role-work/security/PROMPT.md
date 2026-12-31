@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/security/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 17
-- Проверено строк: 251
+- Проверено строк: 199
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/self-initiated-global-tasks.md`
-- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-27/engineering/qa-engineer.md`
-- `ai/work/2026-12-28/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-29/qa/health-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/gw-out/533.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-102-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-121-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-126-S1.md`
+- `ai/rules/self-learning-loop.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-27/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-28/operations/vendor-management-agent.md`
+- `ai/work/2026-12-29/research/problem-discovery-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
+- `handbook/departments/customer-success/playbooks.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `plans/gw-out/554.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-007-S1.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

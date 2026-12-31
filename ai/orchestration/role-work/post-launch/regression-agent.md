@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 215
+- Проверено строк: 247
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/revenue-billing-agent.md`
-- `ai/rules/deploy-posle-chata.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/design/README.md`
-- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-29/operations/README.md`
-- `ai/work/2026-12-30/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-31/security/compliance-privacy-agent.md`
-- `handbook/departments/marketing/tools.md`
-- `plans/from-buffy/pending-testbot-version.md`
-- `starter-kits/gaming/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-059-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-008-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-079-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-083-S1.md`
+- `ai/rules/dva-sposoba-skorosti.md`
+- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `ai/work/2026-12-28/executive/stub-hunter.md`
+- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-30/research/market-research-agent.md`
+- `handbook/company/README.md`
+- `handbook/departments/operations/roles.md`
+- `plans/gw-out/107.md`
+- `starter-kits/research-lab/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-105-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-112-S1.md`
 
 ## Замечания
 - нет

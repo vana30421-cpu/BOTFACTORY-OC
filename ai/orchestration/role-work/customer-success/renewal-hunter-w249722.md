@@ -2,33 +2,32 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249722.md`
 - Строк в роли: 10
-- Проверено файлов: 18
-- Проверено строк: 219
+- Проверено файлов: 17
+- Проверено строк: 218
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249805.md`
-- `ai/marketing/README.md`
-- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-23/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-26/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-27/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249809.md`
-- `ai/work/2026-12-31/data/d1-reads-reducer.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/sales/automation.md`
-- `plans/gw-out/674.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-027-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-072-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-011-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md`
-- `tools/speed-log.cjs`
+- `ai/agents/ai-engineering/model-router-w249823.md`
+- `ai/memory/README.md`
+- `ai/work/2026-12-22/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-23/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-25/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-27/sales/README.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249805.md`
+- `ai/work/2026-12-31/dev/README.md`
+- `handbook/departments/engineering/checklists/pr-checklist.md`
+- `handbook/departments/sales/templates/README.md`
+- `plans/gw-out/87.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-049-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-096-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-094-S1.md`
 
 ## Замечания
-- plans/gw-out/674.md: строка 5: хвостовые пробелы
+- plans/gw-out/87.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249722

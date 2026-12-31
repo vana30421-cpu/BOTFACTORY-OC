@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/vip-care.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 194
+- Проверено строк: 265
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249823.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-26/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-27/strategy/README.md`
-- `ai/work/2026-12-29/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-30/data/README.md`
-- `ai/work/2026-12-31/devops/data-restore-agent.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/sales/workflows.md`
-- `plans/gw-out/88.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-049-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-094-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-033-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-088-S1.md`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-25/engineering/cloud-engineer.md`
+- `ai/work/2026-12-26/ops/cost-watch-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-30/design/ux-research-agent.md`
+- `ai/work/2026-12-31/engineering/api-architect.md`
+- `handbook/departments/engineering/technical-debt-policy.md`
+- `handbook/departments/security/tools.md`
+- `runtime/companyos/errors.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-119-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-025-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-116-S1.md`
 
 ## Замечания
 - нет

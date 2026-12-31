@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249822.md`
 - Строк в роли: 8
 - Проверено файлов: 18
-- Проверено строк: 251
+- Проверено строк: 246
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249760.md`
-- `ai/audits/2026-12-18-day-weekly-report.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-25/customer-success/nps-runner.md`
-- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach.md`
-- `handbook/departments/devops/dashboards.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `plans/gw-out/623.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-045-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-012-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md`
-- `tools/db-backup.cjs`
+- `ai/agents/ai-engineering/cost-watcher-w249766.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/work/2026-12-22/devops/release-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/regression-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-26/executive/cto-agent.md`
+- `ai/work/2026-12-27/product/customer-journey-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249769.md`
+- `handbook/departments/devops/workflows.md`
+- `handbook/departments/research/sops.md`
+- `plans/gw-out/661.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-021-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-068-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md`
+- `tools/subs-due.cjs`
 
 ## Замечания
 - нет

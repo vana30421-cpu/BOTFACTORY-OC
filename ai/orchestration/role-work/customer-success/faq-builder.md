@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
 - Проверено файлов: 18
-- Проверено строк: 203
+- Проверено строк: 237
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249813.md`
-- `ai/audits/2026-12-18-night-batch6-ui.md`
-- `ai/work/2026-12-22/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-23/product/README.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-26/executive/cro-agent.md`
-- `ai/work/2026-12-27/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249820.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/research/metrics.md`
-- `plans/gw-out/632.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-007-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-046-S1.md`
-- `tools/feature-log.cjs`
+- `ai/agents/ai-engineering/data-labeler-w249745.md`
+- `ai/audits/2026-12-18-night-batch8.md`
+- `ai/work/2026-12-22/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-23/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-26/finance/accounting-agent.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249776.md`
+- `handbook/departments/documentation/metrics.md`
+- `handbook/departments/sales/agents.md`
+- `plans/gw-out/675.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-076-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-074-S1.md`
+- `tools/widget-wm-check.cjs`
 
 ## Замечания
 - нет

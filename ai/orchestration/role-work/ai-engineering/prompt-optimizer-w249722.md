@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 9
 - Проверено файлов: 18
-- Проверено строк: 276
-- Найдено замечаний: 0
+- Проверено строк: 982
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-audit.yml`
-- `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-26/documentation/README.md`
-- `ai/work/2026-12-27/legal/README.md`
-- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/gw-out/586.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-041-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-017-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-019-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md`
-- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
+- `.github/workflows/speed-plus-10-15min.yml`
+- `ai/agents/research/problem-discovery-agent.md`
+- `ai/work/2026-12-22/customer-success/vip-care.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-26/engineering/cloud-engineer.md`
+- `ai/work/2026-12-27/operations/README.md`
+- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249741.md`
+- `handbook/departments/design/standards.md`
+- `handbook/departments/product/standards.md`
+- `plans/gw-out/614.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-062-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-041-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-011-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md`
+- `tools/department_orchestrator.py`
 
 ## Замечания
-- нет
+- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249722

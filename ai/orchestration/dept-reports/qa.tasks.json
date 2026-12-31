@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T17:01+03:00",
+ "at": "2026-12-31T17:32+03:00",
  "department": "qa",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 2,
+ "found": 5,
  "files_changed": 15,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "qa/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/PROMPT.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "qa/full-suite-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/full-suite-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "qa/screen-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/screen-smoke-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "qa/web-parity-auditor-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/web-parity-auditor-agent.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "qa/web-parity-live-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/web-parity-live-agent.md"
   }
  ]

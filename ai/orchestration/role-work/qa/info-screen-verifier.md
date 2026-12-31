@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/qa/info-screen-verifier.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 203
+- Проверено строк: 210
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/night-shift.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/devops/release-gate-agent.md`
-- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-29/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/operations/vision.md`
-- `plans/gw-out/34.md`
-- `starter-kits/research-lab/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-101-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-105-S1.md`
+- `ai/rules/no-secrets-in-repo.md`
+- `ai/work/2026-12-23/documentation/README.md`
+- `ai/work/2026-12-24/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/engineering/README.md`
+- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249755.md`
+- `handbook/departments/ai-engineering/prompt-engineering.md`
+- `handbook/departments/post-launch/feature-requests.md`
+- `plans/gw-out/532.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-127-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-134-S1.md`
 
 ## Замечания
 - нет

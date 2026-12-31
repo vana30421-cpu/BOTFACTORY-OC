@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 17
-- Проверено строк: 238
+- Проверено строк: 325
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/README.md`
-- `ai/rules/keepalive.md`
-- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-24/ops/README.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-27/devops/cron-ops-agent.md`
-- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-30/research/problem-discovery-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/operations/roles.md`
-- `plans/gw-out/105.md`
-- `starter-kits/marketplace/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-077-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-096-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-100-S1.md`
+- `ai/rules/management-reporting-system.md`
+- `ai/work/2026-12-23/devops/release-gate-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-28/hr/onboarding-agent.md`
+- `ai/work/2026-12-29/product/earnings-report-worker.md`
+- `ai/work/2026-12-30/strategy/fundraising-agent.md`
+- `handbook/departments/ai-engineering/metrics.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/gw-out/504.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-122-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-129-S1.md`
 
 ## Замечания
 - нет

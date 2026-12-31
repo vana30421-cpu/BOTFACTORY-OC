@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/strategy/go-to-market-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 17
-- Проверено строк: 232
+- Проверено строк: 224
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/documentation-maintenance-agent.md`
-- `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-24/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-28/ops/README.md`
-- `ai/work/2026-12-29/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/post-launch/playbooks/database-failure.md`
-- `plans/gw-out/547.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-115-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-133-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-138-S1.md`
+- `ai/rules/subscriptions-every-cycle.md`
+- `ai/work/2026-12-23/executive/coo-agent.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-27/executive/cycle-metric.md`
+- `ai/work/2026-12-28/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-29/strategy/README.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249721.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/post-launch/sops.md`
+- `plans/gw-out/567.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-139-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-019-S1.md`
+- `tasks/active/AUTO-security.md`
 
 ## Замечания
 - нет

@@ -357,3 +357,5 @@
 - +31.12 16:48 наняты: ai-engineering/model-router-w249823, customer-success/ticket-triage-w249823; улучшены: cost-watcher-w249766, churn-analyst-w249822.
 
 - +31.12 17:01 наняты: ai-engineering/prompt-optimizer-w249824, customer-success/churn-analyst-w249824; улучшены: rag-builder-w249773, ticket-triage-w249769.
+
+- +31.12 17:32 наняты: ai-engineering/eval-runner-w249824, customer-success/faq-builder-w249824; улучшены: safety-tester-w249818, vip-care-w249745.

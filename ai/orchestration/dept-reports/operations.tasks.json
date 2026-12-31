@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T17:01+03:00",
+ "at": "2026-12-31T17:32+03:00",
  "department": "operations",
  "ok": true,
  "roles": 9,
  "roles_ok": 9,
- "found": 4,
+ "found": 0,
  "files_changed": 9,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "operations/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/operations/README.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "operations/ad-window-watchdog-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/operations/ad-window-watchdog-agent.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "operations/batch-composer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/operations/batch-composer-agent.md"
   },
   {

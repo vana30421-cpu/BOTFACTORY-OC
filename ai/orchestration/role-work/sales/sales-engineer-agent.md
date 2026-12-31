@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 274
+- Проверено строк: 282
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/screenshots-hide-keyboard.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/customer-success/nps-runner.md`
-- `ai/work/2026-12-27/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-28/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-29/qa/full-suite-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249783.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/post-launch/incident-response.md`
-- `plans/gw-out/532.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-009-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-120-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-125-S1.md`
+- `ai/rules/self-initiated-global-tasks.md`
+- `ai/work/2026-12-23/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-27/executive/cfo-agent.md`
+- `ai/work/2026-12-28/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-29/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `plans/gw-out/553.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-126-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-002-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-006-S1.md`
+- `tasks/active/AUTO-growth.md`
 
 ## Замечания
 - нет

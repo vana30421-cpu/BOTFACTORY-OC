@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/dev/deploy-runner-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 17
-- Проверено строк: 404
+- Проверено строк: 313
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/nps-runner.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-28/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-30/devops/cron-ops-agent.md`
-- `ai/work/2026-12-31/engineering/mobile-engineer.md`
-- `handbook/departments/finance/README.md`
-- `handbook/departments/strategy/agents.md`
-- `runtime/companyos/memory/filestore.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-002-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-022-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md`
+- `ai/memory/deploys/2026-12-25.md`
+- `ai/work/2026-12-22/legal/contract-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-25/executive/cmo-agent.md`
+- `ai/work/2026-12-26/product/mvp-planning-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
+- `ai/work/2026-12-30/engineering/README.md`
+- `ai/work/2026-12-31/executive/chief-of-staff-agent.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/strategy/roles.md`
+- `runtime/companyos/orchestration/synthesizer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-024-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md`
 
 ## Замечания
 - нет
