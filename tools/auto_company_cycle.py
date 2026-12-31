@@ -471,22 +471,72 @@ def gather_file_context(task, max_files=2, max_lines=120):
 
 
 
+def create_kanopy_task(title, description, due_iso, priority):
+    """Создать карточку задачи в kanopy через kanopy_cli.py. Вернуть id или None."""
+    if not os.path.exists(KANOPY_CLI):
+        log("kanopy_cli.py не найден — карточка не создана")
+        return None
+    conf = os.path.expanduser("~/.kanopy-cli.json")
+    if not os.path.exists(conf):
+        log("Нет ~/.kanopy-cli.json — карточка kanopy не создана (нужен логин)")
+        return None
+    cmd = [
+        sys.executable, KANOPY_CLI, "add", title,
+        "--project", "BotFACTORY Creator",
+        "--priority", str(priority),
+        "--due", due_iso,
+        "--description", description,
+    ]
+    try:
+        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=30)
+    except Exception as exc:  # noqa: BLE001
+        log(f"kanopy add ошибка: {exc}")
+        return None
+    out = (r.stdout or "") + (r.stderr or "")
+    m = re.search(r"Создана\s*#(\d+)", out)
+    if r.returncode == 0 and m:
+        return m.group(1)
+    log(f"kanopy add не сработал (rc={r.returncode}): {out.strip()[:200]}")
+    return None
+
+
+
 def create_fallback_tasks(now, limit, cycle=0):
-    """Свои реальные задачи из ai/rules/autonomous-development.md, если актуальных задач kanopy нет."""
-    base = now + timedelta(days=1)
-    items = [
+    """Создать 1–2 реальные задачи в kanopy (fallback), вернуть только успешно созданные."""
+    base1 = now + timedelta(minutes=10)
+    base2 = now + timedelta(minutes=15)
+    specs = [
         {
-            "id": f"AD-{cycle}-1", "title": "Уровень 1 (операции): улучшить логирование в tools/auto_company_cycle.py и добавить проверку",
-            "description": "Реальная правка кода + тест + живая проверка. Источник: ai/rules/autonomous-development.md, уровень 1.",
-            "project": "BOTFACTORY Creator", "due": base.isoformat(timespec="minutes"), "priority": 3, "status": "todo",
+            "title": f"Правление цикл {cycle}: улучшить логирование в tools/auto_company_cycle.py",
+            "description": "Реальная правка кода + тест (py_compile). Источник: ai/rules/autonomous-development.md.",
+            "due": base1.isoformat(timespec="minutes"),
+            "priority": 3,
         },
         {
-            "id": f"AD-{cycle}-2", "title": "Уровень 2 (крупный проект): оптимизировать запросы D1 в creatorbot (кэш 60с) и добавить тест",
-            "description": "Реальная правка кода + тест + живая проверка. Источник: ai/rules/autonomous-development.md, уровень 2.",
-            "project": "BOTFACTORY Creator", "due": (base + timedelta(hours=2)).isoformat(timespec="minutes"), "priority": 3, "status": "todo",
+            "title": f"Правление цикл {cycle}: добавить проверку JSON-блока правки в auto_company_cycle.py",
+            "description": "Реальная правка кода + тест (py_compile). Источник: ai/rules/autonomous-development.md.",
+            "due": base2.isoformat(timespec="minutes"),
+            "priority": 3,
         },
     ]
-    return items[:limit]
+    items = []
+    for spec in specs[:limit]:
+        tid = create_kanopy_task(spec["title"], spec["description"], spec["due"], spec["priority"])
+        if tid is None:
+            log(f"Задача не создана в kanopy, пропускаю: {spec['title']}")
+            continue
+        log(f"Создана карточка kanopy #{tid}: {spec['title']}")
+        items.append({
+            "id": str(tid),
+            "title": spec["title"],
+            "description": spec["description"],
+            "project": "BotFACTORY Creator",
+            "due": spec["due"],
+            "priority": spec["priority"],
+            "status": "todo",
+        })
+    return items
+
 
 
 
@@ -726,6 +776,22 @@ def main():
             log("Актуальных задач kanopy нет — создаю 1–2 свои актуальные задачи из ai/rules/autonomous-development.md")
             picked = create_fallback_tasks(now, min(2, limit), cycle)
             source = "autonomous-development.md (fallback)"
+            if not picked:
+                log("Не удалось создать карточки в kanopy — круг закрывается без правок")
+                # закрыть круг
+                done_items = [f"Цикл {cycle}: карточки kanopy не созданы — круг закрыт, результатов 0"]
+                decisions.append("Fallback-задачи не созданы в kanopy: круг закрыт")
+                projects = []
+                errors_text = "нет"
+                next_action = f"Цикл {cycle + 1}: повторная попытка"
+                new_md = update_consensus(old_md, cycle, mode, args.dry_run, done_items, decisions, projects, next_action, errors_text, MODE_LABEL[mode])
+                write_text(CONSENSUS, new_md)
+                recent = list(state.get("recent_task_ids", []))
+                new_state = {"cycle": cycle, "mode": mode, "updated": now_msk().isoformat(timespec="seconds"), "dry_run": args.dry_run, "source": source, "task_ids": [], "roles": {}, "progress": {"cycle": cycle, "done": 0, "errors": []}, "recent_task_ids": recent, "consecutive_errors": 0, "stopped": False, "same_next_action_streak": same_streak, "written_next_action": next_action, "last_next_action": next_action, "status": "OK"}
+                save_state(new_state)
+                if args.commit:
+                    git_commit(cycle, mode, args.dry_run, real_result=False)
+                return 0
 
         # Если выбранная верхняя задача та же, что в прошлом цикле, и Next Action совпал — принудительно меняем.
         first_id = str(picked[0].get("id"))
