@@ -52,6 +52,10 @@ async def join_url(c, url):
         return 'already'
     except InviteHashExpiredError:
         return 'expired'
+    except Exception as ex:
+        if type(ex).__name__ == 'InviteRequestSentError':
+            return 'requested'
+        return 'err:' + type(ex).__name__
     except FloodWaitError as ex:
         return f'flood:{ex.seconds}'
 
@@ -130,10 +134,16 @@ async def take_one_from_provider(c, e, m, prov_text, done_report, limit=25):
         url = btn_url(u[2]) if u else None
         if url and re.search(r't\.me/\+[A-Za-z0-9_-]+', url):
             st = await join_url(c, url)
-            m3 = await press(c, e, m, 'Проверить', wait=10)
-            done_report.append(f'{st} -> ' + ((m3.message or '').replace('\n', ' | ')[:110] if m3 else 'no_msg'))
-            n += 1
-            m = m3
+            if st == 'requested':
+                # канал с подтверждением заявки: подписка не активна, возвращаем задание в каталог
+                m3 = await press(c, e, m, 'Пропустить задание', wait=8)
+                done_report.append('skip_request:' + str(url)[:60])
+                m = m3
+            else:
+                m3 = await press(c, e, m, 'Проверить', wait=10)
+                done_report.append(f'{st} -> ' + ((m3.message or '').replace('\n', ' | ')[:110] if m3 else 'no_msg'))
+                n += 1
+                m = m3
         elif url:
             m3 = await press(c, e, m, 'Пропустить задание', wait=8)
             done_report.append('skip_miniapp:' + str(url)[:60])
