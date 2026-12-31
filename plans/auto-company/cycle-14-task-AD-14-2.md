@@ -34,5 +34,5 @@
 
 - Файл: tools/auto_company_cycle.py
 - Функция/строка: строка 49 (фрагмент: STEP_TIMEOUT = int(os.environ.get("AC_STEP_TIMEOUT", "150")))
-- SHA коммита: pending
+- SHA коммита: 5448b9298d247dfc468e67780b44a35e88fa186a
 
