@@ -1,36 +1,36 @@
 {
- "cycle": 2,
- "mode": "go-no-go",
- "updated": "2026-12-31T22:02:25+03:00",
+ "cycle": 3,
+ "mode": "execution",
+ "updated": "2026-12-31T22:05:49+03:00",
  "dry_run": false,
  "source": "kanopy-export.json",
  "task_ids": [
-  "535",
-  "536",
-  "538"
+  "540",
+  "541",
+  "542"
  ],
  "roles": {
-  "535": [
+  "540": [
    "product-norman",
-   "critic-munger",
-   "research-thompson",
-   "cfo-campbell"
+   "interaction-cooper",
+   "fullstack-dhh",
+   "qa-bach"
   ],
-  "536": [
+  "541": [
    "product-norman",
-   "critic-munger",
-   "research-thompson",
-   "cfo-campbell"
+   "interaction-cooper",
+   "fullstack-dhh",
+   "qa-bach"
   ],
-  "538": [
+  "542": [
    "product-norman",
-   "critic-munger",
-   "research-thompson",
-   "cfo-campbell"
+   "fullstack-dhh",
+   "qa-bach",
+   "devops-hightower"
   ]
  },
  "progress": {
-  "cycle": 2,
+  "cycle": 3,
   "done": 3,
   "errors": []
  },
@@ -40,13 +40,16 @@
   "533",
   "535",
   "536",
-  "538"
+  "538",
+  "540",
+  "541",
+  "542"
  ],
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 3: реальный результат по задаче #535 «Боты: экран «Мои боты»: проверить работу на трёх аккаунтах»",
- "last_next_action": "Цикл 3: реальный результат по задаче #535 «Боты: экран «Мои боты»: проверить работу на трёх аккаунтах»",
+ "written_next_action": "Цикл 4: реальный результат по задаче #540 «Каталог шаблонов: карточка PR-бота: добавить кнопку «Назад» без потери экрана»",
+ "last_next_action": "Цикл 4: реальный результат по задаче #540 «Каталог шаблонов: карточка PR-бота: добавить кнопку «Назад» без потери экрана»",
  "status": "OK",
- "seconds": 23.2
+ "seconds": 20.8
 }
