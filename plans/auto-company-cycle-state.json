@@ -1,23 +1,14 @@
 {
- "cycle": 22,
+ "cycle": 23,
  "mode": "execution",
- "updated": "2026-12-31T23:56:51+03:00",
+ "updated": "2027-01-01T00:00:55+03:00",
  "dry_run": false,
- "source": "kanopy_cli",
- "task_ids": [
-  "1116"
- ],
- "roles": {
-  "1116": [
-   "cfo-campbell",
-   "qa-bach",
-   "critic-munger",
-   "product-norman"
-  ]
- },
+ "source": "autonomous-development.md (fallback)",
+ "task_ids": [],
+ "roles": {},
  "progress": {
-  "cycle": 22,
-  "done": 1,
+  "cycle": 23,
+  "done": 0,
   "errors": []
  },
  "recent_task_ids": [
@@ -45,8 +36,7 @@
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 23: реальный результат по задаче #1116 «Цикл 20: Подписки: отчёт и каталог — проверка кнопок»",
- "last_next_action": "Цикл 23: реальный результат по задаче #1116 «Цикл 20: Подписки: отчёт и каталог — проверка кнопок»",
- "status": "OK",
- "seconds": 28.8
+ "written_next_action": "Цикл 24: повторная попытка",
+ "last_next_action": "Цикл 24: повторная попытка",
+ "status": "OK"
 }
