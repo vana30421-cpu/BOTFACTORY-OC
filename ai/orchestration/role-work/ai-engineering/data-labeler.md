@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler.md`
 - Строк в роли: 8
 - Проверено файлов: 18
-- Проверено строк: 248
-- Найдено замечаний: 0
+- Проверено строк: 343
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/department-orchestrator-15min.yml`
-- `ai/agents/qa/README.md`
-- `ai/work/2026-12-22/README.md`
+- `.github/workflows/dept-parallel-cycle.yml`
+- `ai/agents/product/user-story-agent.md`
+- `ai/rules/workforce-activity-control.md`
 - `ai/work/2026-12-23/hardware/README.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/devops/button-smoke-agent.md`
-- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-28/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249821.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/product/analytics.md`
-- `plans/gw-out/584.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-040-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-021-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-017-S1.md`
-- `tasks/active/T-016-moi-podpiski-pustye.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-27/investor-relations/README.md`
+- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-30/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-31/customer-success/customer-health-agent.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/gw-out/608.md`
+- `starter-kits/marketplace/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-109-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-118-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/608.md: строка 17: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/data-labeler

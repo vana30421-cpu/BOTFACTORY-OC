@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 229
-- Найдено замечаний: 1
+- Проверено строк: 268
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/product/PROMPT.md`
-- `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/sales/deal-desk-agent.md`
-- `ai/work/2026-12-26/design/design-system-agent.md`
-- `ai/work/2026-12-27/finance/README.md`
-- `ai/work/2026-12-28/product/README.md`
-- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249822.md`
-- `handbook/departments/data/decision-frameworks.md`
-- `handbook/departments/post-launch/technical-debt/metrics.md`
-- `plans/gw-out/571.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-012-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-004-S1.md`
-- `tasks/active/T-002-techmode-admin.md`
+- `ai/agents/post-launch/regression-agent.md`
+- `ai/rules/telegram-web-clicks.md`
+- `ai/work/2026-12-23/executive/decision-office.md`
+- `ai/work/2026-12-24/sales/prospecting-agent.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-28/product/mvp-planning-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249803.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249818.md`
+- `handbook/departments/data/tools.md`
+- `handbook/departments/product/checklists/README.md`
+- `plans/gw-out/588.md`
+- `starter-kits/healthtech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-067-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-095-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-103-S1.md`
 
 ## Замечания
-- plans/gw-out/571.md: строка 10: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249760

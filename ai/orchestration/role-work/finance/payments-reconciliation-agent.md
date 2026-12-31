@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/finance/payments-reconciliation-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 17
-- Проверено строк: 385
+- Проверено файлов: 18
+- Проверено строк: 420
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/platform-engineer-agent.md`
-- `ai/orchestration/ceo-agent.md`
-- `ai/work/2026-12-22/sales/prospecting-agent.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `ai/work/2026-12-25/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-28/design/ui-designer-agent.md`
-- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-30/legal/ip-patent-agent.md`
-- `ai/work/2026-12-31/post-launch/casino-live-check-agent.md`
-- `handbook/departments/investor-relations/standards.md`
-- `handbook/templates/documents/board-update.md`
-- `starter-kits/ai-startup/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-019-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-043-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-049-S1.md`
+- `ai/agents/devops/data-restore-agent.md`
+- `ai/orchestration/approval-engine.md`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-28/devops/button-smoke-agent.md`
+- `ai/work/2026-12-29/executive/legal-links.md`
+- `ai/work/2026-12-30/operations/process-optimization-agent.md`
+- `ai/work/2026-12-31/product/daily-metrics-reporter-agent.md`
+- `handbook/departments/legal/playbooks.md`
+- `handbook/workflows/sdlc.md`
+- `runtime/companyos/orchestration/aggregator.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-016-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-137-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-137-S1.md`
+- `tasks/active/AUTO-hr.md`
 
 ## Замечания
 - нет

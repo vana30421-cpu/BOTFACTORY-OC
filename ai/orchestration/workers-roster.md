@@ -361,3 +361,5 @@
 - +31.12 17:32 наняты: ai-engineering/eval-runner-w249824, customer-success/faq-builder-w249824; улучшены: safety-tester-w249818, vip-care-w249745.
 
 - +31.12 17:35 наняты: ai-engineering/eval-runner-w249824, customer-success/faq-builder-w249824; улучшены: safety-tester-w249818, vip-care-w249745.
+
+- +31.12 19:46 наняты: ai-engineering/cost-watcher-w249825, customer-success/onboarding-coach-w249825; улучшены: cost-watcher-w249809, faq-builder-w249768.

@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249757.md`
 - Строк в роли: 9
 - Проверено файлов: 18
-- Проверено строк: 280
-- Найдено замечаний: 0
+- Проверено строк: 265
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/feature_request.md`
-- `ai/agents/post-launch/technical-debt-agent.md`
-- `ai/rules/terms.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/sales/account-executive-agent.md`
-- `ai/work/2026-12-26/design/accessibility-agent.md`
-- `ai/work/2026-12-27/executive/stub-hunter.md`
-- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-30/ai-engineering/README.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/post-launch/technical-debt/README.md`
-- `plans/gw-out/57.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-027-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-012-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-003-S1.md`
-- `tasks/active/T-002-creator-earn-fixes.md`
+- `ai/agents/post-launch/performance-monitoring-agent.md`
+- `ai/rules/telegram-input-and-joins.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/design/interaction-designer-agent.md`
+- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249740.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/product/automation.md`
+- `plans/gw-out/587.md`
+- `starter-kits/gaming/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-094-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-102-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/587.md: строка 22: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249757

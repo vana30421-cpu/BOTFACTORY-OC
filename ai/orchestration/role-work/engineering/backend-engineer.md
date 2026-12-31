@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/engineering/backend-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 205
-- Найдено замечаний: 1
+- Проверено файлов: 18
+- Проверено строк: 220
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249731.md`
-- `ai/memory/growth/main-syntax-check.json`
-- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-24/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-26/sales/account-executive-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-29/devops/button-smoke-agent.md`
-- `ai/work/2026-12-30/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-31/finance/revenue-billing-agent.md`
-- `handbook/departments/hardware/standards.md`
-- `handbook/guides/README.md`
-- `runtime/tests/test_ai_mode_state.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-045-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S1.md`
-- `state/orchestrator/results/2026-12-31T110419/A-110419-001-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-013-S2.md`
+- `ai/agents/customer-success/renewal-hunter.md`
+- `ai/memory/growth/creator2-check.json`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/data/data-engineer-agent.md`
+- `ai/work/2026-12-25/hr/culture-agent.md`
+- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-29/devops/site-reliability-agent.md`
+- `ai/work/2026-12-30/executive/decision-office.md`
+- `ai/work/2026-12-31/hr/recruiting-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/playbooks/validating-an-idea.md`
+- `plans/gw-out/849.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-043-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-092-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-094-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-113-S1.md`
 
 ## Замечания
-- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/backend-engineer

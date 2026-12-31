@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/engineering/casino-text-guard-agent.md`
 - Строк в роли: 10
-- Проверено файлов: 17
-- Проверено строк: 496
+- Проверено файлов: 18
+- Проверено строк: 278
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/ticket-triage-w249769.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/data/data-engineer-agent.md`
-- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-26/sales/deal-desk-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester.md`
-- `ai/work/2026-12-29/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-30/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-31/growth/README.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/guides/company-building-guide.md`
-- `runtime/tests/test_config.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-046-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-001-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-014-S1.md`
+- `ai/agents/customer-success/support-agent.md`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-24/data/data-governance-agent.md`
+- `ai/work/2026-12-25/hr/onboarding-agent.md`
+- `ai/work/2026-12-26/security/penetration-testing-agent.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-29/devops/speed-agent.md`
+- `ai/work/2026-12-30/executive/legal-links.md`
+- `ai/work/2026-12-31/investor-relations/README.md`
+- `handbook/departments/hr/playbooks.md`
+- `handbook/standards/README.md`
+- `plans/gw-out/85.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-044-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-093-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-095-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-114-S1.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/casino-text-guard-agent

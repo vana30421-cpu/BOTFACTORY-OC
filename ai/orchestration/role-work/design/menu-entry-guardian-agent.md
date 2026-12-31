@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/design/menu-entry-guardian-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 17
-- Проверено строк: 233
+- Проверено файлов: 18
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder-w249816.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/hr/culture-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-25/executive/README.md`
-- `ai/work/2026-12-26/post-launch/regression-agent.md`
-- `ai/work/2026-12-28/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/support-agent.md`
-- `ai/work/2026-12-30/devops/release-engineer-agent.md`
-- `ai/work/2026-12-31/engineering/qa-engineer.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/strategy/finding-investors.md`
-- `runtime/companyos/orchestration/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-012-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-131-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-127-S1.md`
+- `ai/agents/customer-success/customer-onboarding-agent.md`
+- `ai/memory/decision-memory.md`
+- `ai/work/2026-12-22/hr/README.md`
+- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-25/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249776.md`
+- `ai/work/2026-12-30/engineering/api-architect.md`
+- `ai/work/2026-12-31/executive/chief-people-officer-agent.md`
+- `handbook/departments/finance/vision.md`
+- `handbook/departments/strategy/tools.md`
+- `plans/gw-out/795.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-010-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-059-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-061-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-080-S1.md`
 
 ## Замечания
 - нет

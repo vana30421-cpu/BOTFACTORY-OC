@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249823.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 299
-- Найдено замечаний: 0
+- Проверено строк: 392
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `.github/workflows/security-gate-15min.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/work/2026-12-22/customer-success/feedback-digester.md`
 - `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `ai/work/2026-12-26/engineering/README.md`
-- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-28/sales/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-31/customer-success/faq-builder-w249824.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/product/quality-gates.md`
-- `plans/gw-out/605.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-056-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-035-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-007-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-033-S1.md`
-- `tools/cycle-check.sh`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-26/engineering/cloud-engineer.md`
+- `ai/work/2026-12-27/operations/batch-composer-agent.md`
+- `ai/work/2026-12-28/security/security-architect-agent.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249766.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/research/dashboards.md`
+- `plans/gw-out/629.md`
+- `state/orchestrator/history.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-098-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-125-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-134-S1.md`
 
 ## Замечания
-- нет
+- state/orchestrator/history.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249823

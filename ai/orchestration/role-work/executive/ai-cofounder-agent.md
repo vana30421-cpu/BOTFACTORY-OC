@@ -2,32 +2,34 @@
 
 - Файл роли: `ai/agents/executive/ai-cofounder-agent.md`
 - Строк в роли: 48
-- Проверено файлов: 17
-- Проверено строк: 268
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 165703
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/data-scientist-agent.md`
-- `ai/memory/metrics/2026-12-27.md`
-- `ai/work/2026-12-22/product/mvp-planning-agent.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-29/engineering/api-architect.md`
-- `ai/work/2026-12-30/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-31/legal/README.md`
-- `handbook/departments/hr/quality-gates.md`
-- `handbook/standards/README.md`
-- `scripts/button_smoke.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-063-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-018-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-024-S1.md`
+- `ai/agents/data/d1-reads-reducer.md`
+- `ai/memory/metrics/2026-12-26.md`
+- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-24/devops/button-smoke-agent.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage.md`
+- `ai/work/2026-12-29/engineering/performance-engineer.md`
+- `ai/work/2026-12-30/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-31/operations/knowledge-management-agent.md`
+- `handbook/departments/investor-relations/examples/investor-update-example.md`
+- `handbook/templates/department-template/sops.md`
+- `plans/kanopy-export.json`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-061-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-111-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-019-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-112-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-131-S1.md`
 
 ## Замечания
-- нет
+- plans/kanopy-export.json: нет перевода строки в конце
+- plans/kanopy-export.json: строка 149: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: executive/ai-cofounder-agent

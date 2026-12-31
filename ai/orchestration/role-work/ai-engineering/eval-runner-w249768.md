@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 370
+- Проверено строк: 258
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/inline-text-audit-15min.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
 - `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-27/hr/performance-growth-agent.md`
-- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249721.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/gw-out/588.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-044-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-022-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-021-S1.md`
-- `tools/ai_model_worker.py`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/devops/site-reliability-agent.md`
+- `ai/work/2026-12-27/legal/README.md`
+- `ai/work/2026-12-28/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-31/customer-success/faq-builder-w249824.md`
+- `handbook/departments/design/quality-gates.md`
+- `handbook/departments/product/roles.md`
+- `plans/gw-out/614.md`
+- `starter-kits/research-lab/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-113-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-122-S1.md`
 
 ## Замечания
 - нет

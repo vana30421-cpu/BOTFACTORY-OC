@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/executive/chief-data-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 289
+- Проверено файлов: 18
+- Проверено строк: 301
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/README.md`
-- `ai/memory/metrics/2026-12-29.md`
-- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-25/marketing/seo-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-29/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-30/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-31/legal/contract-agent.md`
-- `handbook/departments/hr/roles.md`
-- `handbook/templates/department-template/README.md`
-- `scripts/check-conventions.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-065-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-029-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-020-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-025-S2.md`
+- `ai/agents/data/data-governance-agent.md`
+- `ai/memory/metrics/2026-12-28.md`
+- `ai/work/2026-12-22/product/product-manager.md`
+- `ai/work/2026-12-24/devops/cron-ops-agent.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-29/engineering/qa-engineer.md`
+- `ai/work/2026-12-30/hr/README.md`
+- `ai/work/2026-12-31/operations/project-management-agent.md`
+- `handbook/departments/investor-relations/mission.md`
+- `handbook/templates/department-template/templates/README.md`
+- `plans/new-tasks-watch.json`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-063-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-113-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-114-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-133-S1.md`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- plans/new-tasks-watch.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: executive/chief-data-officer-agent

@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 268
+- Проверено строк: 247
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
-- `ai/agents/product/customer-journey-agent.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/executive/security-text-guard.md`
-- `ai/work/2026-12-24/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer.md`
-- `handbook/departments/data/metrics.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `plans/gw-out/573.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-030-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-005-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-013-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `ai/agents/post-launch/technical-debt-agent.md`
+- `ai/rules/test-progon-creator2.md`
+- `ai/work/2026-12-23/executive/release-gate.md`
+- `ai/work/2026-12-24/security/README.md`
+- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-27/growth/README.md`
+- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249813.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249821.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/product/customer-journey.md`
+- `plans/gw-out/590.md`
+- `starter-kits/healthtech/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-070-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-097-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-105-S1.md`
 
 ## Замечания
 - нет

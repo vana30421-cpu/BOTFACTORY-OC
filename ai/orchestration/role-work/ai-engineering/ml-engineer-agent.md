@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/ml-engineer-agent.md`
 - Строк в роли: 72
 - Проверено файлов: 18
-- Проверено строк: 234
+- Проверено строк: 220
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/miniapp-smoke-15min.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/ai-engineering/model-router.md`
+- `.github/workflows/metrics-snapshot.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
 - `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/devops/speed-agent.md`
-- `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-28/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249822.md`
-- `handbook/departments/design/decision-frameworks.md`
-- `handbook/departments/product/examples/prd-example.md`
-- `plans/gw-out/594.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-027-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md`
-- `tools/check-casino-texts.cjs`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-27/marketing/README.md`
+- `ai/work/2026-12-28/sales/account-executive-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
+- `handbook/departments/design/templates/README.md`
+- `handbook/departments/product/user-personas.md`
+- `plans/gw-out/620.md`
+- `starter-kits/robotics/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-118-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-127-S1.md`
 
 ## Замечания
 - нет

@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/engineering/README.md`
 - Строк в роли: 49
-- Проверено файлов: 17
-- Проверено строк: 636
+- Проверено файлов: 18
+- Проверено строк: 180
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/support-agent.md`
-- `ai/memory/growth/creator-24-7-verify.json`
-- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-24/customer-success/vip-care.md`
-- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-26/research/problem-discovery-agent.md`
-- `ai/work/2026-12-28/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-29/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-30/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-31/finance/invoice-expiry-watchdog-agent.md`
-- `handbook/departments/hardware/roles.md`
-- `handbook/governance/request-execution-standard.md`
-- `runtime/tests/support.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-043-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-013-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-033-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-011-S1.md`
+- `ai/agents/customer-success/renewal-hunter-w249821.md`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/post-launch/README.md`
+- `ai/work/2026-12-24/data/README.md`
+- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-26/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner.md`
+- `ai/work/2026-12-29/devops/release-engineer-agent.md`
+- `ai/work/2026-12-30/executive/cto-agent.md`
+- `ai/work/2026-12-31/hr/onboarding-agent.md`
+- `handbook/departments/hr/metrics.md`
+- `handbook/playbooks/running-a-sprint.md`
+- `plans/gw-out/847.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-041-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-090-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-033-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-092-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-111-S1.md`
 
 ## Замечания
-- ai/memory/growth/creator-24-7-verify.json: нет перевода строки в конце
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/README

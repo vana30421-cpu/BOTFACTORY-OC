@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/customer-success/README.md`
 - Строк в роли: 16
 - Проверено файлов: 18
-- Проверено строк: 225
+- Проверено строк: 321
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/README.md`
-- `ai/audits/2026-12-18-day-adapters.md`
-- `ai/work/2026-12-22/devops/README.md`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
 - `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-25/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-26/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249740.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/research/opportunity-scoring.md`
-- `plans/gw-out/64.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-012-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-059-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md`
-- `tools/next-fixes.cjs`
+- `ai/work/2026-12-25/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-26/executive/coo-agent.md`
+- `ai/work/2026-12-27/product/README.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249805.md`
+- `handbook/departments/documentation/dashboards.md`
+- `handbook/departments/sales/README.md`
+- `plans/gw-out/677.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-124-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-009-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-011-S2.md`
 
 ## Замечания
 - нет

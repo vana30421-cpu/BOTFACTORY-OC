@@ -2,33 +2,33 @@
 
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
-- Проверено файлов: 17
-- Проверено строк: 167665
-- Найдено замечаний: 2
+- Проверено файлов: 18
+- Проверено строк: 571
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/company-requisites-agent.md`
-- `ai/orchestration/qa-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-30/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-31/product/mvp-planning-agent.md`
-- `handbook/departments/legal/review-process.md`
-- `kanopy-export.json`
-- `starter-kits/drone/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-037-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-070-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-061-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-067-S1.md`
+- `ai/agents/engineering/backend-engineer.md`
+- `ai/orchestration/planner.md`
+- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-24/executive/cmo-agent.md`
+- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-28/engineering/backend-engineer.md`
+- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-31/qa/screen-smoke-agent.md`
+- `handbook/departments/marketing/metrics.md`
+- `plans/from-buffy/full-bot-audit.md`
+- `runtime/companyos/registry/capabilities.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-034-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-009-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-028-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-009-S1.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
-- kanopy-export.json: нет перевода строки в конце
-- kanopy-export.json: строка 149: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: investor-relations/README

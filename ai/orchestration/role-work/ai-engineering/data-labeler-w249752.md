@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 279
+- Проверено строк: 249
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-check.yml`
-- `ai/agents/product/requests-screen-designer-agent.md`
-- `ai/rules/webhooks-creator.md`
+- `.github/workflows/creator2-hourly-summary.yml`
+- `ai/agents/product/mvp-planning-agent.md`
+- `ai/rules/visible-product-only.md`
 - `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-28/product/user-story-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249740.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/post-launch/workflows.md`
-- `plans/gw-out/581.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-037-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-019-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md`
-- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
+- `ai/work/2026-12-24/strategy/fundraising-agent.md`
+- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-27/hr/onboarding-agent.md`
+- `ai/work/2026-12-28/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249822.md`
+- `handbook/departments/design/examples/design-critique-example.md`
+- `handbook/departments/product/organization.md`
+- `plans/gw-out/604.md`
+- `starter-kits/marketplace/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-079-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-106-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-115-S1.md`
 
 ## Замечания
 - нет

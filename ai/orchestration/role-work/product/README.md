@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/product/README.md`
 - Строк в роли: 17
-- Проверено файлов: 17
-- Проверено строк: 233
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 660
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/PROMPT.md`
-- `ai/rules/executive-directive-5x10x.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/operations/README.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-30/sales/README.md`
-- `handbook/company/mission.md`
-- `handbook/departments/operations/sops.md`
-- `plans/gw-out/31.md`
-- `starter-kits/research-lab/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-083-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-106-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-113-S1.md`
+- `ai/agents/growth/README.md`
+- `ai/rules/ego-browser.md`
+- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-27/devops/cron-ops-agent.md`
+- `ai/work/2026-12-28/hardware/README.md`
+- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-30/strategy/README.md`
+- `handbook/departments/ai-engineering/design-principles.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/gw-out/505.md`
+- `scripts/role_cycle.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-045-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-038-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-046-S1.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
-- нет
+- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: product/README

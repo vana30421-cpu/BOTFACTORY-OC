@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 17
-- Проверено строк: 686
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 185
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-health-agent.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/ai-engineering/model-router.md`
-- `ai/work/2026-12-25/engineering/software-architect.md`
-- `ai/work/2026-12-26/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-30/devops/kanopy-export-guard.md`
-- `ai/work/2026-12-31/engineering/mobile-engineer.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/strategy/dashboards.md`
-- `runtime/companyos/models.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-009-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-033-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-124-S1.md`
+- `ai/agents/customer-success/churn-analyst-w249824.md`
+- `ai/memory/constraints.md`
+- `ai/work/2026-12-22/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-25/executive/README.md`
+- `ai/work/2026-12-26/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage.md`
+- `ai/work/2026-12-30/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-31/executive/chief-designer-agent.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/strategy/standards.md`
+- `plans/gw-out/79.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-007-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-056-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-023-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-058-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-077-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/79.md: строка 21: хвостовые пробелы
 
 ## Задача роли
 - Владелец: design/design-system-agent

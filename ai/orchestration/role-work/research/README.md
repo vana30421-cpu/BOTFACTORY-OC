@@ -3,32 +3,31 @@
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
 - Проверено файлов: 17
-- Проверено строк: 255
-- Найдено замечаний: 2
+- Проверено строк: 239
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/growth-marketing-agent.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/engineering/cloud-engineer.md`
-- `ai/work/2026-12-24/product/customer-journey-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-27/engineering/mobile-engineer.md`
-- `ai/work/2026-12-28/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-29/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249809.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/gw-out/540.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-007-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-110-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-133-S1.md`
-- `state/self-evolve/brief.md`
+- `ai/agents/marketing/README.md`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-27/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-28/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `plans/gw-out/557.md`
+- `starter-kits/drone/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-037-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-072-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-065-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-073-S1.md`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
-- plans/gw-out/540.md: строка 15: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: research/README

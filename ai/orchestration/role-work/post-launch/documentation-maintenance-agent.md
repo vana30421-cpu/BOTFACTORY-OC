@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/post-launch/documentation-maintenance-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 312
+- Проверено файлов: 18
+- Проверено строк: 326
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/finance/cost-optimization-agent.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/design/README.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-27/design/interaction-designer-agent.md`
-- `ai/work/2026-12-28/executive/cycle-metric.md`
-- `ai/work/2026-12-29/operations/vendor-management-agent.md`
-- `ai/work/2026-12-30/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-31/strategy/fundraising-agent.md`
-- `handbook/departments/operations/metrics.md`
-- `plans/github-actions-trusted-tasks.md`
-- `starter-kits/iot/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-075-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-098-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-104-S1.md`
+- `ai/agents/executive/stub-hunter.md`
+- `ai/rules/d1-kesh-polnyh-skanov.md`
+- `ai/work/2026-12-23/data/data-scientist-agent.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `ai/work/2026-12-28/finance/accounting-agent.md`
+- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-30/sales/prospecting-agent.md`
+- `handbook/departments/README.md`
+- `handbook/departments/post-launch/agents.md`
+- `plans/gw-out/496.md`
+- `scripts/cycle_watchdog.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-002-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-037-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-030-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-037-S1.md`
+- `tools/errors-watch.cjs`
 
 ## Замечания
 - нет

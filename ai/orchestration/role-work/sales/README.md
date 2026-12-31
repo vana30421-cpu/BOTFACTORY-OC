@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/sales/README.md`
 - Строк в роли: 16
 - Проверено файлов: 17
-- Проверено строк: 258
+- Проверено строк: 261
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/real-work-not-ok.md`
-- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-27/engineering/software-architect.md`
-- `ai/work/2026-12-28/operations/batch-composer-agent.md`
-- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249792.md`
-- `handbook/departments/customer-success/automation.md`
-- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
-- `plans/gw-out/546.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-139-S1.md`
-- `tasks/active/AUTO-design.md`
+- `ai/agents/operations/ad-window-watchdog-agent.md`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/engineering/performance-engineer.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-27/executive/cfo-agent.md`
+- `ai/work/2026-12-28/ops/README.md`
+- `ai/work/2026-12-29/sales/deal-desk-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249725.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/release-management.md`
+- `plans/gw-out/563.md`
+- `starter-kits/edtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-043-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-071-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-079-S1.md`
 
 ## Замечания
 - нет

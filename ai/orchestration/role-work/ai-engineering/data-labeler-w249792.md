@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249792.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 240
+- Проверено строк: 242
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/cycle-watchdog-15min.yml`
-- `ai/agents/qa/PROMPT.md`
-- `ai/rules/zadacha-15-minut-i-v-rabote.md`
+- `.github/workflows/department-orchestrator-15min.yml`
+- `ai/agents/product/requests-screen-designer-agent.md`
+- `ai/rules/webhooks-creator.md`
 - `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/strategy/fundraising-agent.md`
-- `ai/work/2026-12-26/devops/README.md`
-- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249820.md`
-- `handbook/departments/data/templates/README.md`
-- `handbook/departments/product/agents.md`
-- `plans/gw-out/583.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-039-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-017-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-021-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-016-S1.md`
-- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
+- `ai/work/2026-12-25/ai-engineering/README.md`
+- `ai/work/2026-12-26/devops/data-restore-agent.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst.md`
+- `handbook/departments/design/metrics.md`
+- `handbook/departments/product/principles.md`
+- `plans/gw-out/606.md`
+- `starter-kits/marketplace/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-108-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-117-S1.md`
 
 ## Замечания
 - нет

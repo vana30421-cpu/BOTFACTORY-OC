@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 315
+- Проверено файлов: 18
+- Проверено строк: 335
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/mobile-engineer.md`
-- `ai/orchestration/task-decomposer.md`
-- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-24/executive/cro-agent.md`
-- `ai/work/2026-12-25/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
-- `ai/work/2026-12-28/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-30/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-31/qa/README.md`
-- `handbook/departments/legal/templates/README.md`
-- `plans/autonomous-portfolio-2026-12-30.md`
-- `starter-kits/edtech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-041-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-074-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-065-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-071-S1.md`
+- `ai/agents/engineering/copy-final-check-agent.md`
+- `ai/orchestration/security-reviewer.md`
+- `ai/work/2026-12-23/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-24/executive/cto-agent.md`
+- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-28/engineering/database-engineer.md`
+- `ai/work/2026-12-29/hr/performance-growth-agent.md`
+- `ai/work/2026-12-30/product/README.md`
+- `ai/work/2026-12-31/qa/web-parity-live-agent.md`
+- `handbook/departments/marketing/principles.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `runtime/companyos/status.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-038-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-032-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-013-S1.md`
+- `tasks/active/T-010-casino-28-1to1.md`
 
 ## Замечания
 - нет

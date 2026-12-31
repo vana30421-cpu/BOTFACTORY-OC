@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/executive/legal-links.md`
 - Строк в роли: 10
-- Проверено файлов: 17
-- Проверено строк: 173
+- Проверено файлов: 18
+- Проверено строк: 309
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/dev/deploy-runner-agent.md`
-- `ai/memory/self-improvement/latest.md`
-- `ai/work/2026-12-22/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-25/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-27/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `ai/work/2026-12-29/executive/MAIN-20.md`
-- `ai/work/2026-12-30/hr/performance-growth-agent.md`
-- `ai/work/2026-12-31/operations/self-improvement-agent.md`
-- `handbook/departments/investor-relations/metrics.md`
-- `handbook/templates/department-template/roles.md`
-- `scripts/security_gate_scan.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-043-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-034-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-039-S1.md`
+- `ai/agents/dev/PROMPT.md`
+- `ai/memory/self-improvement/README.md`
+- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-24/engineering/README.md`
+- `ai/work/2026-12-25/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-28/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-30/marketing/README.md`
+- `ai/work/2026-12-31/post-launch/documentation-maintenance-agent.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/templates/documents/prd.md`
+- `runtime/companyos/memory/improvement.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-007-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-128-S1.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
 - нет

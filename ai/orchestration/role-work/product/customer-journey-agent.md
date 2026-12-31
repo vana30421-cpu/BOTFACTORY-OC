@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/product/customer-journey-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 440
+- Проверено файлов: 18
+- Проверено строк: 372
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hardware/README.md`
-- `ai/rules/executive-report-template.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
-- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-28/finance/financial-planning-agent.md`
-- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-30/sales/account-executive-agent.md`
-- `handbook/company/principles.md`
-- `handbook/departments/operations/standards.md`
-- `plans/gw-out/32.md`
-- `starter-kits/research-lab/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-107-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-114-S1.md`
+- `ai/agents/growth/earnings-tasks-hunter.md`
+- `ai/rules/even-projects.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/operations/batch-composer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-29/product/README.md`
+- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
+- `handbook/departments/ai-engineering/evaluation-and-testing.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/gw-out/506.md`
+- `scripts/scaffold.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-011-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-046-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-039-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-047-S1.md`
+- `tools/legal-links.cjs`
 
 ## Замечания
 - нет

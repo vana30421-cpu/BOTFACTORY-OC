@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/executive/chief-legal-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 279
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 214
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/design-system-agent.md`
-- `ai/memory/metrics/2026-12-31.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/devops/data-restore-agent.md`
-- `ai/work/2026-12-25/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
-- `ai/work/2026-12-30/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-31/legal/privacy-terms-agent.md`
-- `handbook/departments/hr/standards.md`
-- `handbook/templates/department-template/automation.md`
-- `scripts/check-structure.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-068-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-031-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-022-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-027-S1.md`
+- `ai/agents/design/PROMPT.md`
+- `ai/memory/metrics/2026-12-30.md`
+- `ai/work/2026-12-22/product/user-story-agent.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-28/customer-success/vip-care.md`
+- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-30/hr/onboarding-agent.md`
+- `ai/work/2026-12-31/operations/telegram-tasks-agent.md`
+- `handbook/departments/investor-relations/playbooks.md`
+- `handbook/templates/department-template/vision.md`
+- `plans/queue-1920.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-065-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-115-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-023-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-116-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-135-S1.md`
 
 ## Замечания
-- нет
+- plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: executive/chief-legal-officer-agent

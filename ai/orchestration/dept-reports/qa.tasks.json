@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T17:35+03:00",
+ "at": "2026-12-31T19:46+03:00",
  "department": "qa",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 4,
+ "found": 2,
  "files_changed": 15,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "qa/casino-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/casino-smoke-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "qa/info-screen-verifier",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/info-screen-verifier.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "qa/label-collision-checker-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/label-collision-checker-agent.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "qa/web-login-qa-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/web-login-qa-agent.md"
   },
   {

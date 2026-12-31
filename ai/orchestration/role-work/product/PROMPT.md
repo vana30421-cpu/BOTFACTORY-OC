@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/product/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 17
-- Проверено строк: 240
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 313
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/growth/retention-analyst-agent.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-24/marketing/seo-agent.md`
-- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `ai/work/2026-12-28/finance/accounting-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-30/research/problem-discovery-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/operations/roles.md`
-- `plans/gw-out/107.md`
-- `starter-kits/research-lab/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-105-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-112-S1.md`
+- `ai/agents/finance/revenue-billing-agent.md`
+- `ai/rules/dva-sposoba-skorosti.md`
+- `ai/work/2026-12-23/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-24/operations/README.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/gw-out/504.md`
+- `scripts/rich_ui_scan.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-009-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-044-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-037-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-045-S1.md`
+- `tools/kanopy_wip_limit.py`
 
 ## Замечания
-- нет
+- tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: product/PROMPT

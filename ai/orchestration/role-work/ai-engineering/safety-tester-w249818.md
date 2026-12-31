@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249818.md`
 - Строк в роли: 9
 - Проверено файлов: 18
-- Проверено строк: 326
+- Проверено строк: 278
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/design/ui-designer-agent.md`
+- `ROADMAP.md`
+- `ai/agents/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
 - `ai/work/2026-12-23/ops/cost-watch-agent.md`
-- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-27/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-30/customer-success/README.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249813.md`
-- `handbook/departments/devops/decision-frameworks.md`
-- `handbook/departments/research/examples/opportunity-score-example.md`
-- `plans/gw-out/629.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-006-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-053-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-019-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-051-S1.md`
-- `tools/leak-scan.cjs`
+- `ai/work/2026-12-25/customer-success/faq-builder.md`
+- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
+- `ai/work/2026-12-30/customer-success/faq-builder.md`
+- `ai/work/2026-12-31/customer-success/support-agent.md`
+- `handbook/departments/devops/vision.md`
+- `handbook/departments/research/standards.md`
+- `plans/gw-out/668.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-010-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-003-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-008-S1.md`
 
 ## Замечания
 - нет

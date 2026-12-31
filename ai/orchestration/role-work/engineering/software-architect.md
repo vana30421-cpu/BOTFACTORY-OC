@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 291
+- Проверено файлов: 18
+- Проверено строк: 197
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/data/README.md`
-- `ai/memory/metrics/2026-12-22.md`
-- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-24/design/ux-research-agent.md`
-- `ai/work/2026-12-25/legal/contract-agent.md`
-- `ai/work/2026-12-26/strategy/fundraising-agent.md`
-- `ai/work/2026-12-28/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-29/documentation/README.md`
-- `ai/work/2026-12-30/executive/release-gate.md`
-- `ai/work/2026-12-31/hr/recruiting-agent.md`
-- `handbook/departments/hr/metrics.md`
-- `handbook/playbooks/launching-a-product.md`
-- `runtime/tests/test_selector.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-023-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-013-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-021-S1.md`
+- `ai/agents/customer-success/vip-care-w249792.md`
+- `ai/memory/metrics/2026-12-18.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-25/marketing/README.md`
+- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-29/engineering/company-requisites-agent.md`
+- `ai/work/2026-12-30/growth/earnings-tasks-hunter.md`
+- `ai/work/2026-12-31/marketing/growth-marketing-agent.md`
+- `handbook/departments/investor-relations/agents.md`
+- `handbook/templates/department-template/playbooks.md`
+- `plans/gw-out/94.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-056-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-106-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-107-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-126-S1.md`
 
 ## Замечания
 - нет

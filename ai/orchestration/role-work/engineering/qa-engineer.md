@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
-- Проверено файлов: 17
-- Проверено строк: 234
-- Найдено замечаний: 0
+- Проверено файлов: 18
+- Проверено строк: 198
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care-w249792.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/strategy/README.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249783.md`
-- `ai/work/2026-12-29/devops/speed-agent.md`
-- `ai/work/2026-12-30/executive/cycle-metric.md`
-- `ai/work/2026-12-31/hr/culture-agent.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/playbooks/handling-a-customer-complaint.md`
-- `runtime/tests/test_request_ledger.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-055-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-010-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-019-S1.md`
+- `ai/agents/customer-success/vip-care-w249745.md`
+- `ai/memory/meetings/2026-12-19-company-meeting.md`
+- `ai/work/2026-12-22/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-24/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-29/engineering/backend-engineer.md`
+- `ai/work/2026-12-30/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-31/marketing/README.md`
+- `handbook/departments/hr/vision.md`
+- `handbook/templates/department-template/metrics.md`
+- `plans/gw-out/91.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-102-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-104-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-123-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/91.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: engineering/qa-engineer

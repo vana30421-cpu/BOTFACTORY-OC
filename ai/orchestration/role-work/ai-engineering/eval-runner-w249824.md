@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249824.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 247
-- Найдено замечаний: 1
+- Проверено строк: 290
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/marketing-daily.yml`
-- `ai/agents/qa/info-screen-verifier.md`
-- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
+- `.github/workflows/main-syntax-15min.yml`
+- `ai/agents/qa/full-suite-agent.md`
+- `ai/work/2026-12-22/ai-engineering/cost-watcher.md`
 - `ai/work/2026-12-23/hr/culture-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-26/devops/release-engineer-agent.md`
-- `ai/work/2026-12-27/investor-relations/README.md`
-- `ai/work/2026-12-28/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/gw-out/590.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-024-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-023-S1.md`
-- `tools/callback-ack.cjs`
+- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/legal/contract-agent.md`
+- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249743.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/product/standards.md`
+- `plans/gw-out/616.md`
+- `starter-kits/robotics/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-115-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-124-S1.md`
 
 ## Замечания
-- .github/workflows/marketing-daily.yml: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner-w249824

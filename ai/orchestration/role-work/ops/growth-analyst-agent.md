@@ -2,29 +2,30 @@
 
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 17
-- Проверено строк: 221
+- Проверено файлов: 18
+- Проверено строк: 401
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/cto-agent.md`
-- `ai/rules/claude-code-mode.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/hr/onboarding-agent.md`
-- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-27/data/README.md`
-- `ai/work/2026-12-28/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-29/marketing/seo-agent.md`
-- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-31/security/README.md`
-- `handbook/departments/marketing/vision.md`
-- `plans/from-buffy/rule-many-features.md`
-- `starter-kits/healthtech/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-065-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-089-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-095-S1.md`
+- `ai/agents/executive/coo-agent.md`
+- `ai/rules/chek-list-pered-otvetom.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/hr/performance-growth-agent.md`
+- `ai/work/2026-12-26/ai-engineering/README.md`
+- `ai/work/2026-12-27/design/README.md`
+- `ai/work/2026-12-28/executive/cro-agent.md`
+- `ai/work/2026-12-29/operations/vendor-management-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
+- `findings/README.md`
+- `handbook/departments/operations/review-process.md`
+- `plans/gw-out/31.md`
+- `runtime/tests/test_tools.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-062-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-028-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-021-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-028-S1.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
 - нет

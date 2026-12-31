@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T17:35+03:00",
+ "at": "2026-12-31T19:46+03:00",
  "department": "investor-relations",
  "ok": true,
  "roles": 5,
  "roles_ok": 5,
- "found": 4,
+ "found": 0,
  "files_changed": 5,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "investor-relations/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/investor-relations/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "investor-relations/board-governance-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/investor-relations/board-governance-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "investor-relations/cap-table-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/investor-relations/cap-table-agent.md"
   },
   {

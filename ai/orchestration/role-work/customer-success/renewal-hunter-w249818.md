@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249818.md`
 - Строк в роли: 7
-- Проверено файлов: 17
-- Проверено строк: 201
-- Найдено замечаний: 1
+- Проверено файлов: 18
+- Проверено строк: 209
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/memory/ai-task-queue.template.json`
-- `ai/work/2026-12-22/executive/chief-designer-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-26/legal/compliance-agent.md`
-- `ai/work/2026-12-27/sales/prospecting-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-31/dev/backup-verifier-agent.md`
-- `handbook/departments/engineering/dashboards.md`
-- `handbook/departments/sales/tools.md`
-- `plans/gw-out/88.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-050-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-097-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-004-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-095-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-23/sales/README.md`
+- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-26/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-29/customer-success/faq-builder.md`
+- `ai/work/2026-12-30/design/accessibility-agent.md`
+- `ai/work/2026-12-31/devops/speed-agent.md`
+- `handbook/departments/engineering/refactoring-policy.md`
+- `handbook/departments/security/roles.md`
+- `plans/gw-out/739.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-026-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-046-S1.md`
 
 ## Замечания
-- ai/memory/ai-task-queue.template.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249818

@@ -8,23 +8,23 @@
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/vendor-management-agent.md`
-- `ai/rules/screenshots-hide-keyboard.md`
-- `ai/work/2026-12-23/engineering/software-architect.md`
-- `ai/work/2026-12-24/qa/README.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-28/operations/self-improvement-agent.md`
-- `ai/work/2026-12-29/research/market-research-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `plans/gw-out/550.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-122-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-003-S1.md`
-- `tasks/active/AUTO-engineering.md`
+- `ai/agents/operations/project-management-agent.md`
+- `ai/rules/retro-every-15min.md`
+- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249787.md`
+- `handbook/departments/customer-success/vision.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/gw-out/568.md`
+- `starter-kits/embedded/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-047-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-075-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-083-S1.md`
 
 ## Замечания
 - нет

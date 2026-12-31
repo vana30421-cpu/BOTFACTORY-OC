@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 193
+- Проверено строк: 248
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/post-launch/casino-stub-remover.md`
-- `ai/rules/speed-x1-5-cloud.md`
-- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-29/security/penetration-testing-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249780.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/post-launch/quality-gates.md`
-- `plans/gw-out/56.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-021-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-133-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-006-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-013-S1.md`
-- `tasks/active/AUTO-ops.md`
+- `ai/agents/post-launch/api-compatibility-agent.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-26/data/README.md`
+- `ai/work/2026-12-27/executive/decision-office.md`
+- `ai/work/2026-12-28/post-launch/regression-agent.md`
+- `ai/work/2026-12-30/ai-engineering/README.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249824.md`
+- `handbook/departments/data/mission.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `plans/gw-out/578.md`
+- `starter-kits/fintech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-085-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-093-S1.md`
 
 ## Замечания
 - нет
