@@ -1,0 +1,48 @@
+name: New tasks watch (5 min): Exchange + Creator test, 3 accounts
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: new-tasks-watch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check new tasks in @TestCreatorBotf_bot and @Exchange_BotFactoryBot
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION_MAIN: ${{ secrets.TG_SESSION_MAIN }}
+          TG_SESSION_SANYA: ${{ secrets.TG_SESSION_SANYA }}
+          TG_SESSION_VLADIMIR: ${{ secrets.TG_SESSION_VLADIMIR }}
+        run: |
+          pip install --quiet telethon
+          python3 tools/new_tasks_watch.py
+
+      - name: Commit report
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY new-tasks watch"
+          git add plans/new-tasks-watch.json || true
+          git diff --cached --quiet || git commit -m "New tasks watch $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "push failed"; exit 1
