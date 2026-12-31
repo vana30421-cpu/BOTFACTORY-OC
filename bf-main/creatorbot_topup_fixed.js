@@ -6444,7 +6444,7 @@ function renderEarnSubs(){
     '<div class="kv"><span>Лимит в день</span><span>'+esc((summary.dailyLimit || 0) > 0 ? (summary.dailyLimit || 0) : 'без лимита')+'</span></div>' +
     '<div class="kv"><span>Осталось</span><span>'+esc(summary.remaining || 0)+'</span></div>' +
     '<div class="kv"><span>Средняя награда</span><span>'+esc(fmtEarnMinor(summary.avgReward))+'</span></div>';
-  if (!items.length) { html += '<div class="empty">пока нет заданий. Загляните позже. Подключите провайдера в интеграциях.</div>'; }
+  if (!items.length) { html += '<div class="empty">пока нет заданий. Загляните позже. Подключите провайдера в интеграциях (обновлено).</div>'; }
   else {
     html += '<div class="list" style="margin-top:12px">' + items.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).map(function(t){
       const _st = String(t.status || 'active').trim();
@@ -6570,7 +6570,7 @@ function renderEarnCatalog(){
   const allTasks = d.tasks || [];
   const tasks = catSel === 'all' ? allTasks : allTasks.filter(function(t){ return String(t.category || t.type || '') === catSel; });
   const max = tasks.reduce(function(m,t){ return Math.max(m, Number(t.reward_minor || 0)); }, 0);
-  const sum = tasks.reduce(function(s,t){ return s + Number(t.reward_minor || 0); }, 0);
+  const sum = tasks.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).reduce(function(s,t){ return s + Number(t.reward_minor || 0); }, 0);
   const total = tasks.length;
   let html = '<div class="kv"><span>Всего заданий</span><span>'+esc(total)+'</span></div>' +
     '<div class="kv"><span>Самая большая награда</span><span>'+esc(fmtEarnMinor(max))+'</span></div>' +
