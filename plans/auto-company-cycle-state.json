@@ -1,19 +1,33 @@
 {
  "cycle": 29,
  "mode": "execution",
- "updated": "2027-01-01T00:25:55+03:00",
+ "updated": "2027-01-01T00:22:38+03:00",
  "dry_run": false,
  "source": "autonomous-development.md (fallback)",
- "task_ids": [],
- "roles": {},
+ "task_ids": [
+  "1131",
+  "1132"
+ ],
+ "roles": {
+  "1131": [
+   "cfo-campbell",
+   "fullstack-dhh",
+   "product-norman",
+   "qa-bach"
+  ],
+  "1132": [
+   "cfo-campbell",
+   "fullstack-dhh",
+   "product-norman",
+   "qa-bach"
+  ]
+ },
  "progress": {
   "cycle": 29,
-  "done": 0,
+  "done": 2,
   "errors": []
  },
  "recent_task_ids": [
-  "1098",
-  "AD-13-1",
   "AD-13-2",
   "AD-14-1",
   "AD-14-2",
@@ -31,12 +45,23 @@
   "1127",
   "1128",
   "1129",
-  "1130"
+  "1130",
+  "1131",
+  "1132"
  ],
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 30: повторная попытка",
- "last_next_action": "Цикл 30: повторная попытка",
- "status": "OK"
+ "written_next_action": "Цикл 30: реальный результат по задаче #1131 «Цикл 29: renderEarnSubs: скрыть задания со статусом cancelled из списка»",
+ "last_next_action": "Цикл 30: реальный результат по задаче #1131 «Цикл 29: renderEarnSubs: скрыть задания со статусом cancelled из списка»",
+ "status": "OK",
+ "seconds": 38.9,
+ "rejection_reasons": {
+  "1131": "целевой фрагмент не в функции задачи (renderEarnSubs)",
+  "1132": "целевой фрагмент не в функции задачи (renderEarnCatalog)"
+ },
+ "followup_task_ids": [
+  "1133",
+  "1134"
+ ]
 }
