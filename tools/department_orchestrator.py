@@ -291,8 +291,10 @@ def load_tasks(registry: dict) -> list[dict]:
         title = title.encode("utf-8", "replace").decode("utf-8")
         if len(title) < 8:
             return
+        # Ключ дедупа = заголовок + источник: 428 разных задач kanopy с похожими
+        # названиями больше не считаются одной и не выедают очередь за один цикл.
         tasks.append({"title": title, "hint_dept": dept, "hint_role": role,
-                      "source": source, "hash": task_hash(title)})
+                      "source": source, "hash": task_hash(title + "||" + source)})
 
     tasks_dir = os.path.join(ROOT, "tasks", "active")
     if os.path.isdir(tasks_dir):
