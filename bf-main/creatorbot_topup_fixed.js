@@ -73379,3 +73379,5 @@ function validateCasinoConfigValue(param, raw) {
   }
   return { ok: true, value: text };
 }
+
+/* auto-company cycle 22: проверка Цикл 20: Подписки: отчёт и каталог — проверка кнопок */
