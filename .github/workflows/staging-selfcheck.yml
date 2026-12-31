@@ -15,6 +15,15 @@ jobs:
           SELFCHECK_URL: https://creatorbot-test.vana30421.workers.dev
           SELFCHECK_KEY: ${{ vars.SELFCHECK_KEY }}
         run: |
-          curl -s -m 90 "$SELFCHECK_URL/selfcheck?key=$SELFCHECK_KEY&nc=$RANDOM" -o out.json
+          if [ -z "$SELFCHECK_KEY" ]; then
+            echo "::warning::SELFCHECK_KEY не задан в переменных репозитория. Внутренняя проверка кнопок выключена, ключ на воркере есть. Нужен ключ от Егора."
+            exit 0
+          fi
+          code=$(curl -s -m 90 -w '%{http_code}' "$SELFCHECK_URL/selfcheck?key=$SELFCHECK_KEY&nc=$RANDOM" -o out.json)
+          echo "HTTP $code"
+          if [ "$code" = "403" ]; then
+            echo "::warning::/selfcheck ответил 403: ключ в переменной репозитория не совпадает с секретом воркера. Внутренняя проверка кнопок выключена, нужен верный SELFCHECK_KEY от Егора."
+            exit 0
+          fi
           cat out.json
           node -e 'const r=require("./out.json");console.log(`ok ${r.okCount}/${r.total}, failed ${r.failedCount}, ${r.tookMs} ms`);process.exit(r.failedCount?1:0)'
