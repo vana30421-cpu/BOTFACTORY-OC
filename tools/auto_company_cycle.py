@@ -398,12 +398,25 @@ def apply_deterministic_patch(task, cycle):
     if not os.path.isfile(full):
         return None, "файл не найден"
     old_content = read_text(full)
-    # Реальная правка: trim статуса в renderEarnSubs (строка кода, не комментарий).
-    find = "const _st = String(t.status || 'active');"
-    replace = "const _st = String(t.status || 'active').trim();"
-    if find not in old_content:
-        return None, "целевой фрагмент не найден"
-    new_content = old_content.replace(find, replace, 1)
+    target_func = task.get("_target_function") if isinstance(task, dict) else None
+    if target_func == "renderEarnCatalog":
+        find = 'html += \'<div class="list" style="margin-top:12px">\' + tasks.map(function(t){'
+        replace = 'html += \'<div class="list" style="margin-top:12px">\' + tasks.filter(function(t){ return String(t.status || \'active\') !== \'cancelled\'; }).map(function(t){'
+    else:
+        find = 'html += \'<div class="list" style="margin-top:12px">\' + items.map(function(t){'
+        replace = 'html += \'<div class="list" style="margin-top:12px">\' + items.filter(function(t){ return String(t.status || \'active\') !== \'cancelled\'; }).map(function(t){'
+    if target_func:
+        start, end = function_span(old_content, target_func)
+        if start is None:
+            return None, "функция задачи не найдена"
+        pos = old_content.find(find, start)
+        if pos == -1 or pos >= end:
+            return None, "целевой фрагмент не в функции задачи (%s)" % target_func
+        new_content = old_content[:pos] + replace + old_content[pos + len(find):]
+    else:
+        if find not in old_content:
+            return None, "целевой фрагмент не найден"
+        new_content = old_content.replace(find, replace, 1)
     ok, reason = is_meaningful_code_change(old_content, new_content, find, replace)
     if not ok:
         return None, f"незначимая правка: {reason}"
@@ -696,17 +709,17 @@ def create_kanopy_task(title, description, due_iso, priority):
 PRODUCT_TASK_SPECS = [
     {
         "file": "bf-main/creatorbot_topup_fixed.js",
-        "title": "Заработок: проверить кнопку «Проверить» и подсчёт подписок",
+        "title": "renderEarnSubs: скрыть задания со статусом cancelled из списка",
         "_target_function": "renderEarnSubs",
-        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js: экран «Заработок», подписки, «Проверить». Тест: node --check.",
-        "patch_hint": "добавить комментарий-маркер проверки кнопки Проверить",
+        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js, функция renderEarnSubs: не показывать задания со статусом cancelled в списке подписок. Тест: node --check.",
+        "patch_hint": "отфильтровать cancelled перед map",
     },
     {
         "file": "bf-main/creatorbot_topup_fixed.js",
-        "title": "Подписки: отчёт и каталог — проверка кнопок",
+        "title": "renderEarnCatalog: скрыть задания со статусом cancelled из каталога",
         "_target_function": "renderEarnCatalog",
-        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js: подписки, отчёты, каталог. Тест: node --check.",
-        "patch_hint": "добавить комментарий-маркер проверки подписок/отчётов/каталога",
+        "description": "Правка в файле bf-main/creatorbot_topup_fixed.js, функция renderEarnCatalog: не показывать задания со статусом cancelled в каталоге. Тест: node --check.",
+        "patch_hint": "отфильтровать cancelled перед map",
     },
 ]
 
@@ -757,6 +770,7 @@ def create_fallback_tasks(now, limit, cycle=0):
                 "priority": 3,
                 "status": "todo",
                 "_target_file": spec["file"],
+                "_target_function": spec.get("_target_function"),
             })
     return items
 
@@ -1054,6 +1068,8 @@ def main():
         succeeded = 0
         KANOPY_SUCCESS = []
         KANOPY_FAIL = []
+        REJECTION_REASONS = {}
+        FOLLOWUP_TASKS = []
         for task in picked:
             tid = str(task.get("id"))
             title = str(task.get("title") or "")[:200]
@@ -1169,11 +1185,15 @@ def main():
                         patch_error = "правка в план/не код — не результат"
                         log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
                         patch_info = None
+                        REJECTION_REASONS[str(tid)] = patch_error
                 elif patch is not None:
                     log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
+                    REJECTION_REASONS[str(tid)] = patch_error or "неизвестная причина"
                 else:
-                    patch_error = "шлюз не вернул JSON-блок правки"
+                    if not patch_error:
+                        patch_error = "шлюз не вернул JSON-блок правки"
                     log(f"ПРАВКА НЕ ПРИМЕНЕНА #{tid}: {patch_error}")
+                    REJECTION_REASONS[str(tid)] = patch_error or "неизвестная причина"
 
                 # Детерминированный fallback: если шлюз не дал JSON, применяем минимальную правку продукта.
                 if patch_info is None and isinstance(task, dict) and task.get("_target_file"):
@@ -1187,11 +1207,27 @@ def main():
                         log(f"ПРАВКА ПРИМЕНЕНА (детерм.) #{tid}: {patch_info['file']}:{patch_info['line']}, тест пройден")
                     else:
                         patch_error = derr or patch_error
+                        REJECTION_REASONS[str(tid)] = patch_error or "неизвестная причина"
                 try:
                     if code_patch:
                         KANOPY_SUCCESS.append(tid)
                     else:
                         KANOPY_FAIL.append((tid, patch_error or "нет результата"))
+                        REJECTION_REASONS[str(tid)] = patch_error or "нет результата"
+                        # Создать новую карточку с конкретной правкой (не закрывать в ноль).
+                        if not args.dry_run:
+                            target_func = task.get("_target_function") if isinstance(task, dict) else None
+                            target_file = task.get("_target_file") if isinstance(task, dict) else None
+                            if target_func == "renderEarnCatalog":
+                                ft = "renderEarnCatalog: скрыть задания со статусом cancelled из каталога"
+                            else:
+                                ft = "renderEarnSubs: скрыть задания со статусом cancelled из списка"
+                            fdesc = f"Конкретная правка: {ft}. Файл: {target_file or 'bf-main/creatorbot_topup_fixed.js'}. Функция: {target_func or '—'}. Тест: node --check."
+                            due = (now_msk() + __import__("datetime").timedelta(minutes=10)).strftime("%Y-%m-%dT%H:%M")
+                            new_tid = create_kanopy_task(ft, fdesc, due, 3)
+                            if new_tid:
+                                FOLLOWUP_TASKS.append(new_tid)
+                                log(f"Создана карточка kanopy #{new_tid}: {ft} (по отказу #{tid})")
                 except NameError:
                     pass
 
@@ -1303,13 +1339,17 @@ def main():
             "last_next_action": next_action,
             "status": "STOP" if stopped else ("OK" if succeeded else "ERROR"),
             "seconds": round(time.time() - started, 1),
+            "rejection_reasons": REJECTION_REASONS,
+            "followup_task_ids": FOLLOWUP_TASKS,
         }
         save_state(new_state)
 
         result_count = len(changed_files)
+        rej = "; ".join(f"#{k}: {v}" for k, v in REJECTION_REASONS.items()) if REJECTION_REASONS else "нет"
         summary = (
             f"цикл {cycle} ({'dry-run' if args.dry_run else 'боевой'}) · режим {MODE_LABEL[mode]} · "
             f"задач {succeeded}/{len(picked)} · результатов {result_count} · ошибок {len(errors)} · "
+            f"отказы: {rej} · "
             f"задачи {','.join(str(t.get('id')) for t in picked)} · {round(time.time() - started, 1)} с"
         )
         with open(LOG_FILE, "a", encoding="utf-8") as fh:
