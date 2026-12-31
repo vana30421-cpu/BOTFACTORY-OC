@@ -355,3 +355,6 @@ EXECUTIVE DIRECTIVE: 5X–10X PRODUCTIVITY EXPANSION (30.12.2026, приказ F
 
 
 DEPARTMENT ORCHESTRATOR (30.12.2026, приказ Founder): центральная система автоуправления 25 департаментами и 262 сотрудниками — 14 модулей (Goal Engine, Task Generator, Task Decomposer, Department Router, Employee Matcher, Workload Manager, Priority Engine P0–P4, Dependency Manager, Parallel Execution Engine, Deadline Manager, QA Coordinator, Bottleneck Detector, Resource Optimizer, Reporting Engine), авто-распределение по компетенциям и загрузке, защита от дублей, авто-QA с возвратом на доработку, панель CEO, ежедневный отчёт. Исполнять каждый 15-минутный цикл. Полный текст: ai/rules/department-orchestrator.md
+
+## Три аккаунта: задания каждые 15 минут (31.12.2026)
+Основной, «Саня» и «Владимир» равны: каждые 15 минут на всех трёх брать и выполнять все доступные задания в @Exchange_BotFactoryBot и @TestCreatorBotf_bot («Заработок» → «Подписки» → «Все подписки»: Взять → Открыть задание → подписаться → Проверить, держать 72 ч). Подробно: ai/rules/tri-akkaunta-zadaniya.md.
