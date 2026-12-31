@@ -587,6 +587,30 @@
    "text": "2026-12-31: не доверять «зелёным» прогонам, которые ничего не делают. Оркестратор департаментов 5 дней показывал success, а kanopy не двигался: CLI искался по несуществующему пути и в workflow не было переменных доступов. Проверять не только exit code, но и число реально выполненных задач и строку CYCLE= в логе прогона.",
    "tags": [],
    "created": "2026-12-31T11:01:51+03:00"
+  },
+  {
+   "id": "60d62c1a6cf7",
+   "text": "FAIL Workforce activity watch (15 min) #9 (2026-12-31T14:22:41Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52980984228)",
+   "tags": [],
+   "created": "2026-12-31T19:31:12+03:00"
+  },
+  {
+   "id": "3bca6c9bd7a8",
+   "text": "FAIL Pre-deploy live gate (15 min) #86 (2026-12-31T13:56:18Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52977116986)",
+   "tags": [],
+   "created": "2026-12-31T19:31:12+03:00"
+  },
+  {
+   "id": "c0bffecf6e7e",
+   "text": "FAIL Pre-deploy live gate (15 min) #85 (2026-12-31T13:56:17Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52977114429)",
+   "tags": [],
+   "created": "2026-12-31T19:31:12+03:00"
+  },
+  {
+   "id": "72a3aa9e5500",
+   "text": "FAIL Actions verify all tasks (5 min) #6 (2026-12-31T12:30:23Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52964931266)",
+   "tags": [],
+   "created": "2026-12-31T19:31:12+03:00"
   }
  ]
 }
