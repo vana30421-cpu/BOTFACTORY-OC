@@ -47,8 +47,37 @@ KANOPY_CLI = os.path.join(TOOLS, "kanopy_cli.py")
 MSK = timezone(timedelta(hours=3))
 
 STEP_TIMEOUT = int(os.environ.get("AC_STEP_TIMEOUT", "150"))
+CACHE_TTL = int(os.environ.get("AC_CACHE_TTL", "60"))
 MAX_ERRORS = int(os.environ.get("AC_MAX_ERRORS", "5"))
 DEFAULT_TASKS = int(os.environ.get("AC_TASKS", "3"))
+
+# Логирование и проверка окружения
+def log_action(msg):
+    """Записывает действие в лог-файл и консоль."""
+    timestamp = datetime.now(MSK).strftime("%Y-%m-%d %H:%M:%S")
+    log_line = f"[{timestamp}] {msg}\n"
+    print(log_line, end="")
+    try:
+        with open(LOG_FILE, "a", encoding="utf-8") as f:
+            f.write(log_line)
+    except Exception as e:
+        print(f"[ERROR] Не удалось записать в лог: {e}", file=sys.stderr)
+
+def check_environment():
+    """Проверяет наличие необходимых файлов и директорий."""
+    missing = []
+    if not os.path.exists(CONSENSUS):
+        missing.append(CONSENSUS)
+    if not os.path.exists(STORE):
+        missing.append(STORE)
+    if not os.path.exists(PROMPT_FILE):
+        missing.append(PROMPT_FILE)
+    if not os.path.exists(OUT_DIR):
+        missing.append(OUT_DIR)
+    if missing:
+        log_action(f"WARNING: Отсутствуют необходимые файлы/директории: {', '.join(missing)}")
+        return False
+    return True
 
 # 14 ролей Правления: слаг -> (роль, эксперт)
 BOARD_ROLES = {
