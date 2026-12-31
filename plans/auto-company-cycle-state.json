@@ -1,30 +1,14 @@
 {
- "cycle": 14,
+ "cycle": 15,
  "mode": "execution",
- "updated": "2026-12-31T23:28:23+03:00",
+ "updated": "2026-12-31T23:30:52+03:00",
  "dry_run": false,
  "source": "autonomous-development.md (fallback)",
- "task_ids": [
-  "AD-14-1",
-  "AD-14-2"
- ],
- "roles": {
-  "AD-14-1": [
-   "qa-bach",
-   "critic-munger",
-   "fullstack-dhh",
-   "operations-pg"
-  ],
-  "AD-14-2": [
-   "qa-bach",
-   "critic-munger",
-   "devops-hightower",
-   "fullstack-dhh"
-  ]
- },
+ "task_ids": [],
+ "roles": {},
  "progress": {
-  "cycle": 14,
-  "done": 2,
+  "cycle": 15,
+  "done": 0,
   "errors": []
  },
  "recent_task_ids": [
@@ -52,8 +36,7 @@
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 15: реальный результат по задаче #AD-14-1 «Уровень 1 (операции): улучшить логирование в tools/auto_company_cycle.py и добавить проверку»",
- "last_next_action": "Цикл 15: реальный результат по задаче #AD-14-1 «Уровень 1 (операции): улучшить логирование в tools/auto_company_cycle.py и добавить проверку»",
- "status": "OK",
- "seconds": 22.3
+ "written_next_action": "Цикл 16: повторная попытка",
+ "last_next_action": "Цикл 16: повторная попытка",
+ "status": "OK"
 }
