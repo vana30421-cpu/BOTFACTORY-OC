@@ -66,3 +66,7 @@
 - FAIL Workforce activity watch (15 min) #9 (2026-12-31T14:22:41Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52980984228)
 - FAIL Pre-deploy live gate (15 min) #86 (2026-12-31T13:56:18Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52977116986)
 - FAIL Pre-deploy live gate (15 min) #85 (2026-12-31T13:56:17Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52977114429)
+
+## 2026-12-31 18:35 МСК — инженерный цикл: шлюзы, проверка Actions, вебхук без секрета
+Сделано: 1) new-tasks-watch-5min первый прогон success (18:28), отчёт plans/new-tasks-watch.json — основной аккаунт, 71 задание, 7 провайдеров, новые пусто. 2) health теста и прода: ok, версии 2026-12-31-1657 и 2026-12-31-1654, база ok. 3) шлюзовый конвейер: 56 задач выполнено за 168,5 с, ошибок 0, 1196 задач/час; в «Работе» 56, в «Готово» 799. 4) запустила actions-verify-5min (18:34) — проверка и перенос в «Готово».
+Найдено: на обоих ботах в /health стоит webhookSecret=off, то есть TG_SECRET_TOKEN не задан и вебхук принимает запросы без проверки секрета. Это безопасность, менять секрет на проде можно только с «да» Егора.
