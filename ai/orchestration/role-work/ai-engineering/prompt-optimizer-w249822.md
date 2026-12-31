@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 242
-- Найдено замечаний: 0
+- Проверено строк: 327
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/staging-selfcheck.yml`
-- `ai/agents/sales/README.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-26/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-28/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-29/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249787.md`
-- `handbook/departments/customer-success/tools.md`
-- `handbook/departments/post-launch/playbooks/security-breach.md`
-- `plans/gw-out/550.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-120-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-121-S1.md`
+- `.github/workflows/stale.yml`
+- `ai/agents/sales/account-executive-agent.md`
+- `ai/work/2026-12-22/data/README.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-26/devops/speed-agent.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249737.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/post-launch/technical-debt/review-process.md`
+- `plans/gw-out/571.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-136-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-005-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-008-S1.md`
+- `tasks/active/AUTO-executive.md`
 
 ## Замечания
-- нет
+- plans/gw-out/571.md: строка 10: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249822

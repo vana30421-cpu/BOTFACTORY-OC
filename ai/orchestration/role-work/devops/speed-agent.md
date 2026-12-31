@@ -2,30 +2,29 @@
 
 - Файл роли: `ai/agents/devops/speed-agent.md`
 - Строк в роли: 69
-- Проверено файлов: 18
-- Проверено строк: 453
+- Проверено файлов: 17
+- Проверено строк: 577
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-expansion-agent.md`
-- `ai/memory/growth/2026-12-19.md`
-- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-25/executive/cfo-agent.md`
-- `ai/work/2026-12-26/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-29/customer-success/nps-runner.md`
-- `ai/work/2026-12-30/design/README.md`
-- `ai/work/2026-12-31/devops/site-reliability-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/sales/tools.md`
-- `plans/gw-out/80.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-039-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-080-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-015-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md`
-- `tools/preflight-all.sh`
+- `ai/agents/customer-success/renewal-hunter-w249722.md`
+- `ai/memory/growth/2026-12-20-2200.md`
+- `ai/work/2026-12-22/marketing/seo-agent.md`
+- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-26/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-30/devops/button-smoke-agent.md`
+- `ai/work/2026-12-31/engineering/database-engineer.md`
+- `handbook/departments/engineering/testing-standards.md`
+- `handbook/departments/security/standards.md`
+- `runtime/README.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-062-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-106-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-095-S1.md`
 
 ## Замечания
 - нет

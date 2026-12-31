@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/design/ui-designer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 18
-- Проверено строк: 244
+- Проверено строк: 229
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder.md`
-- `ai/memory/decisions/2026-12-28.md`
-- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-24/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-25/engineering/README.md`
-- `ai/work/2026-12-26/operations/README.md`
-- `ai/work/2026-12-27/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-30/customer-success/support-agent.md`
-- `ai/work/2026-12-31/design/menu-entry-guardian-agent.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/sales/channels.md`
-- `plans/gw-out/67.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-020-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-061-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-047-S1.md`
-- `tools/dora.cjs`
+- `ai/agents/customer-success/feedback-digester-w249743.md`
+- `ai/memory/decisions/README.md`
+- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-25/engineering/frontend-engineer.md`
+- `ai/work/2026-12-26/ops/README.md`
+- `ai/work/2026-12-28/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-30/data/d1-reads-reducer.md`
+- `ai/work/2026-12-31/devops/miniapp-script-check-agent.md`
+- `handbook/departments/engineering/documentation-requirements.md`
+- `handbook/departments/sales/tools.md`
+- `plans/gw-out/83.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-043-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-086-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-023-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-076-S1.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
 - нет

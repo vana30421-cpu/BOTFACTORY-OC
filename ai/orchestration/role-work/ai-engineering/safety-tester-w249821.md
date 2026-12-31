@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249821.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 377
+- Проверено строк: 351
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-26/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-27/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-28/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249795.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249773.md`
-- `handbook/departments/data/organization.md`
-- `handbook/departments/post-launch/support.md`
-- `plans/gw-out/562.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-123-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-132-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-133-S1.md`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-23/operations/project-management-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-28/research/market-research-agent.md`
+- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249779.md`
+- `handbook/departments/design/checklists/design-review-checklist.md`
+- `handbook/departments/product/checklists/launch-checklist.md`
+- `plans/gw-out/583.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S2.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-008-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-013-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-001-S1.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
 - нет

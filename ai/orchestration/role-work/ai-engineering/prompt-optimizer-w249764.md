@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 259
+- Проверено строк: 227
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/speed-plus-10-15min.yml`
-- `ai/agents/research/problem-discovery-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/devops/README.md`
-- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-28/product/README.md`
-- `ai/work/2026-12-29/strategy/README.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249769.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/post-launch/playbooks/memory-leak.md`
-- `plans/gw-out/549.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-118-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-119-S1.md`
+- `.github/workflows/staging-health-15min.yml`
+- `ai/agents/sales/PROMPT.md`
+- `ai/work/2026-12-22/customer-success/ticket-triage.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/devops/release-gate-agent.md`
+- `ai/work/2026-12-27/hr/onboarding-agent.md`
+- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249722.md`
+- `handbook/departments/data/principles.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `plans/gw-out/569.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-024-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-134-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-004-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-006-S1.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
 - нет

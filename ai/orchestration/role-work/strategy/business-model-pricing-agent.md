@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 17
-- Проверено строк: 256
+- Проверено строк: 201
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/casino-stub-remover.md`
-- `ai/rules/speed-plus10-every-15min.md`
-- `ai/work/2026-12-23/executive/MAIN-20.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-27/engineering/backend-engineer.md`
-- `ai/work/2026-12-28/hr/performance-growth-agent.md`
-- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-30/sales/prospecting-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/operations/roles.md`
-- `plans/gw-out/100.md`
-- `starter-kits/iot/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-064-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-076-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-076-S1.md`
+- `ai/rules/speed-self-acceleration-log.md`
+- `ai/work/2026-12-23/executive/cfo-agent.md`
+- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-27/engineering/qa-engineer.md`
+- `ai/work/2026-12-28/marketing/README.md`
+- `ai/work/2026-12-29/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/principles.md`
+- `handbook/departments/post-launch/decision-frameworks.md`
+- `plans/gw-out/500.md`
+- `starter-kits/saas/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-103-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-105-S1.md`
 
 ## Замечания
 - нет

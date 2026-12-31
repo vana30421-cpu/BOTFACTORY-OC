@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
 - Проверено файлов: 17
-- Проверено строк: 245
+- Проверено строк: 277
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/knowledge-management-agent.md`
-- `ai/rules/push-posle-rebase.md`
-- `ai/work/2026-12-23/engineering/api-architect.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-29/ops/cost-watch-agent.md`
-- `ai/work/2026-12-30/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-31/strategy/business-model-pricing-agent.md`
-- `handbook/departments/marketing/workflows.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `starter-kits/fintech/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-049-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-061-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-061-S1.md`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/post-launch/regression-agent.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `ai/work/2026-12-28/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-29/post-launch/regression-agent.md`
+- `ai/work/2026-12-30/sales/prospecting-agent.md`
+- `handbook/departments/README.md`
+- `handbook/departments/operations/standards.md`
+- `plans/gw-out/105.md`
+- `starter-kits/marketplace/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-073-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-088-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-090-S1.md`
 
 ## Замечания
 - нет

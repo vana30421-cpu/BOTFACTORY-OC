@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/legal/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 17
-- Проверено строк: 389
-- Найдено замечаний: 0
+- Проверено строк: 1406
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/mobile-engineer.md`
-- `ai/orchestration/runtime.md`
-- `ai/work/2026-12-23/ai-engineering/README.md`
-- `ai/work/2026-12-24/executive/MAIN-20.md`
-- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-28/data/data-governance-agent.md`
-- `ai/work/2026-12-29/engineering/performance-engineer.md`
-- `ai/work/2026-12-30/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-31/marketing/README.md`
-- `handbook/departments/hr/principles.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `runtime/tests/test_memory.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-045-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-001-S2.md`
+- `ai/orchestration/security-reviewer.md`
+- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
+- `ai/work/2026-12-24/executive/chief-designer-agent.md`
+- `ai/work/2026-12-25/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-28/design/ux-research-agent.md`
+- `ai/work/2026-12-29/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-30/investor-relations/README.md`
+- `ai/work/2026-12-31/ops/cost-watch-agent.md`
+- `handbook/departments/investor-relations/metrics.md`
+- `handbook/templates/department-template/playbooks.md`
+- `scripts/dept_runner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-069-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-028-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-015-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-020-S1.md`
 
 ## Замечания
-- нет
+- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: legal/PROMPT

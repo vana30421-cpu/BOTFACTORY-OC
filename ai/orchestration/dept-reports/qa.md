@@ -1,15 +1,15 @@
 # Отчёт департамента qa
 
-- Время (МСК): 2026-12-31 16:05
+- Время (МСК): 2026-12-31 16:48
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 255
-- Проверено строк: 5323
-- Замечаний: 1
+- Проверено строк: 4114
+- Замечаний: 0
 - Артефактов ролей: 15
 
 ## Роли
-- PROMPT: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/qa/PROMPT.md`
+- PROMPT: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/PROMPT.md`
 - README: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/README.md`
 - callback-live-checker-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/callback-live-checker-agent.md`
 - casino-smoke-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/casino-smoke-agent.md`
@@ -26,4 +26,4 @@
 - web-parity-live-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/qa/web-parity-live-agent.md`
 
 ## Итог цикла
-Департамент qa: отработало ролей 15/15, проверено файлов 255, замечаний 1.
+Департамент qa: отработало ролей 15/15, проверено файлов 255, замечаний 0.

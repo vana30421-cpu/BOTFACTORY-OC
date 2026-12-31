@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/data/analytics-engineer-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 18
-- Проверено строк: 199
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/decisions.md`
-- `ai/work/2026-12-22/executive/legal-links.md`
-- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-25/devops/cron-ops-agent.md`
-- `ai/work/2026-12-26/investor-relations/README.md`
-- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-31/customer-success/vip-care-w249776.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/research/research-ethics.md`
-- `plans/gw-out/639.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-006-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-047-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-011-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-033-S1.md`
-- `tools/check-earn-screens.cjs`
+- `ai/agents/customer-success/PROMPT.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/executive/stub-hunter.md`
+- `ai/work/2026-12-23/strategy/README.md`
+- `ai/work/2026-12-25/devops/speed-agent.md`
+- `ai/work/2026-12-26/marketing/README.md`
+- `ai/work/2026-12-27/sales/prospecting-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-31/design/miniapp-creator-agent.md`
+- `handbook/departments/documentation/tools.md`
+- `handbook/departments/sales/examples/objection-handling-example.md`
+- `plans/gw-out/68.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-072-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md`
+- `tools/orchestrator_report.py`
 
 ## Замечания
 - нет

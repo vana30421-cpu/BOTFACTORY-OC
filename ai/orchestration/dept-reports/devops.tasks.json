@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T16:05+03:00",
+ "at": "2026-12-31T16:48+03:00",
  "department": "devops",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 5,
+ "found": 4,
  "files_changed": 15,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "devops/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "devops/button-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/button-smoke-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "devops/miniapp-script-check-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/devops/miniapp-script-check-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "devops/release-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/release-engineer-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "devops/site-reliability-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/site-reliability-agent.md"
   },
   {

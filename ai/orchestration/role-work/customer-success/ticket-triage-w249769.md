@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249769.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 189
+- Проверено строк: 331
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/rag-builder-w249734.md`
-- `ai/memory/alerts/2026-12-29-1608.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-25/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-26/growth/README.md`
-- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-29/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-30/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249821.md`
-- `handbook/departments/devops/playbooks.md`
-- `handbook/departments/research/decision-frameworks.md`
-- `plans/gw-out/620.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-062-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-035-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-021-S1.md`
-- `tasks/active/T-014-knopka-otkryt-vashi-boty.md`
+- `ai/memory/alerts/2026-12-29-2349.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/dev/README.md`
+- `ai/work/2026-12-26/hr/culture-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-31/customer-success/vip-care.md`
+- `handbook/departments/documentation/decision-frameworks.md`
+- `handbook/departments/research/technology-readiness.md`
+- `plans/gw-out/66.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-016-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-059-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-049-S1.md`
+- `tools/free_llm.py`
 
 ## Замечания
 - нет

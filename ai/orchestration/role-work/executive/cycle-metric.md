@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/executive/cycle-metric.md`
 - Строк в роли: 10
 - Проверено файлов: 17
-- Проверено строк: 347
+- Проверено строк: 292
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/legal/compliance-agent.md`
-- `ai/work/2026-12-26/security/penetration-testing-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-29/design/ux-research-agent.md`
-- `ai/work/2026-12-30/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-31/executive/legal-links.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/strategy/review-process.md`
-- `runtime/companyos/orchestration/planner.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-012-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-125-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-024-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-109-S1.md`
+- `ai/memory/retention-and-versioning.md`
+- `ai/work/2026-12-22/qa/health-verifier-agent.md`
+- `ai/work/2026-12-24/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/onboarding-coach-w249787.md`
+- `ai/work/2026-12-29/devops/release-engineer-agent.md`
+- `ai/work/2026-12-30/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-31/hardware/electrical-engineer-agent.md`
+- `handbook/departments/hardware/templates/README.md`
+- `handbook/governance/quality-gates.md`
+- `runtime/companyos/tools/policy.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-035-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-005-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-138-S1.md`
 
 ## Замечания
 - нет

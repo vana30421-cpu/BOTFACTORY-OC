@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/rag-builder-w249741.md`
 - Строк в роли: 9
 - Проверено файлов: 18
-- Проверено строк: 302
+- Проверено строк: 268
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/velocity-15min.yml`
-- `ai/agents/sales/prospecting-agent.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-27/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-30/ai-engineering/README.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249721.md`
-- `handbook/departments/data/README.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `plans/gw-out/553.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-112-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-013-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-123-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-124-S1.md`
+- `.github/workflows/workforce-activity-watch.yml`
+- `ai/agents/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-22/data/data-governance-agent.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router.md`
+- `ai/work/2026-12-26/documentation/README.md`
+- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249820.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/post-launch/tools.md`
+- `plans/gw-out/574.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-139-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-007-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-011-S1.md`
+- `tasks/active/AUTO-hardware.md`
 
 ## Замечания
 - нет

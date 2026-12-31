@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
 - Проверено файлов: 18
-- Проверено строк: 266
+- Проверено строк: 294
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/stale.yml`
-- `ai/agents/sales/account-executive-agent.md`
-- `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/legal/README.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/hardware/README.md`
-- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-29/strategy/fundraising-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router-w249805.md`
-- `handbook/departments/customer-success/vision.md`
-- `handbook/departments/post-launch/playbooks/slow-api.md`
-- `plans/gw-out/551.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-110-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-012-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-121-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-122-S1.md`
+- `.github/workflows/telegram-live-check.yml`
+- `ai/agents/sales/deal-desk-agent.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/investor-relations/README.md`
+- `ai/work/2026-12-28/qa/full-suite-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249813.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249740.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `plans/gw-out/572.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-137-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-006-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-009-S1.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249799.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 489
-- Найдено замечаний: 1
+- Проверено строк: 304
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/docs-check.yml`
 - `ai/agents/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-22/README.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-24/sales/prospecting-agent.md`
-- `ai/work/2026-12-26/data/data-engineer-agent.md`
-- `ai/work/2026-12-27/executive/cmo-agent.md`
-- `ai/work/2026-12-28/ops/README.md`
-- `ai/work/2026-12-29/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249813.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/gw-out/506.md`
-- `state/orchestrator/history.json`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-090-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-101-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-101-S1.md`
+- `ai/work/2026-12-22/ai-engineering/README.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/design/interaction-designer-agent.md`
+- `ai/work/2026-12-27/executive/security-text-guard.md`
+- `ai/work/2026-12-28/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-29/security/penetration-testing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249725.md`
+- `handbook/departments/customer-success/roles.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `plans/gw-out/550.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-128-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-131-S1.md`
 
 ## Замечания
-- state/orchestrator/history.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/dialog-designer-w249799

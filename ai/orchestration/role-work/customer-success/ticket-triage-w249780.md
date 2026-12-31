@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249780.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 197
+- Проверено строк: 184
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/memory/alerts/2026-12-29-2349.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/research/README.md`
-- `ai/work/2026-12-25/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-27/product/user-story-agent.md`
-- `ai/work/2026-12-29/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-30/customer-success/faq-builder.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter.md`
-- `handbook/departments/devops/principles.md`
-- `handbook/departments/research/examples/opportunity-score-example.md`
-- `plans/gw-out/621.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-063-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-036-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-022-S1.md`
-- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
+- `ai/memory/alerts/2026-12-30-0442.md`
+- `ai/work/2026-12-22/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-23/research/problem-discovery-agent.md`
+- `ai/work/2026-12-25/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-26/hr/onboarding-agent.md`
+- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249795.md`
+- `ai/work/2026-12-31/data/README.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/research/templates/README.md`
+- `plans/gw-out/660.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-017-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-060-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-050-S1.md`
+- `tools/gh_dispatch.sh`
 
 ## Замечания
 - нет

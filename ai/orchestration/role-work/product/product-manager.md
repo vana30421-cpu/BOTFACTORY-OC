@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/product/product-manager.md`
 - Строк в роли: 36
 - Проверено файлов: 17
-- Проверено строк: 284
+- Проверено строк: 323
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/culture-agent.md`
-- `ai/rules/github-actions-command.md`
-- `ai/work/2026-12-23/design/ui-designer-agent.md`
-- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/investor-relations/README.md`
-- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
-- `handbook/departments/legal/tools.md`
-- `handbook/workflows/sdlc.md`
-- `starter-kits/developer-tools/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-025-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-037-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-036-S1.md`
+- `ai/rules/github-actions-operations.md`
+- `ai/work/2026-12-23/dev/README.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/executive/cmo-agent.md`
+- `ai/work/2026-12-29/marketing/seo-agent.md`
+- `ai/work/2026-12-30/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/sales/prospecting-agent.md`
+- `handbook/departments/marketing/review-process.md`
+- `plans/from-buffy/global-redesign.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-048-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-064-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-066-S1.md`
 
 ## Замечания
 - нет

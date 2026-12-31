@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
 - Проверено файлов: 18
-- Проверено строк: 263
+- Проверено строк: 232
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249766.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/work/2026-12-22/devops/data-restore-agent.md`
-- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-27/operations/README.md`
-- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/design/accessibility.md`
-- `handbook/departments/product/README.md`
-- `plans/gw-out/576.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-137-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-005-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-005-S1.md`
-- `tasks/active/AUTO-design.md`
+- `ai/agents/ai-engineering/cost-watcher-w249783.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester.md`
+- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-27/ops/cost-watch-agent.md`
+- `ai/work/2026-12-28/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249773.md`
+- `handbook/departments/design/roles.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/gw-out/599.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-023-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-022-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - нет

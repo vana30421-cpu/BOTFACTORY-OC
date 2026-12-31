@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/design/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 18
-- Проверено строк: 340
+- Проверено строк: 351
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249749.md`
-- `ai/memory/brain/mistakes.md`
-- `ai/work/2026-12-22/finance/accounting-agent.md`
-- `ai/work/2026-12-23/strategy/README.md`
-- `ai/work/2026-12-25/devops/release-gate-agent.md`
-- `ai/work/2026-12-26/legal/compliance-agent.md`
-- `ai/work/2026-12-27/research/market-research-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249809.md`
-- `ai/work/2026-12-31/data/d1-reads-reducer.md`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/research/standards.md`
-- `plans/gw-out/651.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-011-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-038-S1.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/agents/customer-success/churn-analyst-w249764.md`
+- `ai/memory/brain/promises.md`
+- `ai/work/2026-12-22/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-24/README.md`
+- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-26/operations/README.md`
+- `ai/work/2026-12-27/security/security-architect-agent.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249805.md`
+- `ai/work/2026-12-31/dev/README.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/sales/playbooks.md`
+- `plans/gw-out/70.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-034-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-077-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md`
+- `tools/self_evolve.py`
 
 ## Замечания
 - нет

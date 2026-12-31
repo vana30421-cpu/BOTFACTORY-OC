@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249809.md`
 - Строк в роли: 7
 - Проверено файлов: 18
-- Проверено строк: 306
+- Проверено строк: 336
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/llm-engineer-agent.md`
-- `ai/marketing/2026-12-24.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/product/mvp-planning-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-26/executive/cpo-agent.md`
-- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-29/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder-w249773.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249760.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/product/requirements.md`
-- `plans/gw-out/598.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-016-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-005-S1.md`
-- `tasks/active/AUTO-sales.md`
+- `ai/agents/ai-engineering/ml-engineer-agent.md`
+- `ai/marketing/2026-12-25.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/qa/README.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/executive/stub-hunter.md`
+- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-30/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249820.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/research/first-principles.md`
+- `plans/gw-out/626.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-043-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-033-S1.md`
+- `tools/check-prompts.cjs`
 
 ## Замечания
 - нет

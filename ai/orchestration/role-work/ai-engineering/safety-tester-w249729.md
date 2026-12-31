@@ -3,29 +3,29 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249729.md`
 - Строк в роли: 8
 - Проверено файлов: 18
-- Проверено строк: 302
+- Проверено строк: 387
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `CONTRIBUTING.md`
-- `ai/agents/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-22/design/README.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-26/devops/site-reliability-agent.md`
-- `ai/work/2026-12-27/hr/culture-agent.md`
-- `ai/work/2026-12-28/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/post-launch/roles.md`
-- `plans/gw-out/557.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-127-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-128-S1.md`
+- `CUSTOMIZE.md`
+- `ai/agents/security/penetration-testing-agent.md`
+- `ai/work/2026-12-22/design/design-system-agent.md`
+- `ai/work/2026-12-23/operations/README.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-26/engineering/README.md`
+- `ai/work/2026-12-27/legal/contract-agent.md`
+- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-31/customer-success/README.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/product/README.md`
+- `plans/gw-out/578.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-032-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-003-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-015-S1.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

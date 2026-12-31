@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/hr/README.md`
 - Строк в роли: 16
 - Проверено файлов: 17
-- Проверено строк: 447
+- Проверено строк: 543
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/PROMPT.md`
-- `ai/orchestration/knowledge-manager.md`
-- `ai/work/2026-12-22/security/penetration-testing-agent.md`
-- `ai/work/2026-12-24/engineering/database-engineer.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249780.md`
-- `ai/work/2026-12-29/engineering/README.md`
-- `ai/work/2026-12-30/executive/decision-office.md`
-- `ai/work/2026-12-31/hr/recruiting-agent.md`
-- `handbook/departments/hr/automation.md`
-- `handbook/guides/company-building-guide.md`
-- `runtime/run_tests.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-035-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S2.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-132-S1.md`
+- `ai/orchestration/live-check-playbook.md`
+- `ai/work/2026-12-22/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-24/engineering/qa-engineer.md`
+- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-28/data/data-scientist-agent.md`
+- `ai/work/2026-12-29/engineering/refactoring-agent.md`
+- `ai/work/2026-12-30/hardware/README.md`
+- `ai/work/2026-12-31/operations/README.md`
+- `handbook/departments/hr/tools.md`
+- `handbook/templates/department-template/README.md`
+- `scripts/ai_mode_cycle.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-005-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-014-S1.md`
 
 ## Замечания
 - нет

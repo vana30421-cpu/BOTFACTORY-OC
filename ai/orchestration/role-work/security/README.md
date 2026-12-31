@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/security/README.md`
 - Строк в роли: 16
 - Проверено файлов: 17
-- Проверено строк: 165
-- Найдено замечаний: 0
+- Проверено строк: 210
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/README.md`
-- `ai/rules/screenshots-hide-keyboard.md`
-- `ai/work/2026-12-23/engineering/mobile-engineer.md`
-- `ai/work/2026-12-24/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-28/hardware/README.md`
-- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-30/research/README.md`
-- `findings/findings.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `plans/from-buffy/sura-ai-coach-transfer.md`
-- `starter-kits/gaming/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-004-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-068-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-068-S1.md`
+- `ai/rules/self-initiated-global-tasks.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/product/earnings-report-worker.md`
+- `ai/work/2026-12-26/customer-success/faq-builder.md`
+- `ai/work/2026-12-27/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-28/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-29/product/earnings-report-worker.md`
+- `ai/work/2026-12-30/security/vulnerability-management-agent.md`
+- `handbook/departments/ai-engineering/decision-frameworks.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/gw-out/37.md`
+- `starter-kits/research-lab/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-080-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-095-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-097-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/37.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: security/README

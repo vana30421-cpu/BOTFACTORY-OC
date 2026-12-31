@@ -2,34 +2,32 @@
 
 - Файл роли: `ai/agents/engineering/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 18
-- Проверено строк: 277
-- Найдено замечаний: 2
+- Проверено файлов: 17
+- Проверено строк: 414
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249823.md`
-- `ai/memory/growth/2026-12-31.md`
-- `ai/work/2026-12-22/operations/process-optimization-agent.md`
-- `ai/work/2026-12-24/customer-success/feedback-digester.md`
-- `ai/work/2026-12-25/executive/cmo-agent.md`
-- `ai/work/2026-12-26/product/customer-journey-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249803.md`
-- `ai/work/2026-12-30/design/ui-designer-agent.md`
-- `ai/work/2026-12-31/engineering/README.md`
-- `handbook/departments/engineering/quality-gates.md`
-- `handbook/departments/security/decision-frameworks.md`
-- `plans/gw-out/91.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-023-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-074-S1.md`
-- `tools/task_generator.py`
+- `ai/agents/customer-success/renewal-hunter.md`
+- `ai/memory/growth/README.md`
+- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-25/executive/legal-links.md`
+- `ai/work/2026-12-26/product/user-story-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249787.md`
+- `ai/work/2026-12-30/devops/release-gate-agent.md`
+- `ai/work/2026-12-31/engineering/software-architect.md`
+- `handbook/departments/finance/dashboards.md`
+- `handbook/departments/strategy/business-model.md`
+- `runtime/companyos/memory/filestore.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-114-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-103-S1.md`
 
 ## Замечания
-- plans/gw-out/91.md: строка 7: хвостовые пробелы
-- tools/task_generator.py: строка 5: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: engineering/PROMPT

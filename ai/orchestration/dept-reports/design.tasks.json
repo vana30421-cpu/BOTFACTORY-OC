@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T16:05+03:00",
+ "at": "2026-12-31T16:48+03:00",
  "department": "design",
  "ok": true,
  "roles": 12,
  "roles_ok": 12,
- "found": 1,
+ "found": 2,
  "files_changed": 12,
  "tasks": [
   {
@@ -52,7 +52,7 @@
    "owner": "design/interaction-designer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/design/interaction-designer-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "design/menu-entry-guardian-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/design/menu-entry-guardian-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "design/miniapp-creator-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/design/miniapp-creator-agent.md"
   },
   {
