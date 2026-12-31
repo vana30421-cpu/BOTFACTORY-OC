@@ -1,4 +1,4 @@
-## 2026-12-31 17:18 UTC
+## 2026-12-31 18:05 UTC
 Прогонов: 60, упало: 1
-- FAIL .github/workflows/new-tasks-watch-5min.yml #1 (2026-12-31T15:26:42Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/52990462378)
+- FAIL Memory guard (15 min) #4 (2026-12-31T17:47:38Z, https://github.com/vana30421-cpu/BOTFACTORY-OC/actions/runs/53011245006)
 WARN: issue не обновлён — HTTP 410 (Issues выключены в репозитории)
