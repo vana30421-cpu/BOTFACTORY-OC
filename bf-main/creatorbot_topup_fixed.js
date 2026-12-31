@@ -6373,7 +6373,7 @@ function renderEarnTasks(){
     '<div class="kv"><span>Заморожено 24 ч</span><span>'+esc(summary.frozen || 0)+' ₽</span></div>';
   if (!items.length) { html += '<div class="empty">Заданий пока нет. Добавьте задание в разделе заработок.</div>'; }
   else {
-    html += '<div class="list" style="margin-top:12px">' + items.map(function(t){
+    html += '<div class="list" style="margin-top:12px">' + items.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).map(function(t){
       return '<div class="item"><h3>'+esc(t.title || t.taskTitle || 'Задание')+'</h3><div class="meta"><span class="pill">Провайдер <b>'+esc(t.provider || 'провайдер не подключён')+'</b></span><span class="pill">Награда <b>'+esc(t.reward || t.reward_minor || 0)+'</b></span><span class="pill">Срок <b>'+esc(fmtDue(t.deadline || t.dueAt))+'</b></span><span class="pill">Статус <b>'+esc(t.status || 'active')+'</b></span></div><div class="row"><button class="btn primary" data-action="continue" data-id="'+esc(t.id || t.task_id || '')+'">▶️ Продолжить</button><button class="btn ghost" data-action="remind" data-id="'+esc(t.id || t.task_id || '')+'">🔔 Напомнить</button></div></div>';
     }).join('') + '</div>';
   }
@@ -6583,7 +6583,7 @@ function renderEarnCatalog(){
     html += '<p style="margin-top:12px">Заданий пока нет. Загляните позже. Подключите провайдера в интеграциях.</p>';
     html += '<div class="row" style="margin-top:12px"><button class="btn ghost" data-action="refreshcatalog">🔄 Обновить</button><button class="btn ghost" data-go="earn">🏠 Главное меню</button></div>';
   } else {
-    html += '<div class="list" style="margin-top:12px">' + tasks.map(function(t){
+    html += '<div class="list" style="margin-top:12px">' + tasks.filter(function(t){ return String(t.status || 'active') !== 'cancelled'; }).map(function(t){
       const _st = String(t.status || 'active').trim();
       const _btn = (_st !== 'active') ? '<button class="btn success" data-action="checkearn" data-id="'+esc(t.id || t.task_id || '')+'">✅ Проверить</button>' : '<button class="btn primary" data-action="take" data-id="'+esc(t.id || t.task_id || '')+'">Взять</button>';
       return '<div class="item"><div class="kv"><span>Тип</span><span>'+esc(catLabels[t.category] || t.category || t.type || '—')+'</span></div>' +
