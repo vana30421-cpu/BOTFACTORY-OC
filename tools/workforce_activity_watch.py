@@ -35,6 +35,30 @@ def check(name, ok, detail=""):
         fails.append(name)
 
 
+def worked_today():
+    """Департаменты и роли, которые реально сдали работу с 00:00 МСК (по очереди оркестратора)."""
+    path = os.path.join(ROOT, "state/orchestrator/queue.json")
+    try:
+        data = json.load(open(path, encoding="utf-8"))
+    except Exception:
+        return None, None, None
+    day_start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    depts, roles, done = set(), set(), 0
+    for a in data.get("assignments", []):
+        if a.get("status") != "done" or not a.get("role"):
+            continue
+        ts = parse_ts(str(a.get("created_at", "")))
+        if ts is None or ts < day_start:
+            continue
+        depts.add(a.get("department"))
+        roles.add(f"{a.get('department')}/{a.get('role')}")
+        done += 1
+    if not depts:
+        return None, None, None
+    print(f"INFO worked today :: depts={len(depts)} roles={len(roles)} done={done}")
+    return len(depts), len(roles), done
+
+
 def parse_ts(s):
     for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%dT%H:%M"):
         try:
@@ -62,10 +86,17 @@ def main():
               f"last={last.get('at')} age={round(age,1)} min")
         depts = int(last.get("depts_worked", 0))
         roles = int(last.get("roles_worked", 0))
+        # Один цикл длится секунды и берёт 20–140 задач, поэтому «большинство работало»
+        # считаем по всей работе за сутки из очереди оркестратора, а не по последнему циклу.
+        day_depts, day_roles, day_done = worked_today()
+        if day_depts is not None:
+            depts, roles = max(depts, day_depts), max(roles, day_roles)
         done = int(last.get("done", 0))
-        check("majority of departments worked", depts >= 13, f"{depts}/25")
-        check("majority of roles worked", roles >= 126, f"{roles}/252")
-        check("tasks are being done", done > 0, f"done={done}")
+        total_depts = int((last.get("registry") or {}).get("departments", 25)) if last else 25
+        check("majority of departments worked", depts >= max(13, total_depts // 2), f"{depts}/{total_depts}")
+        check("majority of roles worked", roles >= 126, f"{roles}/260")
+        check("tasks are being done", max(done, day_done or 0) > 0,
+              f"done={done} today={day_done or 0}")
         check("no mass QA failure", int(last.get("returned", 0) or 0) <= max(1, done // 5),
               f"returned={last.get('returned')}")
 

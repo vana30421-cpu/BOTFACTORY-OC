@@ -12,10 +12,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run department orchestrator cycle
+        env:
+          KANOPY_URL: ${{ secrets.KANOPY_URL }}
+          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
+          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
         run: python3 tools/department_orchestrator.py --max-seconds 420
       - name: Print cycle report
         run: python3 tools/orchestrator_report.py || true
       - name: Keep kanopy "В работе" at 100
+        env:
+          KANOPY_URL: ${{ secrets.KANOPY_URL }}
+          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
+          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
         run: python3 tools/kanopy_wip_limit.py --limit 100 || true
       - name: Commit cycle state
         run: |

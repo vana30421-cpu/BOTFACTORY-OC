@@ -43,6 +43,7 @@ STEP_MINUTES = 3
 MAX_DEADLINE_MINUTES = 20
 MAX_WORKERS = 8
 MAX_TASKS_PER_CYCLE = int(os.environ.get("MAX_TASKS_PER_CYCLE", "140"))
+DEDUP_HOURS = float(os.environ.get("DEDUP_HOURS", "24"))
 LOG_LOCK = threading.Lock()
 
 # Ключевые слова компетенций по департаментам (маршрутизация задач).
@@ -90,6 +91,17 @@ BLOCK_RULES = [
 
 def now_msk() -> datetime:
     return datetime.now(MSK)
+
+
+def parse_dt(value) -> datetime | None:
+    """Разбирает время из очереди (с поясом и без), чтобы считать отлёжку дедупликации."""
+    if not value:
+        return None
+    try:
+        dt = datetime.fromisoformat(str(value))
+    except Exception:
+        return None
+    return dt.replace(tzinfo=MSK) if dt.tzinfo is None else dt
 
 
 def log_line(ts: datetime, event: str, **fields) -> None:
@@ -220,12 +232,39 @@ def pick_dept_role(title: str, hint_dept: str | None, hint_role: str | None,
     return dept, best_role or roles[0]["role"]
 
 
+def ensure_kanopy_conf() -> bool:
+    """Пишет ~/.kanopy-cli.json из секретов Actions, иначе CLI kanopy не работает в CI."""
+    url = os.environ.get("KANOPY_URL")
+    user = os.environ.get("KANOPY_ADMIN_USER")
+    pwd = os.environ.get("KANOPY_ADMIN_PASSWORD")
+    if not (url and user and pwd):
+        return False
+    conf = os.path.expanduser("~/.kanopy-cli.json")
+    cli = os.path.join(ROOT, "tools", "kanopy_cli.py")
+    if not os.path.exists(cli):
+        return False
+    try:
+        data = json.load(open(conf, encoding="utf-8")) if os.path.exists(conf) else {}
+    except Exception:
+        data = {}
+    if data.get("url") == url and data.get("cookie"):
+        return True
+    try:
+        out = subprocess.run([sys.executable, cli, "login", url, user, pwd],
+                             capture_output=True, text=True, timeout=60)
+    except Exception:
+        return False
+    return out.returncode == 0 and os.path.exists(conf)
+
+
 def kanopy_move_doing(source: str) -> bool:
     """Переводит задачу kanopy в «В работе», чтобы очередь «Сделать» не крутилась по кругу."""
-    if not source.startswith("kanopy:") or not os.environ.get("KANOPY_URL"):
+    if not source.startswith("kanopy:"):
+        return False
+    if not ensure_kanopy_conf():
         return False
     task_id = source.split(":", 1)[1]
-    cli = os.path.join(os.path.dirname(ROOT), "kanopy", "kanopy-cli.py")
+    cli = os.path.join(ROOT, "tools", "kanopy_cli.py")
     if not os.path.exists(cli):
         return False
     try:
@@ -463,11 +502,29 @@ def main() -> int:
              registry_roles=roles_total, pid=os.getpid())
 
     queue = load_json(QUEUE_FILE, {"assignments": []})
-    existing = {a.get("task_hash") for a in queue.get("assignments", [])
-                if a.get("status") in ("planned", "done", "blocked", "returned")}
+    # Дедупликация с отлежкой: задача не берётся повторно DEDUP_HOURS часов, но и не
+    # блокируется навсегда. Иначе очередь выедается один раз и цикл крутит пустоту.
+    dedup_since = cycle_start - timedelta(hours=DEDUP_HOURS)
+    existing = set()
+    for a in queue.get("assignments", []):
+        if a.get("status") not in ("planned", "done", "blocked", "returned"):
+            continue
+        ts = parse_dt(a.get("created_at"))
+        if ts is None or ts >= dedup_since:
+            existing.add(a.get("task_hash"))
     seen = set()
     tasks = load_tasks(registry)
     load = {}
+    # Загрузка ролей и департаментов копится за сутки, иначе одни и те же 20 ролей
+    # берут всю работу, а остальные 240 сотрудников простаивают.
+    for a in queue.get("assignments", []):
+        if a.get("status") != "done" or not a.get("role"):
+            continue
+        ts = parse_dt(a.get("created_at"))
+        if ts is None or ts < cycle_start.replace(hour=0, minute=0, second=0, microsecond=0):
+            continue
+        load[a["role"]] = load.get(a["role"], 0) + 1
+        load[f"dept:{a['department']}"] = load.get(f"dept:{a['department']}", 0) + 1
     assignments = list(queue.get("assignments", []))
     planned = 0
     blocked_tasks = 0

@@ -15,7 +15,7 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CLI = os.path.join(os.path.dirname(ROOT), "kanopy", "kanopy-cli.py")
+CLI = os.path.join(ROOT, "tools", "kanopy_cli.py")
 
 
 def cli(args, timeout=60):
