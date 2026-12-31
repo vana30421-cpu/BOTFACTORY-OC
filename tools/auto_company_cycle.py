@@ -51,6 +51,16 @@ CACHE_TTL = int(os.environ.get("AC_CACHE_TTL", "60"))
 MAX_ERRORS = int(os.environ.get("AC_MAX_ERRORS", "5"))
 DEFAULT_TASKS = int(os.environ.get("AC_TASKS", "3"))
 
+def validate_json_block(data):
+    """Проверяет, является ли данные валидным JSON-объектом или списком."""
+    if isinstance(data, str):
+        try:
+            json.loads(data)
+            return True
+        except json.JSONDecodeError:
+            return False
+    return isinstance(data, (dict, list))
+
 # Логирование и проверка окружения
 def log_action(msg):
     """Записывает действие в лог-файл и консоль."""
