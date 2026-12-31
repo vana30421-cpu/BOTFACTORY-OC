@@ -49,5 +49,5 @@
 
 - Файл: bf-main/creatorbot_topup_fixed.js
 - Функция/строка: строка 6586 (фрагмент: html += '<div class="list" style="margin-top:12px">' + tasks.map(function(t){)
-- SHA коммита: pending
+- SHA коммита: 6f985cea6f8292cbf0dfc9f92c12e03ec4fa0766
 
