@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/post-launch/README.md`
 - Строк в роли: 23
-- Проверено файлов: 16
-- Проверено строк: 194
+- Проверено файлов: 17
+- Проверено строк: 319
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/decision-office.md`
-- `ai/rules/company-efficiency.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/hr/culture-agent.md`
-- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/legal/README.md`
-- `ai/work/2026-12-30/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-31/qa/web-parity-live-agent.md`
-- `handbook/departments/marketing/metrics.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `starter-kits/enterprise-b2b/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-048-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-022-S1.md`
+- `ai/rules/corporate-documentation-system.md`
+- `ai/work/2026-12-23/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-27/design/README.md`
+- `ai/work/2026-12-28/executive/coo-agent.md`
+- `ai/work/2026-12-29/operations/process-optimization-agent.md`
+- `ai/work/2026-12-30/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-31/strategy/business-model-pricing-agent.md`
+- `handbook/departments/operations/decision-frameworks.md`
+- `plans/full-bot-audit.md`
+- `starter-kits/iot/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-075-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-050-S1.md`
+- `tools/legal-links.cjs`
 
 ## Замечания
 - нет

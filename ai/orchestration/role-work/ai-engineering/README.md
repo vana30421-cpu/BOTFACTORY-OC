@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/README.md`
 - Строк в роли: 16
 - Проверено файлов: 17
-- Проверено строк: 200
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CONTRIBUTING.md`
 - `ai/agents/post-launch/maintenance-manager.md`
-- `ai/rules/telegram-exchange-otpiska.md`
-- `ai/work/2026-12-23/executive/coo-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-27/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-28/post-launch/README.md`
-- `ai/work/2026-12-29/sales/account-executive-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
-- `plans/gw-out/55.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-019-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-087-S1.md`
+- `ai/rules/telegram-web-clicks.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/sales/README.md`
+- `ai/work/2026-12-26/design/README.md`
+- `ai/work/2026-12-27/executive/security-text-guard.md`
+- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249749.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/post-launch/technical-debt/metrics.md`
+- `plans/gw-out/572.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-030-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-005-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-118-S1.md`
 
 ## Замечания
 - нет

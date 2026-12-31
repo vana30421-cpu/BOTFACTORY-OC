@@ -359,3 +359,5 @@
 - +31.12 14:33 наняты: ai-engineering/data-labeler-w249822, customer-success/vip-care-w249822; улучшены: model-router-w249805, renewal-hunter-w249722.
 
 - +31.12 14:42 наняты: ai-engineering/data-labeler-w249822, customer-success/vip-care-w249822; улучшены: model-router-w249805, renewal-hunter-w249722.
+
+- +31.12 15:05 наняты: ai-engineering/prompt-optimizer-w249823, customer-success/churn-analyst-w249823; улучшены: prompt-optimizer-w249779, support-agent.

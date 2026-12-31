@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 17
-- Проверено строк: 248
-- Найдено замечаний: 0
+- Проверено строк: 276
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/post-launch/infrastructure-health-agent.md`
-- `ai/rules/task-priority-order.md`
-- `ai/work/2026-12-23/executive/cmo-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage.md`
-- `ai/work/2026-12-27/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-29/sales/README.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/post-launch/playbooks/database-failure.md`
-- `plans/gw-out/549.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-116-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-086-S1.md`
+- `ai/rules/telegram-input-and-joins.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/research/problem-discovery-agent.md`
+- `ai/work/2026-12-26/data/data-scientist-agent.md`
+- `ai/work/2026-12-27/executive/release-gate.md`
+- `ai/work/2026-12-28/post-launch/regression-agent.md`
+- `ai/work/2026-12-29/strategy/fundraising-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249722.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/technical-debt/README.md`
+- `plans/gw-out/571.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-117-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/571.md: строка 10: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/PROMPT

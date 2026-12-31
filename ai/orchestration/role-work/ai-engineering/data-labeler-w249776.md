@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249776.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 211
+- Проверено строк: 236
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/cycle-watchdog-15min.yml`
 - `ai/agents/qa/PROMPT.md`
-- `ai/work/2026-12-22/README.md`
-- `ai/work/2026-12-23/growth/README.md`
-- `ai/work/2026-12-24/strategy/README.md`
-- `ai/work/2026-12-26/design/ux-research-agent.md`
-- `ai/work/2026-12-27/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249764.md`
-- `handbook/departments/data/dashboards.md`
-- `handbook/departments/post-launch/standards.md`
-- `plans/gw-out/567.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-024-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-136-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-006-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-104-S1.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/devops/cron-ops-agent.md`
+- `ai/work/2026-12-27/hr/culture-agent.md`
+- `ai/work/2026-12-28/qa/full-suite-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-31/customer-success/README.md`
+- `handbook/departments/design/accessibility.md`
+- `handbook/departments/product/customer-journey.md`
+- `plans/gw-out/589.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-024-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-003-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-135-S1.md`
 
 ## Замечания
 - нет

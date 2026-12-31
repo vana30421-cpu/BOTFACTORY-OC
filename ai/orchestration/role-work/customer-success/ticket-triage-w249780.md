@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249780.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 183
+- Проверено строк: 559
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/memory/alerts/2026-12-30-1936.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/security/README.md`
-- `ai/work/2026-12-25/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-26/legal/ip-patent-agent.md`
-- `ai/work/2026-12-27/sales/prospecting-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-31/design/ui-designer-agent.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/sales/principles.md`
-- `plans/gw-out/75.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-040-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-027-S1.md`
-- `tools/check-casino-games.cjs`
+- `ai/agents/ai-engineering/rag-builder-w249773.md`
+- `ai/memory/alerts/2026-12-31-0559.md`
+- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/work/2026-12-23/strategy/README.md`
+- `ai/work/2026-12-25/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-26/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-27/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-29/customer-success/feedback-digester.md`
+- `ai/work/2026-12-30/design/design-system-agent.md`
+- `ai/work/2026-12-31/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/engineering/quality-gates.md`
+- `handbook/departments/security/principles.md`
+- `runtime/README.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-066-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-114-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-069-S1.md`
 
 ## Замечания
 - нет

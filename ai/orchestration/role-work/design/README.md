@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
 - Проверено файлов: 17
-- Проверено строк: 372
-- Найдено замечаний: 1
+- Проверено строк: 341
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249822.md`
-- `ai/memory/constraints.md`
-- `ai/work/2026-12-22/hardware/README.md`
-- `ai/work/2026-12-24/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-25/engineering/frontend-engineer.md`
-- `ai/work/2026-12-26/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-29/customer-success/nps-runner.md`
-- `ai/work/2026-12-30/design/interaction-designer-agent.md`
-- `ai/work/2026-12-31/devops/telegram-callback-doctor-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/security/metrics.md`
-- `plans/gw-run-last.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-058-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
-- `tools/errors-watch.cjs`
+- `ai/agents/customer-success/churn-analyst-w249823.md`
+- `ai/memory/customer-memory.md`
+- `ai/work/2026-12-22/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-25/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-30/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-31/engineering/qa-engineer.md`
+- `handbook/departments/finance/decision-frameworks.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `runtime/companyos/orchestration/aggregator.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-014-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-075-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-087-S1.md`
 
 ## Замечания
-- plans/gw-run-last.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: design/README

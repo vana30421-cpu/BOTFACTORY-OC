@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/finance/revenue-billing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 16
-- Проверено строк: 1426
-- Найдено замечаний: 1
+- Проверено файлов: 17
+- Проверено строк: 277
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-engineer-agent.md`
-- `ai/orchestration/coordinator.md`
-- `ai/work/2026-12-22/sales/prospecting-agent.md`
-- `ai/work/2026-12-24/engineering/database-engineer.md`
-- `ai/work/2026-12-25/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-28/design/README.md`
-- `ai/work/2026-12-29/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-30/hr/README.md`
-- `ai/work/2026-12-31/operations/knowledge-management-agent.md`
-- `handbook/departments/investor-relations/automation.md`
-- `handbook/templates/department-template/metrics.md`
-- `scripts/dept_runner.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-001-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-032-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-127-S1.md`
+- `ai/orchestration/data-digest.md`
+- `ai/work/2026-12-22/security/penetration-testing-agent.md`
+- `ai/work/2026-12-24/engineering/refactoring-agent.md`
+- `ai/work/2026-12-25/product/README.md`
+- `ai/work/2026-12-27/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-28/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-29/executive/cpo-agent.md`
+- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-31/post-launch/maintenance-manager.md`
+- `handbook/departments/legal/agents.md`
+- `handbook/templates/documents/okr.md`
+- `starter-kits/consumer-app/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-027-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-060-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-010-S1.md`
+- `tasks/active/T-003-sura-dodelka.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: finance/revenue-billing-agent

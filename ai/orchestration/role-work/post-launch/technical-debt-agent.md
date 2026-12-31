@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
-- Проверено файлов: 16
-- Проверено строк: 178
-- Найдено замечаний: 0
+- Проверено файлов: 17
+- Проверено строк: 476
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/earnings-tasks-hunter.md`
-- `ai/rules/even-projects.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/marketing/README.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-28/executive/cpo-agent.md`
-- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-30/qa/full-suite-agent.md`
-- `ai/work/2026-12-31/security/penetration-testing-agent.md`
-- `handbook/departments/marketing/vision.md`
-- `plans/from-buffy/quiet-mode.md`
-- `starter-kits/gaming/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-061-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-032-S1.md`
+- `ai/rules/executive-report-template.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-28/finance/financial-planning-agent.md`
+- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-30/sales/account-executive-agent.md`
+- `handbook/company/structure.md`
+- `handbook/departments/operations/tools.md`
+- `plans/gw-out/37.md`
+- `starter-kits/robotics/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-063-S1.md`
+- `tools/stub-trend.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/37.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: post-launch/technical-debt-agent

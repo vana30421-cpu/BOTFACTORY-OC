@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T14:42+03:00",
+ "at": "2026-12-31T15:05+03:00",
  "department": "product",
  "ok": true,
  "roles": 12,
  "roles_ok": 12,
- "found": 0,
+ "found": 5,
  "files_changed": 12,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "product/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/PROMPT.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "product/customer-journey-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/customer-journey-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "product/earnings-report-worker",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/earnings-report-worker.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "product/metrics-keeper-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/metrics-keeper-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "product/mvp-planning-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/product/mvp-planning-agent.md"
   },
   {

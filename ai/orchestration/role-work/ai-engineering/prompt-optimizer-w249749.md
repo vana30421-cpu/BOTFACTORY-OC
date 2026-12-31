@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 228
+- Проверено строк: 223
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/staging-selfcheck.yml`
 - `ai/agents/sales/README.md`
-- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-26/engineering/README.md`
-- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-28/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-30/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249822.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/gw-out/589.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-044-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-020-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-127-S1.md`
+- `ai/work/2026-12-22/data/data-governance-agent.md`
+- `ai/work/2026-12-23/operations/README.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/operations/process-optimization-agent.md`
+- `ai/work/2026-12-28/security/security-architect-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249757.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/product/vision.md`
+- `plans/gw-out/620.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-068-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-047-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-025-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-011-S1.md`
 
 ## Замечания
 - нет

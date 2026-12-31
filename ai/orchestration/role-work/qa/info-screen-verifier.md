@@ -9,21 +9,21 @@
 
 ## Проверенные файлы
 - `ai/agents/legal/README.md`
-- `ai/rules/no-secrets-in-repo.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/devops/site-reliability-agent.md`
-- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-29/post-launch/regression-agent.md`
-- `ai/work/2026-12-30/security/README.md`
-- `handbook/departments/README.md`
-- `handbook/departments/operations/tools.md`
-- `plans/gw-out/34.md`
-- `starter-kits/research-lab/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-053-S1.md`
+- `ai/rules/ponytail-minimalnaya-pravka.md`
+- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/engineering/backend-engineer.md`
+- `ai/work/2026-12-28/legal/README.md`
+- `ai/work/2026-12-29/qa/README.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/incident-response.md`
+- `plans/gw-out/535.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-108-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-014-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-083-S1.md`
 
 ## Замечания
 - нет

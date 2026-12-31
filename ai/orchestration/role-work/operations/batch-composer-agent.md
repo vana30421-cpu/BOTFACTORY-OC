@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
-- Проверено файлов: 16
-- Проверено строк: 610
-- Найдено замечаний: 1
+- Проверено файлов: 17
+- Проверено строк: 186
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
-- `ai/rules/background-control.md`
-- `ai/work/2026-12-23/customer-success/churn-analyst.md`
-- `ai/work/2026-12-24/finance/financial-planning-agent.md`
-- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2026-12-28/engineering/cloud-engineer.md`
-- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-30/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-31/qa/callback-live-checker-agent.md`
-- `handbook/departments/legal/standards.md`
-- `plans/actions-verify-report.json`
-- `starter-kits/drone/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-036-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-067-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-014-S1.md`
+- `ai/rules/balance-check.md`
+- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `ai/work/2026-12-24/hardware/README.md`
+- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-28/executive/MAIN-20.md`
+- `ai/work/2026-12-29/legal/contract-agent.md`
+- `ai/work/2026-12-30/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/sales/README.md`
+- `handbook/departments/marketing/roles.md`
+- `plans/from-buffy/pending-creator-tasks.md`
+- `starter-kits/gaming/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-012-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-037-S1.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
-- plans/actions-verify-report.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: operations/batch-composer-agent

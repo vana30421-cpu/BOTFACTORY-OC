@@ -1,14 +1,14 @@
-# AUTO strategy — задачи на 31.12.2026 14:42 МСК
+# AUTO strategy — задачи на 31.12.2026 15:05 МСК
 
-- [ ] business-model-pricing-agent: Действие (31.12, 14:42) business-model-pricing-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
+- [ ] business-model-pricing-agent: Действие (31.12, 15:05) business-model-pricing-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
   - срок: следующий цикл (strategy)
   - файл: `ai/work/2026-12-31/strategy/business-model-pricing-agent.md`
-- [ ] business-strategy-agent: Действие (31.12, 14:42) business-strategy-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
+- [ ] business-strategy-agent: Действие (31.12, 15:05) business-strategy-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
   - срок: следующий цикл (strategy)
   - файл: `ai/work/2026-12-31/strategy/business-strategy-agent.md`
-- [ ] fundraising-agent: Действие (31.12, 14:42) fundraising-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
+- [ ] fundraising-agent: Действие (31.12, 15:05) fundraising-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
   - срок: следующий цикл (strategy)
   - файл: `ai/work/2026-12-31/strategy/fundraising-agent.md`
-- [ ] go-to-market-agent: Действие (31.12, 14:42) go-to-market-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
+- [ ] go-to-market-agent: Действие (31.12, 15:05) go-to-market-agent: стратегия и цели. Результат: решение что делаем/не делаем. Проверка: владелец: strategy; срок: следующий цикл; проверка: запись в strategy/.
   - срок: следующий цикл (strategy)
   - файл: `ai/work/2026-12-31/strategy/go-to-market-agent.md`

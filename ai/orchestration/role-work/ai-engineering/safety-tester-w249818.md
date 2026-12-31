@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249818.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 341
-- Найдено замечаний: 1
+- Проверено строк: 278
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `TASKS.md`
-- `ai/agents/strategy/README.md`
-- `ai/work/2026-12-22/design/ux-research-agent.md`
-- `ai/work/2026-12-23/ops/README.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-28/security/security-gate-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-31/customer-success/nps-runner-w249773.md`
-- `handbook/departments/design/sops.md`
-- `handbook/departments/product/roadmap.md`
-- `plans/gw-out/608.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-057-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-034-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md`
-- `state/self-evolve/brief.md`
+- `ai/README.md`
+- `ai/agents/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester.md`
+- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-27/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/devops/principles.md`
+- `handbook/departments/research/opportunity-scoring.md`
+- `plans/gw-out/640.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-014-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-061-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-005-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-020-S1.md`
 
 ## Замечания
-- plans/gw-out/608.md: строка 17: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249818

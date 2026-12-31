@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/product/user-story-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 267
+- Проверено строк: 246
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/performance-growth-agent.md`
-- `ai/rules/kanopy-deploy.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/finance/financial-planning-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-30/research/market-research-agent.md`
-- `findings/findings.md`
-- `handbook/departments/operations/playbooks.md`
-- `plans/gw-out/101.md`
-- `starter-kits/marketplace/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-074-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-045-S1.md`
+- `ai/rules/keepalive.md`
+- `ai/work/2026-12-23/devops/release-engineer-agent.md`
+- `ai/work/2026-12-24/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-28/hr/culture-agent.md`
+- `ai/work/2026-12-29/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-30/strategy/business-strategy-agent.md`
+- `handbook/departments/ai-engineering/examples/model-card-example.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/gw-out/504.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-100-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-075-S1.md`
 
 ## Замечания
 - нет

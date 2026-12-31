@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/executive/chief-legal-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 16
-- Проверено строк: 273
+- Проверено файлов: 17
+- Проверено строк: 319
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/design-system-agent.md`
-- `ai/memory/metrics/README.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/devops/button-smoke-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-27/ai-engineering/README.md`
-- `ai/work/2026-12-28/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-29/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-30/executive/cto-agent.md`
-- `ai/work/2026-12-31/hr/README.md`
-- `handbook/departments/hr/automation.md`
-- `handbook/guides/self-development.md`
-- `runtime/tests/test_improvement_journal.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-048-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-105-S1.md`
+- `ai/memory/project-memory-template.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/devops/release-engineer-agent.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage.md`
+- `ai/work/2026-12-29/engineering/frontend-engineer.md`
+- `ai/work/2026-12-30/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-31/marketing/seo-agent.md`
+- `handbook/departments/investor-relations/README.md`
+- `handbook/templates/department-template/metrics.md`
+- `scripts/main_syntax_check.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-038-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-135-S1.md`
+- `tasks/active/AUTO-documentation.md`
 
 ## Замечания
 - нет

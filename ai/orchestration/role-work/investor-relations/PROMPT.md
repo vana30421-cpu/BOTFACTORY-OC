@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/investor-relations/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 16
-- Проверено строк: 255
+- Проверено файлов: 17
+- Проверено строк: 354
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/cloud-engineer.md`
-- `ai/orchestration/qa-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-24/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-25/product/product-manager.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-29/executive/cto-agent.md`
-- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-31/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/investor-relations/tools.md`
-- `handbook/templates/documents/board-update.md`
-- `starter-kits/ai-startup/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-017-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-048-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-002-S1.md`
+- `ai/orchestration/runtime.md`
+- `ai/work/2026-12-23/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-24/executive/coo-agent.md`
+- `ai/work/2026-12-25/qa/health-verifier-agent.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-28/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-29/growth/README.md`
+- `ai/work/2026-12-30/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-31/qa/README.md`
+- `handbook/departments/legal/templates/README.md`
+- `plans/backlog-seed.md`
+- `starter-kits/edtech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-043-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-021-S2.md`
+- `tools/ai_model_worker.py`
 
 ## Замечания
 - нет

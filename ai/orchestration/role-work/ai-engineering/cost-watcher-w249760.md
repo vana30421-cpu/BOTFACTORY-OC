@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 202
+- Проверено строк: 223
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
 - `ai/agents/product/PROMPT.md`
-- `ai/rules/tg-bot-rate-limit.md`
-- `ai/work/2026-12-23/executive/decision-office.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `ai/work/2026-12-26/data/data-engineer-agent.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-31/ai-engineering/llm-engineer-agent.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/post-launch/playbooks/rollback.md`
-- `plans/gw-out/554.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-015-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-123-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-092-S1.md`
+- `ai/rules/time-budget-3min.md`
+- `ai/work/2026-12-23/executive/stub-hunter.md`
+- `ai/work/2026-12-24/security/README.md`
+- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder-w249734.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/post-launch/technical-debt/tracking.md`
+- `plans/gw-out/577.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-035-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-010-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-123-S1.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T14:42+03:00",
+ "at": "2026-12-31T15:05+03:00",
  "department": "hr",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 0,
+ "found": 2,
  "files_changed": 6,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "hr/culture-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/hr/culture-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "hr/onboarding-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/hr/onboarding-agent.md"
   },
   {

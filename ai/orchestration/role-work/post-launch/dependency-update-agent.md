@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 16
-- Проверено строк: 233
+- Проверено файлов: 17
+- Проверено строк: 358
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/accounting-agent.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/data/data-governance-agent.md`
-- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-30/product/product-manager.md`
-- `ai/work/2026-12-31/sales/README.md`
-- `handbook/departments/marketing/quality-gates.md`
-- `plans/from-buffy/night-2026-12-20.md`
-- `starter-kits/fintech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-054-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-025-S1.md`
+- `ai/rules/deploy-after-chat-commit.md`
+- `ai/work/2026-12-23/design/design-system-agent.md`
+- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/executive/legal-links.md`
+- `ai/work/2026-12-29/ops/cost-watch-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-live-agent.md`
+- `findings/README.md`
+- `handbook/departments/operations/principles.md`
+- `plans/gw-out/105.md`
+- `starter-kits/research-lab/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-081-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-056-S1.md`
+- `tools/orchestrator_report.py`
 
 ## Замечания
 - нет

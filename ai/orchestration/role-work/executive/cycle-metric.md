@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/executive/cycle-metric.md`
 - Строк в роли: 10
-- Проверено файлов: 16
-- Проверено строк: 311
+- Проверено файлов: 17
+- Проверено строк: 191
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/README.md`
-- `ai/memory/self-improvement/README.md`
-- `ai/work/2026-12-22/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-28/customer-success/ticket-triage-w249780.md`
-- `ai/work/2026-12-29/engineering/cloud-engineer.md`
-- `ai/work/2026-12-30/finance/financial-planning-agent.md`
-- `ai/work/2026-12-31/legal/compliance-agent.md`
-- `handbook/departments/hr/principles.md`
-- `handbook/playbooks/running-a-sprint.md`
-- `runtime/tests/test_tools.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-022-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-115-S1.md`
+- `ai/memory/session-memory.md`
+- `ai/work/2026-12-22/research/README.md`
+- `ai/work/2026-12-24/engineering/README.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-28/design/README.md`
+- `ai/work/2026-12-29/executive/README.md`
+- `ai/work/2026-12-30/hr/recruiting-agent.md`
+- `ai/work/2026-12-31/ops/README.md`
+- `handbook/departments/investor-relations/playbooks.md`
+- `handbook/templates/department-template/templates/README.md`
+- `starter-kits/ai-startup/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-015-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-048-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-003-S1.md`
+- `tasks/active/AUTO-operations.md`
 
 ## Замечания
 - нет

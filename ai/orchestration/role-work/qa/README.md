@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/qa/README.md`
 - Строк в роли: 5
 - Проверено файлов: 16
-- Проверено строк: 178
+- Проверено строк: 297
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/PROMPT.md`
-- `ai/rules/keepalive.md`
-- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-24/ops/README.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-27/devops/cron-ops-agent.md`
-- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-29/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-30/research/problem-discovery-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/operations/quality-gates.md`
-- `plans/gw-out/104.md`
-- `starter-kits/marketplace/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-047-S1.md`
+- `ai/rules/master-directive-autonomous-ai-corporation.md`
+- `ai/work/2026-12-23/devops/site-reliability-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `ai/work/2026-12-28/hr/performance-growth-agent.md`
+- `ai/work/2026-12-29/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
+- `handbook/departments/ai-engineering/mission.md`
+- `handbook/departments/post-launch/deprecation-policy.md`
+- `plans/gw-out/506.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-102-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-077-S1.md`
 
 ## Замечания
 - нет

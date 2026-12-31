@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 216
+- Проверено строк: 226
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/nps-runner-w249741.md`
-- `ai/memory/deploys/2026-12-23.md`
-- `ai/work/2026-12-22/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-24/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-25/executive/cfo-agent.md`
-- `ai/work/2026-12-26/post-launch/regression-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-30/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-31/engineering/copy-final-check-agent.md`
-- `handbook/departments/engineering/tools.md`
-- `handbook/departments/security/vision.md`
-- `runtime/companyos/ids.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-116-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md`
-- `tools/memory-update.cjs`
+- `ai/memory/deploys/2026-12-25.md`
+- `ai/work/2026-12-22/legal/contract-agent.md`
+- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-25/executive/cmo-agent.md`
+- `ai/work/2026-12-26/product/mvp-planning-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
+- `ai/work/2026-12-30/engineering/README.md`
+- `ai/work/2026-12-31/executive/chief-of-staff-agent.md`
+- `handbook/departments/finance/standards.md`
+- `handbook/departments/strategy/roles.md`
+- `runtime/companyos/providers/_http.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-026-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-087-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-101-S1.md`
 
 ## Замечания
 - нет

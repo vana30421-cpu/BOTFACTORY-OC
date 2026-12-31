@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249721.md`
 - Строк в роли: 8
 - Проверено файлов: 17
-- Проверено строк: 269
-- Найдено замечаний: 1
+- Проверено строк: 265
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/speed-plus-10-15min.yml`
 - `ai/agents/research/problem-discovery-agent.md`
-- `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-27/legal/contract-agent.md`
-- `ai/work/2026-12-28/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner-w249768.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249764.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/gw-out/587.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-020-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-125-S1.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-26/engineering/database-engineer.md`
+- `ai/work/2026-12-27/operations/batch-composer-agent.md`
+- `ai/work/2026-12-28/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-31/customer-success/nps-runner.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/product/tools.md`
+- `plans/gw-out/618.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-066-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-045-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-009-S1.md`
 
 ## Замечания
-- plans/gw-out/587.md: строка 22: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249721

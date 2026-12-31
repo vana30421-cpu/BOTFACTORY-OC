@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer.md`
 - Строк в роли: 10
 - Проверено файлов: 17
-- Проверено строк: 280
-- Найдено замечаний: 0
+- Проверено строк: 532
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/workforce-activity-watch.yml`
-- `ai/agents/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-22/design/README.md`
-- `ai/work/2026-12-23/operations/README.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-26/engineering/cloud-engineer.md`
-- `ai/work/2026-12-27/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-28/sales/README.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249769.md`
-- `ai/work/2026-12-31/customer-success/faq-builder-w249768.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/product/examples/user-story-example.md`
-- `plans/gw-out/594.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-048-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-024-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-001-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-131-S1.md`
+- `AGENTS.md`
+- `ai/agents/security/PROMPT.md`
+- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-23/operations/project-management-agent.md`
+- `ai/work/2026-12-25/customer-success/README.md`
+- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-27/ops/README.md`
+- `ai/work/2026-12-28/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249795.md`
+- `handbook/departments/devops/automation.md`
+- `handbook/departments/research/checklists/research-quality-checklist.md`
+- `plans/gw-out/627.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-030-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-015-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/627.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer

@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/legal/privacy-terms-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 16
-- Проверено строк: 193
+- Проверено файлов: 17
+- Проверено строк: 173
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/rules/agents-md-v2-20261225.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-28/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-29/finance/financial-planning-agent.md`
-- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-31/product/earn-antifraud-agent.md`
-- `handbook/departments/legal/metrics.md`
-- `handbook/templates/documents/release-checklist.md`
-- `starter-kits/consumer-app/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-027-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-058-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-007-S1.md`
+- `ai/rules/ai-hiring-every-cycle.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `ai/work/2026-12-25/research/market-research-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-28/engineering/frontend-engineer.md`
+- `ai/work/2026-12-29/hr/onboarding-agent.md`
+- `ai/work/2026-12-30/post-launch/regression-agent.md`
+- `ai/work/2026-12-31/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/marketing/examples/positioning-example.md`
+- `plans/from-buffy/creator-new-base.md`
+- `starter-kits/enterprise-b2b/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-053-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-028-S1.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
 - нет

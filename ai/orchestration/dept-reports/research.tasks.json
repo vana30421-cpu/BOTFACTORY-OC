@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T14:42+03:00",
+ "at": "2026-12-31T15:05+03:00",
  "department": "research",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 4,
+ "found": 0,
  "files_changed": 6,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "research/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/research/PROMPT.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "research/opportunity-ranking-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/research/opportunity-ranking-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "research/problem-discovery-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/research/problem-discovery-agent.md"
   }
  ]

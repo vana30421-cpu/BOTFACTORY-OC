@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 558
-- Найдено замечаний: 1
+- Проверено строк: 300
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/README.md`
-- `ai/agents/strategy/fundraising-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/post-launch/README.md`
-- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-26/executive/MAIN-20.md`
-- `ai/work/2026-12-27/ops/cost-watch-agent.md`
-- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249757.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/product/standards.md`
-- `plans/gw-out/612.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-060-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-037-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner.md`
+- `ai/work/2026-12-26/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-27/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-30/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249820.md`
+- `handbook/departments/devops/roles.md`
+- `handbook/departments/research/principles.md`
+- `plans/gw-out/651.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-017-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-064-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-008-S1.md`
+- `state/orchestrator/results/2026-12-31T145114/A-145114-021-S2.md`
 
 ## Замечания
-- plans/gw-out/612.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester

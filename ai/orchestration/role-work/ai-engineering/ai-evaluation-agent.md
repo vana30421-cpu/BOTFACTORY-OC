@@ -3,28 +3,28 @@
 - Файл роли: `ai/agents/ai-engineering/ai-evaluation-agent.md`
 - Строк в роли: 69
 - Проверено файлов: 17
-- Проверено строк: 253
+- Проверено строк: 230
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/bug_report.md`
 - `ai/agents/post-launch/regression-agent.md`
-- `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/executive/cro-agent.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-26/customer-success/vip-care.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `ai/work/2026-12-28/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-29/sales/prospecting-agent.md`
-- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
-- `handbook/departments/customer-success/playbooks.md`
-- `handbook/departments/post-launch/playbooks/failed-backup.md`
-- `plans/gw-out/551.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-119-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-089-S1.md`
+- `ai/rules/test-progon-creator2.md`
+- `ai/work/2026-12-23/executive/legal-links.md`
+- `ai/work/2026-12-24/sales/deal-desk-agent.md`
+- `ai/work/2026-12-26/design/design-system-agent.md`
+- `ai/work/2026-12-27/finance/README.md`
+- `ai/work/2026-12-28/product/README.md`
+- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
+- `handbook/departments/data/metrics.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `plans/gw-out/574.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-032-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-007-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-120-S1.md`
 
 ## Замечания
 - нет

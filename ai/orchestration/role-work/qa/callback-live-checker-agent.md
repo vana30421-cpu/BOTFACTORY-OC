@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
 - Проверено файлов: 16
-- Проверено строк: 293
-- Найдено замечаний: 0
+- Проверено строк: 201
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/README.md`
-- `ai/rules/management-reporting-system.md`
-- `ai/work/2026-12-23/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-24/ops/cost-watch-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-27/devops/data-restore-agent.md`
-- `ai/work/2026-12-28/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-29/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-30/sales/README.md`
-- `handbook/company/mission.md`
-- `handbook/departments/operations/review-process.md`
-- `plans/gw-out/105.md`
-- `starter-kits/marketplace/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-077-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-048-S1.md`
+- `ai/rules/ne-dublirovat-zadaniya.md`
+- `ai/work/2026-12-23/devops/speed-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-27/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-28/hr/recruiting-agent.md`
+- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/post-launch/end-of-life.md`
+- `plans/gw-out/508.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-103-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-078-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/508.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: qa/callback-live-checker-agent

@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/post-launch/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 16
-- Проверено строк: 257
+- Проверено файлов: 17
+- Проверено строк: 180
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cycle-metric.md`
-- `ai/rules/cofounder-standard.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/hr/README.md`
-- `ai/work/2026-12-25/security/security-gate-agent.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-30/product/customer-journey-agent.md`
-- `ai/work/2026-12-31/qa/web-parity-auditor-agent.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `plans/from-buffy/creator-improvements.md`
-- `starter-kits/embedded/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-047-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-021-S2.md`
+- `ai/rules/company-goals.md`
+- `ai/work/2026-12-23/data/README.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-27/data/data-scientist-agent.md`
+- `ai/work/2026-12-28/executive/cmo-agent.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-30/qa/info-screen-verifier.md`
+- `ai/work/2026-12-31/strategy/README.md`
+- `handbook/departments/operations/dashboards.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `starter-kits/iot/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-074-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-049-S1.md`
+- `tools/leak-scan.cjs`
 
 ## Замечания
 - нет
