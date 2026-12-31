@@ -39,5 +39,5 @@
 
 - Файл: bf-main/creatorbot_topup_fixed.js
 - Функция/строка: строка 6451 (фрагмент: Взять</button>)
-- SHA коммита: pending
+- SHA коммита: ca79db30a2a26bca7df2af679a4f6c5fbf9cdecb
 
