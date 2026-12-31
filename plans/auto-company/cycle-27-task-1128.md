@@ -45,5 +45,5 @@
 
 - Файл: bf-main/creatorbot_topup_fixed.js
 - Функция/строка: строка 6587 (фрагмент: const _st = String(t.status || 'active');)
-- SHA коммита: pending
+- SHA коммита: 055fd5329affd5f55ed9385966058bf426d36229
 
