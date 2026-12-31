@@ -119,6 +119,18 @@
    "depts_worked": 0,
    "roles_worked": 0,
    "parallel": 0
+  },
+  {
+   "cycle": "2026-12-31T101214",
+   "at": "2026-12-31T10:12:14+03:00",
+   "planned": 23,
+   "done": 37,
+   "qa_pass": 37,
+   "returned": 0,
+   "blocked": 1,
+   "depts_worked": 22,
+   "roles_worked": 22,
+   "parallel": 8
   }
  ]
 }
