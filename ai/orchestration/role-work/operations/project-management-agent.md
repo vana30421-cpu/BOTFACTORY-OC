@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/operations/project-management-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 19
-- Проверено строк: 334
+- Проверено строк: 301
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-designer-agent.md`
-- `ai/rules/background-control.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/design/ux-research-agent.md`
-- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/mission.md`
-- `handbook/departments/post-launch/incident-response.md`
-- `plans/gw-out/542.md`
-- `runtime/companyos/memory/improvement.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-011-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-136-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-013-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-002-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-018-S1.md`
-- `tasks/active/T-016-moi-podpiski-pustye.md`
+- `ai/rules/backup-rotation.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-24/legal/README.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `ai/work/2026-12-28/hr/onboarding-agent.md`
+- `ai/work/2026-12-29/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
+- `plans/gw-out/561.md`
+- `runtime/companyos/providers/_http.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-034-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-012-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-005-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-021-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-044-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-063-S1.md`
 
 ## Замечания
 - нет

@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/post-launch/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 19
-- Проверено строк: 510
+- Проверено строк: 506
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/cpo-agent.md`
-- `ai/rules/chistka-gotovyh.md`
-- `ai/work/2026-12-23/data/README.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-27/devops/cron-ops-agent.md`
-- `ai/work/2026-12-28/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-29/product/mvp-planning-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249783.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `plans/gw-out/550.md`
-- `runtime/companyos/orchestration/agent_map.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-019-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S2.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-021-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-007-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-022-S2.md`
-- `tools/check-casino-games.cjs`
+- `ai/rules/claude-code-mode.md`
+- `ai/work/2026-12-23/data/data-governance-agent.md`
+- `ai/work/2026-12-24/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-28/legal/compliance-agent.md`
+- `ai/work/2026-12-29/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249825.md`
+- `handbook/departments/customer-success/organization.md`
+- `handbook/departments/post-launch/release-management.md`
+- `plans/gw-out/57.md`
+- `runtime/companyos/registry/parser.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-042-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-013-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-026-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-052-S1.md`
+- `tasks/active/AUTO-data.md`
 
 ## Замечания
 - нет

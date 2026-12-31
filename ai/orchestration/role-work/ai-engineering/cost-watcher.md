@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher.md`
 - Строк в роли: 10
-- Проверено файлов: 19
-- Проверено строк: 279
+- Проверено файлов: 20
+- Проверено строк: 360
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator-24-7-verification-15min.yml`
 - `ai/agents/product/feature-prioritization-agent.md`
-- `ai/rules/uzkie-vyvody-poiska.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-28/security/penetration-testing-agent.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249803.md`
-- `handbook/departments/devops/mission.md`
-- `handbook/departments/research/principles.md`
-- `plans/gw-out/661.md`
-- `starter-kits/consumer-app/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-032-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-071-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-068-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-080-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-103-S1.md`
+- `ai/rules/verify-before-report.md`
+- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-26/engineering/backend-engineer.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-30/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249823.md`
+- `handbook/departments/documentation/automation.md`
+- `handbook/departments/sales/checklists/deal-handoff-checklist.md`
+- `plans/gw-out/689.md`
+- `starter-kits/embedded/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-012-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-095-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-110-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-134-S1.md`
+- `tools/predeploy_live_check.py`
 
 ## Замечания
 - .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце

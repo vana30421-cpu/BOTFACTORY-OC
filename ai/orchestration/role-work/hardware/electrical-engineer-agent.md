@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/hardware/electrical-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 19
-- Проверено строк: 371
+- Проверено строк: 436
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/speed-agent.md`
-- `ai/orchestration/execution-lifecycle.md`
-- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-24/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-25/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-28/engineering/qa-engineer.md`
-- `ai/work/2026-12-29/legal/ip-patent-agent.md`
-- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-31/security/penetration-testing-agent.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `plans/gw-out/105.md`
-- `plans/gw-out/968.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-049-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-102-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-015-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-112-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-135-S1.md`
-- `tasks/active/AUTO-executive.md`
+- `ai/orchestration/fon-15min.md`
+- `ai/work/2026-12-23/README.md`
+- `ai/work/2026-12-24/executive/cpo-agent.md`
+- `ai/work/2026-12-25/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-27/customer-success/support-agent.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/operations/self-improvement-agent.md`
+- `ai/work/2026-12-30/research/opportunity-ranking-agent.md`
+- `handbook/company/mission.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/gw-out/504.md`
+- `plans/self-improvement.md`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-002-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-129-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-001-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-017-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-031-S1.md`
 
 ## Замечания
 - нет

@@ -1,5 +1,5 @@
 {
- "at": "2026-12-31T21:05+03:00",
+ "at": "2026-12-31T21:25+03:00",
  "department": "security",
  "ok": true,
  "roles": 7,
@@ -12,7 +12,7 @@
    "owner": "security/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/security/PROMPT.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "security/compliance-privacy-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/security/compliance-privacy-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "security/security-gate-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/security/security-gate-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "security/vulnerability-management-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/security/vulnerability-management-agent.md"
   }
  ]

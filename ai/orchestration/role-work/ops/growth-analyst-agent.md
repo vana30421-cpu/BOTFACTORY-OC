@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/ops/growth-analyst-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 19
-- Проверено строк: 283
+- Проверено строк: 520
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/coo-agent.md`
-- `ai/rules/chek-list-pered-otvetom.md`
-- `ai/work/2026-12-23/customer-success/vip-care.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249766.md`
-- `handbook/departments/ai-engineering/roles.md`
-- `handbook/departments/post-launch/organization.md`
-- `plans/gw-out/55.md`
-- `runtime/companyos/orchestration/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-018-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-006-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-022-S1.md`
-- `tools/ceo-gate.cjs`
+- `ai/rules/chistka-gotovyh.md`
+- `ai/work/2026-12-23/data/data-engineer-agent.md`
+- `ai/work/2026-12-24/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-28/legal/README.md`
+- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/gw-out/569.md`
+- `runtime/companyos/registry/definition.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-041-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-012-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-025-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-051-S1.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

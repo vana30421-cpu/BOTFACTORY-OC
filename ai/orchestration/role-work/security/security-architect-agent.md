@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/security/security-architect-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 18
-- Проверено строк: 344
+- Проверено файлов: 19
+- Проверено строк: 299
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/README.md`
-- `ai/rules/sleduyushchee-zadanie-srazu.md`
-- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-26/design/design-system-agent.md`
-- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249822.md`
-- `handbook/departments/design/metrics.md`
-- `handbook/departments/product/roadmap.md`
-- `plans/gw-out/618.md`
-- `scripts/dept_real_work.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-008-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-047-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-044-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-056-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-079-S1.md`
+- `ai/rules/snachala-vebhuk-potom-knopki.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/sales/account-executive-agent.md`
+- `ai/work/2026-12-26/design/ux-research-agent.md`
+- `ai/work/2026-12-27/hr/culture-agent.md`
+- `ai/work/2026-12-28/qa/web-parity-live-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/research/ideation.md`
+- `plans/gw-out/651.md`
+- `starter-kits/climate-tech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-031-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-072-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-071-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-085-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-110-S1.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
 - нет

@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 9
 - Проверено файлов: 19
-- Проверено строк: 347
-- Найдено замечаний: 0
+- Проверено строк: 288
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-25/customer-success/support-agent.md`
-- `ai/work/2026-12-26/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-27/qa/health-verifier-agent.md`
-- `ai/work/2026-12-29/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-31/design/widget-watermark-qa-agent.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/security/metrics.md`
-- `plans/gw-out/729.md`
-- `starter-kits/iot/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-078-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-113-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-126-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-004-S2.md`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/devops/README.md`
+- `ai/work/2026-12-23/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-25/customer-success/vip-care.md`
+- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-27/research/market-research-agent.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-30/design/README.md`
+- `ai/work/2026-12-31/devops/site-reliability-agent.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
+- `plans/gw-out/764.md`
+- `starter-kits/saas/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-102-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-001-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-010-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-026-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/764.md: строка 28: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester

@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/strategy/README.md`
 - Строк в роли: 16
-- Проверено файлов: 18
-- Проверено строк: 222
+- Проверено файлов: 19
+- Проверено строк: 233
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/README.md`
-- `ai/rules/speed-plus-10-percent-hourly.md`
-- `ai/work/2026-12-23/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-24/sales/README.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-28/qa/health-verifier-agent.md`
-- `ai/work/2026-12-30/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/design/principles.md`
-- `handbook/departments/product/templates/README.md`
-- `plans/gw-out/623.md`
-- `scripts/miniapp_smoke.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-012-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-051-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-048-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-060-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-083-S1.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/executive/cpo-agent.md`
+- `ai/work/2026-12-24/security/README.md`
+- `ai/work/2026-12-26/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-27/investor-relations/README.md`
+- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249755.md`
+- `handbook/departments/devops/checklists/deployment-checklist.md`
+- `handbook/departments/research/opportunity-scoring.md`
+- `plans/gw-out/660.md`
+- `starter-kits/consumer-app/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-035-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-076-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-075-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-089-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-114-S1.md`
+- `tools/dora.cjs`
 
 ## Замечания
 - нет

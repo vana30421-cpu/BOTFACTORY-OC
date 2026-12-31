@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/executive/security-text-guard.md`
 - Строк в роли: 10
 - Проверено файлов: 19
-- Проверено строк: 816
-- Найдено замечаний: 1
+- Проверено строк: 232
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/memory/store.json`
-- `ai/work/2026-12-22/research/problem-discovery-agent.md`
-- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-25/product/earnings-report-worker.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-28/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-29/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-30/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-31/qa/web-parity-auditor-agent.md`
-- `handbook/departments/marketing/review-process.md`
-- `plans/from-buffy/rule-many-features.md`
-- `plans/gw-out/946.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-035-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-098-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-121-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-138-S1.md`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-22/sales/deal-desk-agent.md`
+- `ai/work/2026-12-24/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-25/qa/README.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-28/engineering/mobile-engineer.md`
+- `ai/work/2026-12-29/legal/contract-agent.md`
+- `ai/work/2026-12-30/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-31/security/security-architect-agent.md`
+- `handbook/departments/operations/organization.md`
+- `plans/gw-out/34.md`
+- `plans/gw-out/978.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-058-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-114-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-028-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-127-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-006-S2.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-019-S1.md`
 
 ## Замечания
-- ai/memory/store.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/security-text-guard

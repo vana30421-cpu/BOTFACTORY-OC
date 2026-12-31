@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/operations/process-optimization-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 19
-- Проверено строк: 461
+- Проверено строк: 446
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-data-officer-agent.md`
-- `ai/rules/autonomy-find-tasks.md`
-- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-24/hr/performance-growth-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-27/design/ui-designer-agent.md`
-- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-30/strategy/fundraising-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/post-launch/hotfix-policy.md`
-- `plans/gw-out/541.md`
-- `runtime/companyos/memory/filestore.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-010-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-135-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-012-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-002-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-017-S1.md`
-- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
+- `ai/rules/background-control.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/devops/cron-ops-agent.md`
+- `ai/work/2026-12-28/hr/culture-agent.md`
+- `ai/work/2026-12-29/qa/README.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249825.md`
+- `handbook/departments/customer-success/README.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/gw-out/56.md`
+- `runtime/companyos/providers/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-033-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-012-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-004-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-020-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-043-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-062-S1.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T21:05+03:00",
+ "at": "2026-12-31T21:25+03:00",
  "department": "operations",
  "ok": true,
  "roles": 9,
  "roles_ok": 9,
- "found": 2,
+ "found": 0,
  "files_changed": 9,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "operations/knowledge-management-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/operations/knowledge-management-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "operations/self-improvement-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/operations/self-improvement-agent.md"
   },
   {

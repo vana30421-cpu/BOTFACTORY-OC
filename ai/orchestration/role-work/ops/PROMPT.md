@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/ops/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 19
-- Проверено строк: 809
-- Найдено замечаний: 0
+- Проверено строк: 258
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-scientist-agent.md`
-- `ai/rules/big-files-and-tg-buttons.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-28/hardware/README.md`
-- `ai/work/2026-12-29/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249755.md`
-- `handbook/departments/ai-engineering/prompt-engineering.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/gw-out/546.md`
-- `runtime/companyos/models.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-015-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-140-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-004-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-020-S2.md`
-- `tools/ai_model_worker.py`
+- `ai/rules/ceo-cikl-15-min.md`
+- `ai/work/2026-12-23/customer-success/vip-care.md`
+- `ai/work/2026-12-24/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/devops/release-gate-agent.md`
+- `ai/work/2026-12-28/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-29/qa/health-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249792.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `plans/gw-out/566.md`
+- `runtime/companyos/purposes.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-038-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-009-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-023-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-048-S1.md`
+- `state/self-evolve/last.json`
 
 ## Замечания
-- нет
+- state/self-evolve/last.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ops/PROMPT

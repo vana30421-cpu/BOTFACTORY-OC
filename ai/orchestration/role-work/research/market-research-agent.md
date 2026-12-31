@@ -3,34 +3,33 @@
 - Файл роли: `ai/agents/research/market-research-agent.md`
 - Строк в роли: 68
 - Проверено файлов: 19
-- Проверено строк: 479
-- Найдено замечаний: 2
+- Проверено строк: 310
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/marketing/content-marketing-agent.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/engineering/performance-engineer.md`
-- `ai/work/2026-12-24/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249737.md`
-- `handbook/departments/data/tools.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/gw-out/599.md`
-- `runtime/tests/test_selector.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-064-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-034-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-031-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-043-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-067-S1.md`
-- `tools/task_generator.py`
+- `ai/rules/push-main-cherez-skript.md`
+- `ai/work/2026-12-23/engineering/refactoring-agent.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-27/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-28/product/user-story-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249824.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/product/templates/README.md`
+- `plans/gw-out/626.md`
+- `scripts/security_gate_scan.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-018-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-059-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-058-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-072-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-097-S1.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
-- tools/task_generator.py: строка 5: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: research/market-research-agent

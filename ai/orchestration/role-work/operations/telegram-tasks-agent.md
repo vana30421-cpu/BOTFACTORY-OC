@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
 - Проверено файлов: 19
-- Проверено строк: 507
+- Проверено строк: 553
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/rules/balance-check.md`
-- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `ai/work/2026-12-28/growth/README.md`
-- `ai/work/2026-12-29/product/customer-journey-agent.md`
-- `ai/work/2026-12-31/ai-engineering/ai-architect-agent.md`
-- `handbook/departments/ai-engineering/playbooks.md`
-- `handbook/departments/post-launch/metrics.md`
-- `plans/gw-out/544.md`
-- `runtime/companyos/memory/scratch.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-013-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-138-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-015-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-003-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-019-S2.md`
-- `tools/actions_verify.py`
+- `ai/rules/balances-refresh.md`
+- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-24/legal/contract-agent.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-28/hr/recruiting-agent.md`
+- `ai/work/2026-12-29/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `plans/gw-out/563.md`
+- `runtime/companyos/providers/mock.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-036-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-013-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-007-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-022-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-046-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-065-S1.md`
 
 ## Замечания
 - нет

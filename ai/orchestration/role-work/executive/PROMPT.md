@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/executive/PROMPT.md`
 - Строк в роли: 23
 - Проверено файлов: 19
-- Проверено строк: 1160
-- Найдено замечаний: 0
+- Проверено строк: 204
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/README.md`
-- `ai/memory/metrics/2026-12-25.md`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `ai/work/2026-12-24/devops/release-engineer-agent.md`
-- `ai/work/2026-12-25/ops/cost-watch-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-28/design/ui-designer-agent.md`
-- `ai/work/2026-12-29/executive/cto-agent.md`
-- `ai/work/2026-12-30/operations/project-management-agent.md`
-- `ai/work/2026-12-31/product/earn-antifraud-agent.md`
-- `handbook/departments/legal/sops.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `plans/gw-out/925.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-015-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-068-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-015-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-078-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-101-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-118-S1.md`
+- `ai/memory/metrics/2026-12-26.md`
+- `ai/work/2026-12-22/qa/README.md`
+- `ai/work/2026-12-24/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-28/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-29/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
+- `handbook/departments/marketing/principles.md`
+- `plans/from-buffy/quiet-mode.md`
+- `plans/gw-out/949.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-038-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-093-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-107-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-132-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-006-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/949.md: строка 21: хвостовые пробелы
 
 ## Задача роли
 - Владелец: executive/PROMPT

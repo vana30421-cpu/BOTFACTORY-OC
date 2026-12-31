@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 19
-- Проверено строк: 464
-- Найдено замечаний: 1
+- Проверено строк: 192
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249745.md`
-- `ai/memory/meetings/2026-12-21-1732.md`
-- `ai/work/2026-12-22/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-24/devops/button-smoke-agent.md`
-- `ai/work/2026-12-25/operations/process-optimization-agent.md`
-- `ai/work/2026-12-27/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-28/design/design-system-agent.md`
-- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-30/marketing/seo-agent.md`
-- `ai/work/2026-12-31/post-launch/regression-agent.md`
-- `handbook/departments/legal/organization.md`
-- `plans/actions-verify-report.json`
-- `plans/gw-out/916.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-009-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-062-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-009-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-072-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-095-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-112-S1.md`
+- `ai/memory/meetings/README.md`
+- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-24/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-29/finance/README.md`
+- `ai/work/2026-12-30/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-31/qa/callback-live-checker-agent.md`
+- `handbook/departments/marketing/decision-frameworks.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `plans/gw-out/941.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-032-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-087-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-101-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-126-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-003-S1.md`
 
 ## Замечания
-- plans/actions-verify-report.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: engineering/qa-engineer

@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 19
-- Проверено строк: 364
+- Проверено строк: 412
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-engineer.md`
-- `ai/rules/agents-md-v2-20261225.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-27/data/data-governance-agent.md`
-- `ai/work/2026-12-28/executive/cycle-metric.md`
-- `ai/work/2026-12-29/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/post-launch/checklists/incident-checklist.md`
-- `plans/gw-out/506.md`
-- `plans/self-improvement.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-125-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-133-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-009-S1.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `ai/rules/ai-company-law.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-28/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-29/product/customer-journey-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249755.md`
+- `handbook/departments/ai-engineering/prompt-engineering.md`
+- `handbook/departments/post-launch/on-call.md`
+- `plans/gw-out/550.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-023-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-005-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-029-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-015-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-033-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-052-S1.md`
 
 ## Замечания
 - нет

@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/marketing/seo-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 19
-- Проверено строк: 604
-- Найдено замечаний: 1
+- Проверено строк: 566
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/MAIN-20.md`
-- `ai/rules/anti-tupizm.md`
-- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-28/executive/stub-hunter.md`
-- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/security/security-gate-agent.md`
-- `handbook/departments/ai-engineering/dashboards.md`
-- `handbook/departments/post-launch/deprecation-policy.md`
-- `plans/gw-out/534.md`
-- `runtime/companyos/cli.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-005-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-130-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-007-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-138-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-013-S1.md`
-- `tasks/active/T-010-casino-28-1to1.md`
+- `ai/rules/auto-lessons.md`
+- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `ai/work/2026-12-24/hr/performance-growth-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-27/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-29/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
+- `handbook/departments/ai-engineering/standards.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/555.md`
+- `runtime/companyos/orchestration/reviewer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-028-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-009-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-034-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-017-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-038-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-057-S1.md`
 
 ## Замечания
-- plans/gw-out/534.md: строка 14: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: marketing/seo-agent

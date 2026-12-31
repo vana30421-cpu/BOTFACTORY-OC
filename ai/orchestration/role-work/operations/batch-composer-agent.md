@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/operations/batch-composer-agent.md`
 - Строк в роли: 23
 - Проверено файлов: 19
-- Проверено строк: 383
+- Проверено строк: 642
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/ai-cofounder-agent.md`
-- `ai/rules/autonomous-25min-big-tasks.md`
-- `ai/work/2026-12-23/customer-success/feedback-digester.md`
-- `ai/work/2026-12-24/hr/culture-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-29/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-30/strategy/business-model-pricing-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `plans/gw-out/538.md`
-- `runtime/companyos/ids.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-008-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-133-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-010-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-001-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-014-S2.md`
-- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
+- `ai/rules/autonomous-development.md`
+- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/devops/button-smoke-agent.md`
+- `ai/work/2026-12-28/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249809.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `plans/gw-out/558.md`
+- `runtime/companyos/orchestration/spawner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-031-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-002-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-019-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-041-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-060-S1.md`
 
 ## Замечания
 - нет
