@@ -509,13 +509,13 @@ def create_fallback_tasks(now, limit, cycle=0):
         {
             "title": f"Правление цикл {cycle}: улучшить логирование в tools/auto_company_cycle.py",
             "description": "Реальная правка кода + тест (py_compile). Источник: ai/rules/autonomous-development.md.",
-            "due": base1.isoformat(timespec="minutes"),
+            "due": base1.strftime("%Y-%m-%dT%H:%M"),
             "priority": 3,
         },
         {
             "title": f"Правление цикл {cycle}: добавить проверку JSON-блока правки в auto_company_cycle.py",
             "description": "Реальная правка кода + тест (py_compile). Источник: ai/rules/autonomous-development.md.",
-            "due": base2.isoformat(timespec="minutes"),
+            "due": base2.strftime("%Y-%m-%dT%H:%M"),
             "priority": 3,
         },
     ]
