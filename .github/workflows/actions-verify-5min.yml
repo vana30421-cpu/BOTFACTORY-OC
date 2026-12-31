@@ -15,6 +15,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Live button press (Telegram session, writes plans/live-buttons-report.json)
+        continue-on-error: true
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION_MAIN: ${{ secrets.TG_SESSION_MAIN }}
+          TG_BOT: TestCreatorBotf_bot
+        run: |
+          if [ -z "$TG_SESSION_MAIN" ]; then echo "no TG session secret, skipping"; exit 0; fi
+          pip install --quiet telethon
+          python tools/tg_live_check.py
+
       - name: Auto-verify all kanopy "doing" tasks
         env:
           KANOPY_URL: ${{ secrets.KANOPY_URL }}
@@ -26,6 +38,6 @@ jobs:
         run: |
           git config user.email "bot@botfactory"
           git config user.name "BotFACTORY actions verify"
-          git add plans/actions-verify-report.json || true
+          git add plans/actions-verify-report.json plans/live-buttons-report.json || true
           git diff --cached --quiet || git commit -m "Auto-verify $(date -u +%Y-%m-%dT%H:%MZ)"
           git push || true
