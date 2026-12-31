@@ -1,41 +1,25 @@
 {
- "cycle": 10,
+ "cycle": 11,
  "mode": "execution",
- "updated": "2026-12-31T23:16:15+03:00",
+ "updated": "2026-12-31T23:19:43+03:00",
  "dry_run": false,
  "source": "kanopy-export.json",
  "task_ids": [
-  "1104",
-  "1105",
-  "1106"
+  "1098"
  ],
  "roles": {
-  "1104": [
-   "product-norman",
-   "critic-munger",
+  "1098": [
+   "fullstack-dhh",
    "qa-bach",
-   "cfo-campbell"
-  ],
-  "1105": [
-   "product-norman",
-   "critic-munger",
-   "qa-bach",
-   "interaction-cooper"
-  ],
-  "1106": [
-   "product-norman",
-   "critic-munger",
-   "qa-bach",
-   "interaction-cooper"
+   "devops-hightower"
   ]
  },
  "progress": {
-  "cycle": 10,
-  "done": 3,
+  "cycle": 11,
+  "done": 1,
   "errors": []
  },
  "recent_task_ids": [
-  "544",
   "545",
   "546",
   "549",
@@ -54,13 +38,14 @@
   "1103",
   "1104",
   "1105",
-  "1106"
+  "1106",
+  "1098"
  ],
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 11: реальный результат по задаче #1104 «Кабинет: добавить кнопку «Тарифы» на экран «Личный кабинет»»",
- "last_next_action": "Цикл 11: реальный результат по задаче #1104 «Кабинет: добавить кнопку «Тарифы» на экран «Личный кабинет»»",
+ "written_next_action": "Цикл 12: реальный результат по задаче #1098 «ББ»",
+ "last_next_action": "Цикл 12: реальный результат по задаче #1098 «ББ»",
  "status": "OK",
- "seconds": 22.4
+ "seconds": 5.3
 }
