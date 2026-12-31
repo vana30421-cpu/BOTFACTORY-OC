@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 212
+- Проверено файлов: 16
+- Проверено строк: 223
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/PROMPT.md`
-- `ai/rules/rabotat-parallelno-vsegda.md`
-- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-24/operations/vendor-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-28/engineering/refactoring-agent.md`
-- `ai/work/2026-12-29/hardware/README.md`
-- `ai/work/2026-12-30/operations/process-optimization-agent.md`
-- `ai/work/2026-12-31/product/daily-metrics-reporter-agent.md`
-- `handbook/departments/investor-relations/templates/README.md`
-- `handbook/templates/department-template/quality-gates.md`
-- `scripts/check-structure.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-055-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-013-S1.md`
+- `ai/rules/render-deploy.md`
+- `ai/work/2026-12-23/engineering/api-architect.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-29/legal/README.md`
+- `ai/work/2026-12-30/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
+- `handbook/departments/legal/roles.md`
+- `handbook/templates/documents/qbr.md`
+- `starter-kits/climate-tech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-010-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-033-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md`
 
 ## Замечания
 - нет

@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/security/compliance-privacy-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 169
+- Проверено файлов: 16
+- Проверено строк: 176
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ops/growth-analyst-agent.md`
-- `ai/rules/retro-every-15min.md`
-- `ai/work/2026-12-23/engineering/README.md`
-- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
-- `ai/work/2026-12-29/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-30/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-31/product/feature-prioritization-agent.md`
-- `handbook/departments/investor-relations/workflows.md`
-- `handbook/templates/department-template/sops.md`
-- `scripts/dept_parallel.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
+- `ai/rules/screenshots-hide-keyboard.md`
+- `ai/work/2026-12-23/engineering/cloud-engineer.md`
+- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/design/ux-research-agent.md`
+- `ai/work/2026-12-28/executive/cmo-agent.md`
+- `ai/work/2026-12-29/legal/ip-patent-agent.md`
+- `ai/work/2026-12-30/post-launch/regression-agent.md`
+- `ai/work/2026-12-31/qa/selfcheck-watcher-agent.md`
+- `handbook/departments/legal/templates/README.md`
+- `handbook/templates/documents/rfc.md`
+- `starter-kits/climate-tech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-013-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-036-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-123-S1.md`
 
 ## Замечания
 - нет

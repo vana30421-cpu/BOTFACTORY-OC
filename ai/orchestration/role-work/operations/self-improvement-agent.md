@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/operations/self-improvement-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 15
-- Проверено строк: 312
+- Проверено файлов: 16
+- Проверено строк: 287
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/chief-security-officer-agent.md`
-- `ai/rules/autonomous-development.md`
-- `ai/work/2026-12-23/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-24/executive/cfo-agent.md`
-- `ai/work/2026-12-25/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-29/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-30/executive/MAIN-20.md`
-- `ai/work/2026-12-31/finance/cost-optimization-agent.md`
-- `handbook/departments/hardware/README.md`
-- `handbook/departments/strategy/mission.md`
-- `runtime/companyos/memory/scratch.py`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-065-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-100-S1.md`
+- `ai/rules/background-control.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-28/data/README.md`
+- `ai/work/2026-12-29/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-30/executive/cycle-metric.md`
+- `ai/work/2026-12-31/hr/performance-growth-agent.md`
+- `handbook/departments/hardware/tools.md`
+- `handbook/governance/definition-of-done.md`
+- `runtime/companyos/providers/openai.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-019-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-060-S1.md`
 
 ## Замечания
 - нет

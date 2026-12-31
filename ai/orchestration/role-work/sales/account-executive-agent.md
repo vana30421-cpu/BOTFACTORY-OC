@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/sales/account-executive-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 15
-- Проверено строк: 202
+- Проверено файлов: 16
+- Проверено строк: 243
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/self-improvement-agent.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249776.md`
-- `ai/work/2026-12-28/engineering/performance-engineer.md`
-- `ai/work/2026-12-29/growth/README.md`
-- `ai/work/2026-12-30/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-31/post-launch/technical-debt-agent.md`
-- `handbook/departments/investor-relations/roles.md`
-- `handbook/templates/department-template/organization.md`
-- `scripts/casino_smoke.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-052-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-011-S2.md`
+- `ai/rules/quiet-mode.md`
+- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-24/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/executive/chief-designer-agent.md`
+- `ai/work/2026-12-29/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-31/qa/full-suite-agent.md`
+- `handbook/departments/legal/principles.md`
+- `handbook/templates/documents/okr.md`
+- `starter-kits/ai-startup/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-007-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-030-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-117-S1.md`
 
 ## Замечания
 - нет

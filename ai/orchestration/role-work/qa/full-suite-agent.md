@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/qa/full-suite-agent.md`
 - Строк в роли: 62
-- Проверено файлов: 15
-- Проверено строк: 274
+- Проверено файлов: 16
+- Проверено строк: 182
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/PROMPT.md`
-- `ai/rules/kanopy-deploy.md`
-- `ai/work/2026-12-23/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/security/README.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-28/devops/release-gate-agent.md`
-- `ai/work/2026-12-29/executive/cmo-agent.md`
-- `ai/work/2026-12-30/hr/onboarding-agent.md`
-- `ai/work/2026-12-31/operations/telegram-tasks-agent.md`
-- `handbook/departments/hr/templates/README.md`
-- `handbook/playbooks/hiring-an-engineer.md`
-- `runtime/tests/test_config.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-034-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S1.md`
+- `ai/rules/keepalive.md`
+- `ai/work/2026-12-23/dev/README.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-29/finance/financial-planning-agent.md`
+- `ai/work/2026-12-30/marketing/seo-agent.md`
+- `ai/work/2026-12-31/post-launch/regression-agent.md`
+- `handbook/departments/investor-relations/roles.md`
+- `handbook/templates/department-template/principles.md`
+- `scripts/check_real_work.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-099-S1.md`
 
 ## Замечания
 - нет

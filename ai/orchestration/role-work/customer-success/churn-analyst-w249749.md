@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249749.md`
 - Строк в роли: 9
-- Проверено файлов: 16
-- Проверено строк: 292
+- Проверено файлов: 17
+- Проверено строк: 235
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-26/dev/README.md`
-- `ai/work/2026-12-27/executive/release-gate.md`
-- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-29/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-31/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/principles.md`
-- `handbook/departments/post-launch/analytics.md`
-- `plans/gw-out/105.md`
-- `starter-kits/healthtech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-001-S1.md`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/work/2026-12-22/design/ux-research-agent.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-28/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-29/security/README.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249743.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/post-launch/monitoring.md`
+- `plans/gw-out/506.md`
+- `starter-kits/saas/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-082-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S1.md`
+- `tools/check-casino-texts.cjs`
 
 ## Замечания
 - нет

@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 258
+- Проверено файлов: 17
+- Проверено строк: 215
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/inline-text-audit-15min.yml`
 - `ai/agents/qa/health-verifier-agent.md`
-- `ai/rules/zadacha-15-minut-i-v-rabote.md`
-- `ai/work/2026-12-23/executive/legal-links.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-27/engineering/backend-engineer.md`
-- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-30/qa/full-suite-agent.md`
-- `ai/work/2026-12-31/security/security-gate-agent.md`
-- `handbook/departments/marketing/psychology.md`
-- `plans/from-buffy/botfactory-oc-protocol.md`
-- `starter-kits/drone/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-023-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-044-S1.md`
+- `ai/work/2026-12-22/ai-engineering/README.md`
+- `ai/work/2026-12-23/finance/README.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-27/engineering/refactoring-agent.md`
+- `ai/work/2026-12-28/legal/README.md`
+- `ai/work/2026-12-29/product/customer-journey-agent.md`
+- `ai/work/2026-12-30/sales/account-executive-agent.md`
+- `handbook/company/structure.md`
+- `handbook/departments/operations/mission.md`
+- `plans/from-buffy/speed-brief.md`
+- `starter-kits/fintech/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-047-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-070-S1.md`
+- `tasks/active/AUTO-marketing.md`
 
 ## Замечания
 - нет

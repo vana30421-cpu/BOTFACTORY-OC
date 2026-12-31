@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/sales/PROMPT.md`
 - Строк в роли: 27
-- Проверено файлов: 15
-- Проверено строк: 532
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 257
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/process-optimization-agent.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/devops/site-reliability-agent.md`
-- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-28/engineering/frontend-engineer.md`
-- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-30/marketing/seo-agent.md`
-- `ai/work/2026-12-31/post-launch/regression-agent.md`
-- `handbook/departments/investor-relations/quality-gates.md`
-- `handbook/templates/department-template/metrics.md`
-- `scripts/ai_mode_cycle.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-050-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-010-S1.md`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/documentation/README.md`
+- `ai/work/2026-12-24/ops/README.md`
+- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-27/design/accessibility-agent.md`
+- `ai/work/2026-12-28/executive/cfo-agent.md`
+- `ai/work/2026-12-29/hr/recruiting-agent.md`
+- `ai/work/2026-12-30/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-31/qa/casino-smoke-agent.md`
+- `handbook/departments/legal/organization.md`
+- `handbook/templates/documents/meeting-notes.md`
+- `starter-kits/ai-startup/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-005-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-028-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-115-S1.md`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
+- нет
 
 ## Задача роли
 - Владелец: sales/PROMPT

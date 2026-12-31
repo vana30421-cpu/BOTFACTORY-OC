@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/strategy/business-model-pricing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 615
+- Проверено файлов: 16
+- Проверено строк: 627
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/database-maintenance-agent.md`
-- `ai/rules/speed-3x-menus.md`
-- `ai/work/2026-12-23/engineering/frontend-engineer.md`
-- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-29/investor-relations/README.md`
-- `ai/work/2026-12-30/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-31/qa/callback-live-checker-agent.md`
-- `handbook/departments/legal/examples/contract-risk-summary-example.md`
-- `handbook/templates/documents/adr.md`
-- `scripts/role_cycle.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-065-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-020-S1.md`
+- `ai/rules/speed-plus-10-percent-hourly.md`
+- `ai/work/2026-12-23/engineering/qa-engineer.md`
+- `ai/work/2026-12-24/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/executive/legal-links.md`
+- `ai/work/2026-12-29/operations/README.md`
+- `ai/work/2026-12-30/product/earnings-report-worker.md`
+- `ai/work/2026-12-31/research/opportunity-ranking-agent.md`
+- `handbook/departments/marketing/checklists/launch-marketing-checklist.md`
+- `plans/actions-verify-report.json`
+- `starter-kits/developer-tools/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-020-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-043-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-130-S1.md`
 
 ## Замечания
-- scripts/role_cycle.py: строка 6: пометка-заглушка TODO
+- plans/actions-verify-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: strategy/business-model-pricing-agent

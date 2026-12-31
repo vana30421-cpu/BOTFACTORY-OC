@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249743.md`
 - Строк в роли: 8
-- Проверено файлов: 16
-- Проверено строк: 183
-- Найдено замечаний: 0
+- Проверено файлов: 17
+- Проверено строк: 231
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249783.md`
-- `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `ai/work/2026-12-22/devops/button-smoke-agent.md`
-- `ai/work/2026-12-23/operations/project-management-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-28/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-29/research/problem-discovery-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249809.md`
-- `handbook/departments/ai-engineering/vision.md`
-- `handbook/departments/post-launch/deprecation-policy.md`
-- `plans/gw-out/40.md`
-- `starter-kits/marketplace/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-065-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md`
+- `ai/agents/ai-engineering/cost-watcher-w249787.md`
+- `ai/audits/2026-12-18-night-batch2.md`
+- `ai/work/2026-12-22/devops/data-restore-agent.md`
+- `ai/work/2026-12-23/ops/cost-watch-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-27/hr/performance-growth-agent.md`
+- `ai/work/2026-12-28/product/mvp-planning-agent.md`
+- `ai/work/2026-12-29/strategy/fundraising-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249731.md`
+- `handbook/departments/customer-success/sops.md`
+- `handbook/departments/post-launch/playbooks/database-failure.md`
+- `plans/gw-out/540.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/540.md: строка 15: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/feedback-digester-w249743

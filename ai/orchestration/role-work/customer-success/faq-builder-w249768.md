@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder-w249768.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 187
+- Проверено файлов: 17
+- Проверено строк: 351
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249757.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-23/operations/batch-composer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/finance/financial-planning-agent.md`
-- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-29/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
-- `handbook/departments/ai-engineering/standards.md`
-- `handbook/departments/post-launch/customer-feedback.md`
-- `plans/gw-out/35.md`
-- `starter-kits/iot/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-004-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249760.md`
+- `ai/audits/2026-12-18-day-weekly-report.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
+- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-27/hr/README.md`
+- `ai/work/2026-12-28/product/earnings-report-worker.md`
+- `ai/work/2026-12-29/strategy/README.md`
+- `ai/work/2026-12-31/ai-engineering/llm-engineer-agent.md`
+- `handbook/departments/customer-success/quality-gates.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `plans/gw-out/535.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-088-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S1.md`
+- `tools/creator-24-7-verify.cjs`
 
 ## Замечания
 - нет

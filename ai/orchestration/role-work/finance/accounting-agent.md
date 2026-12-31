@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/finance/accounting-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 285
-- Найдено замечаний: 0
+- Проверено строк: 820
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/data-restore-agent.md`
-- `ai/memory/self-improvement/latest.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-25/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-26/qa/health-verifier-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-30/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-31/documentation/api-documentation-agent.md`
-- `handbook/departments/engineering/examples/README.md`
-- `handbook/departments/sales/psychology.md`
-- `plans/gw-out/68.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-021-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-056-S1.md`
-- `tools/cycle-fast-check.cjs`
+- `ai/memory/store.json`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-25/hr/recruiting-agent.md`
+- `ai/work/2026-12-26/research/market-research-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249776.md`
+- `ai/work/2026-12-30/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/refactoring-agent.md`
+- `handbook/departments/engineering/testing-standards.md`
+- `handbook/departments/security/playbooks.md`
+- `plans/gw-out/93.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-045-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-082-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-016-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/store.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: finance/accounting-agent

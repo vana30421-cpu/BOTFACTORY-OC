@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 242
+- Проверено файлов: 17
+- Проверено строк: 343
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SECURITY.md`
 - `ai/agents/product/customer-journey-agent.md`
-- `ai/rules/telegram-exchange-otpiska.md`
-- `ai/work/2026-12-23/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-24/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-27/devops/cron-ops-agent.md`
-- `ai/work/2026-12-28/executive/decision-office.md`
-- `ai/work/2026-12-29/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-30/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-31/qa/web-parity-auditor-agent.md`
-- `handbook/departments/legal/templates/README.md`
-- `handbook/templates/documents/release-checklist.md`
-- `starter-kits/ai-startup/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-007-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-028-S1.md`
+- `ai/rules/telegram-web-clicks.md`
+- `ai/work/2026-12-23/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-24/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-27/documentation/README.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-30/qa/full-suite-agent.md`
+- `ai/work/2026-12-31/security/security-gate-agent.md`
+- `handbook/departments/marketing/review-process.md`
+- `plans/from-buffy/creator-improvements.md`
+- `starter-kits/edtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-031-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-054-S1.md`
+- `tasks/README.md`
 
 ## Замечания
 - нет

@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249799.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 205
+- Проверено файлов: 17
+- Проверено строк: 210
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249787.md`
-- `ai/audits/2026-12-18-night-batch2.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/operations/self-improvement-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-26/devops/release-engineer-agent.md`
-- `ai/work/2026-12-27/growth/README.md`
-- `ai/work/2026-12-28/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-29/sales/README.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249813.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/post-launch/end-of-life.md`
-- `plans/gw-out/494.md`
-- `starter-kits/marketplace/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249795.md`
+- `ai/audits/2026-12-18-night-batch3.md`
+- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-25/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `ai/work/2026-12-28/product/product-manager.md`
+- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249769.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/post-launch/playbooks/dependency-vulnerability.md`
+- `plans/gw-out/541.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-092-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
+- `tools/cycle-proof.cjs`
 
 ## Замечания
 - нет

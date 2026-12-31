@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/hr/performance-growth-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 309
-- Найдено замечаний: 1
+- Проверено строк: 526
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/casino-text-guard-agent.md`
-- `ai/orchestration/knowledge-manager.md`
-- `ai/work/2026-12-22/sales/account-executive-agent.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-26/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-29/data/d1-reads-reducer.md`
-- `ai/work/2026-12-30/devops/site-reliability-agent.md`
-- `ai/work/2026-12-31/engineering/webhook-integrations-agent.md`
-- `handbook/departments/engineering/tools.md`
-- `handbook/departments/security/organization.md`
-- `plans/gw-out/90.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-040-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-075-S1.md`
-- `tools/marketing-daily.cjs`
+- `ai/orchestration/mars-workbench.md`
+- `ai/work/2026-12-22/security/README.md`
+- `ai/work/2026-12-24/engineering/README.md`
+- `ai/work/2026-12-25/operations/process-optimization-agent.md`
+- `ai/work/2026-12-27/ai-engineering/README.md`
+- `ai/work/2026-12-28/customer-success/nps-runner.md`
+- `ai/work/2026-12-29/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-30/engineering/frontend-engineer.md`
+- `ai/work/2026-12-31/executive/cto-agent.md`
+- `handbook/departments/finance/roles.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `runtime/companyos/memory/filestore.py`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-064-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-101-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-035-S1.md`
 
 ## Замечания
-- tools/marketing-daily.cjs: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: hr/performance-growth-agent

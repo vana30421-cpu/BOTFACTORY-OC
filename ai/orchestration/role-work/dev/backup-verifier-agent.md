@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/dev/backup-verifier-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 16
-- Проверено строк: 184
-- Найдено замечаний: 0
+- Проверено строк: 187
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner-w249734.md`
-- `ai/memory/department-memory.md`
-- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-25/devops/button-smoke-agent.md`
-- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-27/product/mvp-planning-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249760.md`
-- `handbook/departments/design/review-process.md`
-- `handbook/departments/product/discovery.md`
-- `plans/gw-out/580.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-129-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-019-S1.md`
+- `ai/agents/customer-success/nps-runner-w249741.md`
+- `ai/memory/deploys/2026-12-20.md`
+- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-24/README.md`
+- `ai/work/2026-12-25/devops/site-reliability-agent.md`
+- `ai/work/2026-12-26/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-31/customer-success/support-agent.md`
+- `handbook/departments/devops/mission.md`
+- `handbook/departments/product/workflows.md`
+- `plans/gw-out/608.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-049-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-017-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S2.md`
 
 ## Замечания
-- нет
+- plans/gw-out/608.md: строка 17: хвостовые пробелы
 
 ## Задача роли
 - Владелец: dev/backup-verifier-agent

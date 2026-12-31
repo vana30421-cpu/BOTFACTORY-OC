@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/finance/README.md`
 - Строк в роли: 16
 - Проверено файлов: 16
-- Проверено строк: 207
+- Проверено строк: 243
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/cron-ops-agent.md`
-- `ai/memory/self-improvement/README.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-25/hardware/README.md`
-- `ai/work/2026-12-26/qa/full-suite-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router.md`
-- `ai/work/2026-12-29/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-30/design/interaction-designer-agent.md`
-- `ai/work/2026-12-31/documentation/README.md`
-- `handbook/departments/engineering/documentation-requirements.md`
-- `handbook/departments/sales/principles.md`
-- `plans/gw-out/679.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-020-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-055-S1.md`
-- `tools/cycle-check.sh`
+- `ai/memory/session-memory.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/dev/README.md`
+- `ai/work/2026-12-25/hr/performance-growth-agent.md`
+- `ai/work/2026-12-26/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-29/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-30/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-31/engineering/qa-engineer.md`
+- `handbook/departments/engineering/templates/README.md`
+- `handbook/departments/security/organization.md`
+- `plans/gw-out/92.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-044-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-081-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-015-S1.md`
 
 ## Замечания
 - нет

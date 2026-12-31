@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249809.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 264
+- Проверено файлов: 17
+- Проверено строк: 320
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/ai-model-worker-15min.yml`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `ai/rules/tg-bot-rate-limit.md`
-- `ai/work/2026-12-23/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-27/devops/release-gate-agent.md`
-- `ai/work/2026-12-28/finance/README.md`
-- `ai/work/2026-12-29/operations/batch-composer-agent.md`
-- `ai/work/2026-12-30/product/earnings-report-worker.md`
-- `ai/work/2026-12-31/research/opportunity-ranking-agent.md`
-- `handbook/departments/marketing/agents.md`
-- `handbook/templates/documents/status-report.md`
-- `starter-kits/climate-tech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-012-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-033-S1.md`
+- `ai/rules/time-budget-3min.md`
+- `ai/work/2026-12-23/executive/cmo-agent.md`
+- `ai/work/2026-12-24/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-27/engineering/api-architect.md`
+- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-29/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-30/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-31/strategy/fundraising-agent.md`
+- `handbook/departments/marketing/tools.md`
+- `plans/from-buffy/global-redesign.md`
+- `starter-kits/embedded/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-036-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-059-S1.md`
+- `tasks/active/AUTO-dev.md`
 
 ## Замечания
 - нет

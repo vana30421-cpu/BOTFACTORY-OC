@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/research/competitor-analysis-agent.md`
 - Строк в роли: 68
-- Проверено файлов: 15
-- Проверено строк: 270
+- Проверено файлов: 16
+- Проверено строк: 244
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/README.md`
-- `ai/rules/postmortem-2026-12-30.md`
-- `ai/work/2026-12-23/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-24/marketing/seo-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-29/finance/accounting-agent.md`
-- `ai/work/2026-12-30/marketing/README.md`
-- `ai/work/2026-12-31/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/investor-relations/mission.md`
-- `handbook/templates/department-template/checklists/README.md`
-- `runtime/tests/test_selector.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-046-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-007-S1.md`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/devops/site-reliability-agent.md`
+- `ai/work/2026-12-24/operations/project-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-29/hr/README.md`
+- `ai/work/2026-12-30/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-31/product/requests-screen-designer-agent.md`
+- `handbook/departments/legal/decision-frameworks.md`
+- `handbook/templates/documents/board-update.md`
+- `scripts/self_improve_cycle.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-001-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-024-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md`
 
 ## Замечания
 - нет

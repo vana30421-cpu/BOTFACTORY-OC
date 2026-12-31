@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 9
-- Проверено файлов: 16
-- Проверено строк: 396
+- Проверено файлов: 17
+- Проверено строк: 430
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `STRUCTURE.md`
-- `ai/agents/strategy/PROMPT.md`
-- `ai/work/2026-12-22/design/accessibility-agent.md`
-- `ai/work/2026-12-23/legal/compliance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-26/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-27/executive/cro-agent.md`
-- `ai/work/2026-12-28/operations/self-improvement-agent.md`
-- `ai/work/2026-12-29/qa/full-suite-agent.md`
-- `ai/work/2026-12-30/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/operations/tools.md`
-- `plans/github-actions-trusted-tasks.md`
-- `starter-kits/gaming/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-051-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-072-S1.md`
+- `TASKS.md`
+- `ai/agents/strategy/README.md`
+- `ai/work/2026-12-22/design/interaction-designer-agent.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/finance/financial-planning-agent.md`
+- `ai/work/2026-12-28/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-29/sales/README.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/hotfix-policy.md`
+- `plans/gw-out/501.md`
+- `starter-kits/robotics/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-077-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S1.md`
+- `tools/ai_model_worker.py`
 
 ## Замечания
 - нет

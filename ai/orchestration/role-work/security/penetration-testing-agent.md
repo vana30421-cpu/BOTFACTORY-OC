@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/security/penetration-testing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 317
+- Проверено файлов: 16
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/post-launch/PROMPT.md`
-- `ai/rules/sam-zahozhu-sam-proveryayu.md`
-- `ai/work/2026-12-23/engineering/api-architect.md`
-- `ai/work/2026-12-24/post-launch/README.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/design/README.md`
-- `ai/work/2026-12-28/executive/MAIN-20.md`
-- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-30/operations/vendor-management-agent.md`
-- `ai/work/2026-12-31/product/metrics-keeper-agent.md`
-- `handbook/departments/legal/README.md`
-- `handbook/templates/department-template/standards.md`
-- `scripts/dept_real_work.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-059-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-015-S1.md`
+- `ai/rules/self-initiated-global-tasks.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-28/executive/coo-agent.md`
+- `ai/work/2026-12-29/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
+- `handbook/departments/legal/tools.md`
+- `handbook/templates/documents/sales-proposal.md`
+- `starter-kits/climate-tech/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-014-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-037-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-124-S1.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T10:05+03:00",
+ "at": "2026-12-31T12:02+03:00",
  "department": "devops",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 1,
+ "found": 2,
  "files_changed": 15,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "devops/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/README.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "devops/data-restore-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/data-restore-agent.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "devops/speed-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/speed-agent.md"
   },
   {

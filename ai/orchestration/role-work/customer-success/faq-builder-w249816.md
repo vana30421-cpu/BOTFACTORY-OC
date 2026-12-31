@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder-w249816.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 202
-- Найдено замечаний: 1
+- Проверено файлов: 17
+- Проверено строк: 203
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249760.md`
-- `ai/audits/2026-12-18-day-weekly-report.md`
-- `ai/work/2026-12-22/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-26/devops/data-restore-agent.md`
-- `ai/work/2026-12-27/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-29/research/market-research-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249795.md`
-- `handbook/departments/ai-engineering/templates/README.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `plans/gw-out/37.md`
-- `starter-kits/marketplace/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-004-S2.md`
+- `ai/agents/ai-engineering/cost-watcher-w249766.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-23/operations/vendor-management-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-26/documentation/README.md`
+- `ai/work/2026-12-27/hr/culture-agent.md`
+- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
+- `ai/work/2026-12-29/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/ml-engineer-agent.md`
+- `handbook/departments/customer-success/review-process.md`
+- `handbook/departments/post-launch/playbooks/broken-deployment.md`
+- `plans/gw-out/536.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md`
+- `tools/cycle-check.sh`
 
 ## Замечания
-- plans/gw-out/37.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/faq-builder-w249816

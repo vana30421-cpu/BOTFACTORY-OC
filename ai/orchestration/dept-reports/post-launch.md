@@ -1,29 +1,29 @@
 # Отчёт департамента post-launch
 
-- Время (МСК): 2026-12-31 10:05
+- Время (МСК): 2026-12-31 12:02
 - Роль-файлов: 15
 - Ролей OK: 15/15
-- Проверено файлов: 225
-- Проверено строк: 5978
+- Проверено файлов: 240
+- Проверено строк: 4982
 - Замечаний: 0
 - Артефактов ролей: 15
 
 ## Роли
-- PROMPT: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/PROMPT.md`
-- README: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/README.md`
-- api-compatibility-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/api-compatibility-agent.md`
-- bug-triage-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/bug-triage-agent.md`
-- casino-live-check-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-live-check-agent.md`
-- casino-stub-remover: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-stub-remover.md`
-- database-maintenance-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/database-maintenance-agent.md`
-- dependency-update-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/dependency-update-agent.md`
-- documentation-maintenance-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
-- infrastructure-health-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/infrastructure-health-agent.md`
-- maintenance-manager: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/maintenance-manager.md`
-- performance-monitoring-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/performance-monitoring-agent.md`
-- regression-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/regression-agent.md`
-- security-patch-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
-- technical-debt-agent: OK, файлов 15, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
+- PROMPT: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/PROMPT.md`
+- README: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/README.md`
+- api-compatibility-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/api-compatibility-agent.md`
+- bug-triage-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/bug-triage-agent.md`
+- casino-live-check-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-live-check-agent.md`
+- casino-stub-remover: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/casino-stub-remover.md`
+- database-maintenance-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/database-maintenance-agent.md`
+- dependency-update-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/dependency-update-agent.md`
+- documentation-maintenance-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md`
+- infrastructure-health-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/infrastructure-health-agent.md`
+- maintenance-manager: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/maintenance-manager.md`
+- performance-monitoring-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/performance-monitoring-agent.md`
+- regression-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/regression-agent.md`
+- security-patch-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/security-patch-agent.md`
+- technical-debt-agent: OK, файлов 16, замечаний 0 — `ai/orchestration/role-work/post-launch/technical-debt-agent.md`
 
 ## Итог цикла
-Департамент post-launch: отработало ролей 15/15, проверено файлов 225, замечаний 0.
+Департамент post-launch: отработало ролей 15/15, проверено файлов 240, замечаний 0.

@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/marketing/PROMPT.md`
 - Строк в роли: 33
 - Проверено файлов: 16
-- Проверено строк: 369
-- Найдено замечаний: 1
+- Проверено строк: 659
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/webhook-integrations-agent.md`
-- `ai/orchestration/task-routing.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/engineering/frontend-engineer.md`
-- `ai/work/2026-12-25/ops/README.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-28/customer-success/onboarding-coach-w249755.md`
-- `ai/work/2026-12-29/design/ux-research-agent.md`
-- `ai/work/2026-12-30/engineering/company-requisites-agent.md`
-- `ai/work/2026-12-31/executive/coo-agent.md`
-- `handbook/departments/finance/organization.md`
-- `handbook/departments/strategy/agents.md`
-- `rules/BUFFY-EGOR.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-053-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
-- `tools/task_generator.py`
+- `ai/rules/README.md`
+- `ai/work/2026-12-23/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-25/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-27/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-29/devops/release-gate-agent.md`
+- `ai/work/2026-12-30/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-31/finance/revenue-billing-agent.md`
+- `handbook/departments/hardware/examples/test-plan-example.md`
+- `handbook/departments/strategy/sops.md`
+- `runtime/companyos/orchestration/orchestrator.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-007-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-115-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-048-S1.md`
 
 ## Замечания
-- tools/task_generator.py: строка 5: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: marketing/PROMPT

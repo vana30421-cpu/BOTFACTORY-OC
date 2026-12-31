@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 7
 - Проверено файлов: 16
-- Проверено строк: 166
-- Найдено замечаний: 1
+- Проверено строк: 184
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/feedback-digester.md`
-- `ai/memory/decisions/README.md`
-- `ai/work/2026-12-22/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-23/security/security-gate-agent.md`
-- `ai/work/2026-12-25/devops/README.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249757.md`
-- `handbook/departments/design/quality-gates.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/gw-out/579.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-128-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S2.md`
+- `ai/agents/customer-success/nps-runner-w249734.md`
+- `ai/memory/deploy-log.md`
+- `ai/work/2026-12-22/hardware/README.md`
+- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-25/devops/release-gate-agent.md`
+- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-27/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-30/customer-success/faq-builder.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter.md`
+- `handbook/departments/devops/metrics.md`
+- `handbook/departments/product/vision.md`
+- `plans/gw-out/606.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-048-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-015-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S1.md`
 
 ## Замечания
-- plans/gw-out/579.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: dev/README

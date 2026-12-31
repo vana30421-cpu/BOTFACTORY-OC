@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 16
-- Проверено строк: 228
+- Проверено строк: 166
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-onboarding-agent.md`
-- `ai/memory/constraints.md`
-- `ai/work/2026-12-22/executive/stub-hunter.md`
-- `ai/work/2026-12-23/sales/prospecting-agent.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester.md`
-- `handbook/departments/design/interaction-design.md`
-- `handbook/departments/product/analytics.md`
-- `plans/gw-out/573.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-120-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-013-S2.md`
+- `ai/agents/customer-success/faq-builder-w249768.md`
+- `ai/memory/customer-memory.md`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-23/security/security-gate-agent.md`
+- `ai/work/2026-12-25/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-26/hr/README.md`
+- `ai/work/2026-12-27/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249764.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/devops/agents.md`
+- `handbook/departments/product/roles.md`
+- `plans/gw-out/598.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-008-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-009-S1.md`
 
 ## Замечания
 - нет

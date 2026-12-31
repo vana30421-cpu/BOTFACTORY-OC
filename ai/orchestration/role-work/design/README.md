@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
 - Проверено файлов: 16
-- Проверено строк: 171
+- Проверено строк: 161
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249722.md`
-- `ai/memory/brain/index.json`
-- `ai/work/2026-12-22/executive/cto-agent.md`
-- `ai/work/2026-12-23/research/market-research-agent.md`
-- `ai/work/2026-12-25/design/design-system-agent.md`
-- `ai/work/2026-12-26/executive/security-text-guard.md`
-- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-31/customer-success/customer-onboarding-agent.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/post-launch/tools.md`
-- `plans/gw-out/567.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
+- `ai/agents/customer-success/churn-analyst-w249749.md`
+- `ai/memory/brain/mistakes.md`
+- `ai/work/2026-12-22/executive/release-gate.md`
+- `ai/work/2026-12-23/sales/prospecting-agent.md`
+- `ai/work/2026-12-25/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-27/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249803.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249795.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/gw-out/589.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-036-S2.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-005-S2.md`
 
 ## Замечания
 - нет

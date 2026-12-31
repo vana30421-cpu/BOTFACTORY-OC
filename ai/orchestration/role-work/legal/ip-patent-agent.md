@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/legal/ip-patent-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 218
-- Найдено замечаний: 1
+- Проверено строк: 293
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/release-deploy-agent.md`
-- `ai/orchestration/security-reviewer.md`
-- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-27/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-29/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-30/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-31/executive/chief-security-officer-agent.md`
-- `handbook/departments/finance/metrics.md`
-- `handbook/departments/security/workflows.md`
-- `plans/queue-1920.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-051-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-086-S1.md`
-- `tools/subs-due.cjs`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-23/README.md`
+- `ai/work/2026-12-24/engineering/qa-engineer.md`
+- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-29/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-30/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-31/finance/invoice-expiry-watchdog-agent.md`
+- `handbook/departments/hardware/dashboards.md`
+- `handbook/departments/strategy/review-process.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-005-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-113-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-046-S1.md`
 
 ## Замечания
-- plans/queue-1920.md: строка 12: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: legal/ip-patent-agent

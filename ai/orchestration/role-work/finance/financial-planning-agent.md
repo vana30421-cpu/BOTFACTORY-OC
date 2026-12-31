@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/finance/financial-planning-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 16
-- Проверено строк: 776
-- Найдено замечаний: 1
+- Проверено строк: 239
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/miniapp-script-check-agent.md`
-- `ai/memory/store.json`
-- `ai/work/2026-12-22/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-24/design/ui-designer-agent.md`
-- `ai/work/2026-12-25/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-26/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-29/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-30/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-31/documentation/technical-writer-agent.md`
-- `handbook/departments/engineering/examples/rfc-example.md`
-- `handbook/departments/sales/review-process.md`
-- `plans/gw-out/682.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-023-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-058-S1.md`
-- `tools/cycle-proof.cjs`
+- `ai/orchestration/README.md`
+- `ai/work/2026-12-22/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-24/devops/README.md`
+- `ai/work/2026-12-25/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-26/research/problem-discovery-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-29/customer-success/vip-care.md`
+- `ai/work/2026-12-30/devops/release-gate-agent.md`
+- `ai/work/2026-12-31/engineering/software-architect.md`
+- `handbook/departments/engineering/vision.md`
+- `handbook/departments/security/quality-gates.md`
+- `plans/gw-out/96.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-047-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-084-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-018-S1.md`
 
 ## Замечания
-- ai/memory/store.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: finance/financial-planning-agent

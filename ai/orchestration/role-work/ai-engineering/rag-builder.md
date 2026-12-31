@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/ai-engineering/rag-builder.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 524
-- Найдено замечаний: 0
+- Проверено файлов: 17
+- Проверено строк: 555
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `AGENTS.md`
 - `ai/agents/security/PROMPT.md`
-- `ai/work/2026-12-22/customer-success/vip-care.md`
-- `ai/work/2026-12-23/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/strategy/README.md`
-- `ai/work/2026-12-26/data/data-scientist-agent.md`
-- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-28/marketing/seo-agent.md`
-- `ai/work/2026-12-29/product/product-manager.md`
-- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
-- `handbook/departments/ai-engineering/ai-security.md`
-- `handbook/departments/operations/principles.md`
-- `plans/from-buffy/sura-ai-coach-transfer.md`
-- `starter-kits/fintech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-044-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-065-S1.md`
+- `ai/work/2026-12-22/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-26/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-27/executive/decision-office.md`
+- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-29/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249766.md`
+- `handbook/departments/ai-engineering/roles.md`
+- `handbook/departments/post-launch/customer-feedback.md`
+- `plans/gw-out/38.md`
+- `starter-kits/marketplace/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S1.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
-- нет
+- plans/gw-out/38.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/rag-builder

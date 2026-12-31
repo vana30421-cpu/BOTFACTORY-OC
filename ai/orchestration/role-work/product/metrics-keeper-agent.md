@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/product/metrics-keeper-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 15
-- Проверено строк: 676
+- Проверено файлов: 16
+- Проверено строк: 287
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/rules/executive-report-template.md`
-- `ai/work/2026-12-23/data/data-engineer-agent.md`
-- `ai/work/2026-12-24/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-25/research/README.md`
-- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-28/dev/backup-verifier-agent.md`
-- `ai/work/2026-12-29/executive/README.md`
-- `ai/work/2026-12-30/growth/README.md`
-- `ai/work/2026-12-31/marketing/content-marketing-agent.md`
-- `handbook/departments/hr/metrics.md`
-- `handbook/guides/company-building-guide.md`
-- `runtime/companyos/status.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-024-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-131-S1.md`
+- `ai/rules/founder-directives-2026-12-30.md`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/hr/onboarding-agent.md`
+- `ai/work/2026-12-25/sales/prospecting-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-28/devops/speed-agent.md`
+- `ai/work/2026-12-29/executive/cto-agent.md`
+- `ai/work/2026-12-30/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-31/post-launch/api-compatibility-agent.md`
+- `handbook/departments/investor-relations/dashboards.md`
+- `handbook/templates/department-template/agents.md`
+- `runtime/tests/test_selector.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-048-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-089-S1.md`
 
 ## Замечания
 - нет

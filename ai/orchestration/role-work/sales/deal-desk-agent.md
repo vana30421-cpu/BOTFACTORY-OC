@@ -2,30 +2,31 @@
 
 - Файл роли: `ai/agents/sales/deal-desk-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 287
-- Найдено замечаний: 1
+- Проверено файлов: 16
+- Проверено строк: 247
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/operations/telegram-tasks-agent.md`
-- `ai/rules/push-posle-rebase.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/operations/self-improvement-agent.md`
-- `ai/work/2026-12-26/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-27/customer-success/vip-care.md`
-- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-29/growth/earnings-tasks-hunter.md`
-- `ai/work/2026-12-30/operations/batch-composer-agent.md`
-- `ai/work/2026-12-31/product/README.md`
-- `handbook/departments/investor-relations/sops.md`
-- `handbook/templates/department-template/playbooks.md`
-- `scripts/check-conventions.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-053-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-012-S1.md`
+- `ai/rules/rabotat-parallelno-vsegda.md`
+- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-24/post-launch/README.md`
+- `ai/work/2026-12-26/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-30/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-31/qa/health-verifier-agent.md`
+- `handbook/departments/legal/quality-gates.md`
+- `handbook/templates/documents/one-pager.md`
+- `starter-kits/ai-startup/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-008-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-031-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-118-S1.md`
 
 ## Замечания
-- scripts/check-conventions.py: строка 28: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: sales/deal-desk-agent

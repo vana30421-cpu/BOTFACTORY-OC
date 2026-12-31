@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 233
+- Проверено файлов: 17
+- Проверено строк: 253
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
 - `ai/agents/product/README.md`
-- `ai/rules/task-priority-order.md`
-- `ai/work/2026-12-23/executive/README.md`
-- `ai/work/2026-12-24/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-28/executive/cycle-metric.md`
-- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-31/qa/web-login-qa-agent.md`
-- `handbook/departments/legal/standards.md`
-- `handbook/templates/documents/qbr.md`
-- `starter-kits/ai-startup/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-006-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
+- `ai/rules/telegram-input-and-joins.md`
+- `ai/work/2026-12-23/executive/chief-designer-agent.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-28/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-29/ops/cost-watch-agent.md`
+- `ai/work/2026-12-30/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-31/security/security-architect-agent.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `plans/from-buffy/creator-global-plan-20261218.md`
+- `starter-kits/edtech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-030-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-053-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-140-S1.md`
 
 ## Замечания
 - нет

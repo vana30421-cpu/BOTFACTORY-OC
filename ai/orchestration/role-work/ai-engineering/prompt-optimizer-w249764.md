@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 289
+- Проверено файлов: 17
+- Проверено строк: 225
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/staging-health-15min.yml`
 - `ai/agents/sales/PROMPT.md`
-- `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-27/executive/README.md`
-- `ai/work/2026-12-28/legal/ip-patent-agent.md`
-- `ai/work/2026-12-29/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-30/sales/README.md`
-- `handbook/company/roles.md`
-- `handbook/departments/operations/decision-frameworks.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `starter-kits/enterprise-b2b/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-038-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-059-S1.md`
+- `ai/work/2026-12-22/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/design/accessibility-agent.md`
+- `ai/work/2026-12-27/executive/cmo-agent.md`
+- `ai/work/2026-12-28/operations/project-management-agent.md`
+- `ai/work/2026-12-29/qa/health-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/README.md`
+- `handbook/departments/ai-engineering/organization.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/gw-out/107.md`
+- `starter-kits/iot/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S1.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
 - нет

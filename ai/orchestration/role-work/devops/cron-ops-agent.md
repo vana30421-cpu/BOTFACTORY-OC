@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
 - Проверено файлов: 16
-- Проверено строк: 215
+- Проверено строк: 160
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249760.md`
-- `ai/memory/deploys/2026-12-24.md`
-- `ai/work/2026-12-22/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-24/README.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249809.md`
-- `handbook/departments/design/usability-testing.md`
-- `handbook/departments/product/organization.md`
-- `plans/gw-out/586.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-032-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-135-S1.md`
-- `tasks/README.md`
+- `ai/agents/customer-success/onboarding-coach-w249766.md`
+- `ai/memory/deploys/2026-12-26.md`
+- `ai/work/2026-12-22/hr/onboarding-agent.md`
+- `ai/work/2026-12-24/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-26/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-27/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router.md`
+- `ai/work/2026-12-30/customer-success/nps-runner.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249805.md`
+- `handbook/departments/devops/roles.md`
+- `handbook/departments/research/decision-frameworks.md`
+- `plans/gw-out/616.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-055-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-023-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-017-S1.md`
 
 ## Замечания
 - нет

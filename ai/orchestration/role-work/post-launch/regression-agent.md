@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/post-launch/regression-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 15
-- Проверено строк: 253
+- Проверено файлов: 16
+- Проверено строк: 391
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/README.md`
-- `ai/rules/deadline-10min.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/finance/README.md`
-- `ai/work/2026-12-25/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-27/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-28/design/design-system-agent.md`
-- `ai/work/2026-12-29/engineering/frontend-engineer.md`
-- `ai/work/2026-12-30/executive/release-gate.md`
-- `ai/work/2026-12-31/investor-relations/board-governance-agent.md`
-- `handbook/departments/hardware/vision.md`
-- `handbook/governance/decision-framework.md`
-- `runtime/companyos/providers/_http.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-014-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
+- `ai/rules/department-orchestrator.md`
+- `ai/work/2026-12-23/customer-success/support-agent.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-28/devops/README.md`
+- `ai/work/2026-12-29/executive/chief-designer-agent.md`
+- `ai/work/2026-12-30/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-31/operations/knowledge-management-agent.md`
+- `handbook/departments/hr/sops.md`
+- `handbook/playbooks/hiring-an-engineer.md`
+- `runtime/tests/test_decomposer.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-038-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-079-S1.md`
 
 ## Замечания
 - нет

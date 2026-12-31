@@ -1,11 +1,11 @@
 {
- "at": "2026-12-31T10:05+03:00",
+ "at": "2026-12-31T12:02+03:00",
  "department": "ai-engineering",
  "ok": true,
- "roles": 52,
- "roles_ok": 52,
- "found": 4,
- "files_changed": 52,
+ "roles": 53,
+ "roles_ok": 53,
+ "found": 5,
+ "files_changed": 53,
  "tasks": [
   {
    "title": "Роль ai-engineering/PROMPT: цикл выполнен",
@@ -132,7 +132,7 @@
    "owner": "ai-engineering/data-labeler-w249745",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler-w249745.md"
   },
   {
@@ -140,7 +140,7 @@
    "owner": "ai-engineering/data-labeler-w249752",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/data-labeler-w249752.md"
   },
   {
@@ -356,7 +356,7 @@
    "owner": "ai-engineering/rag-builder-w249773",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder-w249773.md"
   },
   {
@@ -364,7 +364,7 @@
    "owner": "ai-engineering/rag-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/rag-builder.md"
   },
   {
@@ -404,7 +404,7 @@
    "owner": "ai-engineering/safety-tester-w249818",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249818.md"
   },
   {
@@ -414,6 +414,14 @@
    "status": "OK",
    "issues": 0,
    "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249820.md"
+  },
+  {
+   "title": "Роль ai-engineering/safety-tester-w249821: цикл выполнен",
+   "owner": "ai-engineering/safety-tester-w249821",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 0,
+   "artifact": "ai/orchestration/role-work/ai-engineering/safety-tester-w249821.md"
   },
   {
    "title": "Роль ai-engineering/safety-tester: цикл выполнен",

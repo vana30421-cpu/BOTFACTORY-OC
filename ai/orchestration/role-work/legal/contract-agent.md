@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/legal/contract-agent.md`
 - Строк в роли: 71
 - Проверено файлов: 16
-- Проверено строк: 269
+- Проверено строк: 324
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/refactoring-agent.md`
-- `ai/orchestration/runtime.md`
-- `ai/work/2026-12-22/strategy/README.md`
-- `ai/work/2026-12-24/engineering/cloud-engineer.md`
-- `ai/work/2026-12-25/operations/self-improvement-agent.md`
-- `ai/work/2026-12-27/ai-engineering/README.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-29/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-30/engineering/backend-engineer.md`
-- `ai/work/2026-12-31/executive/chief-scientist-agent.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/security/vision.md`
-- `plans/offers-g1-g2-draft.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-050-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
-- `tools/stub-trend.cjs`
+- `ai/orchestration/task-decomposer.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-28/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-29/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-30/executive/README.md`
+- `ai/work/2026-12-31/finance/financial-planning-agent.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/departments/strategy/quality-gates.md`
+- `runtime/companyos/orchestration/aggregator.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-004-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-112-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
 
 ## Замечания
 - нет

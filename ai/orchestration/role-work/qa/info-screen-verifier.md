@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/qa/info-screen-verifier.md`
 - Строк в роли: 8
-- Проверено файлов: 15
-- Проверено строк: 385
+- Проверено файлов: 16
+- Проверено строк: 318
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/compliance-agent.md`
-- `ai/rules/keepalive.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-25/security/penetration-testing-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-28/devops/speed-agent.md`
-- `ai/work/2026-12-29/executive/cpo-agent.md`
-- `ai/work/2026-12-30/hr/recruiting-agent.md`
-- `ai/work/2026-12-31/ops/README.md`
-- `handbook/departments/hr/vision.md`
-- `handbook/playbooks/launching-a-product.md`
-- `runtime/tests/test_decomposer.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-036-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S1.md`
+- `ai/rules/master-directive-autonomous-ai-corporation.md`
+- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-24/marketing/README.md`
+- `ai/work/2026-12-25/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-28/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-29/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-30/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-31/post-launch/technical-debt-agent.md`
+- `handbook/departments/investor-relations/standards.md`
+- `handbook/templates/department-template/review-process.md`
+- `scripts/dept_parallel.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-060-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-101-S1.md`
 
 ## Замечания
 - нет

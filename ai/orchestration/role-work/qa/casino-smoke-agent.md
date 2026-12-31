@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/qa/casino-smoke-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 15
-- Проверено строк: 375
+- Проверено файлов: 16
+- Проверено строк: 278
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/investor-relations/cap-table-agent.md`
-- `ai/rules/integrations-cycle-15min.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-30/hr/README.md`
-- `ai/work/2026-12-31/operations/project-management-agent.md`
-- `handbook/departments/hr/sops.md`
-- `handbook/playbooks/fundraising.md`
-- `runtime/tests/test_agent_map.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-032-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-139-S1.md`
+- `ai/rules/kanopy-deploy.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-28/engineering/api-architect.md`
+- `ai/work/2026-12-29/finance/accounting-agent.md`
+- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-31/post-launch/maintenance-manager.md`
+- `handbook/departments/investor-relations/quality-gates.md`
+- `handbook/templates/department-template/organization.md`
+- `scripts/check-links.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-056-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-014-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-097-S1.md`
 
 ## Замечания
 - нет

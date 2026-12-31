@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
 - Проверено файлов: 16
-- Проверено строк: 261
-- Найдено замечаний: 1
+- Проверено строк: 202
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/product/mvp-planning-agent.md`
-- `ai/work/2026-12-24/design/design-system-agent.md`
-- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249769.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach-w249795.md`
-- `ai/work/2026-12-30/design/accessibility-agent.md`
-- `ai/work/2026-12-31/devops/speed-agent.md`
-- `handbook/departments/engineering/database-standards.md`
-- `handbook/departments/sales/mission.md`
-- `plans/gw-out/674.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-017-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-052-S1.md`
-- `tools/check-provider-sync.cjs`
+- `ai/memory/retrieval.md`
+- `ai/work/2026-12-22/qa/README.md`
+- `ai/work/2026-12-24/design/ui-designer-agent.md`
+- `ai/work/2026-12-25/hr/README.md`
+- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-28/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-29/customer-success/ticket-triage-w249787.md`
+- `ai/work/2026-12-30/devops/cron-ops-agent.md`
+- `ai/work/2026-12-31/engineering/mobile-engineer.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/security/examples/threat-model-example.md`
+- `plans/gw-out/88.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-041-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-078-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md`
 
 ## Замечания
-- plans/gw-out/674.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: executive/release-gate

@@ -2,27 +2,28 @@
 
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 15
-- Проверено строк: 481
+- Проверено файлов: 16
+- Проверено строк: 303
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/hardware-test-agent.md`
-- `ai/rules/ego-browser.md`
-- `ai/work/2026-12-23/customer-success/vip-care.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-28/design/ux-research-agent.md`
-- `ai/work/2026-12-29/engineering/software-architect.md`
-- `ai/work/2026-12-30/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-31/legal/privacy-terms-agent.md`
-- `handbook/departments/hr/decision-frameworks.md`
-- `handbook/governance/request-execution-standard.md`
-- `runtime/companyos/registry/definition.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-021-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-128-S1.md`
+- `ai/rules/executive-directive-5x10x.md`
+- `ai/work/2026-12-23/data/data-governance-agent.md`
+- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-25/sales/README.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-28/devops/release-engineer-agent.md`
+- `ai/work/2026-12-29/executive/coo-agent.md`
+- `ai/work/2026-12-30/investor-relations/README.md`
+- `ai/work/2026-12-31/ops/cost-watch-agent.md`
+- `handbook/departments/investor-relations/agents.md`
+- `handbook/standards/README.md`
+- `runtime/tests/test_request_ledger.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-045-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-086-S1.md`
 
 ## Замечания
 - нет

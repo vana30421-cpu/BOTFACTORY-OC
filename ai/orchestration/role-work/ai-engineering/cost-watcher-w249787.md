@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249787.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 226
+- Проверено файлов: 17
+- Проверено строк: 332
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/actions-verify-5min.yml`
 - `ai/agents/product/earn-antifraud-agent.md`
-- `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-28/executive/release-gate.md`
-- `ai/work/2026-12-29/marketing/seo-agent.md`
-- `ai/work/2026-12-30/product/customer-journey-agent.md`
-- `ai/work/2026-12-31/research/README.md`
-- `handbook/departments/legal/vision.md`
-- `handbook/templates/documents/rfc.md`
-- `starter-kits/climate-tech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-009-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-030-S1.md`
+- `ai/rules/test-progon-creator2.md`
+- `ai/work/2026-12-23/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-24/qa/README.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-27/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-28/hardware/README.md`
+- `ai/work/2026-12-29/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-30/qa/info-screen-verifier.md`
+- `ai/work/2026-12-31/strategy/README.md`
+- `handbook/departments/marketing/sops.md`
+- `plans/from-buffy/creator-new-base.md`
+- `starter-kits/edtech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-033-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-056-S1.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

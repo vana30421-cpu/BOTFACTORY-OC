@@ -2,28 +2,29 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249766.md`
 - Строк в роли: 7
-- Проверено файлов: 16
-- Проверено строк: 214
+- Проверено файлов: 17
+- Проверено строк: 297
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249792.md`
-- `ai/audits/2026-12-18-redesign-audit.md`
-- `ai/work/2026-12-22/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-27/hr/onboarding-agent.md`
-- `ai/work/2026-12-28/product/earnings-report-worker.md`
-- `ai/work/2026-12-29/security/security-gate-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
-- `handbook/departments/customer-success/mission.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/gw-out/504.md`
-- `starter-kits/robotics/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-012-S2.md`
+- `ai/agents/ai-engineering/data-labeler.md`
+- `ai/audits/2026-12-18-redesign-security.md`
+- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-26/engineering/mobile-engineer.md`
+- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-28/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249779.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/gw-out/550.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-008-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S2.md`
+- `tools/free_llm.py`
 
 ## Замечания
 - нет
