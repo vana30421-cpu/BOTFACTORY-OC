@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T14:33+03:00",
+ "at": "2026-12-31T14:42+03:00",
  "department": "design",
  "ok": true,
  "roles": 12,
  "roles_ok": 12,
- "found": 6,
+ "found": 8,
  "files_changed": 12,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "design/accessibility-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/design/accessibility-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "design/inline-to-text-ui-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/design/inline-to-text-ui-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "design/miniapp-creator-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/design/miniapp-creator-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "design/rich-ui-auditor-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/design/rich-ui-auditor-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "design/ui-designer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/design/ui-designer-agent.md"
   },
   {

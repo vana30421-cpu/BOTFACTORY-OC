@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/product/requests-screen-designer-agent.md`
 - Строк в роли: 20
 - Проверено файлов: 16
-- Проверено строк: 233
+- Проверено строк: 247
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/kanopy-deploy.md`
-- `ai/work/2026-12-23/devops/cron-ops-agent.md`
-- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/finance/financial-planning-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-30/research/market-research-agent.md`
-- `handbook/company/README.md`
-- `handbook/departments/operations/quality-gates.md`
-- `plans/gw-out/104.md`
-- `starter-kits/marketplace/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-018-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-047-S1.md`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/operations/self-improvement-agent.md`
+- `ai/work/2026-12-26/ai-engineering/model-router.md`
+- `ai/work/2026-12-27/devops/README.md`
+- `ai/work/2026-12-28/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-29/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-30/research/competitor-analysis-agent.md`
+- `findings/README.md`
+- `handbook/departments/operations/organization.md`
+- `plans/gw-out/100.md`
+- `starter-kits/iot/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-073-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-044-S1.md`
 
 ## Замечания
 - нет

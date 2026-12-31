@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249769.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 193
-- Найдено замечаний: 1
+- Проверено строк: 240
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/rag-builder-w249734.md`
 - `ai/memory/alerts/2026-12-30-1141.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/security/README.md`
-- `ai/work/2026-12-25/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-26/legal/ip-patent-agent.md`
-- `ai/work/2026-12-27/sales/prospecting-agent.md`
-- `ai/work/2026-12-29/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249787.md`
-- `ai/work/2026-12-31/design/widget-watermark-qa-agent.md`
-- `handbook/departments/engineering/automation.md`
-- `handbook/departments/sales/quality-gates.md`
-- `plans/gw-out/79.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-042-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-087-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md`
-- `tools/check-earn-screens.cjs`
+- `ai/work/2026-12-22/executive/coo-agent.md`
+- `ai/work/2026-12-23/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-25/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-26/legal/contract-agent.md`
+- `ai/work/2026-12-27/sales/deal-desk-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249780.md`
+- `ai/work/2026-12-31/design/rich-ui-auditor-agent.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/sales/playbooks.md`
+- `plans/gw-out/74.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-039-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-084-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
-- plans/gw-out/79.md: строка 21: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage-w249769

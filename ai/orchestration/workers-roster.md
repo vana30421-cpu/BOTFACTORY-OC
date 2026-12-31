@@ -357,3 +357,5 @@
 - +31.12 13:54 наняты: ai-engineering/cost-watcher-w249822, customer-success/onboarding-coach-w249822; улучшены: safety-tester-w249729, ticket-triage-w249805.
 
 - +31.12 14:33 наняты: ai-engineering/data-labeler-w249822, customer-success/vip-care-w249822; улучшены: model-router-w249805, renewal-hunter-w249722.
+
+- +31.12 14:42 наняты: ai-engineering/data-labeler-w249822, customer-success/vip-care-w249822; улучшены: model-router-w249805, renewal-hunter-w249722.

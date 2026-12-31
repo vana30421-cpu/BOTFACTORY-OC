@@ -10,21 +10,21 @@
 ## Проверенные файлы
 - `ai/agents/ai-engineering/README.md`
 - `ai/audits/2026-12-18-day-adapters.md`
-- `ai/work/2026-12-22/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-25/customer-success/feedback-digester.md`
-- `ai/work/2026-12-26/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-27/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-29/ai-engineering/README.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249795.md`
-- `handbook/departments/devops/agents.md`
-- `handbook/departments/research/README.md`
-- `plans/gw-out/620.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-066-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-043-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-019-S1.md`
-- `tasks/active/AUTO-documentation.md`
+- `ai/work/2026-12-22/devops/button-smoke-agent.md`
+- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-26/executive/cfo-agent.md`
+- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-28/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249783.md`
+- `handbook/departments/design/vision.md`
+- `handbook/departments/product/user-personas.md`
+- `plans/gw-out/616.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-063-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-040-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
+- `tasks/active/AUTO-design.md`
 
 ## Замечания
 - нет

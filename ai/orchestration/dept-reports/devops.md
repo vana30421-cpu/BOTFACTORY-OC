@@ -1,10 +1,10 @@
 # Отчёт департамента devops
 
-- Время (МСК): 2026-12-31 14:33
+- Время (МСК): 2026-12-31 14:42
 - Роль-файлов: 15
 - Ролей OK: 15/15
 - Проверено файлов: 255
-- Проверено строк: 7698
+- Проверено строк: 6969
 - Замечаний: 1
 - Артефактов ролей: 15
 
@@ -16,10 +16,10 @@
 - cron-ops-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/cron-ops-agent.md`
 - data-restore-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/data-restore-agent.md`
 - kanopy-export-guard: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/kanopy-export-guard.md`
-- miniapp-script-check-agent: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
+- miniapp-script-check-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/miniapp-script-check-agent.md`
 - platform-engineer-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/platform-engineer-agent.md`
 - release-engineer-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/release-engineer-agent.md`
-- release-gate-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/release-gate-agent.md`
+- release-gate-agent: OK, файлов 17, замечаний 1 — `ai/orchestration/role-work/devops/release-gate-agent.md`
 - site-reliability-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/site-reliability-agent.md`
 - speed-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/speed-agent.md`
 - telegram-callback-doctor-agent: OK, файлов 17, замечаний 0 — `ai/orchestration/role-work/devops/telegram-callback-doctor-agent.md`

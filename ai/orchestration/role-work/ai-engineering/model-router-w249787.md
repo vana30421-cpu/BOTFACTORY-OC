@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/ai-engineering/model-router-w249787.md`
 - Строк в роли: 9
 - Проверено файлов: 17
-- Проверено строк: 263
-- Найдено замечаний: 1
+- Проверено строк: 294
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/self-improve-15min.yml`
 - `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/customer-success/support-agent.md`
-- `ai/work/2026-12-23/legal/contract-agent.md`
-- `ai/work/2026-12-25/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-26/documentation/README.md`
-- `ai/work/2026-12-27/legal/README.md`
-- `ai/work/2026-12-28/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249749.md`
-- `handbook/departments/design/automation.md`
-- `handbook/departments/product/customer-journey.md`
-- `plans/gw-out/587.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-020-S1.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-125-S1.md`
+- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-23/legal/compliance-agent.md`
+- `ai/work/2026-12-25/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-26/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-27/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/design/README.md`
+- `handbook/departments/product/automation.md`
+- `plans/gw-out/584.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-039-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-017-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-122-S1.md`
 
 ## Замечания
-- plans/gw-out/587.md: строка 22: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249787

@@ -3,31 +3,31 @@
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249813.md`
 - Строк в роли: 7
 - Проверено файлов: 17
-- Проверено строк: 310
-- Найдено замечаний: 1
+- Проверено строк: 280
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/ai-engineering/ml-engineer-agent.md`
 - `ai/marketing/2026-12-28.md`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-25/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249803.md`
-- `ai/work/2026-12-31/data/analytics-engineer-agent.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/sales/agents.md`
-- `plans/gw-out/674.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-027-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-072-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-014-S1.md`
-- `tasks/active/T-011-dohod-op-v-zarabotok.md`
+- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-23/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-25/design/interaction-designer-agent.md`
+- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-27/qa/health-verifier-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249795.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249822.md`
+- `handbook/departments/documentation/examples/doc-structure-example.md`
+- `handbook/departments/research/vision.md`
+- `plans/gw-out/67.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-069-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-011-S1.md`
+- `tasks/active/T-007-casino28-duckydice-batch2.md`
 
 ## Замечания
-- plans/gw-out/674.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/onboarding-coach-w249813

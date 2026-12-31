@@ -3,30 +3,30 @@
 - Файл роли: `ai/agents/engineering/api-architect.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 188
+- Проверено строк: 297
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249725.md`
-- `ai/memory/growth/speed-audit.json`
-- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage.md`
-- `ai/work/2026-12-25/growth/README.md`
-- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-29/design/interaction-designer-agent.md`
-- `ai/work/2026-12-30/engineering/performance-engineer.md`
-- `ai/work/2026-12-31/executive/decision-office.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/departments/strategy/unit-economics.md`
-- `runtime/companyos/purposes.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-028-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-085-S1.md`
+- `ai/memory/growth/main-syntax-check.json`
+- `ai/work/2026-12-22/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-25/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-29/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-30/engineering/mobile-engineer.md`
+- `ai/work/2026-12-31/executive/cro-agent.md`
+- `handbook/departments/hardware/README.md`
+- `handbook/departments/strategy/startup-lifecycle.md`
+- `runtime/companyos/providers/anthropic.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-025-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-082-S1.md`
 
 ## Замечания
-- ai/memory/growth/speed-audit.json: нет перевода строки в конце
+- ai/memory/growth/main-syntax-check.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: engineering/api-architect

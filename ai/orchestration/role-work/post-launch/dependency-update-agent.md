@@ -3,27 +3,27 @@
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 16
-- Проверено строк: 268
+- Проверено строк: 233
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/accounting-agent.md`
-- `ai/rules/department-orchestrator.md`
-- `ai/work/2026-12-23/data/data-scientist-agent.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-27/data/data-engineer-agent.md`
-- `ai/work/2026-12-28/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-29/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-30/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-31/sales/prospecting-agent.md`
-- `handbook/departments/marketing/sops.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `starter-kits/fintech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
-- `state/orchestrator/results/2026-12-31T140632/A-140632-028-S1.md`
+- `ai/rules/deadlines-first.md`
+- `ai/work/2026-12-23/data/data-governance-agent.md`
+- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-26/ai-engineering/README.md`
+- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-30/product/product-manager.md`
+- `ai/work/2026-12-31/sales/README.md`
+- `handbook/departments/marketing/quality-gates.md`
+- `plans/from-buffy/night-2026-12-20.md`
+- `starter-kits/fintech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-054-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S1.md`
+- `state/orchestrator/results/2026-12-31T140632/A-140632-025-S1.md`
 
 ## Замечания
 - нет
