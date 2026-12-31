@@ -447,7 +447,7 @@ def create_fallback_tasks(now, limit, cycle=0):
     base = now + timedelta(days=1)
     items = [
         {
-            "id": f"AD-{cycle}-1", "title": "Уровень 1 (операции): исправить баг в worker.js экрана «Мои боты» и добавить тест",
+            "id": f"AD-{cycle}-1", "title": "Уровень 1 (операции): улучшить логирование в tools/auto_company_cycle.py и добавить проверку",
             "description": "Реальная правка кода + тест + живая проверка. Источник: ai/rules/autonomous-development.md, уровень 1.",
             "project": "BOTFACTORY Creator", "due": base.isoformat(timespec="minutes"), "priority": 3, "status": "todo",
         },
@@ -542,7 +542,7 @@ def call_free_llm(messages, timeout):
     if TOOLS not in sys.path:
         sys.path.insert(0, TOOLS)
     import free_llm  # noqa: PLC0415
-    return free_llm.chat(messages, max_tokens=450, timeout=max(10, int(timeout)))
+    return free_llm.chat(messages, max_tokens=900, temperature=0.1, timeout=max(10, int(timeout)))
 
 
 def update_consensus(old_md, cycle, mode, dry_run, done_items, decisions, projects,
@@ -743,7 +743,12 @@ def main():
                     f"Задача: {title}. Следующий шаг: боевой прогон через бесплатный шлюз."
                 )
             else:
-                file_context, ctx_files = gather_file_context(task)
+                if str(task.get("id", "")).startswith("AD-"):
+                    content = read_text(os.path.join(ROOT, "tools", "auto_company_cycle.py"))
+                    numbered = "\n".join(f"{i+1}: {ln}" for i, ln in enumerate(content.splitlines()[:80]))
+                    file_context = "ФАЙЛ: tools/auto_company_cycle.py\n" + numbered
+                else:
+                    file_context, ctx_files = gather_file_context(task)
                 prompt = build_prompt(task, mode, roles, facts_for_task, old_md, directive, file_context)
                 try:
                     gateway, result_text = call_free_llm(
@@ -765,12 +770,11 @@ def main():
                 # Повторный запрос, если find не найден в файле.
                 if patch_info is None and patch is not None and ("фрагмент find не найден" in (patch_error or "") or "файл не найден" in (patch_error or "")):
                     target = str(patch.get("file") or "").strip()
-                    if target and os.path.isfile(os.path.join(ROOT, target)):
-                        content = read_text(os.path.join(ROOT, target))
-                        numbered = "\n".join(f"{i+1}: {ln}" for i, ln in enumerate(content.splitlines()[:200]))
-                        retry_ctx = f"ФАЙЛ: {target}\n{numbered}"
-                    else:
-                        retry_ctx, _ = gather_file_context(task)
+                    if (not target or not os.path.isfile(os.path.join(ROOT, target))):
+                        target = "tools/auto_company_cycle.py"
+                    content = read_text(os.path.join(ROOT, target))
+                    numbered = "\n".join(f"{i+1}: {ln}" for i, ln in enumerate(content.splitlines()[:80]))
+                    retry_ctx = f"ФАЙЛ: {target}\n{numbered}"
                     retry_prompt = (
                         f"Задача kanopy #{tid}: {title}\n"
                         "Предыдущий find не найден в файле дословно. "
