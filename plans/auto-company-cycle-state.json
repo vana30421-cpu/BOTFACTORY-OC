@@ -1,7 +1,7 @@
 {
- "cycle": 26,
+ "cycle": 24,
  "mode": "execution",
- "updated": "2027-01-01T00:05:10+03:00",
+ "updated": "2027-01-01T00:05:52+03:00",
  "dry_run": false,
  "source": "kanopy_cli",
  "task_ids": [
@@ -23,8 +23,8 @@
   ]
  },
  "progress": {
-  "cycle": 26,
-  "done": 2,
+  "cycle": 24,
+  "done": 0,
   "errors": []
  },
  "recent_task_ids": [
@@ -52,8 +52,7 @@
  "consecutive_errors": 0,
  "stopped": false,
  "same_next_action_streak": 0,
- "written_next_action": "Цикл 27: реальный результат по задаче #1125 «Цикл 25: Заработок: проверить кнопку «Проверить» и подсчёт подписок»",
- "last_next_action": "Цикл 27: реальный результат по задаче #1125 «Цикл 25: Заработок: проверить кнопку «Проверить» и подсчёт подписок»",
- "status": "OK",
- "seconds": 39.3
+ "written_next_action": "Цикл 25: повторная попытка",
+ "last_next_action": "Цикл 25: повторная попытка",
+ "status": "OK"
 }
