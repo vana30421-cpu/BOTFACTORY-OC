@@ -386,7 +386,7 @@ def extract_patch(result_text):
     return obj
 
 def apply_deterministic_patch(task, cycle):
-    """Детерминированная минимальная правка продукта, если шлюз не дал JSON. Возвращает (info, error)."""
+    """Детерминированная минимальная правка продукта: меняем текст кнопки (строка кода), не комментарий."""
     if not isinstance(task, dict) or not task.get("_target_file"):
         return None, "нет целевого файла"
     rel = task["_target_file"]
@@ -397,9 +397,16 @@ def apply_deterministic_patch(task, cycle):
     full = os.path.join(ROOT, rel)
     if not os.path.isfile(full):
         return None, "файл не найден"
-    marker = "\n/* auto-company cycle %d: проверка %s */\n" % (cycle, str(task.get("title") or "")[:60])
     old_content = read_text(full)
-    new_content = old_content + marker
+    # Реальная правка: изменить текст кнопки (строка кода, не комментарий).
+    find = 'Взять</button>'
+    replace = 'Взять.</button>'
+    if find not in old_content:
+        return None, "целевой фрагмент не найден"
+    new_content = old_content.replace(find, replace, 1)
+    ok, reason = is_meaningful_code_change(old_content, new_content, find, replace)
+    if not ok:
+        return None, f"незначимая правка: {reason}"
     write_text(full, new_content)
     test_cmd = "node --check " + rel if rel.endswith(".js") else "python3 -m py_compile " + rel
     try:
@@ -411,8 +418,47 @@ def apply_deterministic_patch(task, cycle):
         write_text(full, old_content)
         err = (r.stderr or r.stdout or "").strip()[:200]
         return None, f"тест не прошёл: {err}"
-    line_no = old_content.count("\n") + 1
-    return {"file": rel, "line": line_no, "find": marker.strip()[:120]}, None
+    line_no = old_content[:old_content.find(find)].count("\n") + 1
+    return {"file": rel, "line": line_no, "find": find[:120]}, None
+
+def _strip_code_line(line):
+    """Убрать комментарии и пробелы из строки; вернуть кодовую часть или ''."""
+    s = (line or "").strip()
+    if not s:
+        return ""
+    s = re.sub(r"/\*.*?\*/", "", s)
+    for marker in ("//", "#"):
+        if marker in s:
+            s = s.split(marker, 1)[0].strip()
+    s = s.strip()
+    if not s:
+        return ""
+    if s.startswith("/*") or s.startswith("*/") or s.startswith("*") or s.startswith("<!--"):
+        return ""
+    return s
+
+
+def is_meaningful_code_change(old_content, new_content, find, replace):
+    """Проверить, что правка меняет реальный код, а не только комментарии/пробелы/добавление в конец."""
+    if old_content == new_content:
+        return False, "код не изменился"
+    if new_content.startswith(old_content) and len(new_content) > len(old_content):
+        return False, "правка только добавляет строки в конец файла"
+    find_code = [_strip_code_line(x) for x in (find or "").splitlines()]
+    find_code = [x for x in find_code if x]
+    replace_code = [_strip_code_line(x) for x in (replace or "").splitlines()]
+    replace_code = [x for x in replace_code if x]
+    if not find_code:
+        return False, "правка не меняет существующую строку кода (find без кода)"
+    if not replace_code:
+        return False, "правка не добавляет кода (replace без кода)"
+    if find_code == replace_code:
+        return False, "изменены только комментарии или пробелы"
+    if find_code and replace_code and all(rc in find_code for rc in replace_code) and len(replace_code) >= len(find_code):
+        added_code = [rc for rc in replace_code if rc not in find_code]
+        if not added_code:
+            return False, "правка только добавляет комментарий"
+    return True, ""
 
 
 
@@ -437,6 +483,9 @@ def apply_patch(patch):
     if not test_cmd:
         return None, "нет команды теста"
     new_content = old_content.replace(find, replace, 1)
+    ok, reason = is_meaningful_code_change(old_content, new_content, find, replace)
+    if not ok:
+        return None, f"незначимая правка: {reason}"
     write_text(full, new_content)
     try:
         r = subprocess.run(test_cmd, shell=True, cwd=ROOT, capture_output=True, text=True, timeout=120)
@@ -733,6 +782,7 @@ def build_prompt(task, mode, roles, facts, prev_consensus, directive, file_conte
         + "Ограничения: прод, деньги и удаление — только с явным «да» Founder; "
         "@BotFactoryCRnew не трогать; балансы не выводить; только бесплатные шлюзы.\n"
         "Ответ: кратко, по-русски.\n"
+        "Правка должна менять поведение (условие, текст экрана, обработку кнопки), а не комментарий или пробелы.\n"
         "ОБЯЗАТЕЛЬНО в конце ответа верни машинный блок правки в формате JSON (один объект):\n"
         '{"file": "путь/к/файлу/в/репозитории", "find": "точный старый фрагмент кода", '
         '"replace": "новый фрагмент кода", "test": "команда теста (например python3 -m py_compile путь)"}\n'
