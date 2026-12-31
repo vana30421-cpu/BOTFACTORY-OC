@@ -485,7 +485,13 @@ def function_span(content, func_name):
     """Найти границы функции func_name в content. Вернуть (start, end) или (None, None)."""
     if not func_name:
         return None, None
-    idx = content.find(func_name)
+    idx = content.find("function " + func_name)
+    if idx == -1:
+        idx = content.find(func_name + " = function")
+    if idx == -1:
+        idx = content.find(func_name + "=function")
+    if idx == -1:
+        idx = content.find(func_name)
     if idx == -1:
         return None, None
     # найти открывающую скобку после имени
