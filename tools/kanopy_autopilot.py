@@ -163,7 +163,7 @@ msk_time=_msk_now().strftime('%Y-%m-%d %H:%M МСК')
 def _title_exists(tasks, title):
     low=(title or '').strip().lower()
     for t in tasks:
-        if (t.get('title') or '').strip().lower()==low:
+        if (t.get('title') or '').strip().lower()==low and str(t.get('status','')).lower() in ('todo','сделать','to do','doing','в работе'):
             return True
     return False
 
