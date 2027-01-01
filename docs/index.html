@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автопилот BOTFACTORY</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin:0; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; background:#0f1115; color:#e6e8ee; }
+  header { padding:20px 16px 8px; }
+  h1 { font-size:20px; margin:0 0 4px; }
+  .sub { color:#8b93a7; font-size:13px; }
+  .wrap { padding:12px 16px 40px; max-width:900px; margin:0 auto; }
+  .cards { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
+  .card { background:#171a21; border:1px solid #242938; border-radius:12px; padding:12px; text-align:center; }
+  .num { font-size:26px; font-weight:700; }
+  .lbl { font-size:12px; color:#8b93a7; margin-top:2px; }
+  h2 { font-size:15px; margin:22px 0 8px; color:#b9c0d4; }
+  .item { background:#171a21; border:1px solid #242938; border-radius:10px; padding:10px 12px; margin-bottom:8px; font-size:14px; }
+  .role { display:inline-block; font-size:11px; padding:2px 7px; border-radius:99px; background:#24304a; color:#9fc0ff; margin-right:6px; }
+  .ok { color:#4ade80; } .wait { color:#fbbf24; } .fail { color:#f87171; }
+  .t { color:#8b93a7; font-size:12px; }
+  .journal { font-family: ui-monospace, Menlo, monospace; font-size:12.5px; white-space:pre-wrap; line-height:1.55; }
+  a { color:#7aa2ff; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Автопилот BOTFACTORY</h1>
+  <div class="sub">Что компания делает сама. Обновляется каждые 30 секунд.</div>
+</header>
+<div class="wrap">
+  <div id="status" class="sub">загрузка…</div>
+  <div class="cards" id="cards"></div>
+
+  <h2>Взято в работу</h2>
+  <div id="taken"></div>
+
+  <h2>Сделано и проверено</h2>
+  <div id="done"></div>
+
+  <h2>Ждёт правки</h2>
+  <div id="waiting"></div>
+
+  <h2>Журнал действий</h2>
+  <div class="journal" id="journal"></div>
+</div>
+<script>
+const RAW = "https://raw.githubusercontent.com/vana30421-cpu/BOTFACTORY-OC/main/plans/";
+const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function item(t, cls) { return `<div class="item">${t}</div>`; }
+function renderList(el, arr, fn, empty) {
+  el.innerHTML = (arr && arr.length) ? arr.map(fn).join("") : item(`<span class="t">${empty}</span>`);
+}
+async function load() {
+  try {
+    const [rep, jrn] = await Promise.all([
+      fetch(RAW + "actions-autopilot-report.json?t=" + Date.now()).then(r => r.json()),
+      fetch(RAW + "autopilot-journal.md?t=" + Date.now()).then(r => r.text()).catch(() => "")
+    ]);
+    document.getElementById("status").textContent = "Последний проход: " + (rep.date || "—") + " (UTC)";
+    const done = rep.done || [], taken = rep.taken || [], wait = rep.not_closed || [];
+    document.getElementById("cards").innerHTML = [
+      [taken.length, "взято"], [done.length, "сделано"], [wait.length, "ждёт правки"], [(rep.created || []).length, "новых задач"]
+    ].map(([n, l]) => `<div class="card"><div class="num">${n}</div><div class="lbl">${l}</div></div>`).join("");
+    renderList(document.getElementById("taken"), taken, x => item(`<span class="t">#${x.id}</span> ${esc(x.title)} ${x.role ? `<span class="role">${esc(x.role)}</span>` : ""}`, ""));
+    renderList(document.getElementById("done"), done, x => item(`<span class="ok">✓</span> <span class="t">#${x.id}</span> ${esc(x.title || "")} ${x.verify ? `<span class="t">(${esc(x.verify)})</span>` : ""}`), "Пока пусто: автопилот не закрывает задачи без настоящей правки и проверки.");
+    renderList(document.getElementById("waiting"), wait, x => item(`<span class="wait">…</span> <span class="t">#${x.id}</span> ${esc(x.title || "")} <span class="t">${esc(x.verify || x.reason || "")}</span>`), "Нет.");
+    const lines = (jrn || "").trim().split("\n").filter(l => l.startsWith("- ")).slice(-40).reverse();
+    document.getElementById("journal").innerHTML = lines.length ? lines.map(l => esc(l.slice(2))).join("<br>") : "Журнал пока пуст.";
+  } catch (e) {
+    document.getElementById("status").textContent = "Не получилось загрузить данные. Попробую снова.";
+  }
+}
+load(); setInterval(load, 30000);
+</script>
+</body>
+</html>
