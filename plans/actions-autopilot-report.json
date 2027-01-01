@@ -1,23 +1,33 @@
 {
- "date": "2027-01-01T13:46",
- "taken": [],
- "done": [],
- "not_closed": [],
- "errors": [],
- "created": [
+ "date": "2027-01-01T13:50",
+ "taken": [
   {
-   "card": "дубликат, не создано",
-   "role": "product"
-  },
-  {
-   "card": "дубликат, не создано",
-   "role": "engineering"
+   "id": 1194,
+   "title": "Добавить кнопку «📋 Отчёт автопилота» в раздел «💰 Заработок» тест-бота",
+   "role": "finance"
   }
  ],
- "roles": [],
+ "done": [],
+ "not_closed": [
+  {
+   "id": 1194,
+   "gw": "apisfreellm",
+   "role": "finance",
+   "verify": "wrangler_deploy_fail: rsion of Node.js.\n\nConsider using a Node.js version manager such as https://volta.sh/ or https://github.com/nvm-sh/nvm.\n",
+   "type": "code"
+  }
+ ],
+ "errors": [],
+ "created": [],
+ "roles": [
+  {
+   "id": 1194,
+   "role": "finance"
+  }
+ ],
  "files": [],
  "code_changes": [],
  "journal": "plans/autopilot-journal.md",
- "live_check": false,
- "sha": "4ebee2a8d22d3bc8a313150e0317b0b15582a907"
+ "live_check": true,
+ "sha": "8c7b01cc0ac2bf46d5c80b33e5cb60ed0692acfc"
 }
