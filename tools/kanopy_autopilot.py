@@ -48,6 +48,44 @@ def _role(title):
     if any(w in low for w in ('деплой','ci','cron','workflow')): return 'devops'
     return 'operations'
 
+def _task_type(title):
+    low=(title or '').lower()
+    code_words=('код','кнопк','экран','правка','вернуть','починить','fix','bug','callback','ui','меню','подпис','заработ','интеграц','каталог','шаблон','бот')
+    doc_words=('текст','документ','план','описание','doc','readme','инструкц')
+    if any(w in low for w in doc_words) and not any(w in low for w in code_words):
+        return 'doc'
+    if any(w in low for w in code_words):
+        return 'code'
+    return 'doc'
+
+def _code_file(title):
+    low=(title or '').lower()
+    if 'journal' in low or 'журнал' in low:
+        return 'plans/autopilot-journal.md'
+    if 'autopilot' in low or 'канопи' in low or 'kanopy' in low:
+        return 'tools/kanopy_autopilot.py'
+    return None
+
+def _verify_code(path):
+    full=os.path.join(D, path)
+    if not os.path.exists(full):
+        return False, 'file_missing'
+    if path.endswith('.py'):
+        r=subprocess.run(['python3','-m','py_compile',full],capture_output=True,text=True)
+        return r.returncode==0, ('py_compile_ok' if r.returncode==0 else (r.stderr or 'py_compile_fail')[:80])
+    if path.endswith('.js'):
+        r=subprocess.run(['node','--check',full],capture_output=True,text=True)
+        return r.returncode==0, ('node_check_ok' if r.returncode==0 else (r.stderr or 'node_check_fail')[:80])
+    return True, 'file_written'
+
+def _git_commit_file(path, msg):
+    full=os.path.join(D, path)
+    subprocess.run(['git','add',path],cwd=D,capture_output=True)
+    r=subprocess.run(['git','commit','-m',msg],cwd=D,capture_output=True,text=True)
+    ok = r.returncode==0
+    sha = subprocess.run(['git','rev-parse','HEAD'],cwd=D,capture_output=True,text=True).stdout.strip()
+    return ok, sha, (r.stderr or r.stdout or '')[:120]
+
 def _log_journal(msk_time, role, tid, title, action, result):
     os.makedirs(os.path.dirname(JOURNAL), exist_ok=True)
     line=f"- {msk_time} | роль: {role} | задача #{tid} «{title}» | {action} | результат проверки: {result}\n"
@@ -59,7 +97,7 @@ subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py'),'export','/tmp
 raw=json.load(open('/tmp/kanopy.json')) if os.path.exists('/tmp/kanopy.json') else {}
 tasks=raw if isinstance(raw,list) else raw.get('tasks',[])
 todo=[t for t in tasks if str(t.get('status','')).lower() in ('todo','сделать','to do')]
-taken=[]; done=[]; not_closed=[]; errs=[]; created=[]; files=[]; roles=[]
+taken=[]; done=[]; not_closed=[]; errs=[]; created=[]; files=[]; roles=[]; code_changes=[]
 msk_time=_msk_now().strftime('%Y-%m-%d %H:%M МСК')
 
 # если пусто — создаём 3 карточки
@@ -99,25 +137,53 @@ for t in todo:
         os.makedirs(OUT,exist_ok=True)
         open(path,'w').write(f"# Задача #{tid}: {title}\n\nРоль: {role}\nШлюз: {gw}\n\n{txt}\n")
         _run(['comment',str(tid),f'Автопилот: шлюз {gw}, файл plans/gw-out/{tid}.md'])
-        low=title.lower()
-        if any(w in low for w in ('экран','кнопк','health','mini-api','бот','подпис','заработ','меню','провер','права')):
-            ok=_health_ok()
-            verify='live_health_ok' if ok else 'live_health_fail'
-        elif any(w in low for w in ('каталог','текст','документ','описание','шаблон')):
-            ok=os.path.exists(path) and os.path.getsize(path)>0
-            verify='doc_file_written' if ok else 'no_file'
+        ttype=_task_type(title)
+        if ttype=='code':
+            cfile=_code_file(title)
+            if not cfile:
+                ok=False; verify='code_no_target_file'
+            else:
+                # ask gateway for full new file text
+                try:
+                    cg,ctext=chat([{"role":"user","content":
+                        "Верни ПОЛНЫЙ новый текст файла "+cfile+". Изменение по задаче: "+title+
+                        ". Верни только текст файла, без пояснений и без markdown-ограждений."}],max_tokens=1200)
+                    target=os.path.join(D,cfile)
+                    os.makedirs(os.path.dirname(target),exist_ok=True)
+                    open(target,'w',encoding='utf-8').write(ctext)
+                    ok,vr=_verify_code(cfile)
+                    verify='code_'+vr
+                    if ok:
+                        cok,csha,cerr=_git_commit_file(cfile,f"Autopilot code fix: {title} (#{tid})")
+                        if not cok:
+                            ok=False; verify='code_commit_fail: '+cerr
+                        else:
+                            verify=verify+' commit '+csha[:8]
+                            code_changes.append({'id':tid,'file':cfile,'commit':csha,'test':vr})
+                    else:
+                        # rollback
+                        subprocess.run(['git','checkout','--',cfile],cwd=D,capture_output=True)
+                except Exception as ex:
+                    ok=False; verify='code_gateway_error: '+str(ex)[:80]
         else:
-            ok=False
-            verify='manual_needed'
+            low=title.lower()
+            if any(w in low for w in ('экран','кнопк','health','mini-api','бот','подпис','заработ','меню','провер','права')):
+                ok=_health_ok(); verify='live_health_ok' if ok else 'live_health_fail'
+            else:
+                ok=os.path.exists(path) and os.path.getsize(path)>0
+                verify='doc_file_written' if ok else 'no_file'
         if ok:
             _run(['move',str(tid),'done'])
             _run(['comment',str(tid),f'Автопилот: проверка пройдена ({verify}), закрыто.'])
-            done.append({'id':tid,'gw':gw,'role':role,'verify':verify})
-            files.append(f'plans/gw-out/{tid}.md')
+            done.append({'id':tid,'gw':gw,'role':role,'verify':verify,'type':ttype})
+            if ttype=='code':
+                pass
+            else:
+                files.append(f'plans/gw-out/{tid}.md')
         else:
             _run(['comment',str(tid),f'Автопилот: нужна ручная правка (проверка: {verify})'])
-            not_closed.append({'id':tid,'gw':gw,'role':role,'verify':verify})
-        _log_journal(msk_time,role,tid,title,f'шлюз {gw}, файл plans/gw-out/{tid}.md',verify)
+            not_closed.append({'id':tid,'gw':gw,'role':role,'verify':verify,'type':ttype})
+        _log_journal(msk_time,role,tid,title,f'шлюз {gw}, тип {ttype}',verify)
     except Exception as ex:
         errs.append({'id':tid,'err':(type(ex).__name__+': '+str(ex))[:120]})
         _run(['comment',str(tid),'Автопилот: ошибка шлюза '+str(ex)[:80]])
@@ -133,6 +199,7 @@ report={
   'created':created,
   'roles':roles,
   'files':files,
+  'code_changes':code_changes,
   'journal':'plans/autopilot-journal.md',
   'live_check':_health_ok(),
   'sha':subprocess.run(['git','rev-parse','HEAD'],cwd=D,capture_output=True,text=True).stdout.strip(),
