@@ -10,3 +10,4 @@
 - Коммиты по ходу.
 
 ## Уроки
+2027-01-01T19:04:50Z | 15min cycle: read memory, reflect, promote
