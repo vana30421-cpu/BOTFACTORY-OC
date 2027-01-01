@@ -1,0 +1,16 @@
+{
+ "entries": [
+  {
+   "at": "2026-12-31T18:01:20.942614Z",
+   "job": "auto-unsubscribe-exchange",
+   "result": "nothing_to_do",
+   "detail": "нет файла подписок botfactory_subs.json; у @Exchange_BotFactoryBot нет раздела подписок (меню обменника: Обмен, Комиссия, Активные обмены, Партнёры, История). В @TestCreatorBotf_bot «Отписок предстоит · 0». Отписывать нечего."
+  },
+  {
+   "at": "2026-12-31T18:30:33.135955Z",
+   "job": "auto-unsubscribe-exchange",
+   "result": "nothing_due",
+   "detail": "подписок старше 70 часов нет; учёт подписок теперь пишется earn_runner в telegram/botfactory_subs.json"
+  }
+ ]
+}
