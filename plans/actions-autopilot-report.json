@@ -1,38 +1,38 @@
 {
- "date": "2027-01-01T12:21",
+ "date": "2027-01-01T12:23",
  "taken": [
   {
-   "id": 978,
-   "title": "Казино #28: админ-меню: проверить права доступа для обычного пользователя",
+   "id": 981,
+   "title": "Кабинет: экран «Рефералы»: проверить пустое состояние экрана",
    "role": "design"
   },
   {
-   "id": 979,
-   "title": "Заработок: интеграция NeoAds: ускорить загрузку экрана на кэше",
-   "role": "finance"
+   "id": 983,
+   "title": "Продвижение: экран «Заказы»: проверить пустое состояние экрана",
+   "role": "design"
   },
   {
-   "id": 980,
-   "title": "Главное меню: кнопка: проверить экран на админе и на владельце бота",
+   "id": 984,
+   "title": "Кабинет: экран «Платежи»: проверить ошибку при пустом ответе",
    "role": "design"
   }
  ],
  "done": [],
  "not_closed": [
   {
-   "id": 978,
+   "id": 981,
    "gw": "apisfreellm",
    "role": "design",
    "verify": "live_health_fail"
   },
   {
-   "id": 979,
+   "id": 983,
    "gw": "apisfreellm",
-   "role": "finance",
+   "role": "design",
    "verify": "live_health_fail"
   },
   {
-   "id": 980,
+   "id": 984,
    "gw": "apisfreellm",
    "role": "design",
    "verify": "live_health_fail"
@@ -42,20 +42,20 @@
  "created": [],
  "roles": [
   {
-   "id": 978,
+   "id": 981,
    "role": "design"
   },
   {
-   "id": 979,
-   "role": "finance"
+   "id": 983,
+   "role": "design"
   },
   {
-   "id": 980,
+   "id": 984,
    "role": "design"
   }
  ],
  "files": [],
  "journal": "plans/autopilot-journal.md",
  "live_check": false,
- "sha": "fd4dea815590b7fa66e51ef75e8b58fe406892c5"
+ "sha": "52d4f89d0110a8e95f6e3e0996a7547cc22a36a2"
 }
