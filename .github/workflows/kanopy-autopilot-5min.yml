@@ -79,14 +79,7 @@ jobs:
         run: |
           if [ -f /tmp/autopilot_sha.txt ]; then
             SHA=$(cat /tmp/autopilot_sha.txt)
-            python3 -c "
-import json, pathlib
-p=pathlib.Path('plans/actions-autopilot-report.json')
-if p.exists():
-    d=json.loads(p.read_text(encoding='utf-8'))
-    d['sha']='$SHA'
-    p.write_text(json.dumps(d,ensure_ascii=False,indent=1),encoding='utf-8')
-"
+            SHA="$SHA" python3 -c 'import json,pathlib,os; p=pathlib.Path("plans/actions-autopilot-report.json"); d=json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}; d["sha"]=os.environ["SHA"]; p.write_text(json.dumps(d,ensure_ascii=False,indent=1),encoding="utf-8")' 
             git config user.email "bot@botfactory"
             git config user.name "BotFACTORY kanopy autopilot"
             git add plans/actions-autopilot-report.json
