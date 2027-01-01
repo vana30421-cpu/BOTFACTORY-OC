@@ -1,39 +1,61 @@
 {
- "date": "2027-01-01T12:20",
+ "date": "2027-01-01T12:21",
  "taken": [
   {
-   "id": 975,
-   "title": "Боты: экран «Управление ботом»: убрать лишние строки и дубли"
+   "id": 978,
+   "title": "Казино #28: админ-меню: проверить права доступа для обычного пользователя",
+   "role": "design"
   },
   {
-   "id": 976,
-   "title": "Главное меню: подпись: проверить пустое состояние экрана"
+   "id": 979,
+   "title": "Заработок: интеграция NeoAds: ускорить загрузку экрана на кэше",
+   "role": "finance"
   },
   {
-   "id": 977,
-   "title": "Заработок: интеграция PiarFlow: сверить callback_data и убрать неиспользуемые"
+   "id": 980,
+   "title": "Главное меню: кнопка: проверить экран на админе и на владельце бота",
+   "role": "design"
   }
  ],
  "done": [],
  "not_closed": [
   {
-   "id": 975,
+   "id": 978,
    "gw": "apisfreellm",
-   "reason": "no_real_result"
+   "role": "design",
+   "verify": "live_health_fail"
   },
   {
-   "id": 976,
+   "id": 979,
    "gw": "apisfreellm",
-   "reason": "no_real_result"
+   "role": "finance",
+   "verify": "live_health_fail"
   },
   {
-   "id": 977,
+   "id": 980,
    "gw": "apisfreellm",
-   "reason": "no_real_result"
+   "role": "design",
+   "verify": "live_health_fail"
   }
  ],
  "errors": [],
  "created": [],
+ "roles": [
+  {
+   "id": 978,
+   "role": "design"
+  },
+  {
+   "id": 979,
+   "role": "finance"
+  },
+  {
+   "id": 980,
+   "role": "design"
+  }
+ ],
+ "files": [],
+ "journal": "plans/autopilot-journal.md",
  "live_check": false,
- "sha": "8c945f75e73351505ae162a75a33b23f939e83b5"
+ "sha": "a3f646f5d676d6b25c16b13024cad814c58e253f"
 }
