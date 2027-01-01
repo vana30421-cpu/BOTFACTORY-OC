@@ -16,6 +16,7 @@ def _load_env():
 
 _load_env()
 D=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BOTFACTORY_DIR=os.environ.get('BOTFACTORY_DIR', os.path.join(D,'..','botfactory'))
 OUT=os.path.join(D,'plans','gw-out'); os.makedirs(OUT,exist_ok=True)
 REPORT=os.path.join(D,'plans','actions-autopilot-report.json')
 JOURNAL=os.path.join(D,'plans','autopilot-journal.md')
@@ -71,6 +72,8 @@ def _load_code_map():
 
 def _code_file(title):
     low=(title or '').lower()
+    if 'отчёт автопилота' in low or 'отчет автопилота' in low or 'autopilot report' in low or 'earn_autopilot' in low:
+        return 'REMOTE_PATCH:earn_autopilot_report'
     cm=_load_code_map()
     keywords=cm.get('keywords',{}) if isinstance(cm,dict) else {}
     for kw,f in keywords.items():
@@ -220,6 +223,55 @@ for t in todo:
             cfile=_code_file(title)
             if not cfile:
                 ok=False; verify='code_no_target_file'
+            elif cfile.startswith('REMOTE_PATCH:'):
+                patch_name=cfile.split(':',1)[1]
+                try:
+                    # 1. patch botfactory via GitHub API
+                    pr=subprocess.run(['python3',os.path.join(D,'tools','patch_botfactory_earn_report.py')],cwd=D,capture_output=True,text=True,env=dict(os.environ))
+                    if pr.returncode!=0:
+                        ok=False; verify='remote_patch_fail: '+(pr.stderr or pr.stdout)[:80]
+                    else:
+                        # 2. pull botfactory locally
+                        bf=BOTFACTORY_DIR
+                        subprocess.run(['git','-C',bf,'pull','--ff-only','origin','main'],capture_output=True)
+                        # 3. verify syntax
+                        js=os.path.join(bf,'creatorbot_topup_fixed.js')
+                        r=subprocess.run(['node','--check',js],capture_output=True,text=True)
+                        if r.returncode!=0:
+                            ok=False; verify='remote_node_check_fail: '+(r.stderr or '')[:80]
+                        else:
+                            # 4. update VERSION in wrangler.staging.toml
+                            wr=os.path.join(bf,'wrangler.staging.toml')
+                            try:
+                                import re as _re
+                                v=_msk_now().strftime('%Y-%m-%d-%H%M')
+                                txt=open(wr,encoding='utf-8').read()
+                                txt=_re.sub(r'VERSION = "[^"]*"', f'VERSION = "{v}"', txt, count=1)
+                                open(wr,'w',encoding='utf-8').write(txt)
+                            except Exception as _e:
+                                pass
+                            # 5. deploy via wrangler
+                            dep=subprocess.run(['wrangler','deploy','--config','wrangler.staging.toml'],cwd=bf,capture_output=True,text=True,timeout=300,env=dict(os.environ))
+                            if dep.returncode!=0:
+                                ok=False; verify='wrangler_deploy_fail: '+(dep.stderr or dep.stdout)[-120:]
+                            else:
+                                # 6. health check
+                                time.sleep(5)
+                                ok=_health_ok()
+                                verify='remote_patched_deployed' if ok else 'remote_deployed_health_fail'
+                                # get version from health
+                                try:
+                                    import urllib.request as _u
+                                    req=_u.Request(TEST_URL+'/health',headers={'User-Agent':'botfactory-autopilot'})
+                                    body=_u.urlopen(req,timeout=15).read().decode()
+                                    import json as _j
+                                    vj=_j.loads(body).get('version','')
+                                    verify=verify+' version='+vj
+                                except Exception:
+                                    pass
+                                code_changes.append({'id':tid,'file':'creatorbot_topup_fixed.js (botfactory)','commit':pr.stdout.strip(),'test':'remote_patched'})
+                except Exception as ex:
+                    ok=False; verify='remote_patch_error: '+str(ex)[:80]
             else:
                 try:
                     cg,ctext=chat([{"role":"user","content":
