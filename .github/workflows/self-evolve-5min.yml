@@ -3,6 +3,8 @@ name: Self-evolve cycle (5 min)
 # Алгоритм: Oxforce/self-improving-agent-kit (REMEMBER -> REFLECT -> PROMOTE -> VERIFY),
 # DYNO-SOFT/self-improving-loop (уроки -> правила), Letta skill learning, mem0 (ADD-only память).
 # Скрипт: tools/self_evolve.py
+# Также запускает kanopy-autopilot (tools/kanopy_autopilot.py) по расписанию,
+# т.к. новый файл kanopy-autopilot-5min.yml не получает schedule-триггеры от GitHub.
 
 on:
   schedule:
@@ -19,8 +21,14 @@ concurrency:
 jobs:
   evolve:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
       - name: Read memory before cycle (REMEMBER)
         run: python3 tools/ai_memory.py brief | tee -a "$GITHUB_STEP_SUMMARY"
@@ -28,11 +36,38 @@ jobs:
       - name: Self-evolve (REFLECT -> PROMOTE -> VERIFY)
         run: python3 tools/self_evolve.py
 
-      - name: Commit result
+      - name: Commit self-evolve result
         run: |
           git config user.email "bot@botfactory"
           git config user.name "BotFACTORY self-evolve"
           git add ai/rules/auto-lessons.md ai/memory/store.json state/self-evolve || true
-          git diff --cached --quiet || git commit -m "Self-evolve 5min: $(date -u +%Y-%m-%dT%H:%MZ)"
+          if ! git diff --cached --quiet; then
+            git commit -m "Self-evolve 5min: $(date -u +%Y-%m-%dT%H:%MZ)"
+          fi
           git pull --rebase || true
           git push || true
+
+      - name: Login to kanopy
+        env:
+          KANOPY_URL: ${{ secrets.KANOPY_URL }}
+          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
+          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
+        run: python3 tools/kanopy_cli.py login "$KANOPY_URL" "$KANOPY_ADMIN_USER" "$KANOPY_ADMIN_PASSWORD"
+
+      - name: Run kanopy autopilot
+        continue-on-error: true
+        run: python3 tools/kanopy_autopilot.py
+
+      - name: Commit autopilot reports
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY kanopy autopilot"
+          git add plans/actions-autopilot-report.json plans/actions-heartbeat.json plans/gw-out || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Kanopy autopilot $(date -u +%Y-%m-%dT%H:%MZ)"
+          fi
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "push failed"; exit 1
