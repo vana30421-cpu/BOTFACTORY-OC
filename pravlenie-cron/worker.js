@@ -43,20 +43,8 @@ export default {
     if (doing.length) report += "\n" + doing.map(t => `  - #${t.id} ${String(t.title||"").slice(0,60)}`).join("\n");
     if (todo.length) report += "\n" + todo.slice(0,5).map(t => `  - todo #${t.id} ${String(t.title||"").slice(0,60)}`).join("\n");
 
-    // 4. Send report to Telegram (if configured)
-    if (REPORT_BOT_TOKEN && REPORT_CHAT_ID) {
-      try {
-        await fetch(`https://api.telegram.org/bot${REPORT_BOT_TOKEN}/sendMessage`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ chat_id: REPORT_CHAT_ID, text: report })
-        });
-      } catch (e) {
-        console.error("Telegram report failed:", e);
-      }
-    } else {
-      console.log(report);
-    }
+    // 4. Report: log only (no Telegram). Workflow writes to plans/reports-5min.log
+    console.log(report);
 
     // 5. Launch workflow in botfactory if there is a todo task and no active run
     if (todo.length > 0 && GITHUB_TOKEN) {
