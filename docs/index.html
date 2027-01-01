@@ -27,7 +27,7 @@
 <body>
 <header>
   <h1>Автопилот BOTFACTORY</h1>
-  <div class="sub">Что компания делает сама. Обновляется каждые 30 секунд.</div>
+  <div class="sub">Что компания делает сама. Обновляется каждую минуту.</div>
 </header>
 <div class="wrap">
   <div id="status" class="sub">загрузка…</div>
@@ -44,9 +44,23 @@
 
   <h2>Журнал действий</h2>
   <div class="journal" id="journal"></div>
+
+  <h2>Что это</h2>
+  <div class="item">Автопилот сам берёт задачи из kanopy, распределяет по ролям, делает их и проверяет. Он не закрывает задачу, пока файл реально не изменён и проверка не прошла. Всё новое появляется на этой странице в течение минуты.</div>
 </div>
 <script>
-const RAW = "https://raw.githubusercontent.com/vana30421-cpu/BOTFACTORY-OC/main/plans/";
+const SRCS = [
+  "https://cdn.jsdelivr.net/gh/vana30421-cpu/BOTFACTORY-OC@main/plans/",
+  "https://raw.githubusercontent.com/vana30421-cpu/BOTFACTORY-OC/main/plans/"
+];
+async function getText(name) {
+  let err;
+  for (const base of SRCS) {
+    try { const r = await fetch(base + name + "?t=" + Date.now(), {cache:"no-store"}); if (r.ok) return await r.text(); err = "HTTP " + r.status; }
+    catch (e) { err = String(e); }
+  }
+  throw new Error(err);
+}
 const esc = s => String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 function item(t, cls) { return `<div class="item">${t}</div>`; }
 function renderList(el, arr, fn, empty) {
@@ -54,11 +68,15 @@ function renderList(el, arr, fn, empty) {
 }
 async function load() {
   try {
-    const [rep, jrn] = await Promise.all([
-      fetch(RAW + "actions-autopilot-report.json?t=" + Date.now()).then(r => r.json()),
-      fetch(RAW + "autopilot-journal.md?t=" + Date.now()).then(r => r.text()).catch(() => "")
+    const [repS, jrn] = await Promise.all([
+      getText("actions-autopilot-report.json"),
+      getText("autopilot-journal.md").catch(() => "")
     ]);
-    document.getElementById("status").textContent = "Последний проход: " + (rep.date || "—") + " (UTC)";
+    const rep = JSON.parse(repS);
+    const utc = rep.date || "";
+    let msk = "";
+    if (utc) { const d = new Date(utc + ":00Z"); if (!isNaN(d)) msk = d.toLocaleString("ru-RU", {timeZone:"Europe/Moscow", day:"2-digit", month:"2-digit", hour:"2-digit", minute:"2-digit"}); }
+    document.getElementById("status").textContent = "Последний проход автопилота: " + (msk ? msk + " МСК" : "—") + " · страница обновляется сама каждые 60 секунд";
     const done = rep.done || [], taken = rep.taken || [], wait = rep.not_closed || [];
     document.getElementById("cards").innerHTML = [
       [taken.length, "взято"], [done.length, "сделано"], [wait.length, "ждёт правки"], [(rep.created || []).length, "новых задач"]
@@ -72,7 +90,7 @@ async function load() {
     document.getElementById("status").textContent = "Не получилось загрузить данные. Попробую снова.";
   }
 }
-load(); setInterval(load, 30000);
+load(); setInterval(load, 60000);
 </script>
 </body>
 </html>
