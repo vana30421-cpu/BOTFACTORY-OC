@@ -5,3 +5,4 @@
 | 2024-05-20 | Initiated project | Completed | Initial setup and configuration. |
 | 2024-05-21 | Data collection | In Progress | Gathering initial datasets. |
 | 2024-05-22 | Model training | Pending | Awaiting data completion. |- 2027-01-01 16:25 МСК | роль: operations | задача #1193 «Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи» | шлюз apisfreellm, тип code | результат проверки: code_file_written commit 1124e847
+- 2027-01-01 16:41 МСК | роль: finance | задача #1194 «Добавить кнопку «📋 Отчёт автопилота» в раздел «💰 Заработок» тест-бота» | пропущено (code-map) | результат проверки: code_not_in_codemap

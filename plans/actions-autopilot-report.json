@@ -1,23 +1,22 @@
 {
- "date": "2027-01-01T13:36",
+ "date": "2027-01-01T13:41",
  "taken": [],
  "done": [],
- "not_closed": [],
- "errors": [],
- "created": [
+ "not_closed": [
   {
-   "card": "дубликат, не создано",
-   "role": "product"
-  },
-  {
-   "card": "дубликат, не создано",
-   "role": "engineering"
+   "id": 1194,
+   "gw": "-",
+   "role": "finance",
+   "verify": "code_not_in_codemap",
+   "type": "code"
   }
  ],
+ "errors": [],
+ "created": [],
  "roles": [],
  "files": [],
  "code_changes": [],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "b54df44c234043d2d62e250ec447c151500a2739"
+ "sha": "0e4adceda1400c302930d5038495db21b3fe37ef"
 }
