@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249749.md`
 - Строк в роли: 9
-- Проверено файлов: 19
-- Проверено строк: 230
+- Проверено файлов: 21
+- Проверено строк: 451
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249757.md`
-- `ai/audits/2026-12-18-day-testbot-boostly.md`
-- `ai/work/2026-12-22/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-23/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-25/data/data-scientist-agent.md`
-- `ai/work/2026-12-26/hr/culture-agent.md`
-- `ai/work/2026-12-27/sales/deal-desk-agent.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-30/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-31/documentation/api-documentation-agent.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/strategy/go-to-market.md`
-- `plans/gw-out/77.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-107-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-006-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-014-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-031-S1.md`
+- `ai/agents/ai-engineering/ai-evaluation-agent.md`
+- `ai/audits/2026-12-18-day-smart-pick.md`
+- `ai/orchestration/ai-operating-modes.md`
+- `ai/work/2026-12-22/sales/prospecting-agent.md`
+- `ai/work/2026-12-24/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-25/qa/health-verifier-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-28/executive/README.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-30/research/market-research-agent.md`
+- `handbook/README.md`
+- `handbook/departments/post-launch/analytics.md`
+- `plans/auto-company/cycle-8-task-540.md`
+- `plans/gw-out/695.md`
+- `starter-kits/developer-tools/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-044-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-088-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-104-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-131-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-073-S1.md`
 
 ## Замечания
 - нет

@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/design/interaction-designer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 19
-- Проверено строк: 197
+- Проверено файлов: 21
+- Проверено строк: 781
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder-w249768.md`
-- `ai/memory/decisions/2026-12-21.md`
-- `ai/work/2026-12-22/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-24/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-25/finance/README.md`
-- `ai/work/2026-12-26/research/market-research-agent.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-29/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-30/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-31/legal/privacy-terms-agent.md`
-- `handbook/departments/investor-relations/checklists/investor-update-checklist.md`
-- `handbook/templates/department-template/tools.md`
-- `plans/gw-out/880.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-056-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-043-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-017-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-082-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-101-S1.md`
+- `ai/agents/customer-success/customer-health-agent.md`
+- `ai/board/skills/deep-research/AUTONOMY_VERIFICATION.md`
+- `ai/rules/executive-directive-5x10x.md`
+- `ai/work/2026-12-23/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-24/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester.md`
+- `ai/work/2026-12-27/executive/cfo-agent.md`
+- `ai/work/2026-12-28/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249722.md`
+- `handbook/departments/data/templates/README.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `plans/gw-out/103.md`
+- `plans/gw-out/810.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-019-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-023-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-048-S1.md`
+- `tasks/active/AUTO-data.md`
 
 ## Замечания
 - нет

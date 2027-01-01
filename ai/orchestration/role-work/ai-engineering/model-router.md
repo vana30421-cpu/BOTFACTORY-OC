@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 301
+- Проверено файлов: 21
+- Проверено строк: 351
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/self-improve-15min.yml`
-- `ai/agents/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-22/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst.md`
-- `ai/work/2026-12-26/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-30/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-31/design/accessibility-agent.md`
-- `handbook/departments/engineering/checklists/README.md`
-- `handbook/departments/security/automation.md`
-- `plans/gw-out/726.md`
-- `starter-kits/iot/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-079-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-118-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-133-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-009-S1.md`
+- `.github/workflows/self-evolve-5min.yml`
+- `ai/agents/research/PROMPT.md`
+- `ai/memory/metrics/2026-12-22.md`
+- `ai/work/2026-12-22/product/earnings-report-worker.md`
+- `ai/work/2026-12-24/devops/release-engineer-agent.md`
+- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder-w249773.md`
+- `ai/work/2026-12-28/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-29/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-30/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-31/qa/web-parity-auditor-agent.md`
+- `handbook/departments/marketing/standards.md`
+- `plans/auto-company/cycle-28-task-1129.md`
+- `plans/gw-out/654.md`
+- `scripts/miniapp_smoke.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-016-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-059-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-060-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-076-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-103-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-045-S1.md`
 
 ## Замечания
 - нет

@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/legal/README.md`
 - Строк в роли: 16
-- Проверено файлов: 19
-- Проверено строк: 605
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 497
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/database-engineer.md`
-- `ai/orchestration/workers-roster.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-27/design/design-system-agent.md`
-- `ai/work/2026-12-28/finance/README.md`
-- `ai/work/2026-12-29/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-30/strategy/fundraising-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/gw-out/545.md`
-- `runtime/companyos/observability/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-018-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-024-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-010-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-028-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-047-S1.md`
+- `ai/agents/engineering/cloud-engineer.md`
+- `ai/board/skills/skill-creator/LICENSE.txt`
+- `ai/work/2026-12-22/design/design-system-agent.md`
+- `ai/work/2026-12-23/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-26/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-27/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-30/design/README.md`
+- `ai/work/2026-12-31/devops/site-reliability-agent.md`
+- `handbook/departments/engineering/technical-debt-policy.md`
+- `handbook/departments/strategy/examples/business-model-example.md`
+- `plans/gw-out/1180.md`
+- `plans/gw-out/950.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-025-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-082-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-033-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-100-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-127-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-004-S2.md`
+- `tools/web-login-check.cjs`
 
 ## Замечания
-- нет
+- ai/board/skills/skill-creator/LICENSE.txt: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: legal/README

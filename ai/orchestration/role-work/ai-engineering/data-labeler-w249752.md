@@ -2,35 +2,36 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249752.md`
 - Строк в роли: 7
-- Проверено файлов: 20
-- Проверено строк: 269
-- Найдено замечаний: 1
+- Проверено файлов: 21
+- Проверено строк: 823
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/creator2-hourly-summary.yml`
-- `ai/agents/product/mvp-planning-agent.md`
-- `ai/rules/wake-turn-limity.md`
-- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-26/engineering/cloud-engineer.md`
-- `ai/work/2026-12-27/operations/vendor-management-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-30/customer-success/faq-builder.md`
-- `ai/work/2026-12-31/customer-success/support-agent.md`
-- `handbook/departments/documentation/dashboards.md`
-- `handbook/departments/sales/decision-frameworks.md`
-- `plans/gw-out/690.md`
-- `starter-kits/embedded/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-013-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-097-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-112-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-136-S1.md`
-- `tools/scan-placeholders.cjs`
+- `.github/workflows/creator2-check.yml`
+- `ai/agents/product/earnings-report-worker.md`
+- `ai/memory/growth/2026-12-21.md`
+- `ai/work/2026-12-22/operations/vendor-management-agent.md`
+- `ai/work/2026-12-24/data/data-scientist-agent.md`
+- `ai/work/2026-12-25/legal/contract-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-28/data/data-governance-agent.md`
+- `ai/work/2026-12-29/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-30/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-31/product/customer-journey-agent.md`
+- `handbook/departments/legal/standards.md`
+- `plans/auto-company/cycle-10-task-1106.md`
+- `plans/gw-out/615.md`
+- `runtime/tests/test_providers.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-063-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-037-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-038-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-054-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-081-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-023-S2.md`
 
 ## Замечания
-- plans/gw-out/690.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/data-labeler-w249752

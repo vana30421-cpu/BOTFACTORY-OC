@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/design/inline-to-text-ui-agent.md`
 - Строк в роли: 64
-- Проверено файлов: 19
-- Проверено строк: 265
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 902
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/customer-onboarding-agent.md`
-- `ai/memory/decision-memory.md`
-- `ai/work/2026-12-22/investor-relations/README.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst.md`
-- `ai/work/2026-12-25/executive/stub-hunter.md`
-- `ai/work/2026-12-26/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-28/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-29/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-30/finance/financial-planning-agent.md`
-- `ai/work/2026-12-31/legal/ip-patent-agent.md`
-- `handbook/departments/investor-relations/automation.md`
-- `handbook/templates/department-template/templates/README.md`
-- `plans/gw-out/88.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-055-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-042-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-056-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-081-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-100-S1.md`
+- `ai/agents/customer-success/churn-analyst.md`
+- `ai/board/skills/deep-research/ARCHITECTURE_REVIEW.md`
+- `ai/rules/even-projects.md`
+- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/work/2026-12-24/post-launch/database-maintenance-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-28/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder.md`
+- `handbook/departments/data/standards.md`
+- `handbook/departments/product/examples/README.md`
+- `plans/gw-out/1029.md`
+- `plans/gw-out/809.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-116-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-018-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-022-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-047-S1.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
-- нет
+- ai/board/skills/deep-research/ARCHITECTURE_REVIEW.md: строка 314: пометка-заглушка TBD
 
 ## Задача роли
 - Владелец: design/inline-to-text-ui-agent

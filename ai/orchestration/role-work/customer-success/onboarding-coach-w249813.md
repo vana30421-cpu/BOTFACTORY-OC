@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249813.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 225
+- Проверено файлов: 21
+- Проверено строк: 331
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249805.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/executive/cfo-agent.md`
-- `ai/work/2026-12-23/security/README.md`
-- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-26/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-28/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage.md`
-- `ai/work/2026-12-30/engineering/cloud-engineer.md`
-- `ai/work/2026-12-31/executive/cmo-agent.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/governance/universal-output-format.md`
-- `plans/gw-out/820.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-021-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-001-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-018-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-040-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-062-S1.md`
+- `ai/agents/ai-engineering/model-router-w249769.md`
+- `ai/board/agents/operations-pg.md`
+- `ai/rules/ai-company-law.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-24/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-28/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249813.md`
+- `handbook/departments/ai-engineering/vision.md`
+- `handbook/departments/post-launch/playbooks/failed-backup.md`
+- `plans/from-buffy/quiet-mode.md`
+- `plans/gw-out/741.md`
+- `starter-kits/healthtech/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-119-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-136-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-012-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-104-S1.md`
 
 ## Замечания
 - нет

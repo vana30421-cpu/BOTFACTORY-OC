@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249818.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 217
+- Проверено файлов: 21
+- Проверено строк: 474
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
-- `ai/memory/alerts/2026-12-29-2349.md`
-- `ai/work/2026-12-22/executive/cmo-agent.md`
-- `ai/work/2026-12-23/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-25/engineering/frontend-engineer.md`
-- `ai/work/2026-12-26/post-launch/maintenance-manager.md`
-- `ai/work/2026-12-28/ai-engineering/model-router.md`
-- `ai/work/2026-12-29/data/d1-reads-reducer.md`
-- `ai/work/2026-12-30/engineering/qa-engineer.md`
-- `ai/work/2026-12-31/executive/release-gate.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/playbooks/brainstorming-ideas.md`
-- `plans/gw-out/831.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-009-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-022-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-026-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-049-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-070-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/board/skills/agent-browser/references/authentication.md`
+- `ai/rules/autonomous-25min-big-tasks.md`
+- `ai/work/2026-12-23/customer-success/feedback-digester.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-27/devops/data-restore-agent.md`
+- `ai/work/2026-12-28/hr/recruiting-agent.md`
+- `ai/work/2026-12-29/qa/health-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249743.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `plans/gw-out/760.md`
+- `starter-kits/iot/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-084-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-006-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-127-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-003-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-018-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-113-S1.md`
 
 ## Замечания
 - нет

@@ -2,34 +2,38 @@
 
 - Файл роли: `ai/agents/finance/cost-optimization-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 19
-- Проверено строк: 383
-- Найдено замечаний: 1
+- Проверено файлов: 21
+- Проверено строк: 1083
+- Найдено замечаний: 3
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/button-smoke-agent.md`
-- `ai/orchestration/ai-operating-modes.md`
-- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-24/executive/cfo-agent.md`
-- `ai/work/2026-12-25/qa/full-suite-agent.md`
-- `ai/work/2026-12-27/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-28/engineering/refactoring-agent.md`
-- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-30/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-31/strategy/business-model-pricing-agent.md`
-- `handbook/departments/operations/review-process.md`
-- `plans/gw-out/40.md`
-- `plans/gw-out/981.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-062-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-032-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-131-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-009-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-021-S2.md`
+- `ai/agents/dev/deploy-runner-agent.md`
+- `ai/board/skills/security-audit/references/api-security.md`
+- `ai/work/2026-12-22/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-23/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-25/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-26/executive/MAIN-20.md`
+- `ai/work/2026-12-27/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-31/data/data-governance-agent.md`
+- `handbook/departments/engineering/api-standards.md`
+- `handbook/departments/security/automation.md`
+- `plans/gw-out/1154.md`
+- `plans/gw-out/92.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-067-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-056-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-007-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-074-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-101-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-122-S1.md`
+- `tools/kanopy_cli.py`
 
 ## Замечания
-- plans/gw-out/981.md: строка 18: хвостовые пробелы
+- ai/board/skills/security-audit/references/api-security.md: строка 24: хвостовые пробелы
+- tools/kanopy_cli.py: есть табуляция
+- tools/kanopy_cli.py: строка 13: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: finance/cost-optimization-agent

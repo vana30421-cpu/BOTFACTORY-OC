@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/engineering/webhook-integrations-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 19
-- Проверено строк: 209
+- Проверено файлов: 21
+- Проверено строк: 738
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care.md`
-- `ai/memory/metrics/2026-12-24.md`
-- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-24/devops/speed-agent.md`
-- `ai/work/2026-12-25/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-28/devops/cron-ops-agent.md`
-- `ai/work/2026-12-29/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-30/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-31/qa/health-verifier-agent.md`
-- `handbook/departments/marketing/organization.md`
-- `plans/from-buffy/pending-testbot-version.md`
-- `plans/gw-out/945.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-036-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-091-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-006-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-105-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-130-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-005-S1.md`
+- `ai/agents/customer-success/vip-care-w249776.md`
+- `ai/board/skills/email-sequence/references/email-types.md`
+- `ai/rules/speed-x1-5-cloud.md`
+- `ai/work/2026-12-23/executive/decision-office.md`
+- `ai/work/2026-12-24/strategy/README.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-28/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/devops/tools.md`
+- `handbook/departments/sales/agents.md`
+- `plans/gw-out/1083.md`
+- `plans/gw-out/880.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-041-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-030-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-048-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-075-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-096-S1.md`
+- `tools/check-casino-games.cjs`
 
 ## Замечания
 - нет

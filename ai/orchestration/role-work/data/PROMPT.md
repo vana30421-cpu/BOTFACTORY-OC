@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/data/PROMPT.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 193
+- Проверено файлов: 21
+- Проверено строк: 745
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/README.md`
-- `ai/memory/brain/facts.md`
-- `ai/work/2026-12-22/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-24/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-25/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-26/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-29/devops/button-smoke-agent.md`
-- `ai/work/2026-12-30/executive/cro-agent.md`
-- `ai/work/2026-12-31/hr/culture-agent.md`
-- `handbook/departments/hr/quality-gates.md`
-- `handbook/templates/department-template/examples/README.md`
-- `plans/gw-out/864.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-044-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-031-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-010-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-070-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-089-S1.md`
+- `ai/agents/ai-engineering/safety-tester.md`
+- `ai/board/skills/deep-reading-analyst/SKILL.md`
+- `ai/rules/creator-ui-pravila-2027-01-01.md`
+- `ai/work/2026-12-23/design/interaction-designer-agent.md`
+- `ai/work/2026-12-24/operations/self-improvement-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-27/engineering/frontend-engineer.md`
+- `ai/work/2026-12-28/operations/project-management-agent.md`
+- `ai/work/2026-12-29/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249749.md`
+- `handbook/departments/data/decision-frameworks.md`
+- `handbook/departments/post-launch/workflows.md`
+- `plans/gw-out/1017.md`
+- `plans/gw-out/789.md`
+- `starter-kits/saas/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-019-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-007-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-016-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-036-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-133-S1.md`
 
 ## Замечания
 - нет

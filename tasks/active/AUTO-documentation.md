@@ -1,11 +1,11 @@
-# AUTO documentation — задачи на 31.12.2026 21:25 МСК
+# AUTO documentation — задачи на 02.01.2027 00:34 МСК
 
-- [ ] api-documentation-agent: Действие (31.12, 21:25) api-documentation-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation; срок: следующий цикл; проверка: документ доступен в репозитории.
+- [ ] api-documentation-agent: Действие (02.01, 00:34) api-documentation-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation; срок: следующий цикл; проверка: документ доступен в репозитории.
   - срок: следующий цикл (documentation)
-  - файл: `ai/work/2026-12-31/documentation/api-documentation-agent.md`
-- [ ] knowledge-base-agent: Действие (31.12, 21:25) knowledge-base-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation; срок: следующий цикл; проверка: документ доступен в репозитории.
+  - файл: `ai/work/2027-01-02/documentation/api-documentation-agent.md`
+- [ ] knowledge-base-agent: Действие (02.01, 00:34) knowledge-base-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation; срок: следующий цикл; проверка: документ доступен в репозитории.
   - срок: следующий цикл (documentation)
-  - файл: `ai/work/2026-12-31/documentation/knowledge-base-agent.md`
-- [ ] technical-writer-agent: Действие (31.12, 21:25) technical-writer-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation; срок: следующий цикл; проверка: документ доступен в репозитории.
+  - файл: `ai/work/2027-01-02/documentation/knowledge-base-agent.md`
+- [ ] technical-writer-agent: Действие (02.01, 00:34) technical-writer-agent: документы продукта и инструкции. Результат: раздел инструкции для пользователя. Проверка: владелец: documentation; срок: следующий цикл; проверка: документ доступен в репозитории.
   - срок: следующий цикл (documentation)
-  - файл: `ai/work/2026-12-31/documentation/technical-writer-agent.md`
+  - файл: `ai/work/2027-01-02/documentation/technical-writer-agent.md`

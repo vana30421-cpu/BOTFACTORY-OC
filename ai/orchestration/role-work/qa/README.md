@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/qa/README.md`
 - Строк в роли: 5
-- Проверено файлов: 19
-- Проверено строк: 630
+- Проверено файлов: 20
+- Проверено строк: 311
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/hr/onboarding-agent.md`
-- `ai/rules/kanopy-deploy.md`
-- `ai/work/2026-12-23/devops/webhook-delivery-auditor-agent.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
-- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-28/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder.md`
-- `handbook/departments/data/standards.md`
-- `handbook/departments/product/decision-frameworks.md`
-- `plans/gw-out/603.md`
-- `scripts/ai_mode_cycle.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-001-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-042-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-041-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-055-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-080-S1.md`
-- `tasks/active/T-005-casino28-bonuses-settings.md`
+- `ai/agents/hr/PROMPT.md`
+- `ai/memory/alerts/2026-12-30-0442.md`
+- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-23/strategy/README.md`
+- `ai/work/2026-12-25/engineering/frontend-engineer.md`
+- `ai/work/2026-12-26/post-launch/regression-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-29/design/design-system-agent.md`
+- `ai/work/2026-12-30/executive/cfo-agent.md`
+- `ai/work/2026-12-31/finance/payments-reconciliation-agent.md`
+- `handbook/departments/hr/checklists/hiring-checklist.md`
+- `handbook/standards/README.md`
+- `plans/gw-out/550.md`
+- `runtime/companyos/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-007-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-136-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-017-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-007-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-025-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-046-S1.md`
 
 ## Замечания
 - нет

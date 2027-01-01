@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T21:25+03:00",
+ "at": "2027-01-02T00:34+03:00",
  "department": "dev",
  "ok": true,
  "roles": 4,
  "roles_ok": 4,
- "found": 0,
+ "found": 2,
  "files_changed": 4,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "dev/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/dev/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "dev/backup-verifier-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/dev/backup-verifier-agent.md"
   },
   {

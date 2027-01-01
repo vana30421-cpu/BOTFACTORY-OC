@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249722.md`
 - Строк в роли: 11
-- Проверено файлов: 19
-- Проверено строк: 224
+- Проверено файлов: 21
+- Проверено строк: 472
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/memory/alerts/2026-12-28-1531.md`
-- `ai/work/2026-12-22/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-23/security/security-gate-agent.md`
-- `ai/work/2026-12-25/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-29/customer-success/vip-care-w249792.md`
-- `ai/work/2026-12-30/engineering/frontend-engineer.md`
-- `ai/work/2026-12-31/executive/cto-agent.md`
-- `handbook/departments/hardware/principles.md`
-- `handbook/guides/okrs.md`
-- `plans/gw-out/826.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S2.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-005-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-019-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-022-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-045-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-066-S1.md`
+- `ai/agents/ai-engineering/model-router-w249823.md`
+- `ai/board/agents/sales-ross.md`
+- `ai/rules/anti-tupizm.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst.md`
+- `ai/work/2026-12-24/hr/culture-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-27/devops/README.md`
+- `ai/work/2026-12-28/hr/README.md`
+- `ai/work/2026-12-29/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/post-launch/playbooks/security-breach.md`
+- `plans/from-buffy/sura-app.md`
+- `plans/gw-out/75.md`
+- `starter-kits/healthtech/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-080-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-123-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-001-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-015-S2.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-108-S1.md`
 
 ## Замечания
 - нет

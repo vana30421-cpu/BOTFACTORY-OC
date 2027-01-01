@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T21:25+03:00",
+ "at": "2027-01-02T00:34+03:00",
  "department": "hardware",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 2,
+ "found": 5,
  "files_changed": 6,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "hardware/electrical-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 3,
    "artifact": "ai/orchestration/role-work/hardware/electrical-engineer-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "hardware/firmware-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/hardware/firmware-engineer-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "hardware/mechanical-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/hardware/mechanical-engineer-agent.md"
   }
  ]

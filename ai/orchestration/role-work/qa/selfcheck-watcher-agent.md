@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/qa/selfcheck-watcher-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 19
-- Проверено строк: 1490
-- Найдено замечаний: 1
+- Проверено файлов: 20
+- Проверено строк: 328
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/legal/compliance-agent.md`
-- `ai/rules/ponytail-minimalnaya-pravka.md`
-- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-24/product/user-story-agent.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-27/executive/decision-office.md`
-- `ai/work/2026-12-28/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249813.md`
-- `ai/work/2026-12-31/customer-success/README.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/product/quality-gates.md`
-- `plans/gw-out/616.md`
-- `scripts/dept_runner.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-011-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-051-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-065-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-090-S1.md`
-- `tasks/active/T-016-moi-podpiski-pustye.md`
+- `ai/agents/investor-relations/investor-reporting-agent.md`
+- `ai/memory/alerts/2026-12-31-1946.md`
+- `ai/work/2026-12-22/executive/decision-office.md`
+- `ai/work/2026-12-24/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-25/executive/README.md`
+- `ai/work/2026-12-26/product/mvp-planning-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-29/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-30/executive/cpo-agent.md`
+- `ai/work/2026-12-31/hr/README.md`
+- `handbook/departments/hr/quality-gates.md`
+- `handbook/templates/department-template/mission.md`
+- `plans/gw-out/56.md`
+- `runtime/companyos/memory/scratch.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-017-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-003-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-015-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-035-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-056-S1.md`
 
 ## Замечания
-- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
+- нет
 
 ## Задача роли
 - Владелец: qa/selfcheck-watcher-agent

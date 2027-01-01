@@ -1,17 +1,17 @@
-# AUTO security — задачи на 31.12.2026 21:25 МСК
+# AUTO security — задачи на 02.01.2027 00:34 МСК
 
-- [ ] compliance-privacy-agent: Действие (31.12, 21:25) compliance-privacy-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
+- [ ] compliance-privacy-agent: Действие (02.01, 00:34) compliance-privacy-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
   - срок: следующий цикл (security)
-  - файл: `ai/work/2026-12-31/security/compliance-privacy-agent.md`
-- [ ] penetration-testing-agent: Действие (31.12, 21:25) penetration-testing-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
+  - файл: `ai/work/2027-01-02/security/compliance-privacy-agent.md`
+- [ ] penetration-testing-agent: Действие (02.01, 00:34) penetration-testing-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
   - срок: следующий цикл (security)
-  - файл: `ai/work/2026-12-31/security/penetration-testing-agent.md`
-- [ ] security-architect-agent: Действие (31.12, 21:25) security-architect-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
+  - файл: `ai/work/2027-01-02/security/penetration-testing-agent.md`
+- [ ] security-architect-agent: Действие (02.01, 00:34) security-architect-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
   - срок: следующий цикл (security)
-  - файл: `ai/work/2026-12-31/security/security-architect-agent.md`
-- [ ] security-gate-agent: Действие (31.12, 21:25) security-gate-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
+  - файл: `ai/work/2027-01-02/security/security-architect-agent.md`
+- [ ] security-gate-agent: Действие (02.01, 00:34) security-gate-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
   - срок: следующий цикл (security)
-  - файл: `ai/work/2026-12-31/security/security-gate-agent.md`
-- [ ] vulnerability-management-agent: Действие (31.12, 21:25) vulnerability-management-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
+  - файл: `ai/work/2027-01-02/security/security-gate-agent.md`
+- [ ] vulnerability-management-agent: Действие (02.01, 00:34) vulnerability-management-agent: безопасность и утечки. Результат: найденный риск + правка. Проверка: владелец: security; срок: следующий цикл; проверка: риск закрыт или задача с файлом.
   - срок: следующий цикл (security)
-  - файл: `ai/work/2026-12-31/security/vulnerability-management-agent.md`
+  - файл: `ai/work/2027-01-02/security/vulnerability-management-agent.md`

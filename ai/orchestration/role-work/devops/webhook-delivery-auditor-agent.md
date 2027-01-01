@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/devops/webhook-delivery-auditor-agent.md`
 - Строк в роли: 27
-- Проверено файлов: 19
-- Проверено строк: 761
-- Найдено замечаний: 1
+- Проверено файлов: 21
+- Проверено строк: 669
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-expansion-agent.md`
-- `ai/memory/growth/2026-12-22-postmortem.md`
-- `ai/work/2026-12-22/post-launch/README.md`
-- `ai/work/2026-12-24/design/accessibility-agent.md`
-- `ai/work/2026-12-25/legal/contract-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher-w249766.md`
-- `ai/work/2026-12-28/customer-success/vip-care.md`
-- `ai/work/2026-12-29/executive/cfo-agent.md`
-- `ai/work/2026-12-30/marketing/README.md`
-- `ai/work/2026-12-31/post-launch/documentation-maintenance-agent.md`
-- `handbook/departments/legal/metrics.md`
-- `plans/actions-verify-report.json`
-- `plans/gw-out/92.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-013-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-068-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-017-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-082-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-107-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-126-S1.md`
+- `ai/agents/customer-success/onboarding-coach-w249825.md`
+- `ai/board/skills/devops/references/cloudflare-workers-basics.md`
+- `ai/rules/prompt-framework.md`
+- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-24/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-26/data/data-governance-agent.md`
+- `ai/work/2026-12-27/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-28/qa/health-verifier-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249743.md`
+- `handbook/departments/design/tools.md`
+- `handbook/departments/research/examples/opportunity-score-example.md`
+- `plans/gw-out/1055.md`
+- `plans/gw-out/847.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-004-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-020-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-025-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-050-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-073-S1.md`
+- `tasks/active/T-002-techmode-admin.md`
 
 ## Замечания
-- plans/actions-verify-report.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: devops/webhook-delivery-auditor-agent

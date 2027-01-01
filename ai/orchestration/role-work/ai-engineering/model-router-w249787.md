@@ -2,34 +2,37 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249787.md`
 - Строк в роли: 9
-- Проверено файлов: 19
-- Проверено строк: 301
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 1518
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/security-audit.yml`
-- `ai/agents/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-22/customer-success/feedback-digester.md`
-- `ai/work/2026-12-23/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-26/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-27/product/README.md`
-- `ai/work/2026-12-29/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-31/data/data-governance-agent.md`
-- `handbook/departments/engineering/agents.md`
-- `handbook/departments/sales/workflows.md`
-- `plans/gw-out/722.md`
-- `starter-kits/healthtech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-115-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-130-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-007-S2.md`
+- `.github/workflows/runtime-tests.yml`
+- `ai/agents/qa/web-login-qa-agent.md`
+- `ai/memory/meetings/2026-12-21-1732.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/devops/data-restore-agent.md`
+- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-28/devops/cron-ops-agent.md`
+- `ai/work/2026-12-29/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-30/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-31/qa/screen-smoke-agent.md`
+- `handbook/departments/marketing/review-process.md`
+- `plans/auto-company/cycle-26-task-1126.md`
+- `plans/gw-out/647.md`
+- `scripts/dept_runner.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-013-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-056-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-057-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-073-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-100-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-042-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/647.md: строка 7: хвостовые пробелы
+- scripts/dept_runner.py: строка 612: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249787

@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 19
-- Проверено строк: 232
+- Проверено файлов: 21
+- Проверено строк: 426
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/README.md`
-- `ai/audits/2026-12-18-day-adapters.md`
-- `ai/work/2026-12-22/devops/button-smoke-agent.md`
-- `ai/work/2026-12-23/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-25/data/README.md`
-- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-30/design/accessibility-agent.md`
-- `ai/work/2026-12-31/devops/speed-agent.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/strategy/dashboards.md`
-- `plans/gw-out/765.md`
-- `starter-kits/saas/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-103-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-002-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-011-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-027-S1.md`
+- `ai/agents/agent-template.md`
+- `ai/agents/strategy/go-to-market-agent.md`
+- `ai/memory/user-memory.md`
+- `ai/work/2026-12-22/research/problem-discovery-agent.md`
+- `ai/work/2026-12-24/engineering/software-architect.md`
+- `ai/work/2026-12-25/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-29/marketing/seo-agent.md`
+- `ai/work/2026-12-30/qa/web-parity-auditor-agent.md`
+- `docs/INFRASTRUCTURE.md`
+- `handbook/departments/operations/vision.md`
+- `plans/auto-company/cycle-6-task-57.md`
+- `plans/gw-out/69.md`
+- `starter-kits/developer-tools/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-040-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-004-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-084-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-100-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-127-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-069-S1.md`
 
 ## Замечания
 - нет

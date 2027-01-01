@@ -2,35 +2,36 @@
 
 - Файл роли: `ai/agents/ai-engineering/eval-runner-w249816.md`
 - Строк в роли: 7
-- Проверено файлов: 20
-- Проверено строк: 517
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 361
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/main-syntax-15min.yml`
-- `ai/agents/qa/full-suite-agent.md`
-- `ai/work/2026-12-22/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-23/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-26/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-27/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249757.md`
-- `ai/work/2026-12-31/customer-success/vip-care-w249745.md`
-- `handbook/departments/documentation/review-process.md`
-- `handbook/departments/sales/psychology.md`
-- `plans/gw-out/707.md`
-- `starter-kits/fintech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-106-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-121-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-003-S1.md`
-- `tools/tg_web_check.cjs`
+- `.github/workflows/kanopy-pipeline-5min.yml`
+- `ai/agents/qa/casino-smoke-agent.md`
+- `ai/memory/growth/speed-audit.json`
+- `ai/work/2026-12-22/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-24/design/ux-research-agent.md`
+- `ai/work/2026-12-25/operations/batch-composer-agent.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-28/design/ui-designer-agent.md`
+- `ai/work/2026-12-29/executive/release-gate.md`
+- `ai/work/2026-12-30/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-31/qa/README.md`
+- `handbook/departments/marketing/decision-frameworks.md`
+- `plans/auto-company/cycle-2-task-535.md`
+- `plans/gw-out/628.md`
+- `scripts/button_smoke.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-004-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-047-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-048-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-064-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-091-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-032-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/speed-audit.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/eval-runner-w249816

@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/hardware/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 19
-- Проверено строк: 387
+- Проверено файлов: 21
+- Проверено строк: 489
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/release-gate-agent.md`
-- `ai/orchestration/execution-engine.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/executive/cmo-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-29/operations/process-optimization-agent.md`
-- `ai/work/2026-12-30/research/competitor-analysis-agent.md`
-- `handbook/README.md`
-- `handbook/departments/post-launch/README.md`
-- `plans/gw-out/502.md`
-- `plans/offers-g1-g2-draft.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-127-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-014-S2.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-029-S1.md`
+- `ai/agents/devops/miniapp-script-check-agent.md`
+- `ai/board/skills/senior-qa/references/testing_strategies.md`
+- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-23/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-26/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-27/product/earnings-report-worker.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249787.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-31/design/miniapp-creator-agent.md`
+- `handbook/departments/engineering/definition-of-ready.md`
+- `handbook/departments/security/playbooks.md`
+- `plans/gw-out/1162.md`
+- `plans/gw-out/93.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-007-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-064-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-082-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-109-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-130-S1.md`
+- `tools/new_tasks_watch.py`
 
 ## Замечания
 - нет

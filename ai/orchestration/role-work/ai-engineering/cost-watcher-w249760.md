@@ -2,35 +2,36 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249760.md`
 - Строк в роли: 7
-- Проверено файлов: 20
-- Проверено строк: 329
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 256
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/PULL_REQUEST_TEMPLATE.md`
-- `ai/agents/post-launch/regression-agent.md`
-- `ai/rules/terms.md`
-- `ai/work/2026-12-23/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-25/ai-engineering/README.md`
-- `ai/work/2026-12-26/devops/speed-agent.md`
-- `ai/work/2026-12-27/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-28/security/security-gate-agent.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/research/technology-readiness.md`
-- `plans/gw-out/679.md`
-- `starter-kits/drone/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-046-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-086-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-100-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-125-S1.md`
-- `tools/leak-scan.cjs`
+- `ai/agents/post-launch/infrastructure-health-agent.md`
+- `ai/memory/deploys/2026-12-29.md`
+- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-25/hr/README.md`
+- `ai/work/2026-12-26/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249769.md`
+- `ai/work/2026-12-29/engineering/software-architect.md`
+- `ai/work/2026-12-30/legal/contract-agent.md`
+- `ai/work/2026-12-31/post-launch/casino-stub-remover.md`
+- `handbook/departments/legal/decision-frameworks.md`
+- `plans/actions-heartbeat.json`
+- `plans/gw-out/599.md`
+- `runtime/tests/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-052-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-026-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-027-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-043-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-071-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-015-S2.md`
 
 ## Замечания
-- нет
+- plans/actions-heartbeat.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249760

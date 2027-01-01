@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/devops/cron-ops-agent.md`
 - Строк в роли: 65
-- Проверено файлов: 19
-- Проверено строк: 211
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 757
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249760.md`
-- `ai/memory/deploys/2026-12-30.md`
-- `ai/work/2026-12-22/operations/batch-composer-agent.md`
-- `ai/work/2026-12-24/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-25/hr/culture-agent.md`
-- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-28/customer-success/support-agent.md`
-- `ai/work/2026-12-29/engineering/performance-engineer.md`
-- `ai/work/2026-12-30/hr/recruiting-agent.md`
-- `ai/work/2026-12-31/ops/README.md`
-- `handbook/departments/investor-relations/tools.md`
-- `handbook/templates/documents/release-checklist.md`
-- `plans/gw-out/906.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-002-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-058-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-007-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-072-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-097-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-116-S1.md`
+- `ai/agents/customer-success/onboarding-coach-w249755.md`
+- `ai/board/skills/deep-research/templates/report_template.md`
+- `ai/rules/master-directive-autonomous-ai-corporation.md`
+- `ai/work/2026-12-23/engineering/README.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-26/customer-success/support-agent.md`
+- `ai/work/2026-12-27/executive/legal-links.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249792.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249822.md`
+- `handbook/departments/design/mission.md`
+- `handbook/departments/product/tools.md`
+- `plans/gw-out/1045.md`
+- `plans/gw-out/831.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-014-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-134-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-013-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-015-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-039-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-063-S1.md`
+- `tasks/active/AUTO-ops.md`
 
 ## Замечания
-- нет
+- plans/gw-out/1045.md: строка 15: хвостовые пробелы
 
 ## Задача роли
 - Владелец: devops/cron-ops-agent

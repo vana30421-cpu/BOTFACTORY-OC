@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T21:25+03:00",
+ "at": "2027-01-02T00:34+03:00",
  "department": "growth",
  "ok": true,
  "roles": 3,
  "roles_ok": 3,
- "found": 4,
+ "found": 1,
  "files_changed": 3,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "growth/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/growth/README.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "growth/earnings-tasks-hunter",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/growth/earnings-tasks-hunter.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "growth/retention-analyst-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/growth/retention-analyst-agent.md"
   }
  ]

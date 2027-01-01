@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care-w249792.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 221
+- Проверено файлов: 21
+- Проверено строк: 272
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester.md`
-- `ai/memory/brain/README.md`
-- `ai/work/2026-12-22/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-25/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-29/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-30/executive/coo-agent.md`
-- `ai/work/2026-12-31/hardware/mechanical-engineer-agent.md`
-- `handbook/departments/hr/playbooks.md`
-- `handbook/templates/department-template/dashboards.md`
-- `plans/gw-out/862.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-042-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-029-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-043-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-067-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-087-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249820.md`
+- `ai/board/skills/competitive-intelligence-analyst/plugin.json`
+- `ai/rules/company-goals.md`
+- `ai/work/2026-12-23/design/accessibility-agent.md`
+- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-27/engineering/cloud-engineer.md`
+- `ai/work/2026-12-28/operations/batch-composer-agent.md`
+- `ai/work/2026-12-29/sales/prospecting-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router.md`
+- `handbook/departments/data/automation.md`
+- `handbook/departments/post-launch/tools.md`
+- `plans/gw-out/1014.md`
+- `plans/gw-out/785.md`
+- `starter-kits/saas/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-004-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-014-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-033-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-130-S1.md`
 
 ## Замечания
 - нет

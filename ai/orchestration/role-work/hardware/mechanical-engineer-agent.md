@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/hardware/mechanical-engineer-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 19
-- Проверено строк: 301
-- Найдено замечаний: 1
+- Проверено файлов: 21
+- Проверено строк: 664
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/documentation/PROMPT.md`
-- `ai/orchestration/live-check-playbook.md`
-- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-24/executive/cycle-metric.md`
-- `ai/work/2026-12-25/research/problem-discovery-agent.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-29/ops/README.md`
-- `ai/work/2026-12-30/sales/account-executive-agent.md`
-- `handbook/company/structure.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `plans/gw-out/508.md`
-- `runtime/companyos/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-005-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-132-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-011-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-002-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-019-S2.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-034-S1.md`
+- `ai/agents/devops/speed-agent.md`
+- `ai/board/skills/seo-audit/references/aeo-geo-patterns.md`
+- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-23/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-26/executive/cpo-agent.md`
+- `ai/work/2026-12-27/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249764.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249805.md`
+- `ai/work/2026-12-31/dev/README.md`
+- `handbook/departments/engineering/metrics.md`
+- `handbook/departments/security/sops.md`
+- `plans/gw-out/1167.md`
+- `plans/gw-out/935.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-012-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-069-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-020-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-087-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-114-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-135-S1.md`
+- `tools/predeploy_live_check.py`
 
 ## Замечания
-- plans/gw-out/508.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: hardware/mechanical-engineer-agent

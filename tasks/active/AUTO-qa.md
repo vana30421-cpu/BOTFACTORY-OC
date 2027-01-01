@@ -1,41 +1,41 @@
-# AUTO qa — задачи на 31.12.2026 21:25 МСК
+# AUTO qa — задачи на 02.01.2027 00:34 МСК
 
-- [ ] callback-live-checker-agent: Тест-кейс (31.12): кнопка «Открыть бота»: ссылка открывает @TestCreatorBotf_bot. Действие callback-live-checker-agent: выполнить и записать результат. Срок: следующий цикл.
+- [ ] callback-live-checker-agent: Тест-кейс (02.01): казино #28: ставка 10 очков, спин, баланс меняется по правилам. Действие callback-live-checker-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/callback-live-checker-agent.md`
-- [ ] casino-smoke-agent: Тест-кейс (31.12): Sura: задача с дедлайном сохраняется после перезагрузки страницы. Действие casino-smoke-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/callback-live-checker-agent.md`
+- [ ] casino-smoke-agent: Тест-кейс (02.01): Sura: задача с дедлайном сохраняется после перезагрузки страницы. Действие casino-smoke-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/casino-smoke-agent.md`
-- [ ] earn-screens-qa-agent: Тест-кейс (31.12): казино #28: ставка 10 очков, спин, баланс меняется по правилам. Действие earn-screens-qa-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/casino-smoke-agent.md`
+- [ ] earn-screens-qa-agent: Тест-кейс (02.01): Sura: задача с дедлайном сохраняется после перезагрузки страницы. Действие earn-screens-qa-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/earn-screens-qa-agent.md`
-- [ ] full-suite-agent: Тест-кейс (31.12): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие full-suite-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/earn-screens-qa-agent.md`
+- [ ] full-suite-agent: Тест-кейс (02.01): кнопка «Открыть бота»: ссылка открывает @TestCreatorBotf_bot. Действие full-suite-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/full-suite-agent.md`
-- [ ] health-verifier-agent: Тест-кейс (31.12): календарь Sura: два события в 14:00 не накладываются. Действие health-verifier-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/full-suite-agent.md`
+- [ ] health-verifier-agent: Тест-кейс (02.01): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие health-verifier-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/health-verifier-agent.md`
-- [ ] info-screen-verifier: Тест-кейс (31.12): кнопка «Открыть бота»: ссылка открывает @TestCreatorBotf_bot. Действие info-screen-verifier: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/health-verifier-agent.md`
+- [ ] info-screen-verifier: Тест-кейс (02.01): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие info-screen-verifier: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/info-screen-verifier.md`
-- [ ] label-collision-checker-agent: Тест-кейс (31.12): кнопка «Открыть бота»: ссылка открывает @TestCreatorBotf_bot. Действие label-collision-checker-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/info-screen-verifier.md`
+- [ ] label-collision-checker-agent: Тест-кейс (02.01): кнопка «Открыть бота»: ссылка открывает @TestCreatorBotf_bot. Действие label-collision-checker-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
-- [ ] screen-live-verifier-agent: Тест-кейс (31.12): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие screen-live-verifier-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/label-collision-checker-agent.md`
+- [ ] screen-live-verifier-agent: Тест-кейс (02.01): календарь Sura: два события в 14:00 не накладываются. Действие screen-live-verifier-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/screen-live-verifier-agent.md`
-- [ ] screen-smoke-agent: Тест-кейс (31.12): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие screen-smoke-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/screen-live-verifier-agent.md`
+- [ ] screen-smoke-agent: Тест-кейс (02.01): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие screen-smoke-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/screen-smoke-agent.md`
-- [ ] selfcheck-watcher-agent: Тест-кейс (31.12): календарь Sura: два события в 14:00 не накладываются. Действие selfcheck-watcher-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/screen-smoke-agent.md`
+- [ ] selfcheck-watcher-agent: Тест-кейс (02.01): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие selfcheck-watcher-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/selfcheck-watcher-agent.md`
-- [ ] web-login-qa-agent: Тест-кейс (31.12): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие web-login-qa-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/selfcheck-watcher-agent.md`
+- [ ] web-login-qa-agent: Тест-кейс (02.01): Sura: задача с дедлайном сохраняется после перезагрузки страницы. Действие web-login-qa-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/web-login-qa-agent.md`
-- [ ] web-parity-auditor-agent: Тест-кейс (31.12): кнопка «Открыть бота»: ссылка открывает @TestCreatorBotf_bot. Действие web-parity-auditor-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/web-login-qa-agent.md`
+- [ ] web-parity-auditor-agent: Тест-кейс (02.01): казино #28: ставка 10 очков, спин, баланс меняется по правилам. Действие web-parity-auditor-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/web-parity-auditor-agent.md`
-- [ ] web-parity-live-agent: Тест-кейс (31.12): календарь Sura: два события в 14:00 не накладываются. Действие web-parity-live-agent: выполнить и записать результат. Срок: следующий цикл.
+  - файл: `ai/work/2027-01-02/qa/web-parity-auditor-agent.md`
+- [ ] web-parity-live-agent: Тест-кейс (02.01): кнопка «Проверить» в @TestCreatorBotf_bot: ответ < 3 сек, код 200. Действие web-parity-live-agent: выполнить и записать результат. Срок: следующий цикл.
   - срок: следующий цикл (qa)
-  - файл: `ai/work/2026-12-31/qa/web-parity-live-agent.md`
+  - файл: `ai/work/2027-01-02/qa/web-parity-live-agent.md`

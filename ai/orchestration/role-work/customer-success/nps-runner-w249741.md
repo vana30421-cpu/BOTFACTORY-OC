@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner-w249741.md`
 - Строк в роли: 8
-- Проверено файлов: 19
-- Проверено строк: 237
+- Проверено файлов: 21
+- Проверено строк: 260
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/dialog-designer-w249825.md`
-- `ai/marketing/2026-12-21.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-25/devops/cron-ops-agent.md`
-- `ai/work/2026-12-26/operations/README.md`
-- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2026-12-29/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-30/devops/release-gate-agent.md`
-- `ai/work/2026-12-31/engineering/software-architect.md`
-- `handbook/departments/finance/sops.md`
-- `handbook/departments/strategy/vision.md`
-- `plans/gw-out/797.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-128-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-008-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-005-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-027-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-049-S1.md`
+- `ai/agents/ai-engineering/data-labeler.md`
+- `ai/audits/2026-12-18-redesign-ui.md`
+- `ai/orchestration/owner-requirements.md`
+- `ai/work/2026-12-23/ai-engineering/data-labeler.md`
+- `ai/work/2026-12-24/executive/security-text-guard.md`
+- `ai/work/2026-12-25/security/README.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `ai/work/2026-12-28/executive/release-gate.md`
+- `ai/work/2026-12-29/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
+- `handbook/departments/ai-engineering/metrics.md`
+- `handbook/departments/post-launch/mission.md`
+- `plans/from-buffy/creator-miniapp-test.md`
+- `plans/gw-out/726.md`
+- `starter-kits/enterprise-b2b/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-106-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-123-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-005-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-091-S1.md`
 
 ## Замечания
 - нет

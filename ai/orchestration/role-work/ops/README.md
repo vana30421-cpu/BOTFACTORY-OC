@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ops/README.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 281
-- Найдено замечаний: 0
+- Проверено файлов: 20
+- Проверено строк: 869
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/chief-security-officer-agent.md`
-- `ai/rules/check-status-before-task.md`
-- `ai/work/2026-12-23/data/README.md`
-- `ai/work/2026-12-24/marketing/README.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-27/devops/site-reliability-agent.md`
-- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-29/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler.md`
-- `handbook/departments/customer-success/examples/health-score-example.md`
-- `handbook/departments/post-launch/principles.md`
-- `plans/gw-out/567.md`
-- `runtime/companyos/registry/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-039-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-015-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-010-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-024-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-049-S1.md`
-- `tasks/README.md`
+- `ai/agents/executive/chief-of-staff-agent.md`
+- `ai/board/skills/web-scraping/SKILL.md`
+- `ai/work/2026-12-22/devops/site-reliability-agent.md`
+- `ai/work/2026-12-23/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-25/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-26/legal/contract-agent.md`
+- `ai/work/2026-12-27/strategy/fundraising-agent.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-30/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/refactoring-agent.md`
+- `handbook/departments/finance/roles.md`
+- `handbook/departments/strategy/workflows.md`
+- `plans/gw-out/40.md`
+- `plans/gw-out/979.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-046-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-020-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-121-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-004-S2.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-018-S1.md`
 
 ## Замечания
-- нет
+- ai/board/skills/web-scraping/SKILL.md: строка 149: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ops/README

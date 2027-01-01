@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/customer-success/support-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 19
-- Проверено строк: 215
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 393
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249741.md`
-- `ai/memory/alerts/2026-12-31-0559.md`
-- `ai/work/2026-12-22/executive/cycle-metric.md`
-- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-25/engineering/refactoring-agent.md`
-- `ai/work/2026-12-26/product/README.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-29/design/accessibility-agent.md`
-- `ai/work/2026-12-30/executive/MAIN-20.md`
-- `ai/work/2026-12-31/finance/cost-optimization-agent.md`
-- `handbook/departments/hardware/workflows.md`
-- `handbook/playbooks/international-expansion.md`
-- `plans/gw-out/84.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-031-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-015-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-031-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-054-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-075-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249826.md`
+- `ai/board/skills/agent-browser/references/video-recording.md`
+- `ai/rules/backup-rotation.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/legal/compliance-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-27/devops/site-reliability-agent.md`
+- `ai/work/2026-12-28/legal/README.md`
+- `ai/work/2026-12-29/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249816.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/post-launch/sla.md`
+- `plans/gw-out/1001.md`
+- `plans/gw-out/767.md`
+- `starter-kits/marketplace/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-089-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-132-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-005-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-021-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-118-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/1001.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/support-agent

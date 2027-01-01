@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/executive/cpo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 19
-- Проверено строк: 266
+- Проверено файлов: 21
+- Проверено строк: 426
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/miniapp-creator-agent.md`
-- `ai/memory/research-memory.md`
-- `ai/work/2026-12-22/research/README.md`
-- `ai/work/2026-12-24/engineering/mobile-engineer.md`
-- `ai/work/2026-12-25/product/earnings-report-worker.md`
-- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-28/engineering/api-architect.md`
-- `ai/work/2026-12-29/hr/recruiting-agent.md`
-- `ai/work/2026-12-30/product/mvp-planning-agent.md`
-- `ai/work/2026-12-31/sales/account-executive-agent.md`
-- `handbook/departments/operations/automation.md`
-- `plans/gw-out/103.md`
-- `plans/gw-out/968.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-051-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-107-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-021-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-003-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-015-S1.md`
+- `ai/agents/design/inline-to-text-ui-agent.md`
+- `ai/board/skills/pricing-strategy/references/research-methods.md`
+- `ai/rules/tupik-v-chate-3-minuty.md`
+- `ai/work/2026-12-23/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-27/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-30/customer-success/nps-runner.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249823.md`
+- `handbook/departments/documentation/quality-gates.md`
+- `handbook/departments/sales/quality-gates.md`
+- `plans/gw-out/1123.md`
+- `plans/gw-out/905.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-056-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-045-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-063-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-090-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-111-S1.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
 - нет

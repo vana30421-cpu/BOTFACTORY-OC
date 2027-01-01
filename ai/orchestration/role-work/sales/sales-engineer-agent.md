@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/sales/sales-engineer-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 19
-- Проверено строк: 444
+- Проверено файлов: 20
+- Проверено строк: 509
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/operations/project-management-agent.md`
-- `ai/rules/sam-zahozhu-sam-proveryayu.md`
-- `ai/work/2026-12-23/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
-- `ai/work/2026-12-26/design/interaction-designer-agent.md`
-- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-28/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-31/customer-success/faq-builder.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/research/checklists/research-quality-checklist.md`
-- `plans/gw-out/639.md`
-- `starter-kits/ai-startup/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-026-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-067-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-066-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-080-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-105-S1.md`
-- `tools/creator-24-7-verify.cjs`
+- `ai/agents/operations/batch-composer-agent.md`
+- `ai/memory/company-memory.md`
+- `ai/work/2026-12-22/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-24/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-25/executive/cycle-metric.md`
+- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-29/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-30/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-31/marketing/brand-communications-agent.md`
+- `handbook/departments/investor-relations/examples/investor-update-example.md`
+- `handbook/templates/documents/board-update.md`
+- `plans/gw-out/576.md`
+- `runtime/companyos/orchestration/selector.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-032-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-012-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-007-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-023-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-050-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-003-S2.md`
 
 ## Замечания
 - нет

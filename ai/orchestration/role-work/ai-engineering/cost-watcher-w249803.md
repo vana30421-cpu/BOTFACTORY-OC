@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249803.md`
 - Строк в роли: 7
-- Проверено файлов: 20
-- Проверено строк: 330
+- Проверено файлов: 21
+- Проверено строк: 412
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/ai-mode-cycle.yml`
-- `ai/agents/product/customer-journey-agent.md`
-- `ai/rules/tri-akkaunta-zadaniya.md`
-- `ai/work/2026-12-23/growth/README.md`
-- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
-- `ai/work/2026-12-26/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-27/operations/batch-composer-agent.md`
-- `ai/work/2026-12-28/strategy/fundraising-agent.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249740.md`
-- `handbook/departments/devops/vision.md`
-- `handbook/departments/sales/README.md`
-- `plans/gw-out/684.md`
-- `starter-kits/edtech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-051-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-091-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-105-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-130-S1.md`
-- `tools/memory_guard.py`
+- `ai/agents/post-launch/technical-debt-agent.md`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/operations/batch-composer-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage.md`
+- `ai/work/2026-12-25/investor-relations/README.md`
+- `ai/work/2026-12-27/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-28/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-29/executive/cfo-agent.md`
+- `ai/work/2026-12-30/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-31/post-launch/maintenance-manager.md`
+- `handbook/departments/legal/playbooks.md`
+- `plans/auto-company-run.md`
+- `plans/gw-out/606.md`
+- `runtime/tests/test_context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-057-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-031-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-032-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-048-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-075-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-019-S1.md`
 
 ## Замечания
 - нет

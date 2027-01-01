@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/growth/retention-analyst-agent.md`
 - Строк в роли: 61
-- Проверено файлов: 19
-- Проверено строк: 423
-- Найдено замечаний: 1
+- Проверено файлов: 21
+- Проверено строк: 447
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/devops/release-engineer-agent.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-22/strategy/business-strategy-agent.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-28/executive/cfo-agent.md`
-- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-30/research/README.md`
-- `findings/findings.md`
-- `handbook/departments/operations/workflows.md`
-- `plans/gw-out/501.md`
-- `plans/new-tasks-watch.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-069-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-126-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-005-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-138-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-014-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-028-S1.md`
+- `ai/agents/devops/kanopy-export-guard.md`
+- `ai/board/skills/senior-qa/references/test_automation_patterns.md`
+- `ai/work/2026-12-22/ai-engineering/model-router.md`
+- `ai/work/2026-12-23/marketing/README.md`
+- `ai/work/2026-12-25/customer-success/README.md`
+- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-27/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-30/customer-success/support-agent.md`
+- `ai/work/2026-12-31/design/menu-entry-guardian-agent.md`
+- `handbook/departments/engineering/decision-frameworks.md`
+- `handbook/departments/security/organization.md`
+- `plans/gw-out/1161.md`
+- `plans/gw-out/929.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-006-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-063-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-081-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-108-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-129-S1.md`
+- `tools/memory_guard.py`
 
 ## Замечания
-- plans/new-tasks-watch.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: growth/retention-analyst-agent

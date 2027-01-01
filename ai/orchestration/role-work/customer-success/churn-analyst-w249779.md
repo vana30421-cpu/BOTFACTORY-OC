@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249779.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 265
+- Проверено файлов: 21
+- Проверено строк: 404
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249766.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/work/2026-12-22/devops/release-engineer-agent.md`
-- `ai/work/2026-12-23/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-25/design/accessibility-agent.md`
-- `ai/work/2026-12-26/hr/performance-growth-agent.md`
-- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder.md`
-- `ai/work/2026-12-30/design/rich-ui-auditor-agent.md`
-- `ai/work/2026-12-31/documentation/technical-writer-agent.md`
-- `handbook/departments/finance/README.md`
-- `handbook/departments/strategy/market-analysis.md`
-- `plans/gw-out/772.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-021-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-008-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-015-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-033-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249757.md`
+- `ai/audits/2026-12-18-day-testbot-boostly.md`
+- `ai/orchestration/ceo-agent.md`
+- `ai/work/2026-12-22/security/README.md`
+- `ai/work/2026-12-24/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-25/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-28/executive/cfo-agent.md`
+- `ai/work/2026-12-29/operations/project-management-agent.md`
+- `ai/work/2026-12-30/research/problem-discovery-agent.md`
+- `handbook/company/mission.md`
+- `handbook/departments/post-launch/bug-management.md`
+- `plans/auto-company/cycle-8-task-542.md`
+- `plans/gw-out/70.md`
+- `starter-kits/drone/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-046-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-007-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-090-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-106-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-133-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-075-S1.md`
 
 ## Замечания
 - нет

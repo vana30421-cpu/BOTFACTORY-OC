@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 19
-- Проверено строк: 304
-- Найдено замечаний: 1
+- Проверено файлов: 21
+- Проверено строк: 434
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/interaction-designer-agent.md`
-- `ai/memory/prompt-memory.md`
-- `ai/work/2026-12-22/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-24/engineering/database-engineer.md`
-- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-28/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-29/hr/onboarding-agent.md`
-- `ai/work/2026-12-30/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-31/research/problem-discovery-agent.md`
-- `handbook/departments/operations/README.md`
-- `plans/gw-out/100.md`
-- `plans/gw-out/965.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-049-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-104-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-019-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-118-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-002-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-013-S2.md`
+- `ai/agents/design/accessibility-agent.md`
+- `ai/board/skills/premortem/SKILL.md`
+- `ai/rules/time-budget-3min.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
+- `ai/work/2026-12-27/ops/README.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249741.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249787.md`
+- `handbook/departments/documentation/playbooks.md`
+- `handbook/departments/sales/principles.md`
+- `plans/gw-out/1121.md`
+- `plans/gw-out/900.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-054-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-043-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-019-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-061-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-088-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-109-S1.md`
+- `tools/db-integrity.cjs`
 
 ## Замечания
-- plans/gw-out/965.md: строка 18: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: executive/cmo-agent

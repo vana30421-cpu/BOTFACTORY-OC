@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/research/opportunity-ranking-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 19
-- Проверено строк: 316
-- Найдено замечаний: 1
+- Проверено файлов: 20
+- Проверено строк: 361
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/marketing/growth-marketing-agent.md`
-- `ai/rules/push-oc-always.md`
-- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-24/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-26/data/data-engineer-agent.md`
-- `ai/work/2026-12-27/finance/financial-planning-agent.md`
-- `ai/work/2026-12-28/qa/README.md`
-- `ai/work/2026-12-30/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst-w249826.md`
-- `handbook/departments/design/playbooks.md`
-- `handbook/departments/product/tools.md`
-- `plans/gw-out/627.md`
-- `scripts/self_improve_cycle.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-019-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-060-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-059-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-073-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-098-S1.md`
-- `tools/check-casino-games.cjs`
+- `ai/agents/marketing/README.md`
+- `ai/memory/brain/facts.md`
+- `ai/work/2026-12-22/finance/financial-planning-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-25/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-26/qa/full-suite-agent.md`
+- `ai/work/2026-12-28/customer-success/churn-analyst.md`
+- `ai/work/2026-12-29/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-30/executive/stub-hunter.md`
+- `ai/work/2026-12-31/investor-relations/investor-reporting-agent.md`
+- `handbook/departments/hr/workflows.md`
+- `handbook/templates/department-template/standards.md`
+- `plans/gw-out/569.md`
+- `runtime/companyos/orchestration/context.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-025-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110419/A-110419-001-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-019-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-043-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-064-S1.md`
 
 ## Замечания
-- plans/gw-out/627.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: research/opportunity-ranking-agent

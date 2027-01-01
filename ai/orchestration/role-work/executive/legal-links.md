@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/executive/legal-links.md`
 - Строк в роли: 10
-- Проверено файлов: 19
-- Проверено строк: 229
+- Проверено файлов: 21
+- Проверено строк: 765
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/dev/PROMPT.md`
-- `ai/memory/session-memory.md`
-- `ai/work/2026-12-22/sales/README.md`
-- `ai/work/2026-12-24/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-25/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-27/customer-success/feedback-digester.md`
-- `ai/work/2026-12-28/engineering/database-engineer.md`
-- `ai/work/2026-12-29/legal/README.md`
-- `ai/work/2026-12-30/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-31/security/compliance-privacy-agent.md`
-- `handbook/departments/operations/metrics.md`
-- `plans/gw-out/31.md`
-- `plans/gw-out/976.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-056-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-112-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-026-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-125-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-005-S2.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-018-S1.md`
+- `ai/agents/design/ui-designer-agent.md`
+- `ai/board/skills/scientific-critical-thinking/references/evidence_hierarchy.md`
+- `ai/rules/wake-turn-limity.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router.md`
+- `ai/work/2026-12-26/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-27/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-31/customer-success/vip-care-w249792.md`
+- `handbook/departments/documentation/templates/README.md`
+- `handbook/departments/sales/templates/README.md`
+- `plans/gw-out/1148.md`
+- `plans/gw-out/911.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-061-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-050-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-068-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-095-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-116-S1.md`
+- `tools/feature-log.cjs`
 
 ## Замечания
 - нет

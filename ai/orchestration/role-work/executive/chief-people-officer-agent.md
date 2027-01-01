@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/executive/chief-people-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 19
-- Проверено строк: 316
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 740
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/design/accessibility-agent.md`
-- `ai/memory/project-memory-template.md`
-- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-28/documentation/README.md`
-- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
-- `ai/work/2026-12-30/product/daily-metrics-reporter-agent.md`
-- `ai/work/2026-12-31/research/competitor-analysis-agent.md`
-- `handbook/departments/marketing/tools.md`
-- `plans/from-buffy/team-20-prompt-rollout.md`
-- `plans/gw-out/961.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-046-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-101-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-115-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-140-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-010-S2.md`
+- `ai/agents/data/data-scientist-agent.md`
+- `ai/board/skills/market-sizing-analysis/references/data-sources.md`
+- `ai/rules/test-progon-creator2.md`
+- `ai/work/2026-12-23/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-26/engineering/README.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester-w249799.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249731.md`
+- `handbook/departments/documentation/metrics.md`
+- `handbook/departments/sales/mission.md`
+- `plans/gw-out/1106.md`
+- `plans/gw-out/898.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-051-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-040-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-058-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-085-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-106-S1.md`
+- `tools/cycle-log.cjs`
 
 ## Замечания
-- нет
+- plans/gw-out/1106.md: строка 7: хвостовые пробелы
 
 ## Задача роли
 - Владелец: executive/chief-people-officer-agent

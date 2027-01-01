@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T21:25+03:00",
+ "at": "2027-01-02T00:34+03:00",
  "department": "documentation",
  "ok": true,
  "roles": 5,
  "roles_ok": 5,
- "found": 1,
+ "found": 2,
  "files_changed": 5,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "documentation/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/documentation/README.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "documentation/technical-writer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/documentation/technical-writer-agent.md"
   }
  ]

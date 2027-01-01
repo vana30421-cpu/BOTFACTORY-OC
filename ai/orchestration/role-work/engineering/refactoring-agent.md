@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/engineering/refactoring-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 19
-- Проверено строк: 195
+- Проверено файлов: 21
+- Проверено строк: 674
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care-w249752.md`
-- `ai/memory/metrics/2026-12-18.md`
-- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-24/devops/release-engineer-agent.md`
-- `ai/work/2026-12-25/post-launch/README.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-28/devops/README.md`
-- `ai/work/2026-12-29/finance/accounting-agent.md`
-- `ai/work/2026-12-30/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-31/qa/casino-smoke-agent.md`
-- `handbook/departments/marketing/examples/positioning-example.md`
-- `plans/from-buffy/night-20261219.md`
-- `plans/gw-out/942.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-033-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-102-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-127-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-003-S2.md`
+- `ai/agents/customer-success/ticket-triage.md`
+- `ai/board/skills/devops/scripts/tests/test_docker_optimize.py`
+- `ai/rules/speed-plus-10-percent-hourly.md`
+- `ai/work/2026-12-23/executive/cro-agent.md`
+- `ai/work/2026-12-24/security/security-architect-agent.md`
+- `ai/work/2026-12-26/devops/data-restore-agent.md`
+- `ai/work/2026-12-27/legal/ip-patent-agent.md`
+- `ai/work/2026-12-28/security/penetration-testing-agent.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach.md`
+- `handbook/departments/devops/sops.md`
+- `handbook/departments/research/vision.md`
+- `plans/gw-out/1074.md`
+- `plans/gw-out/876.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-038-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-026-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-072-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-093-S1.md`
+- `tools/block-report.cjs`
 
 ## Замечания
 - нет

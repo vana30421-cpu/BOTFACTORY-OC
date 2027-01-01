@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/qa/label-collision-checker-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 19
-- Проверено строк: 367
-- Найдено замечаний: 1
+- Проверено файлов: 20
+- Проверено строк: 459
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/investor-relations/investor-reporting-agent.md`
-- `ai/rules/night-shift.md`
-- `ai/work/2026-12-23/engineering/backend-engineer.md`
-- `ai/work/2026-12-24/product/mvp-planning-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249740.md`
-- `ai/work/2026-12-27/executive/cro-agent.md`
-- `ai/work/2026-12-28/product/README.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249795.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249821.md`
-- `handbook/departments/design/agents.md`
-- `handbook/departments/product/organization.md`
-- `plans/gw-out/612.md`
-- `scripts/cycle_watchdog.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-008-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-049-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-048-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-062-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-087-S1.md`
-- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
+- `ai/agents/investor-relations/README.md`
+- `ai/memory/alerts/2026-12-31-1605.md`
+- `ai/work/2026-12-22/executive/cro-agent.md`
+- `ai/work/2026-12-24/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `ai/work/2026-12-26/product/earnings-report-worker.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-29/design/ux-research-agent.md`
+- `ai/work/2026-12-30/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-31/hardware/firmware-engineer-agent.md`
+- `handbook/departments/hr/organization.md`
+- `handbook/templates/department-template/decision-frameworks.md`
+- `plans/gw-out/557.md`
+- `runtime/companyos/memory/filestore.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-014-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-024-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-013-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-032-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-053-S1.md`
 
 ## Замечания
-- plans/gw-out/612.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: qa/label-collision-checker-agent

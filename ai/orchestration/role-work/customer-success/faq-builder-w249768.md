@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder-w249768.md`
 - Строк в роли: 8
-- Проверено файлов: 19
-- Проверено строк: 222
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 332
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249825.md`
-- `ai/audits/2026-12-18-night-batch7-tests.md`
-- `ai/work/2026-12-22/documentation/api-documentation-agent.md`
-- `ai/work/2026-12-23/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-25/design/ui-designer-agent.md`
-- `ai/work/2026-12-26/legal/compliance-agent.md`
-- `ai/work/2026-12-27/strategy/README.md`
-- `ai/work/2026-12-29/customer-success/nps-runner.md`
-- `ai/work/2026-12-30/devops/README.md`
-- `ai/work/2026-12-31/engineering/copy-final-check-agent.md`
-- `handbook/departments/finance/examples/runway-model-example.md`
-- `handbook/departments/strategy/quality-gates.md`
-- `plans/gw-out/784.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-006-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-117-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-015-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-020-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-040-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249809.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/orchestration/execution-lifecycle.md`
+- `ai/work/2026-12-22/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-24/executive/cmo-agent.md`
+- `ai/work/2026-12-25/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-27/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-28/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-29/post-launch/README.md`
+- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
+- `handbook/departments/ai-engineering/agents.md`
+- `handbook/departments/post-launch/deprecation-policy.md`
+- `plans/code-map.json`
+- `plans/gw-out/713.md`
+- `starter-kits/edtech/standards.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-053-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-012-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-097-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-114-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-140-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-082-S1.md`
 
 ## Замечания
-- нет
+- plans/code-map.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/faq-builder-w249768

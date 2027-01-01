@@ -1,10 +1,10 @@
 {
-  "ts": "2027-01-01T18:53:36.819Z",
+  "ts": "2027-01-01T21:34:36.229Z",
   "status": "FAIL",
-  "sha": "57aa8c76",
+  "sha": "7b40b3a",
   "total": 11,
-  "failedBlocking": 2,
-  "failedAll": 2,
+  "failedBlocking": 1,
+  "failedAll": 1,
   "checks": {
     "syntax": {
       "status": "pass",
@@ -12,8 +12,8 @@
       "blocking": true
     },
     "test:ui.test.cjs": {
-      "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/ui.test.cjs\"",
+      "status": "pass",
+      "detail": "PASS",
       "blocking": true
     },
     "test:empty-data.test.cjs": {
@@ -43,7 +43,7 @@
     },
     "design-earn": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
       "blocking": true
     },
     "security": {

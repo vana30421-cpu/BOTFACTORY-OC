@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249740.md`
 - Строк в роли: 9
-- Проверено файлов: 19
-- Проверено строк: 226
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 587
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/memory/alerts/2026-12-29-1608.md`
-- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-25/engineering/database-engineer.md`
-- `ai/work/2026-12-26/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249787.md`
-- `ai/work/2026-12-29/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-30/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-31/executive/legal-links.md`
-- `handbook/departments/hardware/roles.md`
-- `handbook/playbooks/README.md`
-- `plans/gw-out/830.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-025-S2.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-008-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-021-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-025-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-048-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-069-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/board/skills/agent-browser/SKILL.md`
+- `ai/rules/autonomous-15min-big-tasks.md`
+- `ai/work/2026-12-23/customer-success/faq-builder.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/devops/cron-ops-agent.md`
+- `ai/work/2026-12-28/hr/performance-growth-agent.md`
+- `ai/work/2026-12-29/qa/full-suite-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/decision-frameworks.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/from-buffy/sura-video-spec.md`
+- `plans/gw-out/757.md`
+- `starter-kits/iot/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-083-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-005-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-126-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-002-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-017-S2.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-112-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/757.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249740

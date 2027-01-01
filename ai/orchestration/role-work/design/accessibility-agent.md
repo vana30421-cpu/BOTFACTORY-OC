@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/design/accessibility-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 19
-- Проверено строк: 243
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 661
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst.md`
-- `ai/memory/context-management.md`
-- `ai/work/2026-12-22/hr/performance-growth-agent.md`
-- `ai/work/2026-12-24/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-25/executive/release-gate.md`
-- `ai/work/2026-12-26/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester.md`
-- `ai/work/2026-12-29/devops/site-reliability-agent.md`
-- `ai/work/2026-12-30/finance/accounting-agent.md`
-- `ai/work/2026-12-31/legal/compliance-agent.md`
-- `handbook/departments/investor-relations/README.md`
-- `handbook/templates/department-template/sops.md`
-- `plans/gw-out/876.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-053-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-040-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-015-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-054-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-079-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-098-S1.md`
+- `ai/agents/customer-success/churn-analyst-w249824.md`
+- `ai/board/skills/deep-reading-analyst/references/six_hats.md`
+- `ai/rules/ego-browser.md`
+- `ai/work/2026-12-23/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-27/executive/MAIN-20.md`
+- `ai/work/2026-12-28/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder-w249773.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `plans/gw-out/1027.md`
+- `plans/gw-out/801.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-002-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-016-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-021-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-045-S1.md`
+- `tasks/README.md`
 
 ## Замечания
-- нет
+- ai/board/skills/deep-reading-analyst/references/six_hats.md: строка 253: хвостовые пробелы
 
 ## Задача роли
 - Владелец: design/accessibility-agent

@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/operations/telegram-tasks-agent.md`
 - Строк в роли: 64
-- Проверено файлов: 19
-- Проверено строк: 553
+- Проверено файлов: 20
+- Проверено строк: 684
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/chief-of-staff-agent.md`
-- `ai/rules/balances-refresh.md`
-- `ai/work/2026-12-23/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-24/legal/contract-agent.md`
-- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
-- `ai/work/2026-12-28/hr/recruiting-agent.md`
-- `ai/work/2026-12-29/qa/earn-screens-qa-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249752.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/playbooks/rollback.md`
-- `plans/gw-out/563.md`
-- `runtime/companyos/providers/mock.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-036-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-013-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-007-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-022-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-046-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-065-S1.md`
+- `ai/agents/executive/chief-data-officer-agent.md`
+- `ai/board/skills/user-persona-creation/SKILL.md`
+- `ai/work/2026-12-22/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-23/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-25/design/interaction-designer-agent.md`
+- `ai/work/2026-12-26/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-27/strategy/README.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-30/devops/data-restore-agent.md`
+- `ai/work/2026-12-31/engineering/performance-engineer.md`
+- `handbook/departments/finance/principles.md`
+- `handbook/departments/strategy/tools.md`
+- `plans/gw-out/35.md`
+- `plans/gw-out/976.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-043-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-100-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-118-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-003-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-016-S1.md`
 
 ## Замечания
 - нет

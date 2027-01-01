@@ -1,8 +1,8 @@
-# AUTO growth — задачи на 31.12.2026 21:25 МСК
+# AUTO growth — задачи на 02.01.2027 00:34 МСК
 
-- [ ] earnings-tasks-hunter: Действие (31.12, 21:25) earnings-tasks-hunter: рост пользователей и воронка. Результат: гипотеза роста + метрика. Проверка: владелец: growth; срок: следующий цикл; проверка: гипотеза в experiments.
+- [ ] earnings-tasks-hunter: Действие (02.01, 00:34) earnings-tasks-hunter: рост пользователей и воронка. Результат: гипотеза роста + метрика. Проверка: владелец: growth; срок: следующий цикл; проверка: гипотеза в experiments.
   - срок: следующий цикл (growth)
-  - файл: `ai/work/2026-12-31/growth/earnings-tasks-hunter.md`
-- [ ] retention-analyst-agent: Действие (31.12, 21:25) retention-analyst-agent: рост пользователей и воронка. Результат: гипотеза роста + метрика. Проверка: владелец: growth; срок: следующий цикл; проверка: гипотеза в experiments.
+  - файл: `ai/work/2027-01-02/growth/earnings-tasks-hunter.md`
+- [ ] retention-analyst-agent: Действие (02.01, 00:34) retention-analyst-agent: рост пользователей и воронка. Результат: гипотеза роста + метрика. Проверка: владелец: growth; срок: следующий цикл; проверка: гипотеза в experiments.
   - срок: следующий цикл (growth)
-  - файл: `ai/work/2026-12-31/growth/retention-analyst-agent.md`
+  - файл: `ai/work/2027-01-02/growth/retention-analyst-agent.md`

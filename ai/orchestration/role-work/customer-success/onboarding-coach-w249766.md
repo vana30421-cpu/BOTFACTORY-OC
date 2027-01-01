@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249766.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 307
+- Проверено файлов: 21
+- Проверено строк: 335
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ml-engineer-agent.md`
-- `ai/marketing/2026-12-28.md`
-- `ai/work/2026-12-22/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-23/research/problem-discovery-agent.md`
-- `ai/work/2026-12-25/devops/speed-agent.md`
-- `ai/work/2026-12-26/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-29/customer-success/support-agent.md`
-- `ai/work/2026-12-30/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-31/executive/chief-designer-agent.md`
-- `handbook/departments/hardware/agents.md`
-- `handbook/governance/earn-sprint-2026-12-18.md`
-- `plans/gw-out/811.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-016-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-135-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-012-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-034-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-056-S1.md`
+- `ai/agents/ai-engineering/eval-runner-w249824.md`
+- `ai/board/agents/critic-munger.md`
+- `ai/orchestration/task-routing.md`
+- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-24/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-25/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-27/design/interaction-designer-agent.md`
+- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-29/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249766.md`
+- `handbook/departments/ai-engineering/review-process.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `plans/from-buffy/night-2026-12-21.md`
+- `plans/gw-out/733.md`
+- `starter-kits/fintech/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-070-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-113-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-130-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-008-S2.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-098-S1.md`
 
 ## Замечания
 - нет

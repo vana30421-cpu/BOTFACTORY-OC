@@ -2,34 +2,37 @@
 
 - Файл роли: `ai/agents/design/README.md`
 - Строк в роли: 17
-- Проверено файлов: 19
-- Проверено строк: 202
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 730
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249826.md`
-- `ai/memory/constraints.md`
-- `ai/work/2026-12-22/hr/onboarding-agent.md`
-- `ai/work/2026-12-24/customer-success/README.md`
-- `ai/work/2026-12-25/executive/legal-links.md`
-- `ai/work/2026-12-26/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-28/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-29/devops/release-gate-agent.md`
-- `ai/work/2026-12-30/finance/README.md`
-- `ai/work/2026-12-31/legal/README.md`
-- `handbook/departments/hr/workflows.md`
-- `handbook/templates/department-template/roles.md`
-- `plans/gw-out/875.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-052-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-039-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-014-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-053-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-078-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-097-S1.md`
+- `ai/agents/customer-success/churn-analyst-w249822.md`
+- `ai/board/skills/deep-reading-analyst/references/scqa_framework.md`
+- `ai/rules/dva-sposoba-skorosti.md`
+- `ai/work/2026-12-23/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-27/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-28/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-29/strategy/fundraising-agent.md`
+- `ai/work/2026-12-31/ai-engineering/rag-builder-w249741.md`
+- `handbook/departments/data/review-process.md`
+- `handbook/departments/product/dashboards.md`
+- `plans/gw-out/1026.md`
+- `plans/gw-out/80.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-003-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-112-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-015-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-021-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-044-S1.md`
+- `state/self-evolve/last.json`
 
 ## Замечания
-- нет
+- plans/gw-out/1026.md: строка 27: хвостовые пробелы
+- state/self-evolve/last.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: design/README

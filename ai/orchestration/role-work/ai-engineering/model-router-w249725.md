@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
-- Проверено файлов: 20
-- Проверено строк: 369
+- Проверено файлов: 21
+- Проверено строк: 301
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `.github/workflows/new-tasks-watch-5min.yml`
-- `ai/agents/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249737.md`
-- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-27/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-29/ai-engineering/dialog-designer-w249799.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249795.md`
-- `ai/work/2026-12-31/data/README.md`
-- `handbook/departments/documentation/tools.md`
-- `handbook/departments/sales/standards.md`
-- `plans/gw-out/717.md`
-- `starter-kits/gaming/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-072-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-111-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-126-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-005-S2.md`
-- `tools/workforce_activity_watch.py`
+- `.github/workflows/miniapp-smoke-15min.yml`
+- `ai/agents/qa/label-collision-checker-agent.md`
+- `ai/memory/knowledge-base.md`
+- `ai/work/2026-12-22/post-launch/regression-agent.md`
+- `ai/work/2026-12-24/devops/README.md`
+- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-29/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-30/post-launch/dependency-update-agent.md`
+- `ai/work/2026-12-31/qa/health-verifier-agent.md`
+- `handbook/departments/marketing/playbooks.md`
+- `plans/auto-company/cycle-23-task-1122.md`
+- `plans/gw-out/638.md`
+- `scripts/check_real_work.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-009-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-053-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-069-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-096-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-037-S1.md`
 
 ## Замечания
 - нет

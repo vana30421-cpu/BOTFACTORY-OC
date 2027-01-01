@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/engineering/software-architect.md`
 - Строк в роли: 36
-- Проверено файлов: 19
-- Проверено строк: 194
+- Проверено файлов: 21
+- Проверено строк: 378
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/vip-care-w249792.md`
-- `ai/memory/metrics/2026-12-23.md`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `ai/work/2026-12-24/devops/site-reliability-agent.md`
-- `ai/work/2026-12-25/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249734.md`
-- `ai/work/2026-12-28/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-29/finance/financial-planning-agent.md`
-- `ai/work/2026-12-30/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-31/qa/full-suite-agent.md`
-- `handbook/departments/marketing/mission.md`
-- `plans/from-buffy/pending-creator-tasks.md`
-- `plans/gw-out/944.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-035-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-090-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-005-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-104-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-129-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-004-S2.md`
+- `ai/agents/customer-success/vip-care-w249752.md`
+- `ai/board/skills/email-sequence/references/copy-guidelines.md`
+- `ai/rules/speed-self-acceleration-log.md`
+- `ai/work/2026-12-23/executive/cycle-metric.md`
+- `ai/work/2026-12-24/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-26/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-27/marketing/README.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249721.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter-w249722.md`
+- `handbook/departments/devops/templates/README.md`
+- `handbook/departments/sales/README.md`
+- `plans/gw-out/1082.md`
+- `plans/gw-out/88.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-040-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-029-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-047-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-074-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-095-S1.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

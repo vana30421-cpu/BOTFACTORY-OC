@@ -2,35 +2,36 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249757.md`
 - Строк в роли: 9
-- Проверено файлов: 20
-- Проверено строк: 321
+- Проверено файлов: 21
+- Проверено строк: 301
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/ISSUE_TEMPLATE/feature_request.md`
-- `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/rules/telegram-web-clicks.md`
-- `ai/work/2026-12-23/finance/accounting-agent.md`
-- `ai/work/2026-12-24/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-26/devops/site-reliability-agent.md`
-- `ai/work/2026-12-27/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-28/security/security-architect-agent.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249825.md`
-- `handbook/departments/devops/review-process.md`
-- `handbook/departments/research/standards.md`
-- `plans/gw-out/677.md`
-- `starter-kits/drone/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-045-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-005-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-085-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-099-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-124-S1.md`
-- `tools/kanopy_wip_limit.py`
+- `ai/agents/post-launch/documentation-maintenance-agent.md`
+- `ai/memory/deploys/2026-12-28.md`
+- `ai/work/2026-12-22/marketing/brand-communications-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter-w249737.md`
+- `ai/work/2026-12-25/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-26/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-29/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-30/legal/compliance-agent.md`
+- `ai/work/2026-12-31/post-launch/casino-live-check-agent.md`
+- `handbook/departments/legal/dashboards.md`
+- `plans/actions-autopilot-report.json`
+- `plans/gw-out/598.md`
+- `runtime/run_tests.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-051-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-025-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-026-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-042-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-070-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-015-S1.md`
 
 ## Замечания
-- tools/kanopy_wip_limit.py: строка 6: пометка-заглушка todo
+- plans/actions-autopilot-report.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249757

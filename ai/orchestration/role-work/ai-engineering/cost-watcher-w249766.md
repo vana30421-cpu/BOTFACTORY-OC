@@ -2,35 +2,37 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249766.md`
 - Строк в роли: 9
-- Проверено файлов: 20
-- Проверено строк: 283
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 559
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SECURITY.md`
-- `ai/agents/post-launch/security-patch-agent.md`
-- `ai/rules/test-progon-creator2.md`
-- `ai/work/2026-12-23/finance/financial-planning-agent.md`
-- `ai/work/2026-12-25/ai-engineering/ai-architect-agent.md`
-- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-27/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-28/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-30/customer-success/README.md`
-- `ai/work/2026-12-31/customer-success/renewal-expansion-agent.md`
-- `handbook/departments/devops/sops.md`
-- `handbook/departments/research/templates/README.md`
-- `plans/gw-out/68.md`
-- `starter-kits/drone/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-047-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-087-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-101-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-126-S1.md`
-- `tools/legal-links.cjs`
+- `ai/agents/post-launch/maintenance-manager.md`
+- `ai/memory/deploys/2026-12-30.md`
+- `ai/work/2026-12-22/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-24/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-25/hr/culture-agent.md`
+- `ai/work/2026-12-26/strategy/fundraising-agent.md`
+- `ai/work/2026-12-28/customer-success/ticket-triage-w249780.md`
+- `ai/work/2026-12-29/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-30/legal/ip-patent-agent.md`
+- `ai/work/2026-12-31/post-launch/database-maintenance-agent.md`
+- `handbook/departments/legal/examples/contract-risk-summary-example.md`
+- `plans/actions-live-report.json`
+- `plans/gw-out/60.md`
+- `runtime/tests/support.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-053-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-027-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-028-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-044-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-072-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-016-S1.md`
 
 ## Замечания
-- нет
+- plans/actions-live-report.json: нет перевода строки в конце
+- plans/gw-out/60.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/cost-watcher-w249766

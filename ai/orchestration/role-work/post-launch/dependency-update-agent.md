@@ -2,31 +2,32 @@
 
 - Файл роли: `ai/agents/post-launch/dependency-update-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 19
-- Проверено строк: 256
+- Проверено файлов: 20
+- Проверено строк: 295
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/executive/security-text-guard.md`
-- `ai/rules/d1-kesh-polnyh-skanov.md`
-- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-24/operations/project-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/engineering/backend-engineer.md`
-- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
-- `ai/work/2026-12-29/research/market-research-agent.md`
-- `ai/work/2026-12-31/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/post-launch/support.md`
-- `plans/gw-out/577.md`
-- `runtime/run_tests.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-049-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-022-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-020-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-033-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-059-S1.md`
-- `tasks/active/AUTO-finance.md`
+- `ai/agents/executive/decision-office.md`
+- `ai/marketing/2026-12-23.md`
+- `ai/work/2026-12-22/engineering/backend-engineer.md`
+- `ai/work/2026-12-23/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-25/devops/cron-ops-agent.md`
+- `ai/work/2026-12-26/operations/batch-composer-agent.md`
+- `ai/work/2026-12-28/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-29/customer-success/renewal-hunter.md`
+- `ai/work/2026-12-30/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-31/executive/chief-legal-officer-agent.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/governance/quality-gates.md`
+- `plans/gw-out/504.md`
+- `plans/gw-out/989.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-056-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-114-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-030-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-131-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-011-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-025-S1.md`
 
 ## Замечания
 - нет

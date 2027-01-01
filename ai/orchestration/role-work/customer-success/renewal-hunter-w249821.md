@@ -2,34 +2,36 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249821.md`
 - Строк в роли: 7
-- Проверено файлов: 19
-- Проверено строк: 203
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 521
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249826.md`
-- `ai/memory/alerts/2026-12-30-1141.md`
-- `ai/work/2026-12-22/executive/cpo-agent.md`
-- `ai/work/2026-12-23/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-25/engineering/performance-engineer.md`
-- `ai/work/2026-12-26/post-launch/regression-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-29/data/data-governance-agent.md`
-- `ai/work/2026-12-30/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-31/executive/stub-hunter.md`
-- `handbook/departments/hardware/templates/README.md`
-- `handbook/playbooks/fundraising.md`
-- `plans/gw-out/835.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-028-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-011-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-023-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-028-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-051-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-072-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/board/skills/agent-browser/references/proxy-support.md`
+- `ai/rules/autonomy-find-tasks.md`
+- `ai/work/2026-12-23/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-24/investor-relations/cap-table-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-27/devops/platform-engineer-agent.md`
+- `ai/work/2026-12-28/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249825.md`
+- `handbook/departments/customer-success/mission.md`
+- `handbook/departments/post-launch/review-process.md`
+- `plans/github-actions-trusted-tasks.md`
+- `plans/gw-out/764.md`
+- `starter-kits/marketplace/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-007-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-129-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-004-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-019-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-115-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/764.md: строка 28: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249821

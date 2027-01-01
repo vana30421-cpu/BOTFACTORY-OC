@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T21:25+03:00",
+ "at": "2027-01-02T00:34+03:00",
  "department": "security",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 2,
+ "found": 1,
  "files_changed": 7,
  "tasks": [
   {
@@ -60,7 +60,7 @@
    "owner": "security/vulnerability-management-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/security/vulnerability-management-agent.md"
   }
  ]

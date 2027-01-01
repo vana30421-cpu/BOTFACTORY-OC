@@ -2,35 +2,36 @@
 
 - Файл роли: `ai/agents/ai-engineering/dialog-designer-w249799.md`
 - Строк в роли: 7
-- Проверено файлов: 20
-- Проверено строк: 305
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 570
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/earn-subscriptions-5min.yml`
-- `ai/agents/qa/README.md`
-- `ai/work/2026-12-22/ai-engineering/README.md`
-- `ai/work/2026-12-23/hr/recruiting-agent.md`
-- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-26/engineering/performance-engineer.md`
-- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249795.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249787.md`
-- `handbook/departments/documentation/organization.md`
-- `handbook/departments/sales/mission.md`
-- `plans/gw-out/70.md`
-- `starter-kits/enterprise-b2b/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-062-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-102-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-117-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-001-S1.md`
-- `tools/subs-due.cjs`
+- `ai/agents/product/user-story-agent.md`
+- `ai/memory/growth/button-smoke.json`
+- `ai/work/2026-12-22/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-25/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-28/design/interaction-designer-agent.md`
+- `ai/work/2026-12-29/executive/cto-agent.md`
+- `ai/work/2026-12-30/ops/README.md`
+- `ai/work/2026-12-31/product/mvp-planning-agent.md`
+- `handbook/departments/marketing/agents.md`
+- `plans/auto-company/cycle-16-task-1111.md`
+- `plans/gw-out/623.md`
+- `runtime/tests/test_spawner.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-070-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-043-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-044-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-060-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-087-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-028-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/growth/button-smoke.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/dialog-designer-w249799

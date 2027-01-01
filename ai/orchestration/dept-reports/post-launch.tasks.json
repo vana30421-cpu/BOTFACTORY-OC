@@ -1,10 +1,10 @@
 {
- "at": "2026-12-31T21:25+03:00",
+ "at": "2027-01-02T00:34+03:00",
  "department": "post-launch",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 2,
+ "found": 10,
  "files_changed": 15,
  "tasks": [
   {
@@ -36,7 +36,7 @@
    "owner": "post-launch/bug-triage-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 7,
    "artifact": "ai/orchestration/role-work/post-launch/bug-triage-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "post-launch/infrastructure-health-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/post-launch/infrastructure-health-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "post-launch/maintenance-manager",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/maintenance-manager.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "post-launch/technical-debt-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/technical-debt-agent.md"
   }
  ]

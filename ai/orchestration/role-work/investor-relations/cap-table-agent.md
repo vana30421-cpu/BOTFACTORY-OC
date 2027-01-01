@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/investor-relations/cap-table-agent.md`
 - Строк в роли: 71
-- Проверено файлов: 19
-- Проверено строк: 329
+- Проверено файлов: 21
+- Проверено строк: 629
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/engineering/cloud-engineer.md`
-- `ai/orchestration/security-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-24/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/security/security-gate-agent.md`
-- `ai/work/2026-12-27/data/data-scientist-agent.md`
-- `ai/work/2026-12-28/executive/release-gate.md`
-- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/strategy/README.md`
-- `handbook/departments/ai-engineering/design-principles.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/gw-out/542.md`
-- `runtime/companyos/memory/scratch.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-015-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-021-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-008-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-025-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-044-S1.md`
+- `ai/agents/engineering/api-architect.md`
+- `ai/board/skills/seo-content-strategist/rules/refresh-content-optimization.md`
+- `ai/work/2026-12-22/data/data-scientist-agent.md`
+- `ai/work/2026-12-23/ops/growth-analyst-agent.md`
+- `ai/work/2026-12-25/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-26/finance/accounting-agent.md`
+- `ai/work/2026-12-27/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-30/data/data-engineer-agent.md`
+- `ai/work/2026-12-31/devops/platform-engineer-agent.md`
+- `handbook/departments/engineering/security-standards.md`
+- `handbook/departments/strategy/checklists/scaling-readiness-checklist.md`
+- `plans/gw-out/1177.md`
+- `plans/gw-out/945.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-022-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-079-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-030-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-097-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-124-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-003-S1.md`
+- `tools/tg_live_check.py`
 
 ## Замечания
 - нет

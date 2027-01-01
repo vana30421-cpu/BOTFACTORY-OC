@@ -2,31 +2,33 @@
 
 - Файл роли: `ai/agents/documentation/knowledge-base-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 19
-- Проверено строк: 251
+- Проверено файлов: 21
+- Проверено строк: 583
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249740.md`
-- `ai/memory/growth/README.md`
-- `ai/work/2026-12-22/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-25/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-28/data/data-governance-agent.md`
-- `ai/work/2026-12-29/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-30/marketing/seo-agent.md`
-- `ai/work/2026-12-31/post-launch/regression-agent.md`
-- `handbook/departments/legal/principles.md`
-- `plans/creator-improvements.md`
-- `plans/gw-out/925.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-017-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-072-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-021-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-086-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-111-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-130-S1.md`
+- `ai/agents/customer-success/renewal-hunter-w249729.md`
+- `ai/board/skills/devops/references/gcloud-services.md`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/engineering/software-architect.md`
+- `ai/work/2026-12-24/qa/web-login-qa-agent.md`
+- `ai/work/2026-12-26/design/design-system-agent.md`
+- `ai/work/2026-12-27/hardware/electrical-engineer-agent.md`
+- `ai/work/2026-12-28/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-30/ai-engineering/model-router-w249805.md`
+- `ai/work/2026-12-31/customer-success/nps-runner-w249734.md`
+- `handbook/departments/design/workflows.md`
+- `handbook/departments/research/metrics.md`
+- `plans/gw-out/106.md`
+- `plans/gw-out/852.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-008-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-023-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-029-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-054-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-077-S1.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет
