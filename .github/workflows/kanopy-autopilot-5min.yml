@@ -1,0 +1,98 @@
+name: Kanopy autopilot (5 min)
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: kanopy-autopilot-5min
+  cancel-in-progress: false
+
+jobs:
+  autopilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Enable actions if disabled
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REPO="${{ github.repository }}"
+          STATE=$(gh api "repos/$REPO/actions/workflows/kanopy-autopilot-5min.yml" --jq '.state' 2>/dev/null || echo "unknown")
+          echo "state=$STATE"
+          if [ "$STATE" = "disabled_manually" ] || [ "$STATE" = "disabled_inactivity" ]; then
+            gh api -X PUT "repos/$REPO/actions/workflows/kanopy-autopilot-5min.yml/enable" || true
+          fi
+
+      - name: Login to kanopy
+        env:
+          KANOPY_URL: ${{ secrets.KANOPY_URL }}
+          KANOPY_ADMIN_USER: ${{ secrets.KANOPY_ADMIN_USER }}
+          KANOPY_ADMIN_PASSWORD: ${{ secrets.KANOPY_ADMIN_PASSWORD }}
+        run: python3 tools/kanopy_cli.py login "$KANOPY_URL" "$KANOPY_ADMIN_USER" "$KANOPY_ADMIN_PASSWORD"
+
+      - name: Read memory before work
+        run: python3 tools/ai_memory.py brief | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Run autopilot
+        continue-on-error: true
+        run: python3 tools/kanopy_autopilot.py
+
+      - name: Heartbeat commit (keep cron alive)
+        run: |
+          python3 - <<'PY'
+          import json, datetime, pathlib
+          p=pathlib.Path("plans/actions-heartbeat.json")
+          data={"last_run":datetime.datetime.utcnow().isoformat()+"Z","workflow":"kanopy-autopilot-5min"}
+          p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps(data,ensure_ascii=False,indent=1),encoding="utf-8")
+          PY
+
+      - name: Commit reports and results
+        run: |
+          git config user.email "bot@botfactory"
+          git config user.name "BotFACTORY kanopy autopilot"
+          git add plans/actions-autopilot-report.json plans/actions-heartbeat.json plans/gw-out || true
+          if ! git diff --cached --quiet; then
+            git commit -m "Kanopy autopilot $(date -u +%Y-%m-%dT%H:%MZ)"
+            git rev-parse HEAD > /tmp/autopilot_sha.txt
+          fi
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "push failed"; exit 1
+
+      - name: Finalize report SHA
+        run: |
+          if [ -f /tmp/autopilot_sha.txt ]; then
+            SHA=$(cat /tmp/autopilot_sha.txt)
+            python3 -c "
+import json, pathlib
+p=pathlib.Path('plans/actions-autopilot-report.json')
+if p.exists():
+    d=json.loads(p.read_text(encoding='utf-8'))
+    d['sha']='$SHA'
+    p.write_text(json.dumps(d,ensure_ascii=False,indent=1),encoding='utf-8')
+"
+            git config user.email "bot@botfactory"
+            git config user.name "BotFACTORY kanopy autopilot"
+            git add plans/actions-autopilot-report.json
+            git diff --cached --quiet || git commit -m "Kanopy autopilot sha $SHA"
+            for i in 1 2 3 4 5; do
+              git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
+              sleep 5
+            done
+          fi

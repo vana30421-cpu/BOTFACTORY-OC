@@ -23,3 +23,8 @@
 - BOTFACTORY-OC: правила, 25 департаментов, 252 роли, GitHub Actions, оркестратор.
 - botfactory: Creator (@BotFactory_Creator_Bot прод, @TestCreatorBotf_bot тест), тест https://creatorbot-test.vana30421.workers.dev, прод https://creatorbot.vana30421.workers.dev.
 - kanopy (задачи), ITCRM, Sura, чаты проекта botfactory-cloud.
+
+## Саморазвитие (добавлено 01.01.2027)
+- Алгоритмы и память: ai/rules/self-evolution-algorithms.md.
+- Каждый робот/агент перед работой читает ai/memory/store.json и ai/rules; после работы пишет короткую запись (что сделано, причина, правило) в plans/self-improvement.md или ai/memory/lessons-learned.md.
+- Расписание: self-evolve каждые 5 мин, self-improve и memory sync каждые 15 мин.
