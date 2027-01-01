@@ -161,9 +161,11 @@ taken=[]; done=[]; not_closed=[]; errs=[]; created=[]; files=[]; roles=[]; code_
 msk_time=_msk_now().strftime('%Y-%m-%d %H:%M МСК')
 
 def _title_exists(tasks, title):
+    # дедуп по названию среди ВСЕХ задач, включая закрытые:
+    # иначе каждый прогон создаёт ту же карточку заново и делает ту же правку
     low=(title or '').strip().lower()
     for t in tasks:
-        if (t.get('title') or '').strip().lower()==low and str(t.get('status','')).lower() in ('todo','сделать','to do','doing','в работе'):
+        if (t.get('title') or '').strip().lower()==low:
             return True
     return False
 
@@ -175,8 +177,6 @@ if not todo:
        "Цель: доход 900-1100 RUB к предпоследнему числу месяца.\nПлан проверки: открыть @TestCreatorBotf_bot -> 💰 Заработок -> убедиться, что кнопка «Взять задание» ведёт к заданию; записать ответ."),
       ("Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение","engineering",
        "Цель: актуальные задания провайдеров.\nПлан проверки: открыть каталог в мини-аппе /mini-api/earn/catalog, убедиться, что задания отображаются без отказных статусов; записать ответ."),
-      ("Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи","documentation",
-       "Цель: ведение журнала автопилота.\nПлан проверки: открыть plans/autopilot-journal.md, убедиться что есть заголовок таблицы и записи читаемы; записать ответ."),
     ]
     for title, role, desc in cards:
         if _title_exists(tasks, title):
