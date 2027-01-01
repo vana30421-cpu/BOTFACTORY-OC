@@ -1,7 +1,21 @@
 {
  "date": "2027-01-01T13:21",
- "taken": [],
- "done": [],
+ "taken": [
+  {
+   "id": 1191,
+   "title": "Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
+   "role": "operations"
+  }
+ ],
+ "done": [
+  {
+   "id": 1191,
+   "gw": "apisfreellm",
+   "role": "operations",
+   "verify": "code_file_written commit 815a6180",
+   "type": "code"
+  }
+ ],
  "not_closed": [],
  "errors": [],
  "created": [
@@ -14,14 +28,26 @@
    "role": "engineering"
   },
   {
-   "card": "дубликат, не создано",
+   "card": "Создана #1191: Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
    "role": "documentation"
   }
  ],
- "roles": [],
+ "roles": [
+  {
+   "id": 1191,
+   "role": "operations"
+  }
+ ],
  "files": [],
- "code_changes": [],
+ "code_changes": [
+  {
+   "id": 1191,
+   "file": "plans/autopilot-journal.md",
+   "commit": "815a61806ffd11b74b88ae84e757e2a9c8fba4fa",
+   "test": "file_written"
+  }
+ ],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "0e3ae3466f66261857cbf708c8ec7cd5da92e703"
+ "sha": "815a61806ffd11b74b88ae84e757e2a9c8fba4fa"
 }
