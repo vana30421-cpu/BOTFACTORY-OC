@@ -1,61 +1,33 @@
 {
- "date": "2027-01-01T12:23",
+ "date": "2027-01-01T12:26",
  "taken": [
   {
-   "id": 981,
-   "title": "Кабинет: экран «Рефералы»: проверить пустое состояние экрана",
-   "role": "design"
-  },
-  {
-   "id": 983,
-   "title": "Продвижение: экран «Заказы»: проверить пустое состояние экрана",
-   "role": "design"
-  },
-  {
-   "id": 984,
-   "title": "Кабинет: экран «Платежи»: проверить ошибку при пустом ответе",
-   "role": "design"
+   "id": 1148,
+   "title": "Добавить CTA «Взять задание» на экране Заработок и проверить конверсию в Telegram Web",
+   "role": "finance"
   }
  ],
- "done": [],
- "not_closed": [
+ "done": [
   {
-   "id": 981,
+   "id": 1148,
    "gw": "apisfreellm",
-   "role": "design",
-   "verify": "live_health_fail"
-  },
-  {
-   "id": 983,
-   "gw": "apisfreellm",
-   "role": "design",
-   "verify": "live_health_fail"
-  },
-  {
-   "id": 984,
-   "gw": "apisfreellm",
-   "role": "design",
-   "verify": "live_health_fail"
+   "role": "finance",
+   "verify": "live_health_ok"
   }
  ],
+ "not_closed": [],
  "errors": [],
  "created": [],
  "roles": [
   {
-   "id": 981,
-   "role": "design"
-  },
-  {
-   "id": 983,
-   "role": "design"
-  },
-  {
-   "id": 984,
-   "role": "design"
+   "id": 1148,
+   "role": "finance"
   }
  ],
- "files": [],
+ "files": [
+  "plans/gw-out/1148.md"
+ ],
  "journal": "plans/autopilot-journal.md",
- "live_check": false,
- "sha": "7db4d67fdd35a6253a2a0b6bc514754719841169"
+ "live_check": true,
+ "sha": "0eed7f2cde0468d9f4bf5e0502ca646c7f30abcc"
 }
