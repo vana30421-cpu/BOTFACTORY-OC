@@ -1,78 +1,78 @@
 {
- "date": "2027-01-01T12:32",
+ "date": "2027-01-01T12:34",
  "taken": [
   {
-   "id": 1152,
+   "id": 1155,
    "title": "Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "finance"
   },
   {
-   "id": 1153,
+   "id": 1156,
    "title": "Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "finance"
   },
   {
-   "id": 1154,
-   "title": "Проверить переходы и кнопки экранов бота Creator (Подписки, Заработок, Меню)",
-   "role": "finance"
+   "id": 1157,
+   "title": "Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
+   "role": "operations"
   }
  ],
  "done": [],
  "not_closed": [
   {
-   "id": 1152,
+   "id": 1155,
    "gw": "apisfreellm",
    "role": "finance",
    "verify": "code_no_target_file",
    "type": "code"
   },
   {
-   "id": 1153,
+   "id": 1156,
    "gw": "apisfreellm",
    "role": "finance",
    "verify": "code_no_target_file",
    "type": "code"
   },
   {
-   "id": 1154,
+   "id": 1157,
    "gw": "apisfreellm",
-   "role": "finance",
-   "verify": "code_no_target_file",
+   "role": "operations",
+   "verify": "code_commit_fail: Author identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git ",
    "type": "code"
   }
  ],
  "errors": [],
  "created": [
   {
-   "card": "Создана #1152: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
+   "card": "Создана #1155: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "product"
   },
   {
-   "card": "Создана #1153: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
+   "card": "Создана #1156: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "engineering"
   },
   {
-   "card": "Создана #1154: Проверить переходы и кнопки экранов бота Creator (Подписки, Заработок, Меню)",
-   "role": "qa"
+   "card": "Создана #1157: Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
+   "role": "documentation"
   }
  ],
  "roles": [
   {
-   "id": 1152,
+   "id": 1155,
    "role": "finance"
   },
   {
-   "id": 1153,
+   "id": 1156,
    "role": "finance"
   },
   {
-   "id": 1154,
-   "role": "finance"
+   "id": 1157,
+   "role": "operations"
   }
  ],
  "files": [],
  "code_changes": [],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "65bf25f4004929f47f73c103e48981f7bb9890f9"
+ "sha": "380d25e0013aef79956e997715bb793836011478"
 }
