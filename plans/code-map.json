@@ -1,0 +1,36 @@
+{
+  "repo": "vana30421-cpu/botfactory",
+  "branch": "main",
+  "creator_files": [
+    "creatorbot_topup_fixed.js",
+    "src/bot.js",
+    "auto-cycle-worker/index.js",
+    "health-check-worker/index.js",
+    "scripts/auto_cycle.py",
+    "scripts/daily_report.py"
+  ],
+  "local_files": {
+    "plans/autopilot-journal.md": "журнал автопилота",
+    "tools/kanopy_autopilot.py": "автопилот kanopy"
+  },
+  "keywords": {
+    "заработ": "creatorbot_topup_fixed.js",
+    "подпис": "creatorbot_topup_fixed.js",
+    "экран": "creatorbot_topup_fixed.js",
+    "кнопк": "creatorbot_topup_fixed.js",
+    "меню": "creatorbot_topup_fixed.js",
+    "каталог": "creatorbot_topup_fixed.js",
+    "бот": "creatorbot_topup_fixed.js",
+    "интеграц": "creatorbot_topup_fixed.js",
+    "trafsly": "creatorbot_topup_fixed.js",
+    "flowly": "creatorbot_topup_fixed.js",
+    "mgram": "creatorbot_topup_fixed.js",
+    "darkboost": "creatorbot_topup_fixed.js",
+    "piarflow": "creatorbot_topup_fixed.js",
+    "health": "health-check-worker/index.js",
+    "journal": "plans/autopilot-journal.md",
+    "журнал": "plans/autopilot-journal.md",
+    "autopilot": "tools/kanopy_autopilot.py",
+    "kanopy": "tools/kanopy_autopilot.py"
+  }
+}

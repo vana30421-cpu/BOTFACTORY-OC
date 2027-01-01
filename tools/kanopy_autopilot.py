@@ -60,12 +60,33 @@ def _task_type(title):
         return 'code'
     return 'doc'
 
+def _load_code_map():
+    p=os.path.join(D,'plans','code-map.json')
+    if not os.path.exists(p):
+        return {}
+    try:
+        return json.load(open(p,encoding='utf-8'))
+    except Exception:
+        return {}
+
 def _code_file(title):
     low=(title or '').lower()
+    cm=_load_code_map()
+    keywords=cm.get('keywords',{}) if isinstance(cm,dict) else {}
+    for kw,f in keywords.items():
+        if kw in low:
+            # only editable if file exists locally
+            if os.path.exists(os.path.join(D,f)):
+                return f
+            # found in code-map but not local -> not editable here
+            return None
+    # fallback
     if 'journal' in low or 'журнал' in low:
-        return 'plans/autopilot-journal.md'
-    if 'autopilot' in low or 'канопи' in low or 'kanopy' in low:
-        return 'tools/kanopy_autopilot.py'
+        if os.path.exists(os.path.join(D,'plans/autopilot-journal.md')):
+            return 'plans/autopilot-journal.md'
+    if 'autopilot' in low or 'kanopy' in low or 'канопи' in low:
+        if os.path.exists(os.path.join(D,'tools/kanopy_autopilot.py')):
+            return 'tools/kanopy_autopilot.py'
     return None
 
 def _verify_code(path):
@@ -90,6 +111,27 @@ def _git_commit_file(path, msg):
     sha = subprocess.run(['git','rev-parse','HEAD'],cwd=D,capture_output=True,text=True).stdout.strip()
     return ok, sha, (r.stderr or r.stdout or '')[:120]
 
+def _has_autopilot_commit(t):
+    for c in (t.get('comments') or []):
+        body=(c.get('body') or '').lower()
+        if 'commit' in body:
+            return True
+        if 'закрыт' in body and 'autopi' in body:
+            return True
+    return False
+
+def _run_checked(args):
+    r=subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py')]+args,cwd=D,capture_output=True,text=True)
+    return r.returncode==0, (r.stdout or '').strip(), (r.stderr or '').strip()
+
+def _move_done(tid):
+    for _ in range(3):
+        ok, out, err = _run_checked(['move',str(tid),'done'])
+        if ok:
+            return True, ''
+        time.sleep(1)
+    return False, err or out
+
 def _log_journal(msk_time, role, tid, title, action, result):
     os.makedirs(os.path.dirname(JOURNAL), exist_ok=True)
     line=f"- {msk_time} | роль: {role} | задача #{tid} «{title}» | {action} | результат проверки: {result}\n"
@@ -100,11 +142,32 @@ def _log_journal(msk_time, role, tid, title, action, result):
 subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py'),'export','/tmp/kanopy.json'],cwd=D,capture_output=True)
 raw=json.load(open('/tmp/kanopy.json')) if os.path.exists('/tmp/kanopy.json') else {}
 tasks=raw if isinstance(raw,list) else raw.get('tasks',[])
-todo=[t for t in tasks if str(t.get('status','')).lower() in ('todo','сделать','to do')]
+
+# закрыть doing-задачи с коммитом автопилота
+for t in tasks:
+    if str(t.get('status','')).lower() in ('doing','в работе'):
+        if _has_autopilot_commit(t):
+            _move_done(t.get('id'))
+            _run(['comment',str(t.get('id')),'Автопилот: закрыто (был коммит автопилота), дедуп.'])
+
+# перечитать
+subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py'),'export','/tmp/kanopy.json'],cwd=D,capture_output=True)
+raw=json.load(open('/tmp/kanopy.json')) if os.path.exists('/tmp/kanopy.json') else {}
+tasks=raw if isinstance(raw,list) else raw.get('tasks',[])
+
+todo_statuses={'todo','сделать','to do'}
+todo=[t for t in tasks if str(t.get('status','')).lower() in todo_statuses and not _has_autopilot_commit(t)]
 taken=[]; done=[]; not_closed=[]; errs=[]; created=[]; files=[]; roles=[]; code_changes=[]
 msk_time=_msk_now().strftime('%Y-%m-%d %H:%M МСК')
 
-# если пусто — создаём 3 карточки
+def _title_exists(tasks, title):
+    low=(title or '').strip().lower()
+    for t in tasks:
+        if (t.get('title') or '').strip().lower()==low:
+            return True
+    return False
+
+# если пусто — создаём 3 карточки (с дедупом по названию)
 if not todo:
     due=(_msk_now()+datetime.timedelta(days=1)).replace(hour=12,minute=0,second=0,microsecond=0).strftime('%Y-%m-%dT%H:%M')
     cards=[
@@ -116,6 +179,9 @@ if not todo:
        "Цель: ведение журнала автопилота.\nПлан проверки: открыть plans/autopilot-journal.md, убедиться что есть заголовок таблицы и записи читаемы; записать ответ."),
     ]
     for title, role, desc in cards:
+        if _title_exists(tasks, title):
+            created.append({'card':'дубликат, не создано','role':role})
+            continue
         full_desc=f"Роль-департамент: {role}\n{desc}"
         r=_run(['add',title,'--priority','высокий','--due',due,'--description',full_desc])
         created.append({'card':r.stdout.strip(),'role':role})
@@ -123,12 +189,21 @@ if not todo:
     subprocess.run(['python3',os.path.join(D,'tools','kanopy_cli.py'),'export','/tmp/kanopy.json'],cwd=D,capture_output=True)
     raw=json.load(open('/tmp/kanopy.json')) if os.path.exists('/tmp/kanopy.json') else {}
     tasks=raw if isinstance(raw,list) else raw.get('tasks',[])
-    todo=[t for t in tasks if str(t.get('status','')).lower() in ('todo','сделать','to do')]
+    todo=[t for t in tasks if str(t.get('status','')).lower() in todo_statuses and not _has_autopilot_commit(t)]
 
 todo=todo[:3]
 for t in todo:
     tid=t.get('id'); title=(t.get('title') or '')[:300]; proj=t.get('project') or ''
     role=_role(title)
+    ttype=_task_type(title)
+    # code-map: if code task and file not found locally -> skip, don't take
+    if ttype=='code':
+        cfile=_code_file(title)
+        if not cfile:
+            _run(['comment',str(tid),'Автопилот: пропущено, файл не найден в code-map (не берётся).'])
+            not_closed.append({'id':tid,'gw':'-','role':role,'verify':'code_not_in_codemap','type':ttype})
+            _log_journal(msk_time,role,tid,title,'пропущено (code-map)','code_not_in_codemap')
+            continue
     _run(['move',str(tid),'doing'])
     taken.append({'id':tid,'title':title,'role':role})
     roles.append({'id':tid,'role':role})
@@ -141,13 +216,11 @@ for t in todo:
         os.makedirs(OUT,exist_ok=True)
         open(path,'w').write(f"# Задача #{tid}: {title}\n\nРоль: {role}\nШлюз: {gw}\n\n{txt}\n")
         _run(['comment',str(tid),f'Автопилот: шлюз {gw}, файл plans/gw-out/{tid}.md'])
-        ttype=_task_type(title)
         if ttype=='code':
             cfile=_code_file(title)
             if not cfile:
                 ok=False; verify='code_no_target_file'
             else:
-                # ask gateway for full new file text
                 try:
                     cg,ctext=chat([{"role":"user","content":
                         "Верни ПОЛНЫЙ новый текст файла "+cfile+". Изменение по задаче: "+title+
@@ -165,7 +238,6 @@ for t in todo:
                             verify=verify+' commit '+csha[:8]
                             code_changes.append({'id':tid,'file':cfile,'commit':csha,'test':vr})
                     else:
-                        # rollback
                         subprocess.run(['git','checkout','--',cfile],cwd=D,capture_output=True)
                 except Exception as ex:
                     ok=False; verify='code_gateway_error: '+str(ex)[:80]
@@ -177,7 +249,9 @@ for t in todo:
                 ok=os.path.exists(path) and os.path.getsize(path)>0
                 verify='doc_file_written' if ok else 'no_file'
         if ok:
-            _run(['move',str(tid),'done'])
+            moved, merr = _move_done(tid)
+            if not moved:
+                _run(['comment',str(tid),f'Автопилот: move done failed: {merr}'])
             _run(['comment',str(tid),f'Автопилот: проверка пройдена ({verify}), закрыто.'])
             done.append({'id':tid,'gw':gw,'role':role,'verify':verify,'type':ttype})
             if ttype=='code':
