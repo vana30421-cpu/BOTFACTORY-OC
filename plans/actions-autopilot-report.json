@@ -1,78 +1,86 @@
 {
- "date": "2027-01-01T12:36",
+ "date": "2027-01-01T12:37",
  "taken": [
   {
-   "id": 1158,
+   "id": 1161,
    "title": "Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "finance"
   },
   {
-   "id": 1159,
+   "id": 1162,
    "title": "Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "finance"
   },
   {
-   "id": 1160,
+   "id": 1163,
    "title": "Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
    "role": "operations"
   }
  ],
- "done": [],
- "not_closed": [
+ "done": [
   {
-   "id": 1158,
-   "gw": "apisfreellm",
-   "role": "finance",
-   "verify": "code_no_target_file",
-   "type": "code"
-  },
-  {
-   "id": 1159,
-   "gw": "apisfreellm",
-   "role": "finance",
-   "verify": "code_no_target_file",
-   "type": "code"
-  },
-  {
-   "id": 1160,
+   "id": 1163,
    "gw": "apisfreellm",
    "role": "operations",
-   "verify": "code_commit_fail: Author identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git ",
+   "verify": "code_file_written commit d0026176",
+   "type": "code"
+  }
+ ],
+ "not_closed": [
+  {
+   "id": 1161,
+   "gw": "apisfreellm",
+   "role": "finance",
+   "verify": "code_no_target_file",
+   "type": "code"
+  },
+  {
+   "id": 1162,
+   "gw": "apisfreellm",
+   "role": "finance",
+   "verify": "code_no_target_file",
    "type": "code"
   }
  ],
  "errors": [],
  "created": [
   {
-   "card": "Создана #1158: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
+   "card": "Создана #1161: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "product"
   },
   {
-   "card": "Создана #1159: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
+   "card": "Создана #1162: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "engineering"
   },
   {
-   "card": "Создана #1160: Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
+   "card": "Создана #1163: Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
    "role": "documentation"
   }
  ],
  "roles": [
   {
-   "id": 1158,
+   "id": 1161,
    "role": "finance"
   },
   {
-   "id": 1159,
+   "id": 1162,
    "role": "finance"
   },
   {
-   "id": 1160,
+   "id": 1163,
    "role": "operations"
   }
  ],
  "files": [],
- "code_changes": [],
+ "code_changes": [
+  {
+   "id": 1163,
+   "file": "plans/autopilot-journal.md",
+   "commit": "d0026176f95a6336a5e19cd660dfffe5ae58665a",
+   "test": "file_written"
+  }
+ ],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "d9be79b0dba554ef3f63e8435d9d7adc92d5d2ec"
+ "sha": "d0026176f95a6336a5e19cd660dfffe5ae58665a"
 }
