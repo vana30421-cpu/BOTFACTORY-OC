@@ -33,6 +33,9 @@
   <div id="status" class="sub">загрузка…</div>
   <div class="cards" id="cards"></div>
 
+  <h2>Как он думает: цепочка шагов</h2>
+  <div id="chain"></div>
+
   <h2>Взято в работу</h2>
   <div id="taken"></div>
 
@@ -98,12 +101,38 @@ async function loadInner() {
     document.getElementById("cards").innerHTML = [
       [taken.length, "взято"], [done.length, "сделано"], [wait.length, "ждёт правки"], [(rep.created || []).length, "новых задач"]
     ].map(([n, l]) => `<div class="card"><div class="num">${n}</div><div class="lbl">${l}</div></div>`).join("");
+    renderChain(taken, done, wait);
     renderList(document.getElementById("taken"), taken, x => item(`<span class="t">#${x.id}</span> ${esc(x.title)} ${x.role ? `<span class="role">${esc(x.role)}</span>` : ""}`, ""));
     renderList(document.getElementById("done"), done, x => item(`<span class="ok">✓</span> <span class="t">#${x.id}</span> ${esc(x.title || "")} ${x.verify ? `<span class="t">(${esc(x.verify)})</span>` : ""}`), "Пока пусто: автопилот не закрывает задачи без настоящей правки и проверки.");
     renderList(document.getElementById("waiting"), wait, x => item(`<span class="wait">…</span> <span class="t">#${x.id}</span> ${esc(x.title || "")} <span class="t">${esc(x.verify || x.reason || "")}</span>`), "Нет.");
     const lines = (jrn || "").trim().split("\n").filter(l => l.startsWith("- ")).slice(-40).reverse();
     document.getElementById("journal").innerHTML = lines.length ? lines.map(l => esc(l.slice(2))).join("<br>") : "Журнал пока пуст.";
   } finally {}
+}
+function renderChain(taken, done, wait) {
+  const el = document.getElementById("chain");
+  if (!taken.length) { el.innerHTML = item('<span class="t">Сейчас в работе пусто. Следующий проход появится здесь.</span>'); return; }
+  const doneIds = new Set(done.map(x => x.id));
+  const wmap = Object.fromEntries(wait.map(x => [x.id, x]));
+  el.innerHTML = taken.map(t => {
+    const w = wmap[t.id];
+    const verify = w ? (w.verify || w.reason || "") : "";
+    const noFile = /no_target_file/.test(verify);
+    const ok = doneIds.has(t.id);
+    const steps = [
+      ["1. Прочитал задачу", `#${t.id} ${esc(t.title || "")}`, true],
+      ["2. Назначил роль", t.role ? esc(t.role) : "—", !!t.role],
+      ["3. Понял, что это", w && w.type ? (w.type === "code" ? "правка кода" : "текст") : "—", !!(w && w.type)],
+      ["4. Нашёл, где править", noFile ? "файл не найден, оставил в работе" : (ok ? "файл найден" : (w ? "проверяет" : "—")), !noFile && (!!w)],
+      ["5. Спросил нейросеть", w && w.gw ? esc(w.gw) : "—", !!(w && w.gw)],
+      ["6. Изменил и проверил", ok ? esc(verify) : (verify ? "не прошло: " + esc(verify) : "—"), ok],
+      ["7. Закрыл задачу", ok ? "да, в «Готово»" : "нет, ждёт правки", ok]
+    ];
+    return `<div class="item"><b>#${t.id}</b> ${esc(t.title || "")}<div style="margin-top:8px;">` +
+      steps.map(([name, val, pass]) =>
+        `<div style="display:flex;gap:8px;align-items:start;margin:4px 0;"><span class="${pass ? "ok" : "wait"}">${pass ? "●" : "○"}</span><span style="min-width:170px;" class="t">${name}</span><span>${val}</span></div>`
+      ).join("") + `</div></div>`;
+  }).join("");
 }
 const DEF = {bg:"#0f1115", card:"#171a21", text:"#e6e8ee", accent:"#3b6ef6", title:"Автопилот BOTFACTORY", refresh:60};
 function apply(st) {
