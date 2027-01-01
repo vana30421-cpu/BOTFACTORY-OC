@@ -1,18 +1,18 @@
 {
- "date": "2027-01-01T12:34",
+ "date": "2027-01-01T12:36",
  "taken": [
   {
-   "id": 1155,
+   "id": 1158,
    "title": "Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "finance"
   },
   {
-   "id": 1156,
+   "id": 1159,
    "title": "Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "finance"
   },
   {
-   "id": 1157,
+   "id": 1160,
    "title": "Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
    "role": "operations"
   }
@@ -20,21 +20,21 @@
  "done": [],
  "not_closed": [
   {
-   "id": 1155,
+   "id": 1158,
    "gw": "apisfreellm",
    "role": "finance",
    "verify": "code_no_target_file",
    "type": "code"
   },
   {
-   "id": 1156,
+   "id": 1159,
    "gw": "apisfreellm",
    "role": "finance",
    "verify": "code_no_target_file",
    "type": "code"
   },
   {
-   "id": 1157,
+   "id": 1160,
    "gw": "apisfreellm",
    "role": "operations",
    "verify": "code_commit_fail: Author identity unknown\n\n*** Please tell me who you are.\n\nRun\n\n  git config --global user.email \"you@example.com\"\n  git ",
@@ -44,29 +44,29 @@
  "errors": [],
  "created": [
   {
-   "card": "Создана #1155: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
+   "card": "Создана #1158: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "product"
   },
   {
-   "card": "Создана #1156: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
+   "card": "Создана #1159: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "engineering"
   },
   {
-   "card": "Создана #1157: Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
+   "card": "Создана #1160: Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
    "role": "documentation"
   }
  ],
  "roles": [
   {
-   "id": 1155,
+   "id": 1158,
    "role": "finance"
   },
   {
-   "id": 1156,
+   "id": 1159,
    "role": "finance"
   },
   {
-   "id": 1157,
+   "id": 1160,
    "role": "operations"
   }
  ],
@@ -74,5 +74,5 @@
  "code_changes": [],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "4cc9684a282fcf4941d6a3352b38d479a36d505c"
+ "sha": "7c60d5ba3b2d48f06b9900573765818dab330cb0"
 }
