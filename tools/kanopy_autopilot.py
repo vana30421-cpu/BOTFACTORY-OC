@@ -82,6 +82,8 @@ def _verify_code(path):
 
 def _git_commit_file(path, msg):
     full=os.path.join(D, path)
+    subprocess.run(['git','config','user.email','bot@botfactory'],cwd=D,capture_output=True)
+    subprocess.run(['git','config','user.name','BotFACTORY kanopy autopilot'],cwd=D,capture_output=True)
     subprocess.run(['git','add',path],cwd=D,capture_output=True)
     r=subprocess.run(['git','commit','-m',msg],cwd=D,capture_output=True,text=True)
     ok = r.returncode==0
