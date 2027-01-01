@@ -1,33 +1,78 @@
 {
- "date": "2027-01-01T12:26",
+ "date": "2027-01-01T12:31",
  "taken": [
   {
-   "id": 1148,
-   "title": "Добавить CTA «Взять задание» на экране Заработок и проверить конверсию в Telegram Web",
+   "id": 1149,
+   "title": "Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
+   "role": "finance"
+  },
+  {
+   "id": 1150,
+   "title": "Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
+   "role": "finance"
+  },
+  {
+   "id": 1151,
+   "title": "Проверить переходы и кнопки экранов бота Creator (Подписки, Заработок, Меню)",
    "role": "finance"
   }
  ],
- "done": [
+ "done": [],
+ "not_closed": [
   {
-   "id": 1148,
+   "id": 1149,
    "gw": "apisfreellm",
    "role": "finance",
-   "verify": "live_health_ok"
+   "verify": "code_no_target_file",
+   "type": "code"
+  },
+  {
+   "id": 1150,
+   "gw": "apisfreellm",
+   "role": "finance",
+   "verify": "code_no_target_file",
+   "type": "code"
+  },
+  {
+   "id": 1151,
+   "gw": "apisfreellm",
+   "role": "finance",
+   "verify": "code_no_target_file",
+   "type": "code"
   }
  ],
- "not_closed": [],
  "errors": [],
- "created": [],
+ "created": [
+  {
+   "card": "Создана #1149: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
+   "role": "product"
+  },
+  {
+   "card": "Создана #1150: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
+   "role": "engineering"
+  },
+  {
+   "card": "Создана #1151: Проверить переходы и кнопки экранов бота Creator (Подписки, Заработок, Меню)",
+   "role": "qa"
+  }
+ ],
  "roles": [
   {
-   "id": 1148,
+   "id": 1149,
+   "role": "finance"
+  },
+  {
+   "id": 1150,
+   "role": "finance"
+  },
+  {
+   "id": 1151,
    "role": "finance"
   }
  ],
- "files": [
-  "plans/gw-out/1148.md"
- ],
+ "files": [],
+ "code_changes": [],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "8448175ae5bd9c1677bd8c25514fc4fbffde285a"
+ "sha": "b5411d180294940fe15d6bd78d5868f1996715a4"
 }
