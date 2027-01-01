@@ -59,21 +59,12 @@ if "earn_autopilot_report" in content:
     sys.exit(0)
 
 # 2. patch: button in _kb
-old_kb = '''                    const _kb = { inline_keyboard: [
-                        [_earnBtnRich("📢 Подписки", "earn_sub_menu", "primary"), _earnBtnRich("📝 Посты", "earn_posts_menu", "primary")],
-                        [_earnBtnRich("📜 История", "earn_hist"), _earnBtnRich("📊 Статистика", "earn_stats")],
-                        [_earnBtnRich("🔄 Обновить", "earn_refresh"), _earnBtnRich("📚 Ещё", "earn_more", "primary")]
-                    ] };'''
-new_kb = '''                    const _kb = { inline_keyboard: [
-                        [_earnBtnRich("📢 Подписки", "earn_sub_menu", "primary"), _earnBtnRich("📝 Посты", "earn_posts_menu", "primary")],
-                        [_earnBtnRich("📜 История", "earn_hist"), _earnBtnRich("📊 Статистика", "earn_stats")],
-                        [_earnBtnRich("🔄 Обновить", "earn_refresh"), _earnBtnRich("📚 Ещё", "earn_more", "primary")],
-                        [_earnBtnRich("📋 Отчёт автопилота", "earn_autopilot_report")]
-                    ] };'''
-if old_kb not in content:
-    print("PATCH_FAIL: kb block not found", file=sys.stderr)
+old_line = '                        [_earnBtnRich("🔄 Обновить", "earn_refresh"), _earnBtnRich("📚 Ещё", "earn_more", "primary")]'
+new_line = '                        [_earnBtnRich("🔄 Обновить", "earn_refresh"), _earnBtnRich("📚 Ещё", "earn_more", "primary")],\n                        [_earnBtnRich("📋 Отчёт автопилота", "earn_autopilot_report")]'
+if old_line not in content:
+    print("PATCH_FAIL: kb line not found", file=sys.stderr)
     sys.exit(1)
-content = content.replace(old_kb, new_kb, 1)
+content = content.replace(old_line, new_line, 1)
 
 # 3. patch: handler before cr_earn block
 anchor = '                if (cbData === "cr_earn" || cbData === "earn_refresh" || text === "💰 Заработок") {'
