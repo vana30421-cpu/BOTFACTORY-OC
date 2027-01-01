@@ -45,6 +45,23 @@
   <h2>Журнал действий</h2>
   <div class="journal" id="journal"></div>
 
+  <h2>Настройки вида</h2>
+  <div class="item">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+      <label>Фон<br><input type="color" id="c_bg"></label>
+      <label>Карточки<br><input type="color" id="c_card"></label>
+      <label>Текст<br><input type="color" id="c_text"></label>
+      <label>Акцент<br><input type="color" id="c_accent"></label>
+      <label>Заголовок<br><input type="text" id="c_title" style="width:100%"></label>
+      <label>Обновление, сек<br><input type="number" id="c_refresh" min="10" max="600" style="width:100%"></label>
+    </div>
+    <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+      <button id="save" style="padding:8px 14px;border-radius:8px;border:0;background:#3b6ef6;color:#fff;font-size:14px;">Сохранить</button>
+      <button id="reset" style="padding:8px 14px;border-radius:8px;border:1px solid #2a3040;background:#171a21;color:#e6e8ee;font-size:14px;">Сбросить</button>
+      <span id="saved" class="t" style="align-self:center;"></span>
+    </div>
+  </div>
+
   <h2>Что это</h2>
   <div class="item">Автопилот сам берёт задачи из kanopy, распределяет по ролям, делает их и проверяет. Он не закрывает задачу, пока файл реально не изменён и проверка не прошла. Всё новое появляется на этой странице в течение минуты.</div>
 </div>
@@ -66,7 +83,7 @@ function item(t, cls) { return `<div class="item">${t}</div>`; }
 function renderList(el, arr, fn, empty) {
   el.innerHTML = (arr && arr.length) ? arr.map(fn).join("") : item(`<span class="t">${empty}</span>`);
 }
-async function load() {
+async function loadInner() {
   try {
     const [repS, jrn] = await Promise.all([
       getText("actions-autopilot-report.json"),
@@ -86,11 +103,33 @@ async function load() {
     renderList(document.getElementById("waiting"), wait, x => item(`<span class="wait">…</span> <span class="t">#${x.id}</span> ${esc(x.title || "")} <span class="t">${esc(x.verify || x.reason || "")}</span>`), "Нет.");
     const lines = (jrn || "").trim().split("\n").filter(l => l.startsWith("- ")).slice(-40).reverse();
     document.getElementById("journal").innerHTML = lines.length ? lines.map(l => esc(l.slice(2))).join("<br>") : "Журнал пока пуст.";
-  } catch (e) {
-    document.getElementById("status").textContent = "Не получилось загрузить данные. Попробую снова.";
-  }
+  } finally {}
 }
-load(); setInterval(load, 60000);
+const DEF = {bg:"#0f1115", card:"#171a21", text:"#e6e8ee", accent:"#3b6ef6", title:"Автопилот BOTFACTORY", refresh:60};
+function apply(st) {
+  document.documentElement.style.setProperty("--bg", st.bg);
+  document.documentElement.style.setProperty("--card", st.card);
+  document.documentElement.style.setProperty("--text", st.text);
+  document.documentElement.style.setProperty("--accent", st.accent);
+  document.body.style.background = st.bg;
+  document.body.style.color = st.text;
+  document.querySelectorAll(".card,.item").forEach(e => e.style.background = st.card);
+  document.querySelector("h1").textContent = st.title;
+  document.title = st.title;
+  document.querySelectorAll("h1,h2").forEach(e => e.style.color = st.text);
+  document.querySelectorAll("button").forEach(e => { if (e.id === "save") e.style.background = st.accent; });
+  document.querySelectorAll(".num").forEach(e => e.style.color = st.accent);
+  document.querySelectorAll(".t,.lbl,.sub").forEach(e => e.style.color = st.text + "99");
+}
+let st = Object.assign({}, DEF, JSON.parse(localStorage.getItem("ap_style") || "{}"));
+function fill() { c_bg.value = st.bg; c_card.value = st.card; c_text.value = st.text; c_accent.value = st.accent; c_title.value = st.title; c_refresh.value = st.refresh; }
+apply(st); fill();
+save.onclick = () => { st = {bg:c_bg.value, card:c_card.value, text:c_text.value, accent:c_accent.value, title:c_title.value || DEF.title, refresh:+c_refresh.value || 60}; localStorage.setItem("ap_style", JSON.stringify(st)); apply(st); saved.textContent = "Сохранено"; setTimeout(() => saved.textContent = "", 2000); };
+reset.onclick = () => { st = Object.assign({}, DEF); localStorage.removeItem("ap_style"); apply(st); fill(); saved.textContent = "Сброшено"; setTimeout(() => saved.textContent = "", 2000); };
+
+let timer;
+async function load() { try { await loadInner(); } catch (e) { document.getElementById("status").textContent = "Не получилось загрузить данные. Попробую снова."; } }
+load(); timer = setInterval(() => load(), st.refresh * 1000);
 </script>
 </body>
 </html>
