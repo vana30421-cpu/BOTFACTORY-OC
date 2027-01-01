@@ -66,7 +66,7 @@ jobs:
         run: |
           git config user.email "bot@botfactory"
           git config user.name "BotFACTORY kanopy autopilot"
-          git add plans/actions-autopilot-report.json plans/actions-heartbeat.json plans/gw-out || true
+          git add plans/actions-autopilot-report.json plans/actions-heartbeat.json plans/gw-out plans/autopilot-journal.md || true
           if ! git diff --cached --quiet; then
             git commit -m "Kanopy autopilot $(date -u +%Y-%m-%dT%H:%MZ)"
             git rev-parse HEAD > /tmp/autopilot_sha.txt
