@@ -4,15 +4,16 @@
 > Founder может менять `## Next Action`, чтобы задать направление.
 
 ## Last Updated
-- 2027-01-01 17:56 МСК · цикл 34 · режим: реальный результат
+- 2027-01-01 18:00 МСК · цикл 35 · режим: реальный результат
 
 ## Current Phase
 - Cycle 3+: Execution (реальный результат)
 
 ## Cycle
-34
+35
 
 ## What We Did This Cycle
+- Цикл 35: карточки kanopy не созданы — круг закрыт, результатов 0
 - Цикл 34: карточки kanopy не созданы — круг закрыт, результатов 0
 - Цикл 33: карточки kanopy не созданы — круг закрыт, результатов 0
 - Цикл 32 · задача #1137 «Цикл 32: renderEarnCatalog: подсчёт наград только активных»: РЕАЛЬНЫЙ РЕЗУЛЬТАТ — правка bf-main/creatorbot_topup_fixed.js:6573, тест пройден → `plans/auto-company/cycle-32-task-1137.md`
@@ -20,7 +21,6 @@
 - Цикл 31 · задача #1135 «Цикл 31: renderEarnSubs: скрыть задания со статусом cancelled из списка»: РЕАЛЬНЫЙ РЕЗУЛЬТАТ — правка bf-main/creatorbot_topup_fixed.js:6449, тест пройден → `plans/auto-company/cycle-31-task-1135.md`
 - Цикл 31 · задача #1136 «Цикл 31: renderEarnCatalog: скрыть задания со статусом cancelled из каталога»: РЕАЛЬНЫЙ РЕЗУЛЬТАТ — правка bf-main/creatorbot_topup_fixed.js:6586, тест пройден → `plans/auto-company/cycle-31-task-1136.md`
 - Цикл 30 · задача #1133 «renderEarnSubs: скрыть задания со статусом cancelled из списка»: РЕАЛЬНЫЙ РЕЗУЛЬТАТ — правка bf-main/creatorbot_topup_fixed.js:6449, тест пройден → `plans/auto-company/cycle-30-task-1133.md`
-- Цикл 30 · задача #1134 «renderEarnCatalog: скрыть задания со статусом cancelled из каталога»: РЕАЛЬНЫЙ РЕЗУЛЬТАТ — правка bf-main/creatorbot_topup_fixed.js:6586, тест пройден → `plans/auto-company/cycle-30-task-1134.md`
 
 ## Key Decisions Made
 - Fallback-задачи не созданы в kanopy: круг закрыт
@@ -41,7 +41,7 @@
 - #1129 Цикл 28: renderEarnSubs: скрыть задания со статусом cancelled из списка: реальный результат (правка применена) (plans/auto-company/cycle-28-task-1129.md)
 
 ## Next Action
-- Цикл 35: повторная попытка
+- Цикл 36: повторная попытка
 
 ## Company State
 - Product: BOTFACTORY Creator (25 департаментов, 262 роли + 14 ролей Правления = 276 ролей)
