@@ -1,10 +1,10 @@
 {
-  "ts": "2026-12-31T18:54:56.363Z",
+  "ts": "2027-01-01T18:53:36.819Z",
   "status": "FAIL",
-  "sha": "cbe4135",
+  "sha": "57aa8c76",
   "total": 11,
-  "failedBlocking": 1,
-  "failedAll": 1,
+  "failedBlocking": 2,
+  "failedAll": 2,
   "checks": {
     "syntax": {
       "status": "pass",
@@ -12,8 +12,8 @@
       "blocking": true
     },
     "test:ui.test.cjs": {
-      "status": "pass",
-      "detail": "PASS",
+      "status": "fail",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/tests/creator2/ui.test.cjs\"",
       "blocking": true
     },
     "test:empty-data.test.cjs": {
