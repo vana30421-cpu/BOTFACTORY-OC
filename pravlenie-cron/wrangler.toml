@@ -1,0 +1,11 @@
+name = "pravlenie-cron"
+main = "worker.js"
+compatibility_date = "2026-02-09"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+KANOPY_URL = "https://kanopy.onrender.com"
+GITHUB_REPO = "vana30421-cpu/botfactory"
+GITHUB_WORKFLOW = "opencode-task.yml"
