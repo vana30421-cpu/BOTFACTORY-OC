@@ -29,7 +29,8 @@ def _msk_now():
 
 def _health_ok():
     try:
-        r=urllib.request.urlopen(TEST_URL+"/health", timeout=15)
+        req=urllib.request.Request(TEST_URL+"/health", headers={"User-Agent":"botfactory-autopilot"})
+        r=urllib.request.urlopen(req, timeout=15)
         body=r.read().decode()
         return r.status==200 and ('"ok":true' in body.replace(' ','') or '"ok": true' in body)
     except Exception:
