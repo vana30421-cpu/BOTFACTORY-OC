@@ -1,35 +1,14 @@
 {
- "at": "2027-01-01T22:16:30Z",
+ "at": "2027-01-01T22:31:39Z",
  "accounts": {
   "main": {
-   "at": "2027-01-01T22:16:31Z",
+   "at": "2027-01-01T22:31:40Z",
    "account": "main",
-   "creator": {
-    "ok": true,
-    "available": null,
-    "providers": {},
-    "buttons": [
-     "🔄 Обновить",
-     "📚 Ещё",
-     "📢 Подписки",
-     "📜 История",
-     "📊 Статистика"
-    ],
-    "text": "💰 Заработок\nВсего: 25,52 ₽\nДоступно к выводу: 12,11 ₽\nЗаморожено 24 ч: 13,41 ₽\nПрогресс до вывода 50 ₽: 24% · осталось 37,89 ₽\nВыполнено 45 · Доступно 89 · Средняя награда 0,57 ₽\nAdFlows 1 · Boostly 9 · Darkboost 9 · Flowly 42 · MGRAM 23 · NeoAds 1 · PiarFlow 4\nMGRAM · Подписаться · 4,08 ₽\nFlowly · ",
-    "new": {},
-    "is_new": false
-   },
-   "exchange": {
-    "ok": true,
-    "buttons": [
-     "Watch ads (3)"
-    ],
-    "has_tasks_button": false,
-    "text": "🔒 Watch an ad to continue\n\n𝔼𝔾𝕆ℝ 𝕌𝕋ℝ𝔼ℕℕ𝕀𝕂𝕆𝕍 • CEO • Forvane, to keep using this bot, watch a short ad below. The bot unlocks automatically right after."
-   }
+   "ok": false,
+   "error": "MessageIdInvalidError(\"The specified message ID is invalid or you can't do that operation on such message (caused by GetBotCallbackAnswerRequest)\")"
   },
   "sanya": {
-   "at": "2027-01-01T22:16:37Z",
+   "at": "2027-01-01T22:31:43Z",
    "account": "sanya",
    "creator": {
     "ok": true,
