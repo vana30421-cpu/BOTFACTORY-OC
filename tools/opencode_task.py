@@ -21,8 +21,11 @@ def _load_env():
 
 _load_env()
 D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+os.environ.setdefault('GITHUB_TOKEN', os.environ.get('BOTFACTORY_TOKEN', ''))
+os.environ.setdefault('BOTFACTORY_TOKEN', os.environ.get('GITHUB_TOKEN', ''))
 KANOPY_CLI = os.path.join(D, 'tools', 'kanopy_cli.py')
 TEST_URL = "https://creatorbot-test.vana30421.workers.dev"
+KANOPY_URL = os.environ.get('KANOPY_URL', 'https://kanopy.onrender.com')
 BOTFACTORY_DIR = os.environ.get('BOTFACTORY_DIR', D)
 REPORT_LOG = os.path.join(D, 'plans', 'reports-5min.log')
 
@@ -163,4 +166,3 @@ except Exception as ex:
     _run(['comment', str(tid), f'OpenCode: ошибка {str(ex)[:80]}'])
     print(f"Task #{tid} ERROR: {ex}")
     sys.exit(1)
-PY

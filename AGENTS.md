@@ -371,3 +371,25 @@ DEPARTMENT ORCHESTRATOR (30.12.2026, приказ Founder): центральна
 - Автономный цикл 24/7: `.github/workflows/auto-company-cycle.yml` каждые 15 минут + ручной запуск, скрипт `tools/auto_company_cycle.py`, память-эстафета `ai/memory/consensus.md`.
 - Агенты и скиллы: `ai/board/agents/` (14), `ai/board/skills/` (35), `ai/board/CHARTER.md`, `ai/board/PROMPT.md`. Только бесплатные шлюзы `tools/free_llm.py`, без платных ключей.
 - Полное правило: `ai/rules/auto-company-board.md`.
+
+## Новый автопилот (pravlenie-cron + OpenCode)
+
+### Архитектура
+- Cloudflare Worker `pravlenie-cron` (oc/pravlenie-cron/worker.js): каждые 5 мин читает очередь Kanopy, пишет отчёт в plans/reports-5min.log, запускает workflow в botfactory при наличии задачи и отсутствии активного запуска.
+- GitHub Actions `opencode-task.yml` в botfactory: по одной задаче за запуск, ставит «Работа», ищет место через grep, правит минимально, гоняет node --check и node --test tests/creator2/*.test.cjs, добавляет тест, отдельный вызов модели проверяет diff, деплой на тест и /health, при успехе «Готово», при неудаче откат и возврат в «Сделать», после 2 неудач «Блок».
+- Модель: бесплатный шлюз без ключей из tools/free_llm.py (apisfreellm), запасной OpenRouter free (если ключ).
+- Отчёты: plans/reports-5min.log в BOTFACTORY-OC + комментарий в kanopy. Telegram не используется.
+- Таймаут одного запуска: 15 мин. Зависшие >30 мин возвращаются в «Сделать».
+
+### Секреты воркера (имена)
+- KANOPY_URL, KANOPY_ADMIN_USER, KANOPY_ADMIN_PASSWORD
+- GITHUB_TOKEN (или BOTFACTORY_TOKEN) — для запуска workflow и коммитов
+- CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID — для деплоя (если воркер деплоит сам)
+- REPORT_BOT_TOKEN, REPORT_CHAT_ID — не используются (отчёты в файл)
+
+### Инструкция по откату
+1. Выключить workflow `opencode-task.yml` в botfactory (GitHub → Actions → disable).
+2. Выключить воркер `pravlenie-cron` (Cloudflare → Workers → disable или удалить cron trigger).
+3. Вернуть задачи из «Работа» в «Сделать» через kanopy_cli.py.
+4. Откатить код: `git revert <commit>` в botfactory и BOTFACTORY-OC.
+5. Проверить /health тест-бота.
