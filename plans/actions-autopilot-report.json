@@ -1,18 +1,18 @@
 {
- "date": "2027-01-01T12:31",
+ "date": "2027-01-01T12:32",
  "taken": [
   {
-   "id": 1149,
+   "id": 1152,
    "title": "Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "finance"
   },
   {
-   "id": 1150,
+   "id": 1153,
    "title": "Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "finance"
   },
   {
-   "id": 1151,
+   "id": 1154,
    "title": "Проверить переходы и кнопки экранов бота Creator (Подписки, Заработок, Меню)",
    "role": "finance"
   }
@@ -20,21 +20,21 @@
  "done": [],
  "not_closed": [
   {
-   "id": 1149,
+   "id": 1152,
    "gw": "apisfreellm",
    "role": "finance",
    "verify": "code_no_target_file",
    "type": "code"
   },
   {
-   "id": 1150,
+   "id": 1153,
    "gw": "apisfreellm",
    "role": "finance",
    "verify": "code_no_target_file",
    "type": "code"
   },
   {
-   "id": 1151,
+   "id": 1154,
    "gw": "apisfreellm",
    "role": "finance",
    "verify": "code_no_target_file",
@@ -44,29 +44,29 @@
  "errors": [],
  "created": [
   {
-   "card": "Создана #1149: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
+   "card": "Создана #1152: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
    "role": "product"
   },
   {
-   "card": "Создана #1150: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
+   "card": "Создана #1153: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
    "role": "engineering"
   },
   {
-   "card": "Создана #1151: Проверить переходы и кнопки экранов бота Creator (Подписки, Заработок, Меню)",
+   "card": "Создана #1154: Проверить переходы и кнопки экранов бота Creator (Подписки, Заработок, Меню)",
    "role": "qa"
   }
  ],
  "roles": [
   {
-   "id": 1149,
+   "id": 1152,
    "role": "finance"
   },
   {
-   "id": 1150,
+   "id": 1153,
    "role": "finance"
   },
   {
-   "id": 1151,
+   "id": 1154,
    "role": "finance"
   }
  ],
@@ -74,5 +74,5 @@
  "code_changes": [],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "8ea1a82701e6456ae9f9019ca917e836870cd0b9"
+ "sha": "b5411d180294940fe15d6bd78d5868f1996715a4"
 }
