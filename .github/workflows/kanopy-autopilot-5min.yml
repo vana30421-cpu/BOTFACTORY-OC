@@ -30,11 +30,13 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           REPO="${{ github.repository }}"
-          STATE=$(gh api "repos/$REPO/actions/workflows/kanopy-autopilot-5min.yml" --jq '.state' 2>/dev/null || echo "unknown")
-          echo "state=$STATE"
-          if [ "$STATE" = "disabled_manually" ] || [ "$STATE" = "disabled_inactivity" ]; then
-            gh api -X PUT "repos/$REPO/actions/workflows/kanopy-autopilot-5min.yml/enable" || true
-          fi
+          for wf in kanopy-autopilot-5min self-evolve-5min self-improve-15min ai-memory-15min memory-guard-15min; do
+            STATE=$(gh api "repos/$REPO/actions/workflows/$wf.yml" --jq '.state' 2>/dev/null || echo "unknown")
+            echo "$wf state=$STATE"
+            if [ "$STATE" = "disabled_manually" ] || [ "$STATE" = "disabled_inactivity" ]; then
+              gh api -X PUT "repos/$REPO/actions/workflows/$wf.yml/enable" || true
+            fi
+          done
 
       - name: Login to kanopy
         env:
