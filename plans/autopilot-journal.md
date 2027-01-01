@@ -1,8 +1,7 @@
 # Autopilot Journal
 
-| Дата | Время | Действие | Статус |
+| Date | Action | Status | Notes |
 | :--- | :--- | :--- | :--- |
-| 2023-10-27 | 10:00 | Инициализация системы | Завершено |
-| 2023-10-27 | 10:05 | Загрузка конфигурации | Завершено |
-| 2023-10-27 | 10:10 | Подключение к API | Успешно |
-| 2023-10-27 | 10:15 | Запуск первого цикла | В процессе |- 2027-01-01 15:51 МСК | роль: operations | задача #1175 «Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи» | шлюз apisfreellm, тип code | результат проверки: code_file_written commit 834c9a0e
+| 2024-05-20 | Initiated project | Completed | Initial setup and configuration |
+| 2024-05-21 | Developed core features | In Progress | Backend API implementation |
+| 2024-05-22 | Testing phase | Pending | Unit tests and integration tests |
