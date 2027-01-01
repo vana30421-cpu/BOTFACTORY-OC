@@ -1,33 +1,23 @@
 {
- "date": "2027-01-01T13:42",
- "taken": [
-  {
-   "id": 1194,
-   "title": "Добавить кнопку «📋 Отчёт автопилота» в раздел «💰 Заработок» тест-бота",
-   "role": "finance"
-  }
- ],
+ "date": "2027-01-01T13:45",
+ "taken": [],
  "done": [],
- "not_closed": [
-  {
-   "id": 1194,
-   "gw": "apisfreellm",
-   "role": "finance",
-   "verify": "remote_patch_fail: PATCH_FAIL: kb block not found\n",
-   "type": "code"
-  }
- ],
+ "not_closed": [],
  "errors": [],
- "created": [],
- "roles": [
+ "created": [
   {
-   "id": 1194,
-   "role": "finance"
+   "card": "дубликат, не создано",
+   "role": "product"
+  },
+  {
+   "card": "дубликат, не создано",
+   "role": "engineering"
   }
  ],
+ "roles": [],
  "files": [],
  "code_changes": [],
  "journal": "plans/autopilot-journal.md",
- "live_check": false,
- "sha": "b950238a5e1e2545929e3995dc37bf1e68d87acd"
+ "live_check": true,
+ "sha": "ab311a5c0ca00884b53f7af5e720fc394be3498a"
 }
