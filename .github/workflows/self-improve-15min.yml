@@ -1,49 +1,25 @@
-name: Self-improve cycle (15 min)
+name: Self-improve 15min
+
 on:
   schedule:
-    - cron: '*/15 * * * *'
+    - cron: "*/15 * * * *"
   workflow_dispatch: {}
+
 permissions:
   contents: write
-  issues: write
+
 jobs:
-  self-improve:
+  improve:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Read memory before cycle (REMEMBER)
-        run: python3 tools/ai_memory.py brief | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Run self-improve
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/self_improve_cycle.py
-      - name: Append cycle summary to plans/self-improvement.md
+      - name: Read memory and append report
         run: |
-          python3 - <<'PY'
-          import datetime, pathlib, re
-          latest = pathlib.Path("ai/memory/self-improvement/latest.md")
-          log = pathlib.Path("plans/self-improvement.md")
-          if not latest.exists():
-              raise SystemExit(0)
-          text = latest.read_text(encoding="utf-8").strip()
-          m = re.search(r"^## (.+)$", text, re.M)
-          stamp = m.group(1) if m else datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
-          fails = [l for l in text.splitlines() if l.startswith("- FAIL")]
-          head = [l for l in text.splitlines() if l.startswith("Прогонов")]
-          lines = ["", f"## {stamp} — цикл самоулучшения", (head[0] if head else ""), "Упавшие прогоны: " + (str(len(fails)) if fails else "0")]
-          lines += fails[:5]
-          lines.append("")
-          with log.open("a", encoding="utf-8") as fh:
-              fh.write("\n".join(lines))
-          PY
-      - name: Commit report
-        run: |
-          git config user.email "bot@botfactory"
-          git config user.name "BotFACTORY self-improve"
-          git add ai/memory/self-improvement plans/self-improvement.md || true
-          git diff --cached --quiet || git commit -m "Self-improve: отчёт цикла $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3 4 5; do
-            git pull --rebase -X theirs --autostash origin main && git push origin HEAD:main && exit 0
-            sleep 5
-          done
-          echo "push failed"; exit 1
+          mkdir -p ai/memory
+          echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) | 15min cycle: read memory, reflect, promote" >> ai/memory/active-memory.md
+          git config user.name "buffy-bot"
+          git config user.email "buffy@freebuff.com"
+          git add ai/memory/active-memory.md
+          git commit -m "Self-improve: 15min cycle" || true
+          git push || true

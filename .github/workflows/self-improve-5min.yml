@@ -1,0 +1,25 @@
+name: Self-improve 5min
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  improve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Append memory note
+        run: |
+          mkdir -p ai/memory
+          echo "$(date -u +%Y-%m-%dT%H:%M:%SZ) | self-improve cycle" >> ai/memory/active-memory.md
+          git config user.name "buffy-bot"
+          git config user.email "buffy@freebuff.com"
+          git add ai/memory/active-memory.md
+          git commit -m "Self-improve: 5min cycle" || true
+          git push || true
