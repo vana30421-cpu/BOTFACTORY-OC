@@ -40,13 +40,18 @@ def gh(method, url, body=None):
             pass
         return e.code, {"error": msg}
 
-# 1. read file
+# 1. read file metadata to get blob sha
 code, info = gh("GET", f"{API}/repos/{OWNER}/{REPO}/contents/{PATH}?ref={BRANCH}")
 if code != 200:
     print("READ_FAIL", code, info, file=sys.stderr)
     sys.exit(1)
 sha = info["sha"]
-content = base64.b64decode(info["content"]).decode("utf-8")
+# read blob via git blobs API (contents API omits content for large files)
+code, blob = gh("GET", f"{API}/repos/{OWNER}/{REPO}/git/blobs/{sha}")
+if code != 200:
+    print("BLOB_READ_FAIL", code, blob, file=sys.stderr)
+    sys.exit(1)
+content = base64.b64decode(blob["content"]).decode("utf-8")
 
 # idempotency
 if "earn_autopilot_report" in content:
