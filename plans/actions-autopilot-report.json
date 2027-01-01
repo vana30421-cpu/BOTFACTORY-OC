@@ -1,86 +1,27 @@
 {
- "date": "2027-01-01T13:16",
- "taken": [
-  {
-   "id": 1188,
-   "title": "Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
-   "role": "finance"
-  },
-  {
-   "id": 1189,
-   "title": "Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
-   "role": "finance"
-  },
-  {
-   "id": 1190,
-   "title": "Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
-   "role": "operations"
-  }
- ],
- "done": [
-  {
-   "id": 1190,
-   "gw": "apisfreellm",
-   "role": "operations",
-   "verify": "code_file_written commit d4365271",
-   "type": "code"
-  }
- ],
- "not_closed": [
-  {
-   "id": 1188,
-   "gw": "apisfreellm",
-   "role": "finance",
-   "verify": "code_no_target_file",
-   "type": "code"
-  },
-  {
-   "id": 1189,
-   "gw": "apisfreellm",
-   "role": "finance",
-   "verify": "code_no_target_file",
-   "type": "code"
-  }
- ],
+ "date": "2027-01-01T13:19",
+ "taken": [],
+ "done": [],
+ "not_closed": [],
  "errors": [],
  "created": [
   {
-   "card": "Создана #1188: Добавить CTA «Взять задание» на экране Заработок Creator и проверить конверсию",
+   "card": "дубликат, не создано",
    "role": "product"
   },
   {
-   "card": "Создана #1189: Обновить каталог заданий провайдеров Creator (MGRAM, Flowly, Darkboost, PiarFlow) и проверить отображение",
+   "card": "дубликат, не создано",
    "role": "engineering"
   },
   {
-   "card": "Создана #1190: Улучшить autopilot-journal: добавить заголовок таблицы и форматировать записи",
+   "card": "дубликат, не создано",
    "role": "documentation"
   }
  ],
- "roles": [
-  {
-   "id": 1188,
-   "role": "finance"
-  },
-  {
-   "id": 1189,
-   "role": "finance"
-  },
-  {
-   "id": 1190,
-   "role": "operations"
-  }
- ],
+ "roles": [],
  "files": [],
- "code_changes": [
-  {
-   "id": 1190,
-   "file": "plans/autopilot-journal.md",
-   "commit": "d4365271ec436094013b6445396b38bebf86326d",
-   "test": "file_written"
-  }
- ],
+ "code_changes": [],
  "journal": "plans/autopilot-journal.md",
  "live_check": true,
- "sha": "2df63e79f575fdf2a905c2612e528485b5ceabfd"
+ "sha": "eafb53b7055a6ee28cf6eb3f742c79a4974a06e0"
 }
