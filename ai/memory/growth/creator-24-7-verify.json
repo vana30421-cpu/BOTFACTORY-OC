@@ -1,7 +1,7 @@
 {
-  "ts": "2027-01-01T21:34:36.229Z",
+  "ts": "2027-01-02T00:32:18.214Z",
   "status": "FAIL",
-  "sha": "7b40b3a",
+  "sha": "0747655b",
   "total": 11,
   "failedBlocking": 1,
   "failedAll": 1,
@@ -43,7 +43,7 @@
     },
     "design-earn": {
       "status": "fail",
-      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
+      "detail": "Command failed: node \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/tools/check-earn-screens.cjs\" \"/home/runner/work/BOTFACTORY-OC/BOTFACTORY-OC/botfactory/creatorbot_topup_fixed.js\"",
       "blocking": true
     },
     "security": {
