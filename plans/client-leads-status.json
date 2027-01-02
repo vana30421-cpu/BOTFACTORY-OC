@@ -1,0 +1,49 @@
+{
+  "run_at": "2027-01-02T10:10:40.943549+00:00",
+  "total_leads": 189,
+  "new_this_run": 0,
+  "sources": [
+    {
+      "source": "FL.ru",
+      "status": "ok",
+      "count": 60,
+      "reason": ""
+    },
+    {
+      "source": "Freelance.ru",
+      "status": "ok",
+      "count": 25,
+      "reason": ""
+    },
+    {
+      "source": "Telegram",
+      "status": "ok",
+      "count": 101,
+      "reason": ""
+    },
+    {
+      "source": "GitHub issues",
+      "status": "ok",
+      "count": 3,
+      "reason": ""
+    },
+    {
+      "source": "Kwork",
+      "status": "skipped",
+      "count": 0,
+      "reason": "проекты рендерятся через JS, без авторизации не отдаёт данные"
+    },
+    {
+      "source": "YouDo",
+      "status": "skipped",
+      "count": 0,
+      "reason": "доступ запрещён (HTTP 403)"
+    },
+    {
+      "source": "Habr Freelance",
+      "status": "skipped",
+      "count": 0,
+      "reason": "сервис закрыт навсегда"
+    }
+  ]
+}
