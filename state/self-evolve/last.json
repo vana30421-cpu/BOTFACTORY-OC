@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T00:32:48Z",
+ "at": "2027-01-02T06:59:22Z",
  "remember": {
   "facts": 105,
   "rules": 5
@@ -14,7 +14,7 @@
   "ok": true,
   "files": {
    "brief.md": 3250,
-   "auto-lessons.md": 660
+   "auto-lessons.md": 796
   }
  }
 }
