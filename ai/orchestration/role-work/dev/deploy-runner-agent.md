@@ -3,36 +3,36 @@
 - Файл роли: `ai/agents/dev/deploy-runner-agent.md`
 - Строк в роли: 12
 - Проверено файлов: 22
-- Проверено строк: 604
+- Проверено строк: 493
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/nps-runner-w249734.md`
-- `ai/board/skills/deep-research/scripts/validate_report.py`
-- `ai/rules/kanopy-vedu-ya.md`
-- `ai/work/2026-12-23/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-24/product/product-manager.md`
-- `ai/work/2026-12-26/customer-success/ticket-triage.md`
-- `ai/work/2026-12-27/finance/accounting-agent.md`
-- `ai/work/2026-12-28/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester-w249799.md`
-- `ai/work/2027-01-02/customer-success/renewal-hunter-w249818.md`
-- `handbook/departments/documentation/agents.md`
-- `handbook/departments/sales/examples/discovery-notes-example.md`
-- `plans/gw-out/1104.md`
-- `plans/gw-out/898.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-053-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-044-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-066-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-095-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-118-S1.md`
-- `tools/invoice-flows-check.cjs`
+- `ai/agents/customer-success/nps-runner-w249741.md`
+- `ai/board/skills/deep-research/scripts/verify_html.py`
+- `ai/rules/ne-dublirovat-zadaniya.md`
+- `ai/work/2026-12-23/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-24/qa/health-verifier-agent.md`
+- `ai/work/2026-12-26/design/accessibility-agent.md`
+- `ai/work/2026-12-27/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-30/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249825.md`
+- `ai/work/2027-01-02/customer-success/vip-care-w249839.md`
+- `handbook/departments/engineering/README.md`
+- `handbook/departments/security/dashboards.md`
+- `plans/gw-out/1160.md`
+- `plans/gw-out/931.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-013-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-074-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-029-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-100-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-131-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-009-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-105-S1.md`
 
 ## Замечания
-- ai/board/skills/deep-research/scripts/validate_report.py: строка 212: пометка-заглушка TBD
+- ai/board/skills/deep-research/scripts/verify_html.py: строка 90: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: dev/deploy-runner-agent

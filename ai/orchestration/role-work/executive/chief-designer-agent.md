@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/executive/chief-designer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 21
-- Проверено строк: 660
-- Найдено замечаний: 0
+- Проверено файлов: 22
+- Проверено строк: 513
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/d1-reads-reducer.md`
-- `ai/board/skills/market-sizing-analysis/examples/saas-market-sizing.md`
-- `ai/rules/terms.md`
-- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-27/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler-w249752.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249787.md`
-- `ai/work/2026-12-31/data/analytics-engineer-agent.md`
-- `ai/work/2027-01-02/devops/kanopy-export-guard.md`
-- `handbook/departments/engineering/security-standards.md`
-- `handbook/departments/strategy/decision-frameworks.md`
-- `plans/gw-out/1181.md`
-- `plans/gw-out/956.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-030-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-089-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-008-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-140-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-014-S1.md`
+- `ai/board/skills/micro-saas-launcher/SKILL.md`
+- `ai/rules/time-budget-3min.md`
+- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-26/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-27/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage-w249780.md`
+- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
+- `ai/work/2027-01-02/engineering/company-requisites-agent.md`
+- `handbook/departments/finance/playbooks.md`
+- `handbook/departments/strategy/workflows.md`
+- `plans/gw-out/497.md`
+- `plans/gw-out/987.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-058-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-006-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-003-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-023-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-047-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-006-S1.md`
 
 ## Замечания
-- нет
+- plans/gw-out/497.md: строка 5: хвостовые пробелы
 
 ## Задача роли
 - Владелец: executive/chief-designer-agent

@@ -3,36 +3,36 @@
 - Файл роли: `ai/agents/data/README.md`
 - Строк в роли: 16
 - Проверено файлов: 22
-- Проверено строк: 381
-- Найдено замечаний: 1
+- Проверено строк: 656
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/README.md`
-- `ai/board/skills/deep-reading-analyst/references/critical_thinking.md`
-- `ai/rules/deadlines-first.md`
-- `ai/work/2026-12-23/design/ux-research-agent.md`
-- `ai/work/2026-12-24/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-26/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-28/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester-w249820.md`
-- `ai/work/2027-01-02/customer-success/nps-runner-w249741.md`
-- `handbook/departments/devops/agents.md`
-- `handbook/departments/research/playbooks.md`
-- `plans/gw-out/1065.md`
-- `plans/gw-out/865.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-033-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-022-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-007-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-045-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-074-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-097-S1.md`
-- `tools/check-mini-script.cjs`
+- `ai/agents/customer-success/churn-analyst-w249721.md`
+- `ai/board/skills/deep-reading-analyst/references/inversion_thinking.md`
+- `ai/rules/deploy-posle-chata.md`
+- `ai/work/2026-12-23/devops/button-smoke-agent.md`
+- `ai/work/2026-12-24/post-launch/maintenance-manager.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-27/executive/cro-agent.md`
+- `ai/work/2026-12-28/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-30/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-31/customer-success/faq-builder-w249824.md`
+- `ai/work/2027-01-02/customer-success/renewal-hunter-w249729.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/sales/examples/objection-handling-example.md`
+- `plans/gw-out/1111.md`
+- `plans/gw-out/905.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-060-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-053-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-008-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-079-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-110-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-135-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-082-S1.md`
 
 ## Замечания
-- ai/board/skills/deep-reading-analyst/references/critical_thinking.md: строка 94: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: data/README

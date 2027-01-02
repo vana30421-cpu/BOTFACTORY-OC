@@ -3,36 +3,36 @@
 - Файл роли: `ai/agents/customer-success/vip-care-w249745.md`
 - Строк в роли: 9
 - Проверено файлов: 22
-- Проверено строк: 2247
-- Найдено замечаний: 1
+- Проверено строк: 602
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249740.md`
-- `ai/board/skills/competitive-intelligence-analyst/SKILL.md`
-- `ai/rules/company-efficiency.md`
-- `ai/work/2026-12-23/design/design-system-agent.md`
-- `ai/work/2026-12-24/operations/self-improvement-agent.md`
-- `ai/work/2026-12-26/customer-success/README.md`
-- `ai/work/2026-12-27/engineering/qa-engineer.md`
-- `ai/work/2026-12-28/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-29/strategy/fundraising-agent.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249826.md`
-- `ai/work/2027-01-02/customer-success/faq-builder-w249824.md`
-- `handbook/departments/design/templates/README.md`
-- `handbook/departments/research/first-principles.md`
-- `plans/gw-out/1059.md`
-- `plans/gw-out/853.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-014-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-038-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-066-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-090-S1.md`
-- `tools/auto_company_cycle.py`
+- `ai/agents/ai-engineering/safety-tester-w249820.md`
+- `ai/board/skills/content-strategy/SKILL.md`
+- `ai/rules/creator-ui-pravila-2027-01-01.md`
+- `ai/work/2026-12-23/design/ui-designer-agent.md`
+- `ai/work/2026-12-24/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-26/customer-success/feedback-digester.md`
+- `ai/work/2026-12-27/executive/chief-of-staff-agent.md`
+- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249824.md`
+- `ai/work/2027-01-02/customer-success/onboarding-coach-w249803.md`
+- `handbook/departments/devops/roles.md`
+- `handbook/departments/sales/agents.md`
+- `plans/gw-out/1098.md`
+- `plans/gw-out/895.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-053-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-046-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-001-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-072-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-103-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-128-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-075-S1.md`
 
 ## Замечания
-- tools/auto_company_cycle.py: строка 297: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: customer-success/vip-care-w249745

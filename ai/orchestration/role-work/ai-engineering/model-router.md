@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 344
+- Проверено файлов: 23
+- Проверено строк: 359
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/self-evolve-5min.yml`
 - `ai/agents/research/PROMPT.md`
-- `ai/memory/metrics/2026-12-23.md`
-- `ai/work/2026-12-22/product/metrics-keeper-agent.md`
-- `ai/work/2026-12-24/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-25/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-28/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-29/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-30/qa/casino-smoke-agent.md`
-- `ai/work/2026-12-31/security/security-gate-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/post-launch/hotfix-policy.md`
-- `plans/from-buffy/creator-global-plan-20261218.md`
-- `plans/gw-out/726.md`
-- `starter-kits/enterprise-b2b/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-066-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-114-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-133-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-011-S2.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-105-S1.md`
+- `ai/memory/metrics/2026-12-25.md`
+- `ai/work/2026-12-22/product/user-story-agent.md`
+- `ai/work/2026-12-24/engineering/README.md`
+- `ai/work/2026-12-25/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-27/customer-success/feedback-digester-w249743.md`
+- `ai/work/2026-12-28/engineering/qa-engineer.md`
+- `ai/work/2026-12-29/operations/ad-window-watchdog-agent.md`
+- `ai/work/2026-12-30/research/problem-discovery-agent.md`
+- `ai/work/2027-01-02/ai-engineering/cost-watcher-w249809.md`
+- `handbook/departments/ai-engineering/tools.md`
+- `handbook/departments/post-launch/playbooks/rollback.md`
+- `plans/from-buffy/sura-video-spec.md`
+- `plans/gw-out/765.md`
+- `starter-kits/research-lab/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-095-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-006-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-017-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-043-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-003-S1.md`
+- `tasks/active/T-006-casino28-duckydice-batch1.md`
 
 ## Замечания
 - нет

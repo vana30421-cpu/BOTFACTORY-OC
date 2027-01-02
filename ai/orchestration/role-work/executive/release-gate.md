@@ -2,36 +2,38 @@
 
 - Файл роли: `ai/agents/executive/release-gate.md`
 - Строк в роли: 10
-- Проверено файлов: 21
-- Проверено строк: 453
-- Найдено замечаний: 0
+- Проверено файлов: 22
+- Проверено строк: 166043
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/ux-research-agent.md`
-- `ai/board/skills/scientific-critical-thinking/references/scientific_method.md`
-- `ai/rules/zadacha-15-minut-i-v-rabote.md`
-- `ai/work/2026-12-23/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/rag-builder.md`
-- `ai/work/2026-12-26/executive/cfo-agent.md`
-- `ai/work/2026-12-27/product/customer-journey-agent.md`
-- `ai/work/2026-12-29/ai-engineering/model-router-w249780.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-31/design/ux-research-agent.md`
-- `ai/work/2027-01-02/engineering/api-architect.md`
-- `handbook/departments/finance/decision-frameworks.md`
-- `handbook/departments/strategy/roles.md`
-- `plans/gw-out/31.md`
-- `plans/gw-out/975.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-044-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-103-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-022-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-125-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-007-S2.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-023-S1.md`
+- `ai/board/skills/security-audit/SKILL.md`
+- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-23/legal/ip-patent-agent.md`
+- `ai/work/2026-12-25/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-26/executive/cpo-agent.md`
+- `ai/work/2026-12-27/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-30/data/data-scientist-agent.md`
+- `ai/work/2026-12-31/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2027-01-02/executive/ai-cofounder-agent.md`
+- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
+- `handbook/guides/company-building-guide.md`
+- `plans/gw-out/535.md`
+- `plans/kanopy-export.json`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-002-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-135-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-013-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-036-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-061-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-015-S1.md`
 
 ## Замечания
-- нет
+- plans/kanopy-export.json: нет перевода строки в конце
+- plans/kanopy-export.json: строка 149: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: executive/release-gate

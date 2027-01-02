@@ -2,37 +2,38 @@
 
 - Файл роли: `ai/agents/ai-engineering/llm-engineer-agent.md`
 - Строк в роли: 75
-- Проверено файлов: 22
-- Проверено строк: 359
-- Найдено замечаний: 1
+- Проверено файлов: 23
+- Проверено строк: 326
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/memory-guard-15min.yml`
 - `ai/agents/qa/health-verifier-agent.md`
-- `ai/memory/growth/velocity.json`
-- `ai/work/2026-12-22/post-launch/regression-agent.md`
-- `ai/work/2026-12-24/devops/cicd-engineer-agent.md`
-- `ai/work/2026-12-25/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-27/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-28/devops/release-engineer-agent.md`
-- `ai/work/2026-12-29/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-30/product/earnings-report-worker.md`
-- `ai/work/2026-12-31/sales/README.md`
-- `handbook/company/principles.md`
-- `handbook/departments/post-launch/continuous-improvement.md`
-- `plans/autopilot-journal.md`
-- `plans/gw-out/713.md`
-- `starter-kits/embedded/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-057-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-105-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-124-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-006-S2.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-096-S1.md`
+- `ai/memory/lessons-learned.md`
+- `ai/work/2026-12-22/product/customer-journey-agent.md`
+- `ai/work/2026-12-24/devops/release-gate-agent.md`
+- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-27/customer-success/churn-analyst-w249722.md`
+- `ai/work/2026-12-28/engineering/backend-engineer.md`
+- `ai/work/2026-12-29/legal/contract-agent.md`
+- `ai/work/2026-12-30/qa/screen-smoke-agent.md`
+- `ai/work/2027-01-02/ai-engineering/ai-evaluation-agent.md`
+- `handbook/departments/ai-engineering/playbooks.md`
+- `handbook/departments/post-launch/playbooks/ai-model-degradation.md`
+- `plans/from-buffy/pending-testbot-version.md`
+- `plans/gw-out/747.md`
+- `starter-kits/iot/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-086-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-137-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-011-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-034-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-135-S1.md`
+- `tasks/active/AUTO-sales.md`
 
 ## Замечания
-- ai/memory/growth/velocity.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: ai-engineering/llm-engineer-agent

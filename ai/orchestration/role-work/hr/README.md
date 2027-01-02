@@ -2,40 +2,37 @@
 
 - Файл роли: `ai/agents/hr/README.md`
 - Строк в роли: 16
-- Проверено файлов: 21
-- Проверено строк: 504
-- Найдено замечаний: 3
+- Проверено файлов: 22
+- Проверено строк: 697
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/webhook-delivery-auditor-agent.md`
-- `ai/board/skills/seo-content-strategist/rules/intent-search-mapping.md`
-- `ai/work/2026-12-22/customer-success/ticket-triage.md`
-- `ai/work/2026-12-23/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-25/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-26/finance/accounting-agent.md`
-- `ai/work/2026-12-27/qa/web-login-qa-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-30/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-31/documentation/api-documentation-agent.md`
-- `ai/work/2027-01-02/executive/chief-data-officer-agent.md`
-- `handbook/departments/hardware/checklists/hardware-release-checklist.md`
-- `handbook/governance/universal-output-format.md`
-- `plans/gw-out/531.md`
-- `plans/gw-out/994.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-064-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-125-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-003-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-022-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-043-S1.md`
+- `ai/board/skills/seo-content-strategist/rules/links-building-strategy.md`
+- `ai/work/2026-12-22/data/data-engineer-agent.md`
+- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-25/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-26/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-30/devops/kanopy-export-guard.md`
+- `ai/work/2026-12-31/engineering/software-architect.md`
+- `ai/work/2027-01-02/finance/README.md`
+- `handbook/departments/hr/automation.md`
+- `handbook/templates/department-template/agents.md`
+- `plans/gw-out/557.md`
+- `runtime/companyos/memory/store.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-022-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-005-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-025-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-056-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-009-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-031-S1.md`
 
 ## Замечания
-- ai/board/skills/seo-content-strategist/rules/intent-search-mapping.md: строка 215: битая ссылка /compare/
-secrets-management-tools
-- ai/board/skills/seo-content-strategist/rules/intent-search-mapping.md: строка 219: битая ссылка /signup
-- ai/board/skills/seo-content-strategist/rules/intent-search-mapping.md: строка 223: битая ссылка /guides/
-secrets-management
+- нет
 
 ## Задача роли
 - Владелец: hr/README

@@ -3,37 +3,36 @@
 - Файл роли: `ai/agents/design/miniapp-creator-agent.md`
 - Строк в роли: 62
 - Проверено файлов: 22
-- Проверено строк: 1109
-- Найдено замечаний: 2
+- Проверено строк: 613
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/faq-builder-w249768.md`
-- `ai/board/skills/deep-research/SKILL.md`
-- `ai/rules/freeze-manage-my-bots.md`
-- `ai/work/2026-12-23/devops/release-gate-agent.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-26/customer-success/renewal-hunter-w249722.md`
-- `ai/work/2026-12-27/executive/cto-agent.md`
-- `ai/work/2026-12-28/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-30/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-31/customer-success/churn-analyst.md`
-- `ai/work/2027-01-02/customer-success/onboarding-coach-w249813.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/research/workflows.md`
-- `plans/gw-out/1083.md`
-- `plans/gw-out/884.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-045-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-036-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-015-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-058-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-087-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-110-S1.md`
-- `tools/dora.cjs`
+- `ai/agents/customer-success/faq-builder-w249816.md`
+- `ai/board/skills/deep-research/reference/methodology.md`
+- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
+- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-24/product/product-manager.md`
+- `ai/work/2026-12-26/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-27/finance/payments-reconciliation-agent.md`
+- `ai/work/2026-12-28/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2027-01-02/customer-success/ticket-triage-w249787.md`
+- `handbook/departments/documentation/review-process.md`
+- `handbook/departments/sales/templates/README.md`
+- `plans/gw-out/1152.md`
+- `plans/gw-out/922.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-066-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-092-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-123-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-004-S2.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-095-S1.md`
 
 ## Замечания
-- ai/board/skills/deep-research/SKILL.md: строка 189: пометка-заглушка TBD
-- ai/board/skills/deep-research/SKILL.md: строка 830: битая ссылка ./README.md
+- нет
 
 ## Задача роли
 - Владелец: design/miniapp-creator-agent

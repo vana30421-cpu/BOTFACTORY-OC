@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249722.md`
 - Строк в роли: 9
-- Проверено файлов: 22
-- Проверено строк: 308
+- Проверено файлов: 23
+- Проверено строк: 383
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/self-improve-5min.yml`
 - `ai/agents/research/competitor-analysis-agent.md`
-- `ai/memory/metrics/2026-12-25.md`
-- `ai/work/2026-12-22/product/product-manager.md`
-- `ai/work/2026-12-24/documentation/README.md`
-- `ai/work/2026-12-25/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-28/engineering/api-architect.md`
-- `ai/work/2026-12-29/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-30/qa/full-suite-agent.md`
-- `ai/work/2026-12-31/strategy/README.md`
-- `handbook/departments/ai-engineering/decision-frameworks.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/from-buffy/creator-miniapp-test.md`
-- `plans/gw-out/728.md`
-- `starter-kits/fintech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-068-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-023-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-116-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-135-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-013-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-107-S1.md`
+- `ai/memory/metrics/2026-12-27.md`
+- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-24/engineering/backend-engineer.md`
+- `ai/work/2026-12-25/product/earnings-report-worker.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-28/engineering/release-deploy-agent.md`
+- `ai/work/2026-12-29/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-30/sales/account-executive-agent.md`
+- `ai/work/2027-01-02/ai-engineering/cost-watcher-w249825.md`
+- `handbook/departments/ai-engineering/workflows.md`
+- `handbook/departments/post-launch/playbooks/slow-api.md`
+- `plans/full-bot-audit.md`
+- `plans/gw-out/767.md`
+- `starter-kits/research-lab/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-097-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-008-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-019-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-045-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-004-S1.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
 - .github/workflows/self-improve-5min.yml: нет перевода строки в конце

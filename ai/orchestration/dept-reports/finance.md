@@ -1,21 +1,21 @@
 # Отчёт департамента finance
 
-- Время (МСК): 2027-01-02 05:13
+- Время (МСК): 2027-01-02 12:12
 - Роль-файлов: 7
 - Ролей OK: 7/7
-- Проверено файлов: 147
-- Проверено строк: 4852
-- Замечаний: 5
+- Проверено файлов: 154
+- Проверено строк: 4561
+- Замечаний: 8
 - Артефактов ролей: 7
 
 ## Роли
-- README: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/finance/README.md`
-- accounting-agent: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/finance/accounting-agent.md`
-- cost-optimization-agent: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/finance/cost-optimization-agent.md`
-- financial-planning-agent: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/finance/financial-planning-agent.md`
-- invoice-expiry-watchdog-agent: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/finance/invoice-expiry-watchdog-agent.md`
-- payments-reconciliation-agent: OK, файлов 21, замечаний 0 — `ai/orchestration/role-work/finance/payments-reconciliation-agent.md`
-- revenue-billing-agent: OK, файлов 21, замечаний 0 — `ai/orchestration/role-work/finance/revenue-billing-agent.md`
+- README: OK, файлов 22, замечаний 2 — `ai/orchestration/role-work/finance/README.md`
+- accounting-agent: OK, файлов 22, замечаний 2 — `ai/orchestration/role-work/finance/accounting-agent.md`
+- cost-optimization-agent: OK, файлов 22, замечаний 1 — `ai/orchestration/role-work/finance/cost-optimization-agent.md`
+- financial-planning-agent: OK, файлов 22, замечаний 3 — `ai/orchestration/role-work/finance/financial-planning-agent.md`
+- invoice-expiry-watchdog-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/finance/invoice-expiry-watchdog-agent.md`
+- payments-reconciliation-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/finance/payments-reconciliation-agent.md`
+- revenue-billing-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/finance/revenue-billing-agent.md`
 
 ## Итог цикла
-Департамент finance: отработало ролей 7/7, проверено файлов 147, замечаний 5.
+Департамент finance: отработало ролей 7/7, проверено файлов 154, замечаний 8.

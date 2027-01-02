@@ -2,37 +2,39 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester-w249743.md`
 - Строк в роли: 8
-- Проверено файлов: 22
-- Проверено строк: 352
-- Найдено замечаний: 0
+- Проверено файлов: 23
+- Проверено строк: 364
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249776.md`
-- `ai/audits/2026-12-18-redesign-audit.md`
-- `ai/orchestration/memory-manager.md`
-- `ai/work/2026-12-23/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-24/executive/stub-hunter.md`
-- `ai/work/2026-12-25/security/security-architect-agent.md`
-- `ai/work/2026-12-27/design/design-system-agent.md`
-- `ai/work/2026-12-28/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-29/product/earnings-report-worker.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2027-01-02/ai-engineering/model-router-w249805.md`
-- `handbook/departments/data/agents.md`
-- `handbook/departments/post-launch/versioning.md`
-- `plans/gw-out/1017.md`
-- `plans/gw-out/790.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-001-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-110-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-017-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-023-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-050-S1.md`
-- `tasks/active/AUTO-documentation.md`
+- `ai/agents/ai-engineering/data-labeler-w249792.md`
+- `ai/audits/2026-12-18-redesign-security.md`
+- `ai/orchestration/owner-requirements.md`
+- `ai/work/2026-12-23/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-24/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-26/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-27/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-28/hr/performance-growth-agent.md`
+- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner.md`
+- `ai/work/2027-01-02/ai-engineering/safety-tester-w249729.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/product/quality-gates.md`
+- `plans/gw-out/1041.md`
+- `plans/gw-out/831.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-021-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-031-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-060-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-087-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-034-S1.md`
+- `tools/kanopy_autopilot.py`
 
 ## Замечания
-- нет
+- plans/gw-out/1041.md: строка 9: хвостовые пробелы
+- tools/kanopy_autopilot.py: строка 35: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: customer-success/feedback-digester-w249743

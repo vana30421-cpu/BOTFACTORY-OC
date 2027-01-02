@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "qa",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 9,
+ "found": 3,
  "files_changed": 15,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "qa/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "qa/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/README.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "qa/casino-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/casino-smoke-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "qa/earn-screens-qa-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/earn-screens-qa-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "qa/info-screen-verifier",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/qa/info-screen-verifier.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "qa/screen-live-verifier-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/qa/screen-live-verifier-agent.md"
   },
   {

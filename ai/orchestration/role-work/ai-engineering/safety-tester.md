@@ -2,37 +2,38 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester.md`
 - Строк в роли: 9
-- Проверено файлов: 22
-- Проверено строк: 438
-- Найдено замечаний: 0
+- Проверено файлов: 23
+- Проверено строк: 348
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/agent-template.md`
-- `ai/agents/strategy/go-to-market-agent.md`
-- `ai/memory/user-memory.md`
-- `ai/work/2026-12-22/sales/account-executive-agent.md`
-- `ai/work/2026-12-24/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-25/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249737.md`
-- `ai/work/2026-12-28/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-30/security/penetration-testing-agent.md`
-- `ai/work/2027-01-02/ai-engineering/data-labeler-w249776.md`
-- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
-- `handbook/departments/post-launch/product-evolution.md`
-- `plans/full-bot-audit.md`
-- `plans/gw-out/765.md`
-- `starter-kits/marketplace/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-138-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-011-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-031-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-130-S1.md`
+- `ai/agents/ai-engineering/PROMPT.md`
+- `ai/audits/2026-12-18-casino-template.md`
+- `ai/orchestration/ai-modes.config.json`
+- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care.md`
+- `ai/work/2026-12-28/executive/security-text-guard.md`
+- `ai/work/2026-12-29/product/README.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2027-01-02/ai-engineering/model-router-w249805.md`
+- `handbook/departments/data/agents.md`
+- `handbook/departments/post-launch/workflows.md`
+- `plans/gw-out/1021.md`
+- `plans/gw-out/80.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-122-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-008-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-040-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-068-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-019-S1.md`
+- `tools/check-url-style.cjs`
 
 ## Замечания
-- нет
+- ai/orchestration/ai-modes.config.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester

@@ -1,21 +1,21 @@
 # Отчёт департамента security
 
-- Время (МСК): 2027-01-02 05:13
+- Время (МСК): 2027-01-02 12:12
 - Роль-файлов: 7
 - Ролей OK: 7/7
-- Проверено файлов: 147
-- Проверено строк: 4060
-- Замечаний: 3
+- Проверено файлов: 154
+- Проверено строк: 2193
+- Замечаний: 0
 - Артефактов ролей: 7
 
 ## Роли
-- PROMPT: OK, файлов 21, замечаний 0 — `ai/orchestration/role-work/security/PROMPT.md`
-- README: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/security/README.md`
-- compliance-privacy-agent: OK, файлов 21, замечаний 0 — `ai/orchestration/role-work/security/compliance-privacy-agent.md`
-- penetration-testing-agent: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/security/penetration-testing-agent.md`
-- security-architect-agent: OK, файлов 21, замечаний 0 — `ai/orchestration/role-work/security/security-architect-agent.md`
-- security-gate-agent: OK, файлов 21, замечаний 0 — `ai/orchestration/role-work/security/security-gate-agent.md`
-- vulnerability-management-agent: OK, файлов 21, замечаний 1 — `ai/orchestration/role-work/security/vulnerability-management-agent.md`
+- PROMPT: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/security/PROMPT.md`
+- README: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/security/README.md`
+- compliance-privacy-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/security/compliance-privacy-agent.md`
+- penetration-testing-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/security/penetration-testing-agent.md`
+- security-architect-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/security/security-architect-agent.md`
+- security-gate-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/security/security-gate-agent.md`
+- vulnerability-management-agent: OK, файлов 22, замечаний 0 — `ai/orchestration/role-work/security/vulnerability-management-agent.md`
 
 ## Итог цикла
-Департамент security: отработало ролей 7/7, проверено файлов 147, замечаний 3.
+Департамент security: отработало ролей 7/7, проверено файлов 154, замечаний 0.

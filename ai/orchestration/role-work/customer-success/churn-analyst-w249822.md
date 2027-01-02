@@ -2,37 +2,39 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249822.md`
 - Строк в роли: 9
-- Проверено файлов: 22
-- Проверено строк: 333
-- Найдено замечаний: 0
+- Проверено файлов: 23
+- Проверено строк: 1023
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249766.md`
-- `ai/audits/2026-12-18-full-creator-night.md`
-- `ai/orchestration/coordinator.md`
-- `ai/work/2026-12-22/security/security-gate-agent.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-25/research/market-research-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-28/executive/cto-agent.md`
-- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
-- `ai/work/2027-01-02/ai-engineering/eval-runner-w249768.md`
-- `handbook/departments/customer-success/principles.md`
-- `handbook/departments/post-launch/standards.md`
-- `plans/gw-out/1006.md`
-- `plans/gw-out/775.md`
-- `starter-kits/robotics/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-006-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-016-S2.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-039-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-139-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249783.md`
+- `ai/audits/2026-12-18-night-batch10-neoads.md`
+- `ai/orchestration/documentation-reviewer.md`
+- `ai/work/2026-12-22/strategy/fundraising-agent.md`
+- `ai/work/2026-12-24/executive/decision-office.md`
+- `ai/work/2026-12-25/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-27/design/design-system-agent.md`
+- `ai/work/2026-12-28/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-29/product/product-manager.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2027-01-02/ai-engineering/prompt-optimizer-w249822.md`
+- `handbook/departments/data/organization.md`
+- `handbook/departments/product/dashboards.md`
+- `plans/gw-out/103.md`
+- `plans/gw-out/818.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-010-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-131-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-013-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-020-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-049-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-076-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-024-S1.md`
+- `tools/department_orchestrator.py`
 
 ## Замечания
-- нет
+- plans/gw-out/818.md: строка 13: хвостовые пробелы
+- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: customer-success/churn-analyst-w249822

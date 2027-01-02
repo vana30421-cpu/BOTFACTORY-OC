@@ -2,37 +2,38 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249823.md`
 - Строк в роли: 8
-- Проверено файлов: 22
-- Проверено строк: 250
-- Найдено замечаний: 0
+- Проверено файлов: 23
+- Проверено строк: 322
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/security-gate-15min.yml`
 - `ai/agents/qa/web-parity-live-agent.md`
-- `ai/memory/metrics/2026-12-22.md`
-- `ai/work/2026-12-22/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-24/devops/speed-agent.md`
-- `ai/work/2026-12-25/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-27/customer-success/README.md`
-- `ai/work/2026-12-28/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-29/investor-relations/README.md`
-- `ai/work/2026-12-30/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-31/security/security-architect-agent.md`
-- `handbook/departments/ai-engineering/automation.md`
-- `handbook/departments/post-launch/feature-requests.md`
-- `plans/from-buffy/cloud-cycle.md`
-- `plans/gw-out/725.md`
-- `starter-kits/enterprise-b2b/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-065-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-113-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-132-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-011-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-104-S1.md`
+- `ai/memory/metrics/2026-12-24.md`
+- `ai/work/2026-12-22/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
+- `ai/work/2026-12-25/product/customer-journey-agent.md`
+- `ai/work/2026-12-27/customer-success/faq-builder.md`
+- `ai/work/2026-12-28/engineering/qa-buttons-agent.md`
+- `ai/work/2026-12-29/operations/README.md`
+- `ai/work/2026-12-30/research/opportunity-ranking-agent.md`
+- `ai/work/2027-01-02/ai-engineering/cost-watcher-w249803.md`
+- `handbook/departments/ai-engineering/templates/README.md`
+- `handbook/departments/post-launch/playbooks/memory-leak.md`
+- `plans/from-buffy/sura-video-spec-2.md`
+- `plans/gw-out/764.md`
+- `starter-kits/marketplace/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-094-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-005-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-017-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-042-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-002-S2.md`
+- `tasks/active/T-005-casino28-bonuses-settings.md`
 
 ## Замечания
-- нет
+- plans/gw-out/764.md: строка 28: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249823

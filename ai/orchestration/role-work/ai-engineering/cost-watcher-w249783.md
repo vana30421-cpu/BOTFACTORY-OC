@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ai-engineering/cost-watcher-w249783.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 275
+- Проверено файлов: 23
+- Проверено строк: 476
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/SUPPORT.md`
 - `ai/agents/post-launch/performance-monitoring-agent.md`
-- `ai/memory/deploys/2027-01-02.md`
-- `ai/work/2026-12-22/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-24/customer-success/vip-care.md`
-- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-28/data/data-scientist-agent.md`
-- `ai/work/2026-12-29/executive/coo-agent.md`
-- `ai/work/2026-12-30/operations/vendor-management-agent.md`
-- `ai/work/2026-12-31/product/product-manager.md`
-- `ai/work/2027-01-02/sales/deal-desk-agent.md`
-- `handbook/departments/operations/examples/cadence-example.md`
-- `plans/auto-company/cycle-4-task-543.md`
-- `plans/gw-out/68.md`
-- `starter-kits/climate-tech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-035-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-002-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-083-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-101-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-130-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-074-S1.md`
+- `ai/memory/documentation-memory.md`
+- `ai/work/2026-12-22/operations/project-management-agent.md`
+- `ai/work/2026-12-24/design/README.md`
+- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-28/dev/README.md`
+- `ai/work/2026-12-29/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2026-12-30/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-31/research/competitor-analysis-agent.md`
+- `findings/findings.md`
+- `handbook/departments/post-launch/checklists/README.md`
+- `plans/autopilot-journal.md`
+- `plans/gw-out/717.md`
+- `starter-kits/embedded/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-063-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-022-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-115-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-136-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-015-S2.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-113-S1.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 22
-- Проверено строк: 512
+- Проверено файлов: 23
+- Проверено строк: 343
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249809.md`
-- `ai/audits/2026-12-18-night-batch5.md`
-- `ai/orchestration/execution-lifecycle.md`
-- `ai/work/2026-12-22/strategy/fundraising-agent.md`
-- `ai/work/2026-12-24/executive/cto-agent.md`
-- `ai/work/2026-12-25/sales/deal-desk-agent.md`
-- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
-- `ai/work/2026-12-28/executive/security-text-guard.md`
-- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249757.md`
-- `ai/work/2027-01-02/ai-engineering/ml-engineer-agent.md`
-- `handbook/departments/customer-success/standards.md`
-- `handbook/departments/post-launch/technical-debt/prioritization.md`
-- `plans/gw-out/1010.md`
-- `plans/gw-out/784.md`
-- `starter-kits/saas/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S2.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-011-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-020-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-044-S1.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/agents/ai-engineering/cost-watcher-w249813.md`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/orchestration/knowledge-manager.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-24/finance/README.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `ai/work/2026-12-27/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
+- `ai/work/2026-12-29/qa/casino-smoke-agent.md`
+- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
+- `ai/work/2027-01-02/ai-engineering/rag-builder-w249734.md`
+- `handbook/departments/data/roles.md`
+- `handbook/departments/product/examples/user-story-example.md`
+- `plans/gw-out/1035.md`
+- `plans/gw-out/823.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-013-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-136-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-016-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-025-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-054-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-081-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-028-S1.md`
+- `tools/errors-watch.cjs`
 
 ## Замечания
 - нет

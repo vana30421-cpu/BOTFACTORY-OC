@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249824.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 291
+- Проверено файлов: 23
+- Проверено строк: 338
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249783.md`
-- `ai/audits/2026-12-18-night-batch10-neoads.md`
-- `ai/orchestration/creator2-base.md`
-- `ai/work/2026-12-22/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-24/executive/cmo-agent.md`
-- `ai/work/2026-12-25/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-28/executive/cycle-metric.md`
-- `ai/work/2026-12-29/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-31/ai-engineering/README.md`
-- `ai/work/2027-01-02/ai-engineering/eval-runner-w249816.md`
-- `handbook/departments/customer-success/quality-gates.md`
-- `handbook/departments/post-launch/support.md`
-- `plans/gw-out/1007.md`
-- `plans/gw-out/776.md`
-- `starter-kits/robotics/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-100-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-007-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-017-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-040-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-140-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249787.md`
+- `ai/audits/2026-12-18-night-batch2.md`
+- `ai/orchestration/execution-engine.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/executive/legal-links.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `ai/work/2026-12-27/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
+- `ai/work/2026-12-31/ai-engineering/data-labeler-w249776.md`
+- `ai/work/2027-01-02/ai-engineering/prompt-optimizer-w249824.md`
+- `handbook/departments/data/playbooks.md`
+- `handbook/departments/product/decision-frameworks.md`
+- `plans/gw-out/1030.md`
+- `plans/gw-out/819.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-132-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-021-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-050-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-077-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-025-S1.md`
+- `tools/deploy-staging.sh`
 
 ## Замечания
 - нет

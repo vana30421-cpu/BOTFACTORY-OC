@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/customer-success/vip-care-w249752.md`
 - Строк в роли: 7
 - Проверено файлов: 22
-- Проверено строк: 343
+- Проверено строк: 634
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249818.md`
-- `ai/board/skills/competitive-intelligence-analyst/plugin.json`
-- `ai/rules/company-goals.md`
-- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-24/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-26/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-27/engineering/refactoring-agent.md`
-- `ai/work/2026-12-28/post-launch/README.md`
-- `ai/work/2026-12-29/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder.md`
-- `ai/work/2027-01-02/customer-success/faq-builder.md`
-- `handbook/departments/design/tools.md`
-- `handbook/departments/research/ideation.md`
-- `plans/gw-out/106.md`
-- `plans/gw-out/855.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-027-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-015-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-004-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-067-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-091-S1.md`
-- `tools/block-report.cjs`
+- `ai/agents/ai-engineering/safety-tester-w249821.md`
+- `ai/board/skills/deep-analysis/SKILL.md`
+- `ai/rules/d1-kesh-polnyh-skanov.md`
+- `ai/work/2026-12-23/design/ux-research-agent.md`
+- `ai/work/2026-12-24/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-26/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-27/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-28/product/README.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249826.md`
+- `ai/work/2027-01-02/customer-success/onboarding-coach-w249809.md`
+- `handbook/departments/devops/sops.md`
+- `handbook/departments/sales/automation.md`
+- `plans/gw-out/1101.md`
+- `plans/gw-out/896.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-054-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-047-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-002-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-073-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-104-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-129-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-076-S1.md`
 
 ## Замечания
 - нет

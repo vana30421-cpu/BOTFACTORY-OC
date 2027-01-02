@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/executive/chief-people-officer-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 21
-- Проверено строк: 638
+- Проверено файлов: 22
+- Проверено строк: 627
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-scientist-agent.md`
-- `ai/board/skills/ph-community-outreach/SKILL.md`
-- `ai/rules/tgweb-clicks.md`
-- `ai/work/2026-12-23/hardware/README.md`
-- `ai/work/2026-12-25/ai-engineering/llm-engineer-agent.md`
-- `ai/work/2026-12-26/engineering/mobile-engineer.md`
-- `ai/work/2026-12-27/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-29/ai-engineering/data-labeler.md`
-- `ai/work/2026-12-30/customer-success/onboarding-coach-w249809.md`
-- `ai/work/2026-12-31/data/data-governance-agent.md`
-- `ai/work/2027-01-02/devops/release-engineer-agent.md`
-- `handbook/departments/engineering/technical-debt-policy.md`
-- `handbook/departments/strategy/go-to-market.md`
-- `plans/gw-out/1184.md`
-- `plans/gw-out/960.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-033-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-092-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-011-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-114-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-002-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-016-S1.md`
+- `ai/board/skills/pricing-strategy/SKILL.md`
+- `ai/rules/ukladyvatsya-v-srok.md`
+- `ai/work/2026-12-23/hr/culture-agent.md`
+- `ai/work/2026-12-25/ai-engineering/prompt-optimizer.md`
+- `ai/work/2026-12-26/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-27/product/daily-metrics-reporter-agent.md`
+- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-30/customer-success/ticket-triage.md`
+- `ai/work/2026-12-31/devops/cicd-engineer-agent.md`
+- `ai/work/2027-01-02/engineering/frontend-engineer.md`
+- `handbook/departments/finance/review-process.md`
+- `handbook/governance/communication-rules.md`
+- `plans/gw-out/501.md`
+- `plans/gw-out/99.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-061-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-123-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-009-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-004-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-025-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-050-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-008-S1.md`
 
 ## Замечания
 - нет

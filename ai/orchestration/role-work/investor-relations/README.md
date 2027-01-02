@@ -2,37 +2,37 @@
 
 - Файл роли: `ai/agents/investor-relations/README.md`
 - Строк в роли: 15
-- Проверено файлов: 21
-- Проверено строк: 165988
-- Найдено замечаний: 2
+- Проверено файлов: 22
+- Проверено строк: 678
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/PROMPT.md`
-- `ai/board/skills/seo-content-strategist/rules/refresh-content-optimization.md`
-- `ai/work/2026-12-22/data/data-scientist-agent.md`
-- `ai/work/2026-12-23/post-launch/api-compatibility-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-26/growth/README.md`
-- `ai/work/2026-12-27/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-29/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-30/design/ux-research-agent.md`
-- `ai/work/2026-12-31/engineering/casino-text-guard-agent.md`
-- `ai/work/2027-01-02/executive/chief-security-officer-agent.md`
-- `handbook/departments/hardware/organization.md`
-- `handbook/guides/self-development.md`
-- `plans/gw-out/538.md`
-- `plans/kanopy-export.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-070-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-131-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-014-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-006-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-026-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-049-S1.md`
+- `ai/board/skills/seo-content-strategist/rules/technical-seo-saas.md`
+- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/data/README.md`
+- `ai/work/2026-12-26/hr/performance-growth-agent.md`
+- `ai/work/2026-12-27/security/vulnerability-management-agent.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249783.md`
+- `ai/work/2026-12-30/devops/speed-agent.md`
+- `ai/work/2026-12-31/executive/chief-data-officer-agent.md`
+- `ai/work/2027-01-02/finance/revenue-billing-agent.md`
+- `handbook/departments/hr/metrics.md`
+- `handbook/templates/department-template/metrics.md`
+- `plans/gw-out/563.md`
+- `runtime/companyos/orchestration/aggregator.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-028-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-012-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-011-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-030-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-063-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-013-S2.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-037-S1.md`
 
 ## Замечания
-- plans/kanopy-export.json: нет перевода строки в конце
-- plans/kanopy-export.json: строка 149: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: investor-relations/README

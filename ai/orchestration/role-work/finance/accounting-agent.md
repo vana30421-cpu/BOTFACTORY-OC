@@ -2,36 +2,38 @@
 
 - Файл роли: `ai/agents/finance/accounting-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 21
-- Проверено строк: 797
-- Найдено замечаний: 1
+- Проверено файлов: 22
+- Проверено строк: 777
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/dev/backup-verifier-agent.md`
-- `ai/board/skills/security-audit/references/auth-patterns.md`
-- `ai/work/2026-12-22/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-23/legal/compliance-agent.md`
-- `ai/work/2026-12-25/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-26/executive/chief-of-staff-agent.md`
-- `ai/work/2026-12-27/product/feature-prioritization-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249805.md`
-- `ai/work/2026-12-31/dev/deploy-runner-agent.md`
-- `ai/work/2027-01-02/engineering/company-requisites-agent.md`
-- `handbook/departments/finance/mission.md`
-- `handbook/departments/strategy/templates/README.md`
-- `plans/gw-out/37.md`
-- `plans/gw-out/979.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-048-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-108-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-026-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-129-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-011-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-027-S1.md`
+- `ai/board/skills/security-audit/references/owasp-top-10.md`
+- `ai/work/2026-12-22/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-23/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-25/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-26/executive/decision-office.md`
+- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-29/customer-success/README.md`
+- `ai/work/2026-12-30/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-31/documentation/technical-writer-agent.md`
+- `ai/work/2027-01-02/executive/chief-legal-officer-agent.md`
+- `handbook/departments/hardware/metrics.md`
+- `handbook/guides/self-development.md`
+- `plans/gw-out/541.md`
+- `plans/queue-1920.md`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-006-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-139-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-024-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-015-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-040-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-065-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-018-S2.md`
 
 ## Замечания
-- ai/board/skills/security-audit/references/auth-patterns.md: строка 66: хвостовые пробелы
+- ai/board/skills/security-audit/references/owasp-top-10.md: строка 140: хвостовые пробелы
+- plans/queue-1920.md: строка 12: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: finance/accounting-agent

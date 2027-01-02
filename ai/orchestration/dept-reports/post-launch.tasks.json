@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "post-launch",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 8,
+ "found": 9,
  "files_changed": 15,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "post-launch/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 6,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/post-launch/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "post-launch/api-compatibility-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/post-launch/api-compatibility-agent.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "post-launch/casino-live-check-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/casino-live-check-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "post-launch/casino-stub-remover",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/post-launch/casino-stub-remover.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "post-launch/database-maintenance-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/database-maintenance-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "post-launch/dependency-update-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/dependency-update-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "post-launch/documentation-maintenance-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/documentation-maintenance-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "post-launch/infrastructure-health-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/post-launch/infrastructure-health-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "post-launch/maintenance-manager",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/post-launch/maintenance-manager.md"
   },
   {
@@ -108,7 +108,7 @@
    "owner": "post-launch/regression-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/regression-agent.md"
   },
   {

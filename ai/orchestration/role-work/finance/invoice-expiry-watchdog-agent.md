@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/finance/invoice-expiry-watchdog-agent.md`
 - Строк в роли: 15
-- Проверено файлов: 21
-- Проверено строк: 780
-- Найдено замечаний: 1
+- Проверено файлов: 22
+- Проверено строк: 393
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/README.md`
-- `ai/board/skills/security-audit/references/secrets-management.md`
-- `ai/work/2026-12-22/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-23/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst-w249721.md`
-- `ai/work/2026-12-26/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-27/product/product-manager.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-30/customer-success/vip-care-w249752.md`
-- `ai/work/2026-12-31/devops/cicd-engineer-agent.md`
-- `ai/work/2027-01-02/engineering/frontend-engineer.md`
-- `handbook/departments/finance/principles.md`
-- `handbook/departments/strategy/vision.md`
-- `plans/gw-out/494.md`
-- `plans/gw-out/981.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-051-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-111-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-029-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-132-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-013-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-030-S1.md`
+- `ai/board/skills/senior-qa/references/qa_best_practices.md`
+- `ai/work/2026-12-22/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-23/operations/README.md`
+- `ai/work/2026-12-25/customer-success/feedback-digester.md`
+- `ai/work/2026-12-26/executive/security-text-guard.md`
+- `ai/work/2026-12-27/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-29/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-30/design/miniapp-creator-agent.md`
+- `ai/work/2026-12-31/engineering/backend-engineer.md`
+- `ai/work/2027-01-02/executive/chief-scientist-agent.md`
+- `handbook/departments/hardware/playbooks.md`
+- `handbook/playbooks/building-an-mvp.md`
+- `plans/gw-out/544.md`
+- `rules/BUFFY-EGOR.md`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-009-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-017-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-043-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-002-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-020-S1.md`
 
 ## Замечания
-- ai/board/skills/security-audit/references/secrets-management.md: строка 80: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: finance/invoice-expiry-watchdog-agent

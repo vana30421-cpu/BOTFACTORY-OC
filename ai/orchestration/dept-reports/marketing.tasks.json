@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "marketing",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 11,
+ "found": 1,
  "files_changed": 6,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "marketing/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 11,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/marketing/PROMPT.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "marketing/seo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/marketing/seo-agent.md"
   }
  ]

@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "devops",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 13,
+ "found": 2,
  "files_changed": 15,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "devops/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "devops/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 4,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "devops/button-smoke-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/button-smoke-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "devops/cicd-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/cicd-engineer-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "devops/kanopy-export-guard",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/kanopy-export-guard.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "devops/platform-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/platform-engineer-agent.md"
   },
   {
@@ -92,7 +92,7 @@
    "owner": "devops/release-gate-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/devops/release-gate-agent.md"
   },
   {
@@ -100,7 +100,7 @@
    "owner": "devops/site-reliability-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/site-reliability-agent.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "devops/webhook-delivery-auditor-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/devops/webhook-delivery-auditor-agent.md"
   }
  ]

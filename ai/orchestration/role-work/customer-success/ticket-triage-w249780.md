@@ -3,36 +3,37 @@
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249780.md`
 - Строк в роли: 7
 - Проверено файлов: 22
-- Проверено строк: 948
-- Найдено замечаний: 1
+- Проверено строк: 781
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249826.md`
-- `ai/board/skills/cold-email-sequence-generator/SKILL.md`
-- `ai/rules/chek-list-pered-otvetom.md`
-- `ai/work/2026-12-23/data/data-engineer-agent.md`
-- `ai/work/2026-12-24/operations/ad-window-watchdog-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/engineering/database-engineer.md`
-- `ai/work/2026-12-28/operations/self-improvement-agent.md`
-- `ai/work/2026-12-29/security/security-gate-agent.md`
-- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249826.md`
-- `ai/work/2027-01-02/customer-success/churn-analyst.md`
-- `handbook/departments/design/quality-gates.md`
-- `handbook/departments/research/automation.md`
-- `plans/gw-out/1053.md`
-- `plans/gw-out/847.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-008-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-033-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-060-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-085-S1.md`
-- `telegram/botfactory_log.json`
+- `ai/agents/ai-engineering/safety-tester-w249722.md`
+- `ai/board/skills/community-led-growth/references/patterns.md`
+- `ai/rules/cofounder-standard.md`
+- `ai/work/2026-12-23/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-24/ops/README.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst.md`
+- `ai/work/2026-12-27/executive/ai-cofounder-agent.md`
+- `ai/work/2026-12-28/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249722.md`
+- `ai/work/2027-01-02/customer-success/onboarding-coach-w249760.md`
+- `handbook/departments/devops/organization.md`
+- `handbook/departments/research/templates/README.md`
+- `plans/gw-out/1082.md`
+- `plans/gw-out/885.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-048-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-041-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-067-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-098-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-123-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-070-S1.md`
 
 ## Замечания
-- telegram/botfactory_log.json: нет перевода строки в конце
+- ai/board/skills/community-led-growth/references/patterns.md: строка 15: хвостовые пробелы
+- ai/board/skills/community-led-growth/references/patterns.md: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage-w249780

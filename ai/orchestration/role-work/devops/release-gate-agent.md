@@ -3,36 +3,36 @@
 - Файл роли: `ai/agents/devops/release-gate-agent.md`
 - Строк в роли: 61
 - Проверено файлов: 22
-- Проверено строк: 563
-- Найдено замечаний: 0
+- Проверено строк: 640
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249795.md`
-- `ai/board/skills/devops/references/cloudflare-workers-advanced.md`
-- `ai/rules/postmortem-2026-12-30.md`
-- `ai/work/2026-12-23/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-26/design/design-system-agent.md`
-- `ai/work/2026-12-27/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-28/research/README.md`
-- `ai/work/2026-12-30/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249766.md`
-- `ai/work/2027-01-02/customer-success/ticket-triage-w249805.md`
-- `handbook/departments/documentation/quality-gates.md`
-- `handbook/departments/sales/roles.md`
-- `plans/gw-out/1140.md`
-- `plans/gw-out/913.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-064-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-055-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-008-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-077-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-106-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-129-S1.md`
-- `tools/next-fixes.cjs`
+- `ai/agents/customer-success/onboarding-coach-w249803.md`
+- `ai/board/skills/devops/references/cloudflare-workers-basics.md`
+- `ai/rules/prверка-тестов.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-26/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-27/legal/compliance-agent.md`
+- `ai/work/2026-12-28/security/security-gate-agent.md`
+- `ai/work/2026-12-30/customer-success/churn-analyst-w249779.md`
+- `ai/work/2026-12-31/customer-success/renewal-hunter.md`
+- `ai/work/2027-01-02/design/inline-to-text-ui-agent.md`
+- `handbook/departments/engineering/documentation-requirements.md`
+- `handbook/departments/security/sops.md`
+- `plans/gw-out/1171.md`
+- `plans/gw-out/943.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-085-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-006-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-111-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-001-S2.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-017-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-116-S1.md`
 
 ## Замечания
-- нет
+- ai/rules/prверка-тестов.md: пустой файл
 
 ## Задача роли
 - Владелец: devops/release-gate-agent

@@ -2,37 +2,38 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 354
-- Найдено замечаний: 0
+- Проверено файлов: 23
+- Проверено строк: 288
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/staging-health-15min.yml`
 - `ai/agents/sales/PROMPT.md`
-- `ai/memory/metrics/2026-12-29.md`
-- `ai/work/2026-12-22/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-24/engineering/README.md`
-- `ai/work/2026-12-25/product/README.md`
-- `ai/work/2026-12-27/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-28/engineering/copy-final-check-agent.md`
-- `ai/work/2026-12-29/legal/ip-patent-agent.md`
-- `ai/work/2026-12-30/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-31/strategy/go-to-market-agent.md`
-- `handbook/departments/ai-engineering/metrics.md`
-- `handbook/departments/post-launch/observability.md`
-- `plans/from-buffy/global-redesign.md`
-- `plans/gw-out/731.md`
-- `starter-kits/gaming/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-073-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-120-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-139-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-016-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-112-S1.md`
+- `ai/memory/metrics/2026-12-31.md`
+- `ai/work/2026-12-22/qa/health-verifier-agent.md`
+- `ai/work/2026-12-24/engineering/database-engineer.md`
+- `ai/work/2026-12-25/product/product-manager.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249755.md`
+- `ai/work/2026-12-28/executive/README.md`
+- `ai/work/2026-12-29/operations/telegram-tasks-agent.md`
+- `ai/work/2026-12-30/security/README.md`
+- `ai/work/2027-01-02/ai-engineering/data-labeler-w249776.md`
+- `handbook/departments/customer-success/checklists/onboarding-to-value-checklist.md`
+- `handbook/departments/post-launch/release-management.md`
+- `plans/gw-out/1001.md`
+- `plans/gw-out/772.md`
+- `starter-kits/robotics/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-012-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-021-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-049-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-006-S1.md`
+- `tasks/active/T-013-zadanie-propadaet-posle-podpiski.md`
 
 ## Замечания
-- нет
+- plans/gw-out/1001.md: строка 9: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/prompt-optimizer-w249822

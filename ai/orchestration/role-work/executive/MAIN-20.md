@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/executive/MAIN-20.md`
 - Строк в роли: 118
-- Проверено файлов: 21
-- Проверено строк: 485
-- Найдено замечаний: 1
+- Проверено файлов: 22
+- Проверено строк: 568
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/vip-care-w249792.md`
-- `ai/board/skills/financial-unit-economics/resources/evaluators/rubric_financial_unit_economics.json`
-- `ai/rules/subscriptions-every-15min.md`
-- `ai/work/2026-12-23/finance/README.md`
-- `ai/work/2026-12-25/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-27/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
-- `ai/work/2026-12-30/customer-success/nps-runner.md`
-- `ai/work/2026-12-31/customer-success/vip-care-w249745.md`
-- `ai/work/2027-01-02/dev/deploy-runner-agent.md`
-- `handbook/departments/engineering/playbooks.md`
-- `handbook/departments/strategy/README.md`
-- `plans/gw-out/1175.md`
-- `plans/gw-out/945.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-024-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-083-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-002-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-105-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-134-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-009-S2.md`
+- `ai/board/skills/financial-unit-economics/resources/template.md`
+- `ai/rules/telegram-input-and-joins.md`
+- `ai/work/2026-12-23/finance/revenue-billing-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/engineering/performance-engineer.md`
+- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-30/customer-success/renewal-hunter-w249740.md`
+- `ai/work/2026-12-31/design/rich-ui-auditor-agent.md`
+- `ai/work/2027-01-02/documentation/technical-writer-agent.md`
+- `handbook/departments/finance/decision-frameworks.md`
+- `handbook/departments/strategy/standards.md`
+- `plans/gw-out/37.md`
+- `plans/gw-out/980.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-052-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-114-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-034-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-139-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-020-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-041-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-003-S1.md`
 
 ## Замечания
-- ai/board/skills/financial-unit-economics/resources/evaluators/rubric_financial_unit_economics.json: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: executive/MAIN-20

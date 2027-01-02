@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "ops",
  "ok": true,
  "roles": 4,
  "roles_ok": 4,
- "found": 8,
+ "found": 6,
  "files_changed": 4,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "ops/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 8,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ops/PROMPT.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "ops/growth-analyst-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 6,
    "artifact": "ai/orchestration/role-work/ops/growth-analyst-agent.md"
   }
  ]

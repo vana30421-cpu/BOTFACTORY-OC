@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/engineering/cloud-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 22
-- Проверено строк: 458
+- Проверено строк: 532
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-hunter.md`
-- `ai/board/skills/devops/references/kubernetes-workflows-advanced.md`
-- `ai/rules/self-evolution-algorithms.md`
-- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-24/security/README.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-28/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-30/customer-success/churn-analyst-w249764.md`
-- `ai/work/2026-12-31/customer-success/renewal-hunter-w249820.md`
-- `ai/work/2027-01-02/design/README.md`
-- `handbook/departments/engineering/checklists/pr-checklist.md`
-- `handbook/departments/security/mission.md`
-- `plans/gw-out/1162.md`
-- `plans/gw-out/931.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-011-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-070-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-023-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-092-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-121-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-002-S2.md`
-- `tools/tg_web_check.cjs`
+- `ai/board/skills/devops/scripts/cloudflare_deploy.py`
+- `ai/rules/snachala-vebhuk-potom-knopki.md`
+- `ai/work/2026-12-23/executive/cto-agent.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/documentation/README.md`
+- `ai/work/2026-12-27/operations/self-improvement-agent.md`
+- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-31/data/README.md`
+- `ai/work/2027-01-02/devops/data-restore-agent.md`
+- `handbook/departments/engineering/sops.md`
+- `handbook/departments/strategy/go-to-market.md`
+- `plans/gw-out/1186.md`
+- `plans/gw-out/964.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-039-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-100-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-126-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-010-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-028-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-132-S1.md`
 
 ## Замечания
 - нет

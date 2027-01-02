@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 350
+- Проверено файлов: 23
+- Проверено строк: 364
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/speed-audit.yml`
 - `ai/agents/research/opportunity-ranking-agent.md`
-- `ai/memory/metrics/2026-12-27.md`
-- `ai/work/2026-12-22/product/user-story-agent.md`
-- `ai/work/2026-12-24/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-25/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-28/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-29/legal/compliance-agent.md`
-- `ai/work/2026-12-30/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/post-launch/mission.md`
-- `plans/from-buffy/creator-test-analysis.md`
-- `plans/gw-out/73.md`
-- `starter-kits/fintech/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-071-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-118-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-137-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-015-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-110-S1.md`
+- `ai/memory/metrics/2026-12-29.md`
+- `ai/work/2026-12-22/qa/earn-screens-qa-agent.md`
+- `ai/work/2026-12-24/engineering/cloud-engineer.md`
+- `ai/work/2026-12-25/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
+- `ai/work/2026-12-28/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-29/operations/project-management-agent.md`
+- `ai/work/2026-12-30/sales/prospecting-agent.md`
+- `ai/work/2027-01-02/ai-engineering/data-labeler-w249745.md`
+- `handbook/departments/customer-success/agents.md`
+- `handbook/departments/post-launch/product-evolution.md`
+- `plans/gw-out/100.md`
+- `plans/gw-out/77.md`
+- `starter-kits/research-lab/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-018-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-010-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-020-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-047-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-005-S1.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ai-engineering/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 22
-- Проверено строк: 314
+- Проверено файлов: 23
+- Проверено строк: 351
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/CODE_OF_CONDUCT.md`
 - `ai/agents/post-launch/bug-triage-agent.md`
-- `ai/memory/deploys/2026-12-25.md`
-- `ai/work/2026-12-22/legal/ip-patent-agent.md`
-- `ai/work/2026-12-24/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-25/hr/README.md`
-- `ai/work/2026-12-26/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-28/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-29/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-30/operations/README.md`
-- `ai/work/2026-12-31/product/README.md`
-- `ai/work/2027-01-02/qa/web-parity-live-agent.md`
-- `handbook/departments/marketing/vision.md`
-- `plans/auto-company/cycle-3-task-541.md`
-- `plans/gw-out/668.md`
-- `starter-kits/ai-startup/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-027-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-072-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-075-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-093-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-122-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-066-S1.md`
+- `ai/memory/deploys/2026-12-27.md`
+- `ai/work/2026-12-22/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-24/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-25/investor-relations/investor-reporting-agent.md`
+- `ai/work/2026-12-27/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-28/design/inline-to-text-ui-agent.md`
+- `ai/work/2026-12-29/executive/legal-links.md`
+- `ai/work/2026-12-30/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-31/qa/label-collision-checker-agent.md`
+- `ai/work/2027-01-02/strategy/business-model-pricing-agent.md`
+- `handbook/departments/operations/tools.md`
+- `plans/auto-company/cycle-7-task-538.md`
+- `plans/gw-out/701.md`
+- `starter-kits/edtech/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-055-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-015-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-107-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-128-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-010-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-104-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-136-S1.md`
 
 ## Замечания
 - нет

@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "hardware",
  "ok": true,
  "roles": 6,
  "roles_ok": 6,
- "found": 2,
+ "found": 6,
  "files_changed": 6,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "hardware/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/hardware/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "hardware/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/hardware/README.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "hardware/hardware-test-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 3,
    "artifact": "ai/orchestration/role-work/hardware/hardware-test-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "hardware/mechanical-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 3,
    "artifact": "ai/orchestration/role-work/hardware/mechanical-engineer-agent.md"
   }
  ]

@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249783.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 420
+- Проверено файлов: 23
+- Проверено строк: 428
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/ml-engineer-agent.md`
-- `ai/board/agents/fullstack-dhh.md`
-- `ai/rules/actions-auto-verify.md`
-- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249760.md`
-- `ai/work/2026-12-27/devops/button-smoke-agent.md`
-- `ai/work/2026-12-28/hr/performance-growth-agent.md`
-- `ai/work/2026-12-29/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
-- `ai/work/2027-01-02/ai-engineering/rag-builder-w249741.md`
-- `handbook/departments/data/roles.md`
-- `handbook/departments/product/examples/README.md`
-- `plans/gw-out/1030.md`
-- `plans/gw-out/817.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-008-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-126-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-009-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-011-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-037-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-063-S1.md`
-- `tasks/active/AUTO-product.md`
+- `ai/agents/ai-engineering/model-router-w249725.md`
+- `ai/board/agents/interaction-cooper.md`
+- `ai/rules/ai-company-law.md`
+- `ai/work/2026-12-23/customer-success/churn-analyst.md`
+- `ai/work/2026-12-24/investor-relations/README.md`
+- `ai/work/2026-12-26/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-27/devops/webhook-delivery-auditor-agent.md`
+- `ai/work/2026-12-28/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-29/sales/deal-desk-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2027-01-02/customer-success/churn-analyst-w249779.md`
+- `handbook/departments/design/organization.md`
+- `handbook/departments/research/agents.md`
+- `plans/gw-out/1054.md`
+- `plans/gw-out/85.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-026-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-017-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-005-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-044-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-075-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-100-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-047-S1.md`
+- `tools/patch_botfactory_earn_report.py`
 
 ## Замечания
 - нет

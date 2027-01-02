@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249779.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 386
+- Проверено файлов: 23
+- Проверено строк: 372
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/speed-plus-10-15min.yml`
 - `ai/agents/research/problem-discovery-agent.md`
-- `ai/memory/metrics/2026-12-28.md`
-- `ai/work/2026-12-22/qa/README.md`
-- `ai/work/2026-12-24/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-25/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-27/customer-success/churn-analyst.md`
-- `ai/work/2026-12-28/engineering/cloud-engineer.md`
-- `ai/work/2026-12-29/legal/contract-agent.md`
-- `ai/work/2026-12-30/qa/label-collision-checker-agent.md`
-- `ai/work/2026-12-31/strategy/fundraising-agent.md`
-- `handbook/departments/ai-engineering/examples/model-card-example.md`
-- `handbook/departments/post-launch/monitoring.md`
-- `plans/from-buffy/full-bot-audit.md`
-- `plans/gw-out/730.md`
-- `starter-kits/fintech/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-072-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-001-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-119-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-138-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-015-S2.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-111-S1.md`
+- `ai/memory/metrics/2026-12-30.md`
+- `ai/work/2026-12-22/qa/full-suite-agent.md`
+- `ai/work/2026-12-24/engineering/copy-final-check-agent.md`
+- `ai/work/2026-12-25/product/mvp-planning-agent.md`
+- `ai/work/2026-12-27/customer-success/nps-runner.md`
+- `ai/work/2026-12-28/executive/MAIN-20.md`
+- `ai/work/2026-12-29/operations/self-improvement-agent.md`
+- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
+- `ai/work/2027-01-02/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/post-launch/quality-gates.md`
+- `plans/gw-out/1000.md`
+- `plans/gw-out/771.md`
+- `starter-kits/robotics/README.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-100-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-019-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-011-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-021-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-048-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-005-S2.md`
+- `tasks/active/T-012-tri-integracii-zarabotok.md`
 
 ## Замечания
 - нет

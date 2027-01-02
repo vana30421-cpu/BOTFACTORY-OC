@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "operations",
  "ok": true,
  "roles": 9,
  "roles_ok": 9,
- "found": 1,
+ "found": 10,
  "files_changed": 9,
  "tasks": [
   {
@@ -60,7 +60,7 @@
    "owner": "operations/self-improvement-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/operations/self-improvement-agent.md"
   },
   {
@@ -68,7 +68,7 @@
    "owner": "operations/telegram-tasks-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 9,
    "artifact": "ai/orchestration/role-work/operations/telegram-tasks-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "operations/vendor-management-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/operations/vendor-management-agent.md"
   }
  ]

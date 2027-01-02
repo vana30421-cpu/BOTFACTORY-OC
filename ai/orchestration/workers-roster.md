@@ -373,3 +373,5 @@
 - +02.01 00:34 наняты: ai-engineering/data-labeler-w249839, customer-success/vip-care-w249839; улучшены: rag-builder-w249826, ticket-triage-w249769.
 
 - +02.01 05:13 наняты: ai-engineering/prompt-optimizer-w249842, customer-success/churn-analyst-w249842; улучшены: cost-watcher, churn-analyst-w249722.
+
+- +02.01 12:12 наняты: ai-engineering/safety-tester-w249845, customer-success/renewal-hunter-w249845; улучшены: ai-architect-agent, churn-analyst.

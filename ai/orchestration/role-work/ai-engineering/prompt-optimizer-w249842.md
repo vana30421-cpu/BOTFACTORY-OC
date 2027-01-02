@@ -2,34 +2,35 @@
 
 - Файл роли: `ai/agents/ai-engineering/prompt-optimizer-w249842.md`
 - Строк в роли: 7
-- Проверено файлов: 22
-- Проверено строк: 355
+- Проверено файлов: 23
+- Проверено строк: 408
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/telegram-live-check.yml`
 - `ai/agents/sales/deal-desk-agent.md`
-- `ai/memory/metrics/2027-01-02.md`
-- `ai/work/2026-12-22/qa/full-suite-agent.md`
-- `ai/work/2026-12-24/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-25/product/earn-antifraud-agent.md`
-- `ai/work/2026-12-27/customer-success/faq-builder.md`
-- `ai/work/2026-12-28/engineering/mobile-engineer.md`
-- `ai/work/2026-12-29/marketing/brand-communications-agent.md`
-- `ai/work/2026-12-30/qa/web-login-qa-agent.md`
-- `ai/work/2027-01-02/ai-engineering/ai-evaluation-agent.md`
-- `handbook/departments/ai-engineering/playbooks.md`
-- `handbook/departments/post-launch/playbooks.md`
-- `plans/from-buffy/night-2026-12-21.md`
-- `plans/gw-out/737.md`
-- `starter-kits/gaming/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-076-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-123-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-002-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-018-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-115-S1.md`
+- `ai/memory/project-context-cache.md`
+- `ai/work/2026-12-22/qa/screen-smoke-agent.md`
+- `ai/work/2026-12-24/engineering/performance-engineer.md`
+- `ai/work/2026-12-25/qa/README.md`
+- `ai/work/2026-12-27/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
+- `ai/work/2026-12-29/ops/cost-watch-agent.md`
+- `ai/work/2026-12-30/security/security-architect-agent.md`
+- `ai/work/2027-01-02/ai-engineering/data-labeler.md`
+- `handbook/departments/customer-success/examples/health-score-example.md`
+- `handbook/departments/post-launch/rollback.md`
+- `plans/gw-out/1005.md`
+- `plans/gw-out/776.md`
+- `starter-kits/robotics/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-022-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-015-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-023-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-052-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-009-S1.md`
+- `tasks/active/T-016-moi-podpiski-pustye.md`
 
 ## Замечания
 - нет

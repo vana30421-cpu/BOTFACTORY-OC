@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/documentation/technical-writer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 22
-- Проверено строк: 350
+- Проверено строк: 404
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/renewal-hunter-w249737.md`
-- `ai/board/skills/devops/references/kubernetes-helm.md`
-- `ai/rules/rabotat-parallelno-vsegda.md`
-- `ai/work/2026-12-23/executive/cfo-agent.md`
-- `ai/work/2026-12-24/research/problem-discovery-agent.md`
-- `ai/work/2026-12-26/dev/README.md`
-- `ai/work/2026-12-27/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-28/sales/sales-engineer-agent.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-31/customer-success/renewal-expansion-agent.md`
-- `ai/work/2027-01-02/data/README.md`
-- `handbook/departments/engineering/README.md`
-- `handbook/departments/security/automation.md`
-- `plans/gw-out/1156.md`
-- `plans/gw-out/925.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-004-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-064-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-017-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-086-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-115-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-138-S1.md`
-- `tools/speed-log.cjs`
+- `ai/agents/customer-success/renewal-hunter-w249740.md`
+- `ai/board/skills/devops/references/kubernetes-security-advanced.md`
+- `ai/rules/sam-zahozhu-sam-proveryayu.md`
+- `ai/work/2026-12-23/executive/chief-scientist-agent.md`
+- `ai/work/2026-12-24/security/penetration-testing-agent.md`
+- `ai/work/2026-12-26/devops/release-engineer-agent.md`
+- `ai/work/2026-12-27/operations/README.md`
+- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-30/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage.md`
+- `ai/work/2027-01-02/dev/backup-verifier-agent.md`
+- `handbook/departments/engineering/principles.md`
+- `handbook/departments/strategy/business-model.md`
+- `plans/gw-out/1180.md`
+- `plans/gw-out/957.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-033-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-094-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-120-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-006-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-022-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-125-S1.md`
 
 ## Замечания
 - нет

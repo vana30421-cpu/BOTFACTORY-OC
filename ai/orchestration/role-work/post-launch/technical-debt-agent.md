@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/post-launch/technical-debt-agent.md`
 - Строк в роли: 37
-- Проверено файлов: 21
-- Проверено строк: 327
+- Проверено файлов: 22
+- Проверено строк: 515
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/finance/cost-optimization-agent.md`
-- `ai/marketing/README.md`
-- `ai/work/2026-12-22/engineering/qa-engineer.md`
-- `ai/work/2026-12-23/sales/account-executive-agent.md`
-- `ai/work/2026-12-25/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-26/post-launch/database-maintenance-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router.md`
-- `ai/work/2026-12-29/design/README.md`
-- `ai/work/2026-12-30/executive/cfo-agent.md`
-- `ai/work/2026-12-31/growth/README.md`
-- `ai/work/2027-01-02/marketing/content-marketing-agent.md`
-- `handbook/departments/investor-relations/organization.md`
-- `handbook/templates/documents/offer-letter.md`
-- `plans/gw-out/583.md`
-- `runtime/companyos/registry/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-043-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-021-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-022-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-039-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-070-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-016-S1.md`
+- `ai/memory/active-memory.md`
+- `ai/work/2026-12-22/engineering/webhook-integrations-agent.md`
+- `ai/work/2026-12-23/security/penetration-testing-agent.md`
+- `ai/work/2026-12-25/engineering/frontend-engineer.md`
+- `ai/work/2026-12-26/product/customer-journey-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-29/devops/README.md`
+- `ai/work/2026-12-30/executive/release-gate.md`
+- `ai/work/2026-12-31/legal/compliance-agent.md`
+- `ai/work/2027-01-02/post-launch/casino-live-check-agent.md`
+- `handbook/departments/legal/mission.md`
+- `plans/auto-company/cycle-1-task-533.md`
+- `plans/gw-out/615.md`
+- `runtime/tests/test_scheduler.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-002-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-049-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-054-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-074-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-105-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-051-S1.md`
+- `state/orchestrator/results/2027-01-02T120859/A-120859-083-S1.md`
 
 ## Замечания
 - нет

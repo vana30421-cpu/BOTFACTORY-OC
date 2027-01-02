@@ -2,37 +2,38 @@
 
 - Файл роли: `ai/agents/customer-success/nps-runner.md`
 - Строк в роли: 11
-- Проверено файлов: 22
-- Проверено строк: 358
-- Найдено замечаний: 1
+- Проверено файлов: 23
+- Проверено строк: 771
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/eval-runner-w249768.md`
-- `ai/board/agents/ceo-bezos.md`
-- `ai/orchestration/security-reviewer.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer-w249721.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-26/ai-engineering/README.md`
-- `ai/work/2026-12-27/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-28/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-29/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-31/ai-engineering/data-labeler-w249792.md`
-- `ai/work/2027-01-02/ai-engineering/prompt-optimizer-w249822.md`
-- `handbook/departments/data/organization.md`
-- `handbook/departments/product/checklists/launch-checklist.md`
-- `plans/gw-out/1026.md`
-- `plans/gw-out/805.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-005-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-119-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-006-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-006-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-032-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-058-S1.md`
-- `tasks/active/AUTO-legal.md`
+- `ai/agents/ai-engineering/eval-runner-w249816.md`
+- `ai/board/agents/cfo-campbell.md`
+- `ai/orchestration/workers-roster.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2026-12-24/hr/README.md`
+- `ai/work/2026-12-26/ai-engineering/data-labeler-w249752.md`
+- `ai/work/2026-12-27/devops/release-engineer-agent.md`
+- `ai/work/2026-12-28/legal/contract-agent.md`
+- `ai/work/2026-12-29/research/market-research-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router-w249805.md`
+- `ai/work/2027-01-02/customer-success/README.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/product/tools.md`
+- `plans/gw-out/1049.md`
+- `plans/gw-out/841.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-010-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-003-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-039-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-070-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-095-S1.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-042-S1.md`
+- `tools/memory_guard.py`
 
 ## Замечания
-- plans/gw-out/1026.md: строка 27: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/nps-runner

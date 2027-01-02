@@ -3,33 +3,33 @@
 - Файл роли: `ai/agents/devops/telegram-callback-doctor-agent.md`
 - Строк в роли: 19
 - Проверено файлов: 22
-- Проверено строк: 616
+- Проверено строк: 573
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/onboarding-coach-w249813.md`
-- `ai/board/skills/devops/references/docker-basics.md`
-- `ai/rules/proverka-knopok-s-webhook.md`
-- `ai/work/2026-12-23/engineering/release-deploy-agent.md`
-- `ai/work/2026-12-24/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-26/design/menu-entry-guardian-agent.md`
-- `ai/work/2026-12-27/hr/culture-agent.md`
-- `ai/work/2026-12-28/research/opportunity-ranking-agent.md`
-- `ai/work/2026-12-30/ai-engineering/rag-builder-w249741.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249795.md`
-- `ai/work/2027-01-02/customer-success/vip-care-w249745.md`
-- `handbook/departments/documentation/sops.md`
-- `handbook/departments/sales/templates/README.md`
-- `plans/gw-out/1150.md`
-- `plans/gw-out/916.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-067-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-058-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-011-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-080-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-109-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-132-S1.md`
-- `tools/patch_botfactory_earn_report.py`
+- `ai/agents/customer-success/onboarding-coach-w249825.md`
+- `ai/board/skills/devops/references/gcloud-platform.md`
+- `ai/rules/push-posle-rebase.md`
+- `ai/work/2026-12-23/executive/cfo-agent.md`
+- `ai/work/2026-12-24/sales/account-executive-agent.md`
+- `ai/work/2026-12-26/devops/button-smoke-agent.md`
+- `ai/work/2026-12-27/legal/privacy-terms-agent.md`
+- `ai/work/2026-12-28/strategy/business-model-pricing-agent.md`
+- `ai/work/2026-12-30/customer-success/customer-onboarding-agent.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249731.md`
+- `ai/work/2027-01-02/design/miniapp-creator-agent.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/security/tools.md`
+- `plans/gw-out/1174.md`
+- `plans/gw-out/946.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-027-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-114-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-003-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-018-S2.md`
+- `state/orchestrator/results/2027-01-02T051238/A-051238-119-S1.md`
 
 ## Замечания
 - нет

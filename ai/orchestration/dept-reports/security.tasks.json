@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T05:13+03:00",
+ "at": "2027-01-02T12:12+03:00",
  "department": "security",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 3,
+ "found": 0,
  "files_changed": 7,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "security/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/security/README.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "security/penetration-testing-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/security/penetration-testing-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "security/vulnerability-management-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/security/vulnerability-management-agent.md"
   }
  ]
