@@ -2,10 +2,11 @@
 """Поиск клиентов (мелкие заказы) для Егора.
 
 Источники: FL.ru RSS, freelance.ru HTML, Telegram-каналы (t.me/s), GitHub issues.
-Без ключей и платных API. Результат: plans/client-leads.json (все) и
-plans/client-leads-new.json (новые за прогон).
+Без ключей и платных API. Результат: plans/client-leads.json (все актуальные)
+и plans/client-leads-new.json (свежие новые за прогон).
 """
 import datetime
+import email.utils
 import html as htmlmod
 import json
 import os
@@ -20,6 +21,9 @@ PLANS = os.path.join(ROOT, "plans")
 LEADS_PATH = os.path.join(PLANS, "client-leads.json")
 NEW_PATH = os.path.join(PLANS, "client-leads-new.json")
 STATUS_PATH = os.path.join(PLANS, "client-leads-status.json")
+
+UTC = datetime.timezone.utc
+STALE_MINUTES = 24 * 60  # старше суток убираем из базы
 
 KEYWORDS = [
     "бот", "telegram-бот", "telegram бот", "автоматизация", "скрипт", "парсер",
@@ -46,8 +50,12 @@ TG_CHANNELS = [
 SKIPPED = []  # list of (name, reason)
 
 
+def now_utc():
+    return datetime.datetime.now(UTC)
+
+
 def now_iso():
-    return datetime.datetime.now(datetime.timezone.utc).isoformat()
+    return now_utc().isoformat()
 
 
 def fetch(url, timeout=20):
@@ -137,8 +145,46 @@ def score_lead(title, text, budget):
     return score, reason
 
 
-def make_lead(id_, title, source, url, budget, text):
+def to_dt(val):
+    if val is None:
+        return None
+    if isinstance(val, datetime.datetime):
+        if val.tzinfo is None:
+            return val.replace(tzinfo=UTC)
+        return val.astimezone(UTC)
+    if isinstance(val, str):
+        s = val.strip()
+        if not s:
+            return None
+        try:
+            dt = datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=UTC)
+            return dt.astimezone(UTC)
+        except ValueError:
+            return None
+    return None
+
+
+def competitor_note_for(age_min):
+    if age_min <= 30:
+        return "свежий пост, откликнуться ещё никто не успел"
+    if age_min <= 60:
+        return "свежий пост (менее часа), откликов ещё мало"
+    return "возможны отклики"
+
+
+def make_lead(id_, title, source, url, budget, text, published_at=None):
     score, reason = score_lead(title, text, budget)
+    dt = to_dt(published_at)
+    if dt is None:
+        age = 0
+        pa_iso = None
+    else:
+        age = int(round((now_utc() - dt).total_seconds() / 60.0))
+        if age < 0:
+            age = 0
+        pa_iso = dt.isoformat()
     return {
         "id": id_,
         "title": (title or "").strip()[:200],
@@ -146,6 +192,9 @@ def make_lead(id_, title, source, url, budget, text):
         "url": url,
         "budget": budget,
         "time": now_iso(),
+        "published_at": pa_iso,
+        "fresh": age,
+        "competitor_note": competitor_note_for(age),
         "score": score,
         "reason": reason,
         "text": (text or "").strip()[:500],
@@ -166,10 +215,23 @@ def fetch_fl_ru():
         title = tag(it, "title")
         link = tag(it, "link")
         desc = tag(it, "description")
+        low = (title + " " + desc).lower()
+        if any(w in low for w in ["закрыт", "архив", "отмен", "истёк", "закрыта", "выполнен"]):
+            continue
+        pub = tag(it, "pubDate")
+        published_at = None
+        if pub:
+            try:
+                published_at = email.utils.parsedate_to_datetime(pub)
+            except Exception:
+                published_at = None
         budget = parse_budget(title + " " + desc)
-        out.append(make_lead(
+        lead = make_lead(
             "fl_" + link.rsplit("/", 1)[-1].replace(".html", ""),
-            title, "FL.ru", link, budget, desc))
+            title, "FL.ru", link, budget, desc, published_at=published_at)
+        if (lead.get("fresh") or 0) > STALE_MINUTES:
+            continue
+        out.append(lead)
     return out
 
 
@@ -195,8 +257,21 @@ def fetch_freelance_ru():
         title = htmlmod.unescape(tm.group(1).split("#")[0].strip()) if tm else "Задание " + tid
         dm = re.search(r'<meta name="description" content="(.*?)"', tpage, re.S | re.I)
         desc = htmlmod.unescape(dm.group(1)) if dm else ""
+        low = (title + " " + desc).lower()
+        if any(w in low for w in ["закрыт", "архив", "отмен", "истёк", "выполнен"]):
+            continue
+        dtm = re.search(r'datetime="([^"]+)"', tpage)
+        published_at = None
+        if dtm:
+            try:
+                published_at = datetime.datetime.fromisoformat(dtm.group(1).replace("Z", "+00:00"))
+            except Exception:
+                published_at = None
         budget = parse_budget(title + " " + desc)
-        out.append(make_lead("freelance_ru_" + tid, title, "Freelance.ru", task_url, budget, desc))
+        lead = make_lead("freelance_ru_" + tid, title, "Freelance.ru", task_url, budget, desc, published_at=published_at)
+        if (lead.get("fresh") or 0) > STALE_MINUTES:
+            continue
+        out.append(lead)
     return out
 
 
@@ -209,24 +284,46 @@ def fetch_telegram():
         except Exception as e:
             SKIPPED.append(("Telegram " + ch, "ошибка запроса: " + str(e)[:120]))
             continue
-        matches = re.findall(
-            r'data-post="([^"]+)"[\s\S]*?tgme_widget_message_text[^>]*>(.*?)</div>',
-            raw, re.S)
-        if not matches:
+        positions = [(m.start(), m.group(1)) for m in re.finditer(r'data-post="([^"]+)"', raw)]
+        if not positions:
             SKIPPED.append(("Telegram " + ch, "нет сообщений или разметка изменилась"))
             continue
-        for post, txt_html in matches:
-            txt = htmlmod.unescape(re.sub(r"<[^>]+>", " ", txt_html)).strip()
+        parsed_any = False
+        fresh_found = False
+        for i, (pos, post_id) in enumerate(positions):
+            end = positions[i + 1][0] if i + 1 < len(positions) else len(raw)
+            block = raw[pos:end]
+            txt_m = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', block, re.S)
+            if not txt_m:
+                continue
+            txt = htmlmod.unescape(re.sub(r"<[^>]+>", " ", txt_m.group(1))).strip()
             if not txt or len(txt) < 15:
                 continue
+            parsed_any = True
+            tm = re.search(r'datetime="([^"]+)"', block)
+            published_at = None
+            if tm:
+                try:
+                    published_at = datetime.datetime.fromisoformat(tm.group(1).replace("Z", "+00:00"))
+                except Exception:
+                    published_at = None
+            # без даты считаем свежим (текущий прогон)
             title = txt.split("\n")[0].strip()[:120]
             if len(title) < 8:
                 title = txt[:80].strip()
             budget = parse_budget(txt)
-            out.append(make_lead(
-                "tg_" + post.replace("/", "_"),
+            lead = make_lead(
+                "tg_" + post_id.replace("/", "_"),
                 title, "Telegram " + ch,
-                "https://t.me/" + post, budget, txt))
+                "https://t.me/" + post_id, budget, txt, published_at=published_at)
+            # Telegram: только свежие (<=60 мин) — без конкурентов
+            if (lead.get("fresh") or 0) > 60:
+                continue
+            fresh_found = True
+            out.append(lead)
+        if not parsed_any:
+            SKIPPED.append(("Telegram " + ch, "нет сообщений или разметка изменилась"))
+        # если parsed_any но свежих нет — не помечаем skipped, просто пусто
     return out
 
 
@@ -253,15 +350,17 @@ def fetch_github():
             low = text.lower()
             if not any(kw in low for kw in KEYWORDS):
                 continue
-            budget = None
-            out.append(make_lead(
+            published_at = it.get("created_at") or it.get("updated_at")
+            lead = make_lead(
                 "gh_" + iid, title, "GitHub issues",
-                it.get("html_url"), budget, text))
+                it.get("html_url"), None, text, published_at=published_at)
+            if (lead.get("fresh") or 0) > STALE_MINUTES:
+                continue
+            out.append(lead)
     return out
 
 
 def fetch_kwork():
-    # Kwork проекты рендерятся через JS, без ключей не парсятся.
     SKIPPED.append(("Kwork", "проекты рендерятся через JS, без авторизации не отдаёт данные"))
     return []
 
@@ -279,6 +378,27 @@ def fetch_youdo():
 def fetch_habr():
     SKIPPED.append(("Habr Freelance", "сервис закрыт навсегда"))
     return []
+
+
+def sort_key(lead):
+    fresh = lead.get("fresh")
+    if fresh is None:
+        fresh = 9999
+    score = lead.get("score")
+    if score is None:
+        score = 0
+    return (fresh, -score)
+
+
+def threshold_for(lead):
+    src = lead.get("source", "")
+    if src.startswith("Telegram"):
+        return 60
+    if src in ("FL.ru", "Freelance.ru"):
+        return 30
+    if src == "GitHub issues":
+        return 60
+    return 30
 
 
 def main():
@@ -303,9 +423,6 @@ def main():
         except Exception as e:
             res = []
             SKIPPED.append((name, "непредвиденная ошибка: " + str(e)[:120]))
-        # if function itself appended skipped, count status
-        status = "skipped" if (len(SKIPPED) > before) and not res else ("ok" if res else "empty")
-        # more precise: if any skipped entry with this name
         skipped_reason = ""
         for sname, sreason in SKIPPED:
             if sname == name or sname.startswith(name.split()[0]):
@@ -319,7 +436,11 @@ def main():
         source_counts.append({"source": name, "status": status, "count": len(res), "reason": skipped_reason})
         all_leads.extend(res)
 
-    # dedup
+    # глобальная актуальность: старше суток отбрасываем
+    before_filter = len(all_leads)
+    all_leads = [l for l in all_leads if (l.get("fresh") or 0) <= STALE_MINUTES]
+
+    # load existing, clean stale
     existing = []
     if os.path.exists(LEADS_PATH):
         try:
@@ -329,11 +450,42 @@ def main():
                     existing = []
         except Exception:
             existing = []
+    existing_before = len(existing)
+    cleaned_existing = []
+    for e in existing:
+        if not isinstance(e, dict):
+            continue
+        dt = to_dt(e.get("published_at")) or to_dt(e.get("time"))
+        if dt is not None:
+            age = int(round((now_utc() - dt).total_seconds() / 60.0))
+            if age < 0:
+                age = 0
+            if age > STALE_MINUTES:
+                continue
+            e["fresh"] = age
+        else:
+            e["fresh"] = e.get("fresh", 0)
+            if e["fresh"] > STALE_MINUTES:
+                continue
+        f = e.get("fresh", 0)
+        if f <= 30:
+            e["competitor_note"] = "свежий пост, откликнуться ещё никто не успел"
+        elif f <= 60:
+            e["competitor_note"] = "свежий пост (менее часа), откликов ещё мало"
+        else:
+            e["competitor_note"] = "возможны отклики"
+        cleaned_existing.append(e)
+    existing = cleaned_existing
+    removed_stale = existing_before - len(existing)
+
     existing_ids = {e.get("id") for e in existing if isinstance(e, dict)}
-    new_leads = [l for l in all_leads if l["id"] not in existing_ids]
-    # merge (append new)
+    new_candidates = [l for l in all_leads if l["id"] not in existing_ids]
+    # без конкурентов: только свежие (по порогу источника)
+    new_leads = [l for l in new_candidates if (l.get("fresh") or 0) <= threshold_for(l)]
+
+    new_leads.sort(key=sort_key)
     merged = existing + new_leads
-    # keep file reasonable size (last 5000)
+    merged.sort(key=sort_key)
     if len(merged) > 5000:
         merged = merged[-5000:]
 
@@ -345,6 +497,8 @@ def main():
         "run_at": now_iso(),
         "total_leads": len(merged),
         "new_this_run": len(new_leads),
+        "removed_stale": removed_stale,
+        "fresh_new": len([l for l in new_leads if (l.get("fresh") or 0) <= 30]),
         "sources": source_counts,
     }
     with open(STATUS_PATH, "w", encoding="utf-8") as f:
@@ -354,6 +508,7 @@ def main():
     print("CLIENT_LEADS_RUN")
     print("total_leads_in_db:", len(merged))
     print("new_this_run:", len(new_leads))
+    print("removed_stale:", removed_stale)
     print("sources:")
     for sc in source_counts:
         print(f"  {sc['source']}: {sc['status']} ({sc['count']}) {sc['reason']}")
@@ -362,8 +517,7 @@ def main():
         print(f"  {sname}: {sreason}")
     print("new_leads:")
     for l in new_leads[:10]:
-        print(f"  - [{l['score']}] {l['title']} | {l['source']} | {l['url']} | {l['reason']}")
-    # also print JSON line for machine parsing
+        print(f"  - [{l['score']}] fresh={l['fresh']}min {l['title']} | {l['source']} | {l['url']} | {l['competitor_note']}")
     print("NEW_COUNT=" + str(len(new_leads)))
 
 

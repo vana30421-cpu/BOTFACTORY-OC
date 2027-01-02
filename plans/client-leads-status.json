@@ -1,30 +1,32 @@
 {
-  "run_at": "2027-01-02T10:12:22.812569+00:00",
-  "total_leads": 189,
+  "run_at": "2027-01-02T10:22:04.155255+00:00",
+  "total_leads": 191,
   "new_this_run": 0,
+  "removed_stale": 0,
+  "fresh_new": 0,
   "sources": [
     {
       "source": "FL.ru",
-      "status": "skipped",
-      "count": 0,
-      "reason": "ошибка запроса: HTTP Error 403: Forbidden"
+      "status": "ok",
+      "count": 26,
+      "reason": ""
     },
     {
       "source": "Freelance.ru",
       "status": "ok",
-      "count": 25,
+      "count": 24,
       "reason": ""
     },
     {
       "source": "Telegram",
       "status": "ok",
-      "count": 101,
+      "count": 13,
       "reason": ""
     },
     {
       "source": "GitHub issues",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "reason": ""
     },
     {
