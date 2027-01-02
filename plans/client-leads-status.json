@@ -1,13 +1,13 @@
 {
-  "run_at": "2027-01-02T10:10:40.943549+00:00",
+  "run_at": "2027-01-02T10:12:22.812569+00:00",
   "total_leads": 189,
   "new_this_run": 0,
   "sources": [
     {
       "source": "FL.ru",
-      "status": "ok",
-      "count": 60,
-      "reason": ""
+      "status": "skipped",
+      "count": 0,
+      "reason": "ошибка запроса: HTTP Error 403: Forbidden"
     },
     {
       "source": "Freelance.ru",
@@ -24,7 +24,7 @@
     {
       "source": "GitHub issues",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "reason": ""
     },
     {
