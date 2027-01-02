@@ -50,6 +50,8 @@ TG_CHANNELS = [
 SKIPPED = []  # list of (name, reason)
 PROMO_SKIPPED = 0
 NON_ORDER_SKIPPED = 0
+TG_TAKEN = 0
+TG_DROPPED_DATE = 0
 
 PROMO_SIGNS = [
     "перейти к боту", "попробуйте бота", "подпишись", "наш канал",
@@ -201,6 +203,74 @@ def to_dt(val):
     return None
 
 
+MONTHS = {
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+    "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+    "янв": 1, "фев": 2, "мар": 3, "апр": 4, "май": 5, "июн": 6,
+    "июл": 7, "авг": 8, "сен": 9, "окт": 10, "ноя": 11, "дек": 12,
+}
+
+
+def parse_tg_date(block):
+    """Разобрать дату поста из блока t.me/s.
+
+    Сначала datetime-атрибут, затем видимый текст (время без дня = сегодня по МСК,
+    «вчера» = минус сутки, «Jan 1» = текущий год).
+    """
+    # 1) datetime attribute
+    tm = re.search(r'datetime="([^"]+)"', block)
+    if tm:
+        dt = to_dt(tm.group(1))
+        if dt is not None:
+            return dt
+    # 2) visible text fallback
+    vis_m = re.search(r'tgme_widget_message_date[^>]*>(.*?)</a>', block, re.S)
+    vis = ""
+    if vis_m:
+        vis = re.sub(r"<[^>]+>", " ", vis_m.group(1)).strip().lower()
+    now = now_utc()
+    msk = now.astimezone(datetime.timezone(datetime.timedelta(hours=3)))
+    # вчера
+    if "вчера" in vis or "yesterday" in vis:
+        base = (now - datetime.timedelta(days=1)).date()
+        time_m = re.search(r"(\d{1,2}):(\d{2})", vis)
+        hh = int(time_m.group(1)) if time_m else 0
+        mm = int(time_m.group(2)) if time_m else 0
+        dt = datetime.datetime(base.year, base.month, base.day, hh, mm, tzinfo=datetime.timezone(datetime.timedelta(hours=3)))
+        return dt.astimezone(UTC)
+    # время без дня: HH:MM -> сегодня по МСК
+    time_m = re.search(r"^(\d{1,2}):(\d{2})$", vis)
+    if time_m:
+        hh = int(time_m.group(1)); mm = int(time_m.group(2))
+        dt = datetime.datetime(msk.year, msk.month, msk.day, hh, mm, tzinfo=datetime.timezone(datetime.timedelta(hours=3)))
+        return dt.astimezone(UTC)
+    # месяц + день: "jan 1" / "1 jan" / "янв 1"
+    mon_m = re.search(r"([a-zа-яё]{3,})\.?\s*(\d{1,2})", vis)
+    if not mon_m:
+        mon_m = re.search(r"(\d{1,2})\s*([a-zа-яё]{3,})", vis)
+    if mon_m:
+        # determine which group is month
+        g1, g2 = mon_m.group(1), mon_m.group(2)
+        if g1.isdigit():
+            day = int(g1); mon_str = g2
+        else:
+            day = int(g2); mon_str = g1
+        mon_key = mon_str[:3].lower()
+        month = MONTHS.get(mon_key)
+        if month:
+            year = now.year
+            # если месяц больше текущего — прошлый год
+            if month > now.month:
+                year = now.year - 1
+            try:
+                dt = datetime.datetime(year, month, day, 0, 0, tzinfo=UTC)
+                return dt
+            except ValueError:
+                pass
+    # fallback: now
+    return now
+
+
 def competitor_note_for(age_min):
     if age_min <= 30:
         return "свежий пост, откликнуться ещё никто не успел"
@@ -311,13 +381,45 @@ def fetch_freelance_ru():
         if not has_order_sign(title, desc, budget):
             NON_ORDER_SKIPPED += 1
             continue
-        dtm = re.search(r'datetime="([^"]+)"', tpage)
         published_at = None
+        dtm = re.search(r'datetime="([^"]+)"', tpage)
         if dtm:
             try:
                 published_at = datetime.datetime.fromisoformat(dtm.group(1).replace("Z", "+00:00"))
             except Exception:
                 published_at = None
+        if published_at is None:
+            # title="2 янв. 2027 г., 08:00:41"
+            tm_title = re.search(r'title="(\d{1,2})\s+([а-яёa-z]+)\.?\s+(\d{4})\s*г?\.?,?\s*(\d{1,2}):(\d{2}):(\d{2})"', tpage, re.I)
+            if tm_title:
+                day = int(tm_title.group(1)); year = int(tm_title.group(3))
+                mon_str = tm_title.group(2).lower().rstrip('.')
+                mon_map = {"янв":1,"фев":2,"мар":3,"апр":4,"май":5,"июн":6,"июл":7,"авг":8,"сен":9,"окт":10,"ноя":11,"дек":12,
+                           "jan":1,"feb":2,"mar":3,"apr":4,"may":5,"jun":6,"jul":7,"aug":8,"sep":9,"oct":10,"nov":11,"dec":12}
+                mon = mon_map.get(mon_str[:3])
+                if mon:
+                    try:
+                        published_at = datetime.datetime(year, mon, day, int(tm_title.group(4)), int(tm_title.group(5)), int(tm_title.group(6)), tzinfo=UTC)
+                    except ValueError:
+                        published_at = None
+            # fallback: дата в тексте страницы
+            dm2 = re.search(r'(\d{1,2})[\.\s](\d{1,2})[\.\s](\d{4})', tpage)
+            if dm2:
+                try:
+                    published_at = datetime.datetime(int(dm2.group(3)), int(dm2.group(2)), int(dm2.group(1)), tzinfo=UTC)
+                except ValueError:
+                    published_at = None
+            if published_at is None:
+                # месяц словом
+                mm = re.search(r'(\d{1,2})\s+(января|февраля|марта|апреля|мая|июня|июля|августа|сентября|октября|ноября|декабря|january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{4})', tpage, re.I)
+                if mm:
+                    mon_map = {"января":1,"февраля":2,"марта":3,"апреля":4,"мая":5,"июня":6,"июля":7,"августа":8,"сентября":9,"октября":10,"ноября":11,"декабря":12}
+                    mon = mon_map.get(mm.group(2).lower())
+                    if mon:
+                        try:
+                            published_at = datetime.datetime(int(mm.group(3)), mon, int(mm.group(1)), tzinfo=UTC)
+                        except ValueError:
+                            published_at = None
         budget = parse_budget(title + " " + desc)
         lead = make_lead("freelance_ru_" + tid, title, "Freelance.ru", task_url, budget, desc, published_at=published_at)
         if (lead.get("fresh") or 0) > STALE_MINUTES:
@@ -351,19 +453,12 @@ def fetch_telegram():
             if not txt or len(txt) < 15:
                 continue
             parsed_any = True
-            tm = re.search(r'datetime="([^"]+)"', block)
-            published_at = None
-            if tm:
-                try:
-                    published_at = datetime.datetime.fromisoformat(tm.group(1).replace("Z", "+00:00"))
-                except Exception:
-                    published_at = None
-            # без даты считаем свежим (текущий прогон)
+            published_at = parse_tg_date(block)
             title = txt.split("\n")[0].strip()[:120]
             if len(title) < 8:
                 title = txt[:80].strip()
             budget = parse_budget(txt)
-            global PROMO_SKIPPED, NON_ORDER_SKIPPED
+            global PROMO_SKIPPED, NON_ORDER_SKIPPED, TG_TAKEN, TG_DROPPED_DATE
             if is_promo(title, txt):
                 PROMO_SKIPPED += 1
                 continue
@@ -376,7 +471,9 @@ def fetch_telegram():
                 "https://t.me/" + post_id, budget, txt, published_at=published_at)
             # Telegram: только свежие (<=60 мин) — без конкурентов
             if (lead.get("fresh") or 0) > 60:
+                TG_DROPPED_DATE += 1
                 continue
+            TG_TAKEN += 1
             fresh_found = True
             out.append(lead)
         if not parsed_any:
@@ -460,7 +557,8 @@ def threshold_for(lead):
     if src.startswith("Telegram"):
         return 60
     if src in ("FL.ru", "Freelance.ru"):
-        return 30
+        # новые id = опубликованные в этом прогоне (без конкурентов)
+        return STALE_MINUTES
     if src == "GitHub issues":
         return 60
     return 30
@@ -544,12 +642,13 @@ def main():
     removed_stale = existing_before - len(existing)
 
     existing_ids = {e.get("id") for e in existing if isinstance(e, dict)}
-    new_candidates = [l for l in all_leads if l["id"] not in existing_ids]
-    # без конкурентов: только свежие (по порогу источника)
-    new_leads = [l for l in new_candidates if (l.get("fresh") or 0) <= threshold_for(l)]
+    new_all = [l for l in all_leads if l["id"] not in existing_ids]
+    # без конкурентов: только свежие (по порогу источника) — идут в new.json
+    new_fresh = [l for l in new_all if (l.get("fresh") or 0) <= threshold_for(l)]
 
-    new_leads.sort(key=sort_key)
-    merged = existing + new_leads
+    new_fresh.sort(key=sort_key)
+    # база хранит все актуальные новые (для дедупа)
+    merged = existing + new_all
     merged.sort(key=sort_key)
     if len(merged) > 5000:
         merged = merged[-5000:]
@@ -557,13 +656,18 @@ def main():
     with open(LEADS_PATH, "w", encoding="utf-8") as f:
         json.dump(merged, f, ensure_ascii=False, indent=2)
     with open(NEW_PATH, "w", encoding="utf-8") as f:
-        json.dump(new_leads, f, ensure_ascii=False, indent=2)
+        json.dump(new_fresh, f, ensure_ascii=False, indent=2)
     status_obj = {
         "run_at": now_iso(),
         "total_leads": len(merged),
-        "new_this_run": len(new_leads),
+        "new_this_run": len(new_fresh),
+        "new_all_this_run": len(new_all),
+        "promo_skipped": PROMO_SKIPPED,
+        "non_order_skipped": NON_ORDER_SKIPPED,
+        "tg_taken": TG_TAKEN,
+        "tg_dropped_date": TG_DROPPED_DATE,
         "removed_stale": removed_stale,
-        "fresh_new": len([l for l in new_leads if (l.get("fresh") or 0) <= 30]),
+        "fresh_new": len([l for l in new_fresh if (l.get("fresh") or 0) <= 30]),
         "sources": source_counts,
     }
     with open(STATUS_PATH, "w", encoding="utf-8") as f:
@@ -572,9 +676,12 @@ def main():
     # stdout report
     print("CLIENT_LEADS_RUN")
     print("total_leads_in_db:", len(merged))
-    print("new_this_run:", len(new_leads))
+    print("new_this_run:", len(new_fresh))
+    print("new_all_this_run:", len(new_all))
     print("promo_skipped:", PROMO_SKIPPED)
     print("non_order_skipped:", NON_ORDER_SKIPPED)
+    print("tg_taken:", TG_TAKEN)
+    print("tg_dropped_date:", TG_DROPPED_DATE)
     print("removed_stale:", removed_stale)
     print("sources:")
     for sc in source_counts:
@@ -583,9 +690,9 @@ def main():
     for sname, sreason in SKIPPED:
         print(f"  {sname}: {sreason}")
     print("new_leads:")
-    for l in new_leads[:10]:
+    for l in new_fresh[:10]:
         print(f"  - [{l['score']}] fresh={l['fresh']}min {l['title']} | {l['source']} | {l['url']} | {l['competitor_note']}")
-    print("NEW_COUNT=" + str(len(new_leads)))
+    print("NEW_COUNT=" + str(len(new_fresh)))
 
 
 if __name__ == "__main__":

@@ -1,9 +1,14 @@
 {
-  "run_at": "2027-01-02T10:25:57.703250+00:00",
-  "total_leads": 4,
-  "new_this_run": 4,
+  "run_at": "2027-01-02T10:33:33.632228+00:00",
+  "total_leads": 29,
+  "new_this_run": 29,
+  "new_all_this_run": 29,
+  "promo_skipped": 23,
+  "non_order_skipped": 31,
+  "tg_taken": 0,
+  "tg_dropped_date": 75,
   "removed_stale": 0,
-  "fresh_new": 4,
+  "fresh_new": 0,
   "sources": [
     {
       "source": "FL.ru",
@@ -25,9 +30,9 @@
     },
     {
       "source": "GitHub issues",
-      "status": "empty",
+      "status": "skipped",
       "count": 0,
-      "reason": ""
+      "reason": "ошибка запроса: HTTP Error 403: rate limit exceeded"
     },
     {
       "source": "Kwork",
