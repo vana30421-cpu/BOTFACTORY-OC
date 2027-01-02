@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/customer-onboarding-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 21
-- Проверено строк: 314
+- Проверено файлов: 22
+- Проверено строк: 508
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249803.md`
-- `ai/audits/2026-12-18-night-batch4.md`
-- `ai/orchestration/execution-engine.md`
-- `ai/work/2026-12-22/strategy/README.md`
-- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
-- `ai/work/2026-12-25/research/README.md`
-- `ai/work/2026-12-27/customer-success/ticket-triage-w249725.md`
-- `ai/work/2026-12-28/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-29/ops/growth-analyst-agent.md`
-- `ai/work/2026-12-30/security/README.md`
-- `handbook/departments/ai-engineering/README.md`
-- `handbook/departments/post-launch/decision-frameworks.md`
-- `plans/backlog-seed.md`
-- `plans/gw-out/712.md`
-- `starter-kits/edtech/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-052-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-012-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-096-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-113-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-139-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-081-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249813.md`
+- `ai/audits/2026-12-18-night-batch6-ui.md`
+- `ai/orchestration/fon-15min.md`
+- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
+- `ai/work/2026-12-24/executive/cycle-metric.md`
+- `ai/work/2026-12-25/sales/prospecting-agent.md`
+- `ai/work/2026-12-27/data/data-engineer-agent.md`
+- `ai/work/2026-12-28/executive/stub-hunter.md`
+- `ai/work/2026-12-29/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249760.md`
+- `ai/work/2027-01-02/ai-engineering/model-router-w249725.md`
+- `handbook/departments/customer-success/templates/README.md`
+- `handbook/departments/post-launch/technical-debt/repayment-plan.md`
+- `plans/gw-out/1011.md`
+- `plans/gw-out/785.md`
+- `starter-kits/saas/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-105-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-012-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-020-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-045-S1.md`
+- `tasks/active/AUTO-customer-success.md`
 
 ## Замечания
 - нет

@@ -3,35 +3,40 @@
 - Файл роли: `ai/agents/engineering/qa-engineer.md`
 - Строк в роли: 36
 - Проверено файлов: 21
-- Проверено строк: 2102
-- Найдено замечаний: 1
+- Проверено строк: 588
+- Найдено замечаний: 6
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/ticket-triage-w249823.md`
-- `ai/board/skills/devops/scripts/tests/test_cloudflare_deploy.py`
-- `ai/rules/speed-50.md`
-- `ai/work/2026-12-23/executive/cpo-agent.md`
-- `ai/work/2026-12-24/security/penetration-testing-agent.md`
-- `ai/work/2026-12-26/devops/cron-ops-agent.md`
-- `ai/work/2026-12-27/legal/contract-agent.md`
-- `ai/work/2026-12-28/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-30/ai-engineering/safety-tester-w249740.md`
-- `ai/work/2026-12-31/customer-success/onboarding-coach-w249825.md`
-- `handbook/departments/devops/roles.md`
-- `handbook/departments/research/tools.md`
-- `plans/gw-out/1073.md`
-- `plans/gw-out/875.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-037-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-025-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-008-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-044-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-071-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-092-S1.md`
-- `tools/auto_company_cycle.py`
+- `ai/board/skills/email-sequence/SKILL.md`
+- `ai/rules/speed-plus10-every-15min.md`
+- `ai/work/2026-12-23/executive/decision-office.md`
+- `ai/work/2026-12-24/strategy/business-strategy-agent.md`
+- `ai/work/2026-12-26/devops/telegram-callback-doctor-agent.md`
+- `ai/work/2026-12-27/operations/batch-composer-agent.md`
+- `ai/work/2026-12-29/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-30/customer-success/feedback-digester-w249799.md`
+- `ai/work/2026-12-31/customer-success/ticket-triage-w249780.md`
+- `ai/work/2027-01-02/design/ui-designer-agent.md`
+- `handbook/departments/engineering/examples/rfc-example.md`
+- `handbook/departments/security/standards.md`
+- `plans/gw-out/1170.md`
+- `plans/gw-out/940.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-019-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-078-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-031-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-100-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-129-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-006-S2.md`
 
 ## Замечания
-- tools/auto_company_cycle.py: строка 297: пометка-заглушка todo
+- ai/board/skills/email-sequence/SKILL.md: строка 289: битая ссылка ../../tools/REGISTRY.md
+- ai/board/skills/email-sequence/SKILL.md: строка 293: битая ссылка ../../tools/integrations/customer-io.md
+- ai/board/skills/email-sequence/SKILL.md: строка 294: битая ссылка ../../tools/integrations/mailchimp.md
+- ai/board/skills/email-sequence/SKILL.md: строка 295: битая ссылка ../../tools/integrations/resend.md
+- ai/board/skills/email-sequence/SKILL.md: строка 296: битая ссылка ../../tools/integrations/sendgrid.md
+- ai/board/skills/email-sequence/SKILL.md: строка 297: битая ссылка ../../tools/integrations/kit.md
 
 ## Задача роли
 - Владелец: engineering/qa-engineer

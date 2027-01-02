@@ -1,11 +1,11 @@
 {
- "at": "2027-01-02T00:34+03:00",
+ "at": "2027-01-02T05:13+03:00",
  "department": "customer-success",
  "ok": true,
- "roles": 63,
- "roles_ok": 63,
- "found": 17,
- "files_changed": 63,
+ "roles": 64,
+ "roles_ok": 64,
+ "found": 31,
+ "files_changed": 64,
  "tasks": [
   {
    "title": "Роль customer-success/PROMPT: цикл выполнен",
@@ -20,7 +20,7 @@
    "owner": "customer-success/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "customer-success/churn-analyst-w249721",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249721.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "customer-success/churn-analyst-w249764",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249764.md"
   },
   {
@@ -88,6 +88,14 @@
    "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249826.md"
   },
   {
+   "title": "Роль customer-success/churn-analyst-w249842: цикл выполнен",
+   "owner": "customer-success/churn-analyst-w249842",
+   "done_when": "замечания роли разобраны",
+   "status": "OK",
+   "issues": 1,
+   "artifact": "ai/orchestration/role-work/customer-success/churn-analyst-w249842.md"
+  },
+  {
    "title": "Роль customer-success/churn-analyst: цикл выполнен",
    "owner": "customer-success/churn-analyst",
    "done_when": "замечания роли разобраны",
@@ -116,7 +124,7 @@
    "owner": "customer-success/faq-builder-w249768",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/faq-builder-w249768.md"
   },
   {
@@ -132,7 +140,7 @@
    "owner": "customer-success/faq-builder-w249824",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/faq-builder-w249824.md"
   },
   {
@@ -140,7 +148,7 @@
    "owner": "customer-success/faq-builder",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/customer-success/faq-builder.md"
   },
   {
@@ -188,7 +196,7 @@
    "owner": "customer-success/nps-runner-w249741",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/nps-runner-w249741.md"
   },
   {
@@ -196,7 +204,7 @@
    "owner": "customer-success/nps-runner-w249773",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/customer-success/nps-runner-w249773.md"
   },
   {
@@ -228,7 +236,7 @@
    "owner": "customer-success/onboarding-coach-w249757",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249757.md"
   },
   {
@@ -260,7 +268,7 @@
    "owner": "customer-success/onboarding-coach-w249787",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249787.md"
   },
   {
@@ -292,7 +300,7 @@
    "owner": "customer-success/onboarding-coach-w249813",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/onboarding-coach-w249813.md"
   },
   {
@@ -316,7 +324,7 @@
    "owner": "customer-success/renewal-expansion-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-expansion-agent.md"
   },
   {
@@ -332,7 +340,7 @@
    "owner": "customer-success/renewal-hunter-w249729",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249729.md"
   },
   {
@@ -340,7 +348,7 @@
    "owner": "customer-success/renewal-hunter-w249737",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249737.md"
   },
   {
@@ -348,7 +356,7 @@
    "owner": "customer-success/renewal-hunter-w249740",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249740.md"
   },
   {
@@ -356,7 +364,7 @@
    "owner": "customer-success/renewal-hunter-w249818",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249818.md"
   },
   {
@@ -364,7 +372,7 @@
    "owner": "customer-success/renewal-hunter-w249820",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249820.md"
   },
   {
@@ -372,7 +380,7 @@
    "owner": "customer-success/renewal-hunter-w249821",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/renewal-hunter-w249821.md"
   },
   {
@@ -396,7 +404,7 @@
    "owner": "customer-success/support-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/support-agent.md"
   },
   {
@@ -412,7 +420,7 @@
    "owner": "customer-success/ticket-triage-w249731",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249731.md"
   },
   {
@@ -428,7 +436,7 @@
    "owner": "customer-success/ticket-triage-w249780",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249780.md"
   },
   {
@@ -436,7 +444,7 @@
    "owner": "customer-success/ticket-triage-w249787",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249787.md"
   },
   {
@@ -444,7 +452,7 @@
    "owner": "customer-success/ticket-triage-w249805",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249805.md"
   },
   {
@@ -452,7 +460,7 @@
    "owner": "customer-success/ticket-triage-w249823",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage-w249823.md"
   },
   {
@@ -460,7 +468,7 @@
    "owner": "customer-success/ticket-triage",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 3,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/customer-success/ticket-triage.md"
   },
   {
@@ -468,7 +476,7 @@
    "owner": "customer-success/vip-care-w249745",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249745.md"
   },
   {
@@ -476,7 +484,7 @@
    "owner": "customer-success/vip-care-w249752",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care-w249752.md"
   },
   {
@@ -508,7 +516,7 @@
    "owner": "customer-success/vip-care",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 2,
    "artifact": "ai/orchestration/role-work/customer-success/vip-care.md"
   }
  ]

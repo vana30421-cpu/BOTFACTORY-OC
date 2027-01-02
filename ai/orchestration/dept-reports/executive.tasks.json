@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T00:34+03:00",
+ "at": "2027-01-02T05:13+03:00",
  "department": "executive",
  "ok": true,
  "roles": 23,
  "roles_ok": 23,
- "found": 16,
+ "found": 11,
  "files_changed": 23,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "executive/MAIN-20",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/executive/MAIN-20.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "executive/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/README.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "executive/cfo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 10,
    "artifact": "ai/orchestration/role-work/executive/cfo-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "executive/chief-designer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 11,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-designer-agent.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "executive/chief-people-officer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/chief-people-officer-agent.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "executive/coo-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/coo-agent.md"
   },
   {
@@ -156,7 +156,7 @@
    "owner": "executive/decision-office",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/decision-office.md"
   },
   {
@@ -188,7 +188,7 @@
    "owner": "executive/stub-hunter",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/executive/stub-hunter.md"
   }
  ]

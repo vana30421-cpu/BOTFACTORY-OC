@@ -2,35 +2,36 @@
 
 - Файл роли: `ai/agents/research/README.md`
 - Строк в роли: 16
-- Проверено файлов: 20
-- Проверено строк: 301
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 463
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/legal/ip-patent-agent.md`
-- `ai/memory/architecture-memory.md`
-- `ai/work/2026-12-22/finance/README.md`
-- `ai/work/2026-12-24/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-25/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-26/qa/callback-live-checker-agent.md`
-- `ai/work/2026-12-28/customer-success/churn-analyst-w249749.md`
-- `ai/work/2026-12-29/devops/cron-ops-agent.md`
-- `ai/work/2026-12-30/executive/legal-links.md`
-- `ai/work/2026-12-31/investor-relations/README.md`
-- `handbook/departments/hr/templates/README.md`
-- `handbook/templates/department-template/review-process.md`
-- `plans/gw-out/566.md`
-- `runtime/companyos/orchestration/__init__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-022-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-006-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-032-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-017-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-040-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-061-S1.md`
+- `ai/memory/brain/decisions.md`
+- `ai/work/2026-12-22/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-24/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2026-12-25/executive/coo-agent.md`
+- `ai/work/2026-12-26/qa/selfcheck-watcher-agent.md`
+- `ai/work/2026-12-28/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-29/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-30/hardware/README.md`
+- `ai/work/2026-12-31/operations/batch-composer-agent.md`
+- `ai/work/2027-01-02/product/README.md`
+- `handbook/departments/legal/templates/README.md`
+- `plans/auto-company/cycle-13-task-AD-13-2.md`
+- `plans/gw-out/621.md`
+- `runtime/tests/test_tools.py`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-003-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-048-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-051-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-069-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-098-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-042-S1.md`
 
 ## Замечания
-- нет
+- plans/auto-company/cycle-13-task-AD-13-2.md: строка 32: пометка-заглушка TODO
 
 ## Задача роли
 - Владелец: research/README

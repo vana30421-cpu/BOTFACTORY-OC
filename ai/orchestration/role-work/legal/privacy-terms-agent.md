@@ -2,35 +2,37 @@
 
 - Файл роли: `ai/agents/legal/privacy-terms-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 20
-- Проверено строк: 567
-- Найдено замечаний: 1
+- Проверено файлов: 21
+- Проверено строк: 389
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/frontend-engineer.md`
-- `ai/board/skills/skill-creator/scripts/init_skill.py`
-- `ai/work/2026-12-22/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-23/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-25/customer-success/ticket-triage-w249731.md`
-- `ai/work/2026-12-26/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-27/research/market-research-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249779.md`
-- `ai/work/2026-12-30/design/interaction-designer-agent.md`
-- `ai/work/2026-12-31/documentation/README.md`
-- `handbook/departments/engineering/vision.md`
-- `handbook/departments/strategy/market-analysis.md`
-- `plans/gw-out/1184.md`
-- `plans/gw-out/957.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-029-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-086-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-104-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-131-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-006-S2.md`
+- `ai/board/skills/skill-creator/scripts/quick_validate.py`
+- `ai/work/2026-12-22/design/ui-designer-agent.md`
+- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-25/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-26/hr/onboarding-agent.md`
+- `ai/work/2026-12-27/security/penetration-testing-agent.md`
+- `ai/work/2026-12-29/customer-success/nps-runner.md`
+- `ai/work/2026-12-30/devops/data-restore-agent.md`
+- `ai/work/2026-12-31/engineering/qa-engineer.md`
+- `ai/work/2027-01-02/executive/release-gate.md`
+- `handbook/departments/hardware/tools.md`
+- `handbook/playbooks/pitching-to-investors.md`
+- `plans/gw-out/549.md`
+- `runtime/companyos/__init__.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-009-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-140-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-023-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-013-S2.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-035-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-058-S1.md`
 
 ## Замечания
-- ai/board/skills/skill-creator/scripts/init_skill.py: строка 20: пометка-заглушка TODO
+- ai/board/skills/skill-creator/scripts/quick_validate.py: строка 100: хвостовые пробелы
+- ai/board/skills/skill-creator/scripts/quick_validate.py: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: legal/privacy-terms-agent

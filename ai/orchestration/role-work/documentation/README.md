@@ -2,37 +2,37 @@
 
 - Файл роли: `ai/agents/documentation/README.md`
 - Строк в роли: 15
-- Проверено файлов: 21
-- Проверено строк: 647
-- Найдено замечаний: 2
+- Проверено файлов: 22
+- Проверено строк: 645
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/renewal-expansion-agent.md`
-- `ai/board/skills/devops/references/docker-compose.md`
-- `ai/rules/prверка-тестов.md`
-- `ai/work/2026-12-23/engineering/refactoring-agent.md`
-- `ai/work/2026-12-24/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-26/design/README.md`
-- `ai/work/2026-12-27/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-28/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-30/ai-engineering/model-router-w249780.md`
-- `ai/work/2026-12-31/customer-success/feedback-digester-w249825.md`
-- `handbook/departments/design/ux-research.md`
-- `handbook/departments/research/ideation.md`
-- `plans/gw-out/1058.md`
-- `plans/gw-out/849.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-023-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-006-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-021-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-027-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-052-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-075-S1.md`
-- `tasks/active/T-004-duckydice-parity-casino28.md`
+- `ai/board/skills/devops/references/gcloud-services.md`
+- `ai/rules/push-oc-always.md`
+- `ai/work/2026-12-23/executive/MAIN-20.md`
+- `ai/work/2026-12-24/research/competitor-analysis-agent.md`
+- `ai/work/2026-12-26/design/ui-designer-agent.md`
+- `ai/work/2026-12-27/hr/recruiting-agent.md`
+- `ai/work/2026-12-28/sales/account-executive-agent.md`
+- `ai/work/2026-12-30/ai-engineering/safety-tester-w249722.md`
+- `ai/work/2026-12-31/customer-success/onboarding-coach-w249813.md`
+- `ai/work/2027-01-02/customer-success/vip-care-w249792.md`
+- `handbook/departments/documentation/tools.md`
+- `handbook/departments/sales/workflows.md`
+- `plans/gw-out/1153.md`
+- `plans/gw-out/921.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-001-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-061-S1.md`
+- `state/orchestrator/results/2026-12-31T101609/A-101609-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-083-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-112-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-135-S1.md`
+- `tools/scan-placeholders.cjs`
 
 ## Замечания
-- ai/rules/prверка-тестов.md: пустой файл
-- plans/gw-out/1058.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: documentation/README

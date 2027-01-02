@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/vip-care-w249792.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 272
+- Проверено файлов: 22
+- Проверено строк: 667
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/safety-tester-w249820.md`
-- `ai/board/skills/competitive-intelligence-analyst/plugin.json`
-- `ai/rules/company-goals.md`
-- `ai/work/2026-12-23/design/accessibility-agent.md`
-- `ai/work/2026-12-24/operations/knowledge-management-agent.md`
-- `ai/work/2026-12-26/ai-engineering/safety-tester-w249722.md`
-- `ai/work/2026-12-27/engineering/cloud-engineer.md`
-- `ai/work/2026-12-28/operations/batch-composer-agent.md`
-- `ai/work/2026-12-29/sales/prospecting-agent.md`
-- `ai/work/2026-12-31/ai-engineering/model-router.md`
-- `handbook/departments/data/automation.md`
-- `handbook/departments/post-launch/tools.md`
-- `plans/gw-out/1014.md`
-- `plans/gw-out/785.md`
-- `starter-kits/saas/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-101-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-004-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-014-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-033-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-130-S1.md`
+- `ai/agents/ai-engineering/safety-tester-w249821.md`
+- `ai/board/skills/deep-analysis/SKILL.md`
+- `ai/rules/creator-24-7-verification.md`
+- `ai/work/2026-12-23/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-24/ops/README.md`
+- `ai/work/2026-12-26/customer-success/churn-analyst-w249749.md`
+- `ai/work/2026-12-27/engineering/software-architect.md`
+- `ai/work/2026-12-28/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ai-architect-agent.md`
+- `ai/work/2026-12-31/ai-engineering/safety-tester-w249729.md`
+- `ai/work/2027-01-02/customer-success/feedback-digester-w249799.md`
+- `handbook/departments/design/ux-research.md`
+- `handbook/departments/research/metrics.md`
+- `plans/gw-out/1061.md`
+- `plans/gw-out/859.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-029-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-018-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-005-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-041-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-070-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-093-S1.md`
+- `tools/ceo-gate.cjs`
 
 ## Замечания
 - нет

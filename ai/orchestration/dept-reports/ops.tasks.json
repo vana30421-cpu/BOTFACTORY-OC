@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T00:34+03:00",
+ "at": "2027-01-02T05:13+03:00",
  "department": "ops",
  "ok": true,
  "roles": 4,
  "roles_ok": 4,
- "found": 9,
+ "found": 8,
  "files_changed": 4,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "ops/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 8,
    "artifact": "ai/orchestration/role-work/ops/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "ops/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ops/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "ops/cost-watch-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 8,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/ops/cost-watch-agent.md"
   },
   {

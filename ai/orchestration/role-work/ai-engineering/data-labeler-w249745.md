@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249745.md`
 - Строк в роли: 8
-- Проверено файлов: 21
-- Проверено строк: 727
+- Проверено файлов: 22
+- Проверено строк: 606
 - Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/creator-24-7-verification-15min.yml`
 - `ai/agents/product/earn-antifraud-agent.md`
-- `ai/memory/growth/2026-12-20.md`
-- `ai/work/2026-12-22/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-24/data/data-governance-agent.md`
-- `ai/work/2026-12-25/legal/compliance-agent.md`
-- `ai/work/2026-12-27/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-28/data/data-engineer-agent.md`
-- `ai/work/2026-12-29/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-30/operations/batch-composer-agent.md`
-- `ai/work/2026-12-31/product/README.md`
-- `handbook/departments/legal/sops.md`
-- `plans/auto-company/cycle-10-task-1105.md`
-- `plans/gw-out/614.md`
-- `runtime/tests/test_orchestrator.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-062-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-036-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-037-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-053-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-080-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-023-S1.md`
+- `ai/memory/growth/2026-12-21.md`
+- `ai/work/2026-12-22/ops/README.md`
+- `ai/work/2026-12-24/design/design-system-agent.md`
+- `ai/work/2026-12-25/marketing/content-marketing-agent.md`
+- `ai/work/2026-12-27/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-28/design/rich-ui-auditor-agent.md`
+- `ai/work/2026-12-29/executive/security-text-guard.md`
+- `ai/work/2026-12-30/post-launch/casino-stub-remover.md`
+- `ai/work/2026-12-31/qa/health-verifier-agent.md`
+- `ai/work/2027-01-02/security/vulnerability-management-agent.md`
+- `handbook/departments/operations/roles.md`
+- `plans/auto-company/cycle-5-task-550.md`
+- `plans/gw-out/689.md`
+- `starter-kits/developer-tools/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-043-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-006-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-091-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-110-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-138-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-082-S1.md`
 
 ## Замечания
 - .github/workflows/creator-24-7-verification-15min.yml: нет перевода строки в конце

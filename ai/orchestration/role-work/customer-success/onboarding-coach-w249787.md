@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249787.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 402
-- Найдено замечаний: 0
+- Проверено файлов: 22
+- Проверено строк: 396
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/llm-engineer-agent.md`
-- `ai/board/agents/devops-hightower.md`
-- `ai/rules/README.md`
-- `ai/work/2026-12-23/ai-engineering/prompt-optimizer.md`
-- `ai/work/2026-12-24/growth/README.md`
-- `ai/work/2026-12-25/strategy/fundraising-agent.md`
-- `ai/work/2026-12-27/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-28/finance/revenue-billing-agent.md`
-- `ai/work/2026-12-29/product/earnings-report-worker.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249787.md`
-- `handbook/departments/ai-engineering/sops.md`
-- `handbook/departments/post-launch/playbooks/critical-outage.md`
-- `plans/from-buffy/pending-casino-template.md`
-- `plans/gw-out/737.md`
-- `starter-kits/gaming/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-072-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-024-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-115-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-132-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-010-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-100-S1.md`
+- `ai/agents/ai-engineering/model-router-w249725.md`
+- `ai/board/agents/interaction-cooper.md`
+- `ai/rules/active-memory.md`
+- `ai/work/2026-12-23/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-24/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249766.md`
+- `ai/work/2026-12-27/devops/cicd-engineer-agent.md`
+- `ai/work/2026-12-28/hr/recruiting-agent.md`
+- `ai/work/2026-12-29/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-31/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2027-01-02/ai-engineering/rag-builder-w249773.md`
+- `handbook/departments/data/sops.md`
+- `handbook/departments/product/examples/prd-example.md`
+- `plans/gw-out/1032.md`
+- `plans/gw-out/818.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-009-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-012-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-038-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-064-S1.md`
+- `tasks/active/AUTO-qa.md`
 
 ## Замечания
-- нет
+- plans/gw-out/818.md: строка 13: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/onboarding-coach-w249787

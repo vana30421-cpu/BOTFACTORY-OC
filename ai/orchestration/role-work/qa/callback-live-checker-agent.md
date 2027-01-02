@@ -2,35 +2,36 @@
 
 - Файл роли: `ai/agents/qa/callback-live-checker-agent.md`
 - Строк в роли: 15
-- Проверено файлов: 20
-- Проверено строк: 225
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 334
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hr/README.md`
-- `ai/memory/alerts/2026-12-30-1141.md`
-- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-23/strategy/business-model-pricing-agent.md`
-- `ai/work/2026-12-25/engineering/mobile-engineer.md`
-- `ai/work/2026-12-26/post-launch/security-patch-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249779.md`
-- `ai/work/2026-12-29/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-30/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-31/finance/revenue-billing-agent.md`
-- `handbook/departments/hr/dashboards.md`
-- `handbook/templates/README.md`
-- `plans/gw-out/551.md`
-- `runtime/companyos/__main__.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-008-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-137-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-018-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-007-S2.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-026-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-047-S1.md`
+- `ai/memory/alerts/2026-12-31-0131.md`
+- `ai/work/2026-12-22/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-24/README.md`
+- `ai/work/2026-12-25/engineering/software-architect.md`
+- `ai/work/2026-12-26/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester.md`
+- `ai/work/2026-12-29/devops/button-smoke-agent.md`
+- `ai/work/2026-12-30/executive/legal-links.md`
+- `ai/work/2026-12-31/investor-relations/cap-table-agent.md`
+- `ai/work/2027-01-02/post-launch/README.md`
+- `handbook/departments/legal/checklists/contract-review-checklist.md`
+- `plans/actions-heartbeat.json`
+- `plans/gw-out/603.md`
+- `runtime/tests/test_config.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-058-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-034-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-037-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-055-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-084-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-027-S1.md`
 
 ## Замечания
-- нет
+- plans/actions-heartbeat.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: qa/callback-live-checker-agent

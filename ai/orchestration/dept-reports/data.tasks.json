@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T00:34+03:00",
+ "at": "2027-01-02T05:13+03:00",
  "department": "data",
  "ok": true,
  "roles": 7,
  "roles_ok": 7,
- "found": 7,
+ "found": 5,
  "files_changed": 7,
  "tasks": [
   {
@@ -12,7 +12,7 @@
    "owner": "data/PROMPT",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/PROMPT.md"
   },
   {
@@ -20,7 +20,7 @@
    "owner": "data/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "data/analytics-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/data/analytics-engineer-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "data/d1-reads-reducer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 2,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/d1-reads-reducer.md"
   },
   {
@@ -44,7 +44,7 @@
    "owner": "data/data-engineer-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/data-engineer-agent.md"
   },
   {
@@ -52,7 +52,7 @@
    "owner": "data/data-governance-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/data/data-governance-agent.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "data/data-scientist-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/data/data-scientist-agent.md"
   }
  ]

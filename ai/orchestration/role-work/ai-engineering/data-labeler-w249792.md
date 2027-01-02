@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/ai-engineering/data-labeler-w249792.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 643
+- Проверено файлов: 22
+- Проверено строк: 550
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/cycle-watchdog-15min.yml`
 - `ai/agents/product/metrics-keeper-agent.md`
-- `ai/memory/growth/2026-12-22.md`
-- `ai/work/2026-12-22/ops/cost-watch-agent.md`
-- `ai/work/2026-12-24/design/accessibility-agent.md`
-- `ai/work/2026-12-25/legal/privacy-terms-agent.md`
-- `ai/work/2026-12-27/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-28/design/README.md`
-- `ai/work/2026-12-29/executive/cmo-agent.md`
-- `ai/work/2026-12-30/operations/project-management-agent.md`
-- `ai/work/2026-12-31/product/earn-antifraud-agent.md`
-- `handbook/departments/legal/tools.md`
-- `plans/auto-company/cycle-13-task-AD-13-1.md`
-- `plans/gw-out/618.md`
-- `runtime/tests/test_request_ledger.py`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-065-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-039-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-040-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-056-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-083-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-024-S2.md`
+- `ai/memory/growth/2026-12-23.md`
+- `ai/work/2026-12-22/post-launch/README.md`
+- `ai/work/2026-12-24/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-25/operations/README.md`
+- `ai/work/2026-12-27/ai-engineering/model-router-w249725.md`
+- `ai/work/2026-12-28/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-29/finance/accounting-agent.md`
+- `ai/work/2026-12-30/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-31/qa/screen-live-verifier-agent.md`
+- `ai/work/2027-01-02/strategy/business-strategy-agent.md`
+- `handbook/departments/operations/templates/README.md`
+- `plans/auto-company/cycle-6-task-57.md`
+- `plans/gw-out/693.md`
+- `starter-kits/developer-tools/workflows.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-046-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-009-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-094-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-113-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-001-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-085-S1.md`
 
 ## Замечания
 - нет

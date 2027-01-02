@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T00:34+03:00",
+ "at": "2027-01-02T05:13+03:00",
  "department": "engineering",
  "ok": true,
  "roles": 18,
  "roles_ok": 18,
- "found": 11,
+ "found": 7,
  "files_changed": 18,
  "tasks": [
   {
@@ -28,7 +28,7 @@
    "owner": "engineering/api-architect",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/api-architect.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "engineering/backend-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/engineering/backend-engineer.md"
   },
   {
@@ -60,7 +60,7 @@
    "owner": "engineering/company-requisites-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/company-requisites-agent.md"
   },
   {
@@ -76,7 +76,7 @@
    "owner": "engineering/database-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/database-engineer.md"
   },
   {
@@ -84,7 +84,7 @@
    "owner": "engineering/frontend-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/frontend-engineer.md"
   },
   {
@@ -116,7 +116,7 @@
    "owner": "engineering/qa-engineer",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 6,
    "artifact": "ai/orchestration/role-work/engineering/qa-engineer.md"
   },
   {
@@ -132,7 +132,7 @@
    "owner": "engineering/release-deploy-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 6,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/engineering/release-deploy-agent.md"
   },
   {

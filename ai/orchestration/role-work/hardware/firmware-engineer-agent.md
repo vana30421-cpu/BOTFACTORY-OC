@@ -3,35 +3,35 @@
 - Файл роли: `ai/agents/hardware/firmware-engineer-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 21
-- Проверено строк: 509
-- Найдено замечаний: 1
+- Проверено строк: 580
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/devops/release-gate-agent.md`
-- `ai/board/skills/senior-qa/scripts/test_suite_generator.py`
-- `ai/work/2026-12-22/customer-success/customer-onboarding-agent.md`
-- `ai/work/2026-12-23/marketing/seo-agent.md`
-- `ai/work/2026-12-25/customer-success/churn-analyst.md`
-- `ai/work/2026-12-26/executive/cmo-agent.md`
-- `ai/work/2026-12-27/product/mvp-planning-agent.md`
-- `ai/work/2026-12-29/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-30/customer-success/ticket-triage-w249780.md`
-- `ai/work/2026-12-31/design/ux-research-agent.md`
-- `handbook/departments/engineering/examples/adr-example.md`
-- `handbook/departments/security/review-process.md`
-- `plans/gw-out/1165.md`
-- `plans/gw-out/932.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-010-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-067-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-018-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-085-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-112-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-133-S1.md`
-- `tools/orchestrator_report.py`
+- `ai/board/skills/seo-audit/references/aeo-geo-patterns.md`
+- `ai/work/2026-12-22/customer-success/onboarding-coach.md`
+- `ai/work/2026-12-23/operations/knowledge-management-agent.md`
+- `ai/work/2026-12-25/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-26/executive/release-gate.md`
+- `ai/work/2026-12-27/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-29/ai-engineering/safety-tester-w249740.md`
+- `ai/work/2026-12-30/data/data-scientist-agent.md`
+- `ai/work/2026-12-31/devops/speed-agent.md`
+- `ai/work/2027-01-02/executive/MAIN-20.md`
+- `handbook/departments/finance/workflows.md`
+- `handbook/governance/founder-report-template.md`
+- `plans/gw-out/504.md`
+- `plans/gw-out/990.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-060-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-120-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-004-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-001-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-020-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-039-S1.md`
 
 ## Замечания
-- ai/board/skills/senior-qa/scripts/test_suite_generator.py: строка 16: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: hardware/firmware-engineer-agent

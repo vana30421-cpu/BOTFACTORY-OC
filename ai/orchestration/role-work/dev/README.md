@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/dev/README.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 408
-- Найдено замечаний: 1
+- Проверено файлов: 22
+- Проверено строк: 841
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/feedback-digester-w249825.md`
-- `ai/board/skills/deep-research/scripts/citation_manager.py`
-- `ai/rules/hod-zadachi-v-opisanii-i-kommentariyah.md`
-- `ai/work/2026-12-23/devops/speed-agent.md`
-- `ai/work/2026-12-24/product/README.md`
-- `ai/work/2026-12-26/customer-success/onboarding-coach.md`
-- `ai/work/2026-12-27/executive/cmo-agent.md`
-- `ai/work/2026-12-28/post-launch/technical-debt-agent.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249803.md`
-- `ai/work/2026-12-31/ai-engineering/safety-tester.md`
-- `handbook/departments/design/checklists/design-review-checklist.md`
-- `handbook/departments/product/requirements.md`
-- `plans/gw-out/1038.md`
-- `plans/gw-out/822.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-010-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-127-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-008-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-008-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-032-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-056-S1.md`
-- `tasks/active/AUTO-growth.md`
+- `ai/board/skills/deep-research/scripts/research_engine.py`
+- `ai/rules/kanban-v-realnom-vremeni.md`
+- `ai/work/2026-12-23/documentation/api-documentation-agent.md`
+- `ai/work/2026-12-24/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage-w249725.md`
+- `ai/work/2026-12-27/executive/stub-hunter.md`
+- `ai/work/2026-12-28/qa/README.md`
+- `ai/work/2026-12-30/ai-engineering/llm-engineer-agent.md`
+- `ai/work/2026-12-31/customer-success/faq-builder.md`
+- `ai/work/2027-01-02/customer-success/renewal-hunter-w249737.md`
+- `handbook/departments/devops/workflows.md`
+- `handbook/departments/sales/dashboards.md`
+- `plans/gw-out/1102.md`
+- `plans/gw-out/895.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-051-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-042-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-020-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-064-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-093-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-116-S1.md`
+- `tools/gh_dispatch.sh`
 
 ## Замечания
-- plans/gw-out/822.md: строка 9: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: dev/README

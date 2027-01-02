@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/ai-engineering/model-router-w249725.md`
 - Строк в роли: 8
-- Проверено файлов: 21
-- Проверено строк: 301
-- Найдено замечаний: 0
+- Проверено файлов: 22
+- Проверено строк: 352
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
 - `.github/workflows/miniapp-smoke-15min.yml`
 - `ai/agents/qa/label-collision-checker-agent.md`
-- `ai/memory/knowledge-base.md`
-- `ai/work/2026-12-22/post-launch/regression-agent.md`
-- `ai/work/2026-12-24/devops/README.md`
-- `ai/work/2026-12-25/operations/telegram-tasks-agent.md`
-- `ai/work/2026-12-27/ai-engineering/prompt-optimizer-w249722.md`
-- `ai/work/2026-12-28/dev/deploy-runner-agent.md`
-- `ai/work/2026-12-29/finance/cost-optimization-agent.md`
-- `ai/work/2026-12-30/post-launch/dependency-update-agent.md`
-- `ai/work/2026-12-31/qa/health-verifier-agent.md`
-- `handbook/departments/marketing/playbooks.md`
-- `plans/auto-company/cycle-23-task-1122.md`
-- `plans/gw-out/638.md`
-- `scripts/check_real_work.py`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-009-S1.md`
-- `state/orchestrator/results/2026-12-30T210505/A-210505-052-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-053-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-069-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-096-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-037-S1.md`
+- `ai/memory/lessons-learned.md`
+- `ai/work/2026-12-22/post-launch/technical-debt-agent.md`
+- `ai/work/2026-12-24/devops/data-restore-agent.md`
+- `ai/work/2026-12-25/post-launch/api-compatibility-agent.md`
+- `ai/work/2026-12-27/ai-engineering/rag-builder.md`
+- `ai/work/2026-12-28/devops/site-reliability-agent.md`
+- `ai/work/2026-12-29/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-30/product/metrics-keeper-agent.md`
+- `ai/work/2026-12-31/sales/deal-desk-agent.md`
+- `handbook/company/structure.md`
+- `handbook/departments/post-launch/dashboards.md`
+- `plans/code-map.json`
+- `plans/gw-out/717.md`
+- `starter-kits/embedded/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-059-S1.md`
+- `state/orchestrator/results/2026-12-31T023559/A-023559-017-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-107-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-126-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-007-S2.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-098-S1.md`
 
 ## Замечания
-- нет
+- plans/code-map.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: ai-engineering/model-router-w249725

@@ -3,35 +3,35 @@
 - Файл роли: `ai/agents/executive/coo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 21
-- Проверено строк: 1255
-- Найдено замечаний: 1
+- Проверено строк: 522
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/design-system-agent.md`
-- `ai/board/skills/pricing-strategy/SKILL.md`
-- `ai/rules/tri-akkaunta-zadaniya.md`
-- `ai/work/2026-12-23/hardware/README.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer.md`
-- `ai/work/2026-12-26/engineering/cloud-engineer.md`
-- `ai/work/2026-12-27/ops/cost-watch-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249787.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249805.md`
-- `handbook/departments/documentation/principles.md`
-- `handbook/departments/sales/psychology.md`
-- `plans/gw-out/1122.md`
-- `plans/gw-out/901.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-055-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-044-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-020-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-062-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-089-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-110-S1.md`
-- `tools/department_orchestrator.py`
+- `ai/board/skills/pricing-strategy/references/tier-structure.md`
+- `ai/rules/ukladyvatsya-v-srok.md`
+- `ai/work/2026-12-23/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router.md`
+- `ai/work/2026-12-26/engineering/refactoring-agent.md`
+- `ai/work/2026-12-27/post-launch/infrastructure-health-agent.md`
+- `ai/work/2026-12-29/ai-engineering/eval-runner-w249768.md`
+- `ai/work/2026-12-30/customer-success/renewal-hunter-w249722.md`
+- `ai/work/2026-12-31/design/design-system-agent.md`
+- `ai/work/2027-01-02/devops/telegram-callback-doctor-agent.md`
+- `handbook/departments/engineering/vision.md`
+- `handbook/departments/strategy/mission.md`
+- `plans/gw-out/1188.md`
+- `plans/gw-out/964.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-037-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-096-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-015-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-118-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-004-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-018-S2.md`
 
 ## Замечания
-- tools/department_orchestrator.py: строка 372: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: executive/coo-agent

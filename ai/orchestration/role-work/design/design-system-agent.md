@@ -2,37 +2,37 @@
 
 - Файл роли: `ai/agents/design/design-system-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 21
-- Проверено строк: 631
-- Найдено замечаний: 2
+- Проверено файлов: 22
+- Проверено строк: 782
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/customer-success/churn-analyst-w249826.md`
-- `ai/board/skills/deep-reading-analyst/references/systems_thinking.md`
-- `ai/rules/egor-sets-tasks.md`
-- `ai/work/2026-12-23/devops/README.md`
-- `ai/work/2026-12-24/post-launch/casino-stub-remover.md`
-- `ai/work/2026-12-26/customer-success/faq-builder.md`
-- `ai/work/2026-12-27/executive/README.md`
-- `ai/work/2026-12-28/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-30/ai-engineering/README.md`
-- `ai/work/2026-12-31/ai-engineering/rag-builder-w249826.md`
-- `handbook/departments/data/sops.md`
-- `handbook/departments/product/discovery.md`
-- `plans/gw-out/1028.md`
-- `plans/gw-out/805.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-004-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-115-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110439/A-110439-017-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-022-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-046-S1.md`
-- `tasks/active/AUTO-ai-engineering.md`
+- `ai/agents/customer-success/churn-analyst-w249842.md`
+- `ai/board/skills/deep-research/AUTONOMY_VERIFICATION.md`
+- `ai/rules/executive-directive-5x10x.md`
+- `ai/work/2026-12-23/devops/data-restore-agent.md`
+- `ai/work/2026-12-24/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-26/customer-success/onboarding-coach-w249760.md`
+- `ai/work/2026-12-27/executive/cmo-agent.md`
+- `ai/work/2026-12-28/product/customer-journey-agent.md`
+- `ai/work/2026-12-30/ai-engineering/data-labeler-w249745.md`
+- `ai/work/2026-12-31/customer-success/churn-analyst-w249779.md`
+- `ai/work/2027-01-02/customer-success/onboarding-coach-w249787.md`
+- `handbook/departments/devops/playbooks.md`
+- `handbook/departments/research/technology-readiness.md`
+- `plans/gw-out/1073.md`
+- `plans/gw-out/879.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-041-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-032-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-013-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-054-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-083-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-106-S1.md`
+- `tools/db-backup.cjs`
 
 ## Замечания
-- ai/board/skills/deep-reading-analyst/references/systems_thinking.md: строка 12: хвостовые пробелы
-- plans/gw-out/1028.md: строка 7: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: design/design-system-agent

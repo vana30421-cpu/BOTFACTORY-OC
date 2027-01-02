@@ -2,36 +2,38 @@
 
 - Файл роли: `ai/agents/ai-engineering/safety-tester-w249823.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 333
-- Найдено замечаний: 0
+- Проверено файлов: 22
+- Проверено строк: 1082
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/PROMPTS-INDEX.md`
-- `ai/agents/strategy/business-strategy-agent.md`
-- `ai/memory/session-memory.md`
-- `ai/work/2026-12-22/research/market-research-agent.md`
-- `ai/work/2026-12-24/engineering/refactoring-agent.md`
-- `ai/work/2026-12-25/product/user-story-agent.md`
-- `ai/work/2026-12-27/customer-success/nps-runner-w249773.md`
-- `ai/work/2026-12-28/engineering/qa-engineer.md`
-- `ai/work/2026-12-29/marketing/content-marketing-agent.md`
-- `ai/work/2026-12-30/qa/selfcheck-watcher-agent.md`
-- `ai/work/2026-12-31/strategy/go-to-market-agent.md`
-- `handbook/departments/operations/templates/README.md`
-- `plans/auto-company/cycle-6-task-508.md`
-- `plans/gw-out/687.md`
-- `starter-kits/consumer-app/standards.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-038-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-003-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-082-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-098-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-125-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-067-S1.md`
+- `ai/agents/README.md`
+- `ai/agents/strategy/fundraising-agent.md`
+- `ai/memory/store.json`
+- `ai/work/2026-12-22/sales/README.md`
+- `ai/work/2026-12-24/executive/README.md`
+- `ai/work/2026-12-25/qa/label-collision-checker-agent.md`
+- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-28/executive/chief-legal-officer-agent.md`
+- `ai/work/2026-12-29/ops/cost-watch-agent.md`
+- `ai/work/2026-12-30/security/compliance-privacy-agent.md`
+- `ai/work/2027-01-02/ai-engineering/data-labeler-w249752.md`
+- `handbook/departments/customer-success/automation.md`
+- `handbook/departments/post-launch/principles.md`
+- `plans/from-buffy/team-20-prompt-rollout.md`
+- `plans/gw-out/764.md`
+- `starter-kits/marketplace/getting-started.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-090-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-011-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-137-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-010-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-030-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-129-S1.md`
 
 ## Замечания
-- нет
+- ai/memory/store.json: нет перевода строки в конце
+- plans/gw-out/764.md: строка 28: хвостовые пробелы
 
 ## Задача роли
 - Владелец: ai-engineering/safety-tester-w249823

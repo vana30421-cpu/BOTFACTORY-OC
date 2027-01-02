@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249820.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 610
-- Найдено замечаний: 0
+- Проверено файлов: 22
+- Проверено строк: 466
+- Найдено замечаний: 1
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249764.md`
-- `ai/board/skills/agent-browser/references/commands.md`
-- `ai/rules/autonomous-development.md`
-- `ai/work/2026-12-23/customer-success/nps-runner.md`
-- `ai/work/2026-12-24/investor-relations/board-governance-agent.md`
-- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-27/devops/miniapp-script-check-agent.md`
-- `ai/work/2026-12-28/investor-relations/README.md`
-- `ai/work/2026-12-29/qa/info-screen-verifier.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer-w249799.md`
-- `handbook/departments/customer-success/metrics.md`
-- `handbook/departments/post-launch/release-management.md`
-- `plans/full-bot-audit.md`
-- `plans/gw-out/761.md`
-- `starter-kits/iot/workflows.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-085-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-006-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-128-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-003-S2.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-018-S2.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-114-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
+- `ai/board/skills/agent-browser/references/session-management.md`
+- `ai/rules/autopilot-no-repeat.md`
+- `ai/work/2026-12-23/customer-success/renewal-hunter-w249729.md`
+- `ai/work/2026-12-24/legal/ip-patent-agent.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249721.md`
+- `ai/work/2026-12-27/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-28/marketing/growth-marketing-agent.md`
+- `ai/work/2026-12-29/sales/account-executive-agent.md`
+- `ai/work/2026-12-31/ai-engineering/model-router.md`
+- `ai/work/2027-01-02/customer-success/churn-analyst-w249721.md`
+- `handbook/departments/design/design-system.md`
+- `handbook/departments/product/standards.md`
+- `plans/gw-out/1045.md`
+- `plans/gw-out/833.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-017-S1.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-140-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-019-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-025-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-052-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-077-S1.md`
+- `tasks/active/T-009-Скрыть-новый-дизайн-от-не-админо?.md`
 
 ## Замечания
-- нет
+- plans/gw-out/1045.md: строка 15: хвостовые пробелы
 
 ## Задача роли
 - Владелец: customer-success/renewal-hunter-w249820

@@ -3,41 +3,37 @@
 - Файл роли: `ai/agents/legal/compliance-agent.md`
 - Строк в роли: 67
 - Проверено файлов: 21
-- Проверено строк: 719
-- Найдено замечаний: 7
+- Проверено строк: 312
+- Найдено замечаний: 3
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/company-requisites-agent.md`
-- `ai/board/skills/skill-creator/SKILL.md`
-- `ai/work/2026-12-22/design/inline-to-text-ui-agent.md`
-- `ai/work/2026-12-23/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-25/customer-success/renewal-hunter.md`
-- `ai/work/2026-12-26/finance/payments-reconciliation-agent.md`
-- `ai/work/2026-12-27/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-29/customer-success/churn-analyst-w249722.md`
-- `ai/work/2026-12-30/design/accessibility-agent.md`
-- `ai/work/2026-12-31/devops/speed-agent.md`
-- `handbook/departments/engineering/templates/README.md`
-- `handbook/departments/strategy/finding-investors.md`
-- `plans/gw-out/1181.md`
-- `plans/gw-out/952.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-026-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-083-S1.md`
-- `state/orchestrator/results/2026-12-31T101609/A-101609-034-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-101-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-128-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-005-S1.md`
-- `tools/webhook-delivery-check.cjs`
+- `ai/board/skills/skill-creator/references/workflows.md`
+- `ai/work/2026-12-22/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-23/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-25/customer-success/vip-care-w249752.md`
+- `ai/work/2026-12-26/hardware/mechanical-engineer-agent.md`
+- `ai/work/2026-12-27/sales/sales-engineer-agent.md`
+- `ai/work/2026-12-29/customer-success/nps-runner-w249734.md`
+- `ai/work/2026-12-30/devops/button-smoke-agent.md`
+- `ai/work/2026-12-31/engineering/mobile-engineer.md`
+- `ai/work/2027-01-02/executive/cycle-metric.md`
+- `handbook/departments/hardware/sops.md`
+- `handbook/playbooks/hiring-an-engineer.md`
+- `plans/gw-out/545.md`
+- `pravlenie-cron/worker.js`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-006-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-137-S1.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-020-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-010-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-032-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-055-S1.md`
 
 ## Замечания
-- ai/board/skills/skill-creator/SKILL.md: строка 245: пометка-заглушка todo
-- ai/board/skills/skill-creator/SKILL.md: строка 141: битая ссылка FORMS.md
-- ai/board/skills/skill-creator/SKILL.md: строка 142: битая ссылка REFERENCE.md
-- ai/board/skills/skill-creator/SKILL.md: строка 143: битая ссылка EXAMPLES.md
-- ai/board/skills/skill-creator/SKILL.md: строка 186: битая ссылка DOCX-JS.md
-- ai/board/skills/skill-creator/SKILL.md: строка 192: битая ссылка REDLINING.md
-- ai/board/skills/skill-creator/SKILL.md: строка 193: битая ссылка OOXML.md
+- ai/board/skills/skill-creator/references/workflows.md: нет перевода строки в конце
+- pravlenie-cron/worker.js: нет перевода строки в конце
+- pravlenie-cron/worker.js: строка 36: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: legal/compliance-agent

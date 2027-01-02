@@ -1,10 +1,10 @@
 {
- "at": "2027-01-02T00:34+03:00",
+ "at": "2027-01-02T05:13+03:00",
  "department": "post-launch",
  "ok": true,
  "roles": 15,
  "roles_ok": 15,
- "found": 10,
+ "found": 8,
  "files_changed": 15,
  "tasks": [
   {
@@ -20,7 +20,7 @@
    "owner": "post-launch/README",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 6,
    "artifact": "ai/orchestration/role-work/post-launch/README.md"
   },
   {
@@ -28,7 +28,7 @@
    "owner": "post-launch/api-compatibility-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 0,
+   "issues": 1,
    "artifact": "ai/orchestration/role-work/post-launch/api-compatibility-agent.md"
   },
   {
@@ -36,7 +36,7 @@
    "owner": "post-launch/bug-triage-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 7,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/post-launch/bug-triage-agent.md"
   },
   {
@@ -124,7 +124,7 @@
    "owner": "post-launch/technical-debt-agent",
    "done_when": "замечания роли разобраны",
    "status": "OK",
-   "issues": 1,
+   "issues": 0,
    "artifact": "ai/orchestration/role-work/post-launch/technical-debt-agent.md"
   }
  ]

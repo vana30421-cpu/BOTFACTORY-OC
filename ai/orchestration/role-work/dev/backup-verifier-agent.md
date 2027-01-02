@@ -2,36 +2,38 @@
 
 - Файл роли: `ai/agents/dev/backup-verifier-agent.md`
 - Строк в роли: 12
-- Проверено файлов: 21
-- Проверено строк: 579
-- Найдено замечаний: 1
+- Проверено файлов: 22
+- Проверено строк: 605
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/customer-success/feedback-digester.md`
-- `ai/board/skills/deep-research/scripts/md_to_html.py`
-- `ai/rules/integrations-cycle-15min.md`
-- `ai/work/2026-12-23/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-24/product/customer-journey-agent.md`
-- `ai/work/2026-12-26/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-27/executive/coo-agent.md`
-- `ai/work/2026-12-28/product/README.md`
-- `ai/work/2026-12-30/ai-engineering/cost-watcher-w249809.md`
-- `ai/work/2026-12-31/customer-success/README.md`
-- `handbook/departments/design/dashboards.md`
-- `handbook/departments/product/review-process.md`
-- `plans/gw-out/1039.md`
-- `plans/gw-out/823.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-011-S1.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-128-S1.md`
-- `state/orchestrator/results/2026-12-31T100857/A-100857-009-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-009-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-033-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-057-S1.md`
-- `tasks/active/AUTO-hardware.md`
+- `ai/board/skills/deep-research/scripts/source_evaluator.py`
+- `ai/rules/kanopy-deploy.md`
+- `ai/work/2026-12-23/documentation/knowledge-base-agent.md`
+- `ai/work/2026-12-24/product/mvp-planning-agent.md`
+- `ai/work/2026-12-26/customer-success/ticket-triage-w249731.md`
+- `ai/work/2026-12-27/finance/README.md`
+- `ai/work/2026-12-28/qa/callback-live-checker-agent.md`
+- `ai/work/2026-12-30/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2026-12-31/customer-success/feedback-digester-w249743.md`
+- `ai/work/2027-01-02/customer-success/renewal-hunter-w249740.md`
+- `handbook/departments/documentation/README.md`
+- `handbook/departments/sales/decision-frameworks.md`
+- `plans/gw-out/1103.md`
+- `plans/gw-out/896.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-052-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-043-S1.md`
+- `state/orchestrator/results/2026-12-31T101214/A-101214-021-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-065-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-094-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-117-S1.md`
+- `tools/gw-runner.py`
 
 ## Замечания
-- plans/gw-out/1039.md: строка 7: хвостовые пробелы
+- plans/gw-out/1103.md: строка 11: хвостовые пробелы
+- tools/gw-runner.py: строка 2: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: dev/backup-verifier-agent

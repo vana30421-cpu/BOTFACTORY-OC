@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/customer-health-agent.md`
 - Строк в роли: 70
-- Проверено файлов: 21
-- Проверено строк: 351
+- Проверено файлов: 22
+- Проверено строк: 512
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249795.md`
-- `ai/audits/2026-12-18-night-batch3.md`
-- `ai/orchestration/documentation-reviewer.md`
-- `ai/work/2026-12-22/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-24/executive/chief-scientist-agent.md`
-- `ai/work/2026-12-25/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-27/customer-success/support-agent.md`
-- `ai/work/2026-12-28/executive/chief-people-officer-agent.md`
-- `ai/work/2026-12-29/ops/cost-watch-agent.md`
-- `ai/work/2026-12-30/sales/sales-engineer-agent.md`
-- `handbook/departments/README.md`
-- `handbook/departments/post-launch/dashboards.md`
-- `plans/autopilot-journal.md`
-- `plans/gw-out/708.md`
-- `starter-kits/edtech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-051-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-011-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-095-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-112-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-138-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-080-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249809.md`
+- `ai/audits/2026-12-18-night-batch5.md`
+- `ai/orchestration/execution-lifecycle.md`
+- `ai/work/2026-12-22/strategy/fundraising-agent.md`
+- `ai/work/2026-12-24/executive/cto-agent.md`
+- `ai/work/2026-12-25/sales/deal-desk-agent.md`
+- `ai/work/2026-12-27/data/analytics-engineer-agent.md`
+- `ai/work/2026-12-28/executive/security-text-guard.md`
+- `ai/work/2026-12-29/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249757.md`
+- `ai/work/2027-01-02/ai-engineering/ml-engineer-agent.md`
+- `handbook/departments/customer-success/standards.md`
+- `handbook/departments/post-launch/technical-debt/prioritization.md`
+- `plans/gw-out/1010.md`
+- `plans/gw-out/784.md`
+- `starter-kits/saas/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-104-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-020-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-011-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-020-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-044-S1.md`
+- `tasks/active/AUTO-ai-engineering.md`
 
 ## Замечания
 - нет

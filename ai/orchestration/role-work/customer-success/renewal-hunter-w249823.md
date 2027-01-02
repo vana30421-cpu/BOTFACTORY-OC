@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/renewal-hunter-w249823.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 450
+- Проверено файлов: 22
+- Проверено строк: 424
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/prompt-optimizer-w249822.md`
-- `ai/board/skills/agent-browser/references/session-management.md`
-- `ai/rules/autopilot-no-repeat.md`
-- `ai/work/2026-12-23/customer-success/renewal-expansion-agent.md`
-- `ai/work/2026-12-24/investor-relations/investor-reporting-agent.md`
-- `ai/work/2026-12-26/ai-engineering/eval-runner.md`
-- `ai/work/2026-12-27/devops/release-engineer-agent.md`
-- `ai/work/2026-12-28/investor-relations/cap-table-agent.md`
-- `ai/work/2026-12-29/qa/screen-live-verifier-agent.md`
-- `ai/work/2026-12-31/ai-engineering/dialog-designer.md`
-- `handbook/departments/customer-success/organization.md`
-- `handbook/departments/post-launch/roles.md`
-- `plans/gw-out/100.md`
-- `plans/gw-out/765.md`
-- `starter-kits/marketplace/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-087-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-008-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-130-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-004-S2.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-019-S2.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-116-S1.md`
+- `ai/agents/ai-engineering/prompt-optimizer-w249826.md`
+- `ai/board/skills/agent-browser/references/video-recording.md`
+- `ai/rules/backup-rotation.md`
+- `ai/work/2026-12-23/customer-success/support-agent.md`
+- `ai/work/2026-12-24/marketing/README.md`
+- `ai/work/2026-12-26/ai-engineering/prompt-optimizer-w249749.md`
+- `ai/work/2026-12-27/engineering/README.md`
+- `ai/work/2026-12-28/operations/README.md`
+- `ai/work/2026-12-29/sales/prospecting-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249722.md`
+- `ai/work/2027-01-02/customer-success/churn-analyst-w249749.md`
+- `handbook/departments/design/interaction-design.md`
+- `handbook/departments/product/tools.md`
+- `plans/gw-out/1047.md`
+- `plans/gw-out/836.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-018-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-002-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-020-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-027-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-054-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-079-S1.md`
+- `tasks/active/T-011-dohod-op-v-zarabotok.md`
 
 ## Замечания
 - нет

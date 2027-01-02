@@ -2,35 +2,37 @@
 
 - Файл роли: `ai/agents/qa/PROMPT.md`
 - Строк в роли: 23
-- Проверено файлов: 20
-- Проверено строк: 654
-- Найдено замечаний: 0
+- Проверено файлов: 21
+- Проверено строк: 167913
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/hardware/mechanical-engineer-agent.md`
-- `ai/memory/alerts/2026-12-29-2349.md`
-- `ai/work/2026-12-22/executive/chief-legal-officer-agent.md`
-- `ai/work/2026-12-23/security/vulnerability-management-agent.md`
-- `ai/work/2026-12-25/engineering/database-engineer.md`
-- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249749.md`
-- `ai/work/2026-12-29/design/accessibility-agent.md`
-- `ai/work/2026-12-30/executive/ai-cofounder-agent.md`
-- `ai/work/2026-12-31/finance/invoice-expiry-watchdog-agent.md`
-- `handbook/departments/hr/automation.md`
-- `handbook/playbooks/validating-an-idea.md`
-- `plans/gw-out/55.md`
-- `runtime/README.md`
-- `state/orchestrator/results/2026-12-30T141037/A-141037-006-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-135-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-016-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-006-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-024-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-045-S1.md`
+- `ai/memory/alerts/2026-12-30-1141.md`
+- `ai/work/2026-12-22/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-23/strategy/fundraising-agent.md`
+- `ai/work/2026-12-25/engineering/refactoring-agent.md`
+- `ai/work/2026-12-26/product/earnings-report-worker.md`
+- `ai/work/2026-12-28/ai-engineering/safety-tester-w249737.md`
+- `ai/work/2026-12-29/dev/deploy-runner-agent.md`
+- `ai/work/2026-12-30/executive/cycle-metric.md`
+- `ai/work/2026-12-31/investor-relations/README.md`
+- `ai/work/2027-01-02/ops/cost-watch-agent.md`
+- `handbook/departments/legal/agents.md`
+- `kanopy-export.json`
+- `plans/gw-out/599.md`
+- `runtime/tests/test_agent_map.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-056-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-032-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-035-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-053-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-082-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-025-S1.md`
 
 ## Замечания
-- нет
+- kanopy-export.json: нет перевода строки в конце
+- kanopy-export.json: строка 149: пометка-заглушка todo
 
 ## Задача роли
 - Владелец: qa/PROMPT

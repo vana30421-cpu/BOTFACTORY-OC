@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/feedback-digester.md`
 - Строк в роли: 8
-- Проверено файлов: 21
-- Проверено строк: 342
+- Проверено файлов: 22
+- Проверено строк: 316
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/data-labeler-w249792.md`
-- `ai/audits/2026-12-18-redesign-security.md`
-- `ai/orchestration/metrics-report.md`
-- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
-- `ai/work/2026-12-24/executive/legal-links.md`
-- `ai/work/2026-12-25/sales/prospecting-agent.md`
-- `ai/work/2026-12-27/data/README.md`
-- `ai/work/2026-12-28/executive/decision-office.md`
-- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
-- `ai/work/2026-12-30/strategy/business-strategy-agent.md`
-- `handbook/departments/ai-engineering/evaluation-and-testing.md`
-- `handbook/departments/post-launch/maintenance.md`
-- `plans/from-buffy/creator-global-plan-20261218.md`
-- `plans/gw-out/724.md`
-- `starter-kits/enterprise-b2b/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-060-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-104-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-121-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-004-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-089-S1.md`
+- `ai/agents/ai-engineering/data-labeler.md`
+- `ai/audits/2026-12-18-redesign-ui.md`
+- `ai/orchestration/owner-requirements.md`
+- `ai/work/2026-12-23/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-24/finance/cost-optimization-agent.md`
+- `ai/work/2026-12-25/strategy/README.md`
+- `ai/work/2026-12-27/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-28/growth/README.md`
+- `ai/work/2026-12-29/product/mvp-planning-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249825.md`
+- `ai/work/2027-01-02/ai-engineering/prompt-optimizer-w249721.md`
+- `handbook/departments/data/dashboards.md`
+- `handbook/departments/product/README.md`
+- `plans/gw-out/1020.md`
+- `plans/gw-out/796.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-002-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-114-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-003-S2.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-001-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-027-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-053-S1.md`
+- `tasks/active/AUTO-finance.md`
 
 ## Замечания
 - нет

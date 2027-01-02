@@ -2,36 +2,36 @@
 
 - Файл роли: `ai/agents/product/earn-antifraud-agent.md`
 - Строк в роли: 13
-- Проверено файлов: 20
-- Проверено строк: 165699
-- Найдено замечаний: 2
+- Проверено файлов: 21
+- Проверено строк: 358
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/growth/README.md`
-- `ai/memory/ai-task-leases.json`
-- `ai/work/2026-12-22/engineering/software-architect.md`
-- `ai/work/2026-12-23/sales/deal-desk-agent.md`
-- `ai/work/2026-12-25/documentation/knowledge-base-agent.md`
-- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
-- `ai/work/2026-12-28/ai-engineering/model-router-w249725.md`
-- `ai/work/2026-12-29/customer-success/vip-care.md`
-- `ai/work/2026-12-30/engineering/qa-buttons-agent.md`
-- `ai/work/2026-12-31/executive/legal-links.md`
-- `handbook/departments/hardware/sops.md`
-- `handbook/playbooks/fundraising.md`
-- `plans/gw-out/541.md`
-- `plans/kanopy-export.json`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-068-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-127-S1.md`
-- `state/orchestrator/results/2026-12-31T104602/A-104602-008-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-002-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-020-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-037-S1.md`
+- `ai/memory/ai-task-queue.json`
+- `ai/work/2026-12-22/executive/MAIN-20.md`
+- `ai/work/2026-12-23/security/compliance-privacy-agent.md`
+- `ai/work/2026-12-25/engineering/cloud-engineer.md`
+- `ai/work/2026-12-26/post-launch/performance-monitoring-agent.md`
+- `ai/work/2026-12-28/ai-engineering/prompt-optimizer-w249779.md`
+- `ai/work/2026-12-29/design/menu-entry-guardian-agent.md`
+- `ai/work/2026-12-30/executive/chief-people-officer-agent.md`
+- `ai/work/2026-12-31/hardware/firmware-engineer-agent.md`
+- `ai/work/2027-01-02/operations/batch-composer-agent.md`
+- `handbook/departments/investor-relations/roles.md`
+- `handbook/templates/documents/release-checklist.md`
+- `plans/gw-out/588.md`
+- `runtime/companyos/status.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-048-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-024-S1.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-027-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-045-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-074-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-019-S2.md`
 
 ## Замечания
-- plans/kanopy-export.json: нет перевода строки в конце
-- plans/kanopy-export.json: строка 149: пометка-заглушка todo
+- нет
 
 ## Задача роли
 - Владелец: product/earn-antifraud-agent

@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/executive/cmo-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 21
-- Проверено строк: 434
+- Проверено строк: 428
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/design/accessibility-agent.md`
-- `ai/board/skills/premortem/SKILL.md`
-- `ai/rules/time-budget-3min.md`
-- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
-- `ai/work/2026-12-25/ai-engineering/dialog-designer-w249743.md`
-- `ai/work/2026-12-26/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-27/ops/README.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249783.md`
-- `ai/work/2026-12-30/customer-success/nps-runner-w249741.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249787.md`
-- `handbook/departments/documentation/playbooks.md`
-- `handbook/departments/sales/principles.md`
-- `plans/gw-out/1121.md`
-- `plans/gw-out/900.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-054-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-043-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-019-S2.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-061-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-088-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-109-S1.md`
-- `tools/db-integrity.cjs`
+- `ai/board/skills/pricing-strategy/references/research-methods.md`
+- `ai/rules/tupik-v-chate-3-minuty.md`
+- `ai/work/2026-12-23/hardware/hardware-test-agent.md`
+- `ai/work/2026-12-25/ai-engineering/model-router-w249731.md`
+- `ai/work/2026-12-26/engineering/qa-engineer.md`
+- `ai/work/2026-12-27/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-29/ai-engineering/dialog-designer.md`
+- `ai/work/2026-12-30/customer-success/renewal-expansion-agent.md`
+- `ai/work/2026-12-31/design/accessibility-agent.md`
+- `ai/work/2027-01-02/devops/speed-agent.md`
+- `handbook/departments/engineering/tools.md`
+- `handbook/departments/strategy/metrics.md`
+- `plans/gw-out/1187.md`
+- `plans/gw-out/963.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-036-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-095-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-014-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-117-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-003-S2.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-018-S1.md`
 
 ## Замечания
 - нет

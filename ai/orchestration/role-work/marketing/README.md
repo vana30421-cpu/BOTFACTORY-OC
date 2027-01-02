@@ -2,36 +2,36 @@
 
 - Файл роли: `ai/agents/marketing/README.md`
 - Строк в роли: 16
-- Проверено файлов: 20
-- Проверено строк: 363
-- Найдено замечаний: 2
+- Проверено файлов: 21
+- Проверено строк: 1044
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/performance-engineer.md`
-- `ai/board/skills/skill-creator/scripts/quick_validate.py`
-- `ai/work/2026-12-22/design/ui-designer-agent.md`
-- `ai/work/2026-12-23/post-launch/infrastructure-health-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-26/hardware/electrical-engineer-agent.md`
-- `ai/work/2026-12-27/research/problem-discovery-agent.md`
-- `ai/work/2026-12-29/customer-success/customer-health-agent.md`
-- `ai/work/2026-12-30/design/miniapp-creator-agent.md`
-- `ai/work/2026-12-31/documentation/knowledge-base-agent.md`
-- `handbook/departments/finance/README.md`
-- `handbook/departments/strategy/mission.md`
-- `plans/gw-out/1186.md`
-- `plans/gw-out/960.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-031-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-088-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-005-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-106-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-133-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-008-S1.md`
+- `ai/board/skills/startup-financial-modeling/SKILL.md`
+- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
+- `ai/work/2026-12-23/post-launch/security-patch-agent.md`
+- `ai/work/2026-12-25/data/data-governance-agent.md`
+- `ai/work/2026-12-26/hr/recruiting-agent.md`
+- `ai/work/2026-12-27/security/security-gate-agent.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249757.md`
+- `ai/work/2026-12-30/devops/miniapp-script-check-agent.md`
+- `ai/work/2026-12-31/engineering/release-deploy-agent.md`
+- `ai/work/2027-01-02/executive/stub-hunter.md`
+- `handbook/departments/hardware/workflows.md`
+- `handbook/playbooks/scaling-a-team.md`
+- `plans/gw-out/550.md`
+- `runtime/companyos/cli.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-011-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-001-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-025-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-015-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-037-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-060-S1.md`
 
 ## Замечания
-- ai/board/skills/skill-creator/scripts/quick_validate.py: строка 100: хвостовые пробелы
-- ai/board/skills/skill-creator/scripts/quick_validate.py: нет перевода строки в конце
+- нет
 
 ## Задача роли
 - Владелец: marketing/README

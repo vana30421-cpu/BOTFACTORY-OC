@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/post-launch/performance-monitoring-agent.md`
 - Строк в роли: 36
-- Проверено файлов: 20
-- Проверено строк: 463
+- Проверено файлов: 21
+- Проверено строк: 614
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/executive/stub-hunter.md`
-- `ai/marketing/2026-12-27.md`
-- `ai/work/2026-12-22/engineering/database-engineer.md`
-- `ai/work/2026-12-23/qa/web-parity-live-agent.md`
-- `ai/work/2026-12-25/devops/release-engineer-agent.md`
-- `ai/work/2026-12-26/operations/self-improvement-agent.md`
-- `ai/work/2026-12-28/ai-engineering/data-labeler-w249776.md`
-- `ai/work/2026-12-29/customer-success/ticket-triage-w249769.md`
-- `ai/work/2026-12-30/engineering/casino-text-guard-agent.md`
-- `ai/work/2026-12-31/executive/chief-security-officer-agent.md`
-- `handbook/departments/hardware/metrics.md`
-- `handbook/guides/company-building-guide.md`
-- `plans/gw-out/531.md`
-- `plans/gw-out/992.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-060-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-118-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-034-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-135-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-013-S2.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-029-S1.md`
+- `ai/marketing/2026-12-29.md`
+- `ai/work/2026-12-22/engineering/mobile-engineer.md`
+- `ai/work/2026-12-23/research/opportunity-ranking-agent.md`
+- `ai/work/2026-12-25/documentation/README.md`
+- `ai/work/2026-12-26/post-launch/bug-triage-agent.md`
+- `ai/work/2026-12-28/ai-engineering/model-router-w249769.md`
+- `ai/work/2026-12-29/data/data-engineer-agent.md`
+- `ai/work/2026-12-30/executive/MAIN-20.md`
+- `ai/work/2026-12-31/finance/invoice-expiry-watchdog-agent.md`
+- `ai/work/2027-01-02/legal/privacy-terms-agent.md`
+- `handbook/departments/investor-relations/examples/investor-update-example.md`
+- `handbook/templates/documents/employment-agreement.md`
+- `plans/gw-out/580.md`
+- `runtime/companyos/providers/mock.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-040-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-019-S2.md`
+- `state/orchestrator/results/2026-12-31T110428/A-110428-019-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-036-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-067-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-014-S2.md`
 
 ## Замечания
 - нет

@@ -3,32 +3,32 @@
 - Файл роли: `ai/agents/executive/chief-of-staff-agent.md`
 - Строк в роли: 36
 - Проверено файлов: 21
-- Проверено строк: 706
+- Проверено строк: 600
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/data/data-governance-agent.md`
-- `ai/board/skills/market-sizing-analysis/examples/saas-market-sizing.md`
-- `ai/rules/terms.md`
-- `ai/work/2026-12-23/finance/invoice-expiry-watchdog-agent.md`
-- `ai/work/2026-12-25/ai-engineering/cost-watcher.md`
-- `ai/work/2026-12-26/documentation/technical-writer-agent.md`
-- `ai/work/2026-12-27/operations/project-management-agent.md`
-- `ai/work/2026-12-29/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-30/customer-success/feedback-digester-w249743.md`
-- `ai/work/2026-12-31/customer-success/ticket-triage-w249725.md`
-- `handbook/departments/documentation/examples/doc-structure-example.md`
-- `handbook/departments/sales/metrics.md`
-- `plans/gw-out/1105.md`
-- `plans/gw-out/896.md`
-- `state/orchestrator/results/2026-12-30T133449/A-133449-050-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-039-S1.md`
-- `state/orchestrator/results/2026-12-31T101214/A-101214-016-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-057-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-084-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-105-S1.md`
-- `tools/cycle-fast-check.cjs`
+- `ai/board/skills/micro-saas-launcher/SKILL.md`
+- `ai/rules/tg-bot-rate-limit.md`
+- `ai/work/2026-12-23/growth/retention-analyst-agent.md`
+- `ai/work/2026-12-25/ai-engineering/eval-runner.md`
+- `ai/work/2026-12-26/engineering/frontend-engineer.md`
+- `ai/work/2026-12-27/post-launch/casino-live-check-agent.md`
+- `ai/work/2026-12-29/ai-engineering/data-labeler-w249792.md`
+- `ai/work/2026-12-30/customer-success/onboarding-coach-w249803.md`
+- `ai/work/2026-12-31/data/data-engineer-agent.md`
+- `ai/work/2027-01-02/devops/platform-engineer-agent.md`
+- `handbook/departments/engineering/standards.md`
+- `handbook/departments/strategy/finding-investors.md`
+- `plans/gw-out/1183.md`
+- `plans/gw-out/96.md`
+- `state/orchestrator/results/2026-12-30T134123/A-134123-032-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-091-S1.md`
+- `state/orchestrator/results/2026-12-31T103211/A-103211-010-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-113-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-001-S2.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-015-S2.md`
 
 ## Замечания
 - нет

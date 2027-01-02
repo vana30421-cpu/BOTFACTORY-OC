@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/churn-analyst-w249822.md`
 - Строк в роли: 9
-- Проверено файлов: 21
-- Проверено строк: 358
+- Проверено файлов: 22
+- Проверено строк: 333
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher-w249760.md`
-- `ai/audits/2026-12-18-day-weekly-report.md`
-- `ai/orchestration/continuous-improvement-engine.md`
-- `ai/work/2026-12-22/security/compliance-privacy-agent.md`
-- `ai/work/2026-12-24/executive/chief-designer-agent.md`
-- `ai/work/2026-12-25/qa/screen-smoke-agent.md`
-- `ai/work/2026-12-27/customer-success/renewal-hunter-w249729.md`
-- `ai/work/2026-12-28/executive/chief-data-officer-agent.md`
-- `ai/work/2026-12-29/operations/self-improvement-agent.md`
-- `ai/work/2026-12-30/sales/README.md`
-- `handbook/company/principles.md`
-- `handbook/departments/post-launch/checklists/README.md`
-- `plans/auto-company/cycle-9-task-1101.md`
-- `plans/gw-out/701.md`
-- `starter-kits/drone/getting-started.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-047-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-008-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-091-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-107-S1.md`
-- `state/orchestrator/results/2026-12-31T194635/A-194635-134-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-076-S1.md`
+- `ai/agents/ai-engineering/cost-watcher-w249766.md`
+- `ai/audits/2026-12-18-full-creator-night.md`
+- `ai/orchestration/coordinator.md`
+- `ai/work/2026-12-22/security/security-gate-agent.md`
+- `ai/work/2026-12-24/executive/chief-security-officer-agent.md`
+- `ai/work/2026-12-25/research/market-research-agent.md`
+- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
+- `ai/work/2026-12-28/executive/cto-agent.md`
+- `ai/work/2026-12-29/post-launch/documentation-maintenance-agent.md`
+- `ai/work/2026-12-30/strategy/go-to-market-agent.md`
+- `ai/work/2027-01-02/ai-engineering/eval-runner-w249768.md`
+- `handbook/departments/customer-success/principles.md`
+- `handbook/departments/post-launch/standards.md`
+- `plans/gw-out/1006.md`
+- `plans/gw-out/775.md`
+- `starter-kits/robotics/agents.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-099-S1.md`
+- `state/orchestrator/results/2026-12-31T065403/A-065403-016-S1.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-006-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-016-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-039-S1.md`
+- `state/orchestrator/results/2027-01-02T003159/A-003159-139-S1.md`
 
 ## Замечания
 - нет

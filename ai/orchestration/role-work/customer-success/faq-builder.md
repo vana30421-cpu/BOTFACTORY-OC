@@ -2,36 +2,38 @@
 
 - Файл роли: `ai/agents/customer-success/faq-builder.md`
 - Строк в роли: 8
-- Проверено файлов: 21
-- Проверено строк: 1277
-- Найдено замечаний: 0
+- Проверено файлов: 22
+- Проверено строк: 35101
+- Найдено замечаний: 2
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/cost-watcher.md`
-- `ai/audits/2026-12-18-night-batch8.md`
-- `ai/orchestration/knowledge-manager.md`
-- `ai/work/2026-12-22/strategy/go-to-market-agent.md`
-- `ai/work/2026-12-24/executive/cro-agent.md`
-- `ai/work/2026-12-25/research/problem-discovery-agent.md`
-- `ai/work/2026-12-27/customer-success/vip-care-w249745.md`
-- `ai/work/2026-12-28/executive/cpo-agent.md`
-- `ai/work/2026-12-29/post-launch/casino-live-check-agent.md`
-- `ai/work/2026-12-30/security/security-gate-agent.md`
-- `handbook/departments/ai-engineering/checklists/ai-release-checklist.md`
-- `handbook/departments/post-launch/examples/postmortem-example.md`
-- `plans/from-buffy/botfactory-oc-digest.md`
-- `plans/gw-out/719.md`
-- `starter-kits/embedded/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-056-S1.md`
-- `state/orchestrator/results/2026-12-31T023559/A-023559-014-S1.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-100-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-117-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-002-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-085-S1.md`
+- `ai/agents/ai-engineering/data-labeler-w249752.md`
+- `ai/audits/2026-12-18-night-summary.md`
+- `ai/orchestration/mars-workbench.md`
+- `ai/work/2026-12-23/ai-engineering/ai-evaluation-agent.md`
+- `ai/work/2026-12-24/executive/security-text-guard.md`
+- `ai/work/2026-12-25/security/penetration-testing-agent.md`
+- `ai/work/2026-12-27/design/accessibility-agent.md`
+- `ai/work/2026-12-28/finance/financial-planning-agent.md`
+- `ai/work/2026-12-29/product/earn-antifraud-agent.md`
+- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249795.md`
+- `ai/work/2027-01-02/ai-engineering/model-router-w249787.md`
+- `handbook/departments/data/README.md`
+- `handbook/departments/post-launch/tools.md`
+- `plans/gw-out/1016.md`
+- `plans/gw-out/79.md`
+- `state/orchestrator/queue.json`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-109-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-001-S2.md`
+- `state/orchestrator/results/2026-12-31T110439/A-110439-016-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-022-S2.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-049-S1.md`
+- `tasks/active/AUTO-devops.md`
 
 ## Замечания
-- нет
+- plans/gw-out/79.md: строка 21: хвостовые пробелы
+- state/orchestrator/queue.json: нет перевода строки в конце
 
 ## Задача роли
 - Владелец: customer-success/faq-builder

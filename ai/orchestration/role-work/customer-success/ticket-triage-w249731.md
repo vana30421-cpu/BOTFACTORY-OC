@@ -2,36 +2,37 @@
 
 - Файл роли: `ai/agents/customer-success/ticket-triage-w249731.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 322
-- Найдено замечаний: 1
+- Проверено файлов: 22
+- Проверено строк: 769
+- Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/rag-builder-w249734.md`
-- `ai/board/skills/agent-browser/templates/capture-workflow.sh`
-- `ai/rules/balances-refresh.md`
-- `ai/work/2026-12-23/customer-success/support-agent.md`
-- `ai/work/2026-12-24/legal/ip-patent-agent.md`
-- `ai/work/2026-12-26/ai-engineering/model-router-w249731.md`
-- `ai/work/2026-12-27/devops/telegram-callback-doctor-agent.md`
-- `ai/work/2026-12-28/legal/contract-agent.md`
-- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
-- `ai/work/2026-12-31/ai-engineering/eval-runner.md`
-- `handbook/departments/customer-success/review-process.md`
-- `handbook/departments/post-launch/standards.md`
-- `plans/gw-out/1004.md`
-- `plans/gw-out/77.md`
-- `starter-kits/research-lab/README.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-091-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-010-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-134-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-007-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-023-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-120-S1.md`
+- `ai/agents/ai-engineering/rag-builder-w249741.md`
+- `ai/board/skills/code-review-security/SKILL.md`
+- `ai/rules/ceo-cikl-15-min.md`
+- `ai/work/2026-12-23/data/README.md`
+- `ai/work/2026-12-24/marketing/seo-agent.md`
+- `ai/work/2026-12-26/ai-engineering/rag-builder-w249741.md`
+- `ai/work/2026-12-27/engineering/cloud-engineer.md`
+- `ai/work/2026-12-28/operations/process-optimization-agent.md`
+- `ai/work/2026-12-29/security/penetration-testing-agent.md`
+- `ai/work/2026-12-31/ai-engineering/prompt-optimizer-w249822.md`
+- `ai/work/2027-01-02/customer-success/churn-analyst-w249824.md`
+- `handbook/departments/design/playbooks.md`
+- `handbook/departments/research/README.md`
+- `plans/gw-out/1050.md`
+- `plans/gw-out/841.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-022-S1.md`
+- `state/orchestrator/results/2026-12-30T170437/A-170437-006-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-023-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-031-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-058-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-083-S1.md`
+- `tasks/active/T-015-flowly-snyatoe-zadanie.md`
 
 ## Замечания
-- plans/gw-out/1004.md: строка 5: хвостовые пробелы
+- нет
 
 ## Задача роли
 - Владелец: customer-success/ticket-triage-w249731

@@ -2,33 +2,34 @@
 
 - Файл роли: `ai/agents/customer-success/onboarding-coach-w249825.md`
 - Строк в роли: 7
-- Проверено файлов: 21
-- Проверено строк: 294
+- Проверено файлов: 22
+- Проверено строк: 352
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
-- `ai/agents/ai-engineering/model-router-w249780.md`
-- `ai/board/agents/product-norman.md`
-- `ai/rules/ai-hiring-every-cycle.md`
-- `ai/work/2026-12-23/customer-success/README.md`
-- `ai/work/2026-12-24/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-26/ai-engineering/cost-watcher-w249755.md`
-- `ai/work/2026-12-27/dev/README.md`
-- `ai/work/2026-12-28/hardware/firmware-engineer-agent.md`
-- `ai/work/2026-12-29/product/requests-screen-designer-agent.md`
-- `ai/work/2026-12-31/ai-engineering/cost-watcher-w249825.md`
-- `handbook/departments/ai-engineering/workflows.md`
-- `handbook/departments/post-launch/playbooks/high-cloud-cost.md`
-- `plans/from-buffy/rule-many-features.md`
-- `plans/gw-out/746.md`
-- `starter-kits/healthtech/agents.md`
-- `state/orchestrator/results/2026-12-30T153150/A-153150-077-S1.md`
-- `state/orchestrator/results/2026-12-31T065403/A-065403-002-S2.md`
-- `state/orchestrator/results/2026-12-31T110428/A-110428-120-S1.md`
-- `state/orchestrator/results/2026-12-31T114914/A-114914-137-S1.md`
-- `state/orchestrator/results/2026-12-31T201808/A-201808-013-S1.md`
-- `state/orchestrator/results/2027-01-02T003159/A-003159-105-S1.md`
+- `ai/agents/ai-engineering/model-router-w249805.md`
+- `ai/board/agents/research-thompson.md`
+- `ai/rules/aktualnye-zadaniya-i-proverit.md`
+- `ai/work/2026-12-23/customer-success/customer-health-agent.md`
+- `ai/work/2026-12-24/hr/recruiting-agent.md`
+- `ai/work/2026-12-26/ai-engineering/dialog-designer-w249743.md`
+- `ai/work/2026-12-27/devops/release-engineer-agent.md`
+- `ai/work/2026-12-28/legal/README.md`
+- `ai/work/2026-12-29/qa/web-parity-auditor-agent.md`
+- `ai/work/2026-12-31/ai-engineering/ml-engineer-agent.md`
+- `ai/work/2027-01-02/ai-engineering/safety-tester-w249737.md`
+- `handbook/departments/data/workflows.md`
+- `handbook/departments/product/playbooks.md`
+- `plans/gw-out/1037.md`
+- `plans/gw-out/823.md`
+- `state/orchestrator/results/2026-12-30T133449/A-133449-012-S2.md`
+- `state/orchestrator/results/2026-12-30T153150/A-153150-132-S1.md`
+- `state/orchestrator/results/2026-12-31T100857/A-100857-013-S1.md`
+- `state/orchestrator/results/2026-12-31T110515/A-110515-017-S1.md`
+- `state/orchestrator/results/2026-12-31T173515/A-173515-043-S1.md`
+- `state/orchestrator/results/2026-12-31T201808/A-201808-069-S1.md`
+- `tasks/active/T-001-all-departments-180-roles-cloud.md`
 
 ## Замечания
 - нет

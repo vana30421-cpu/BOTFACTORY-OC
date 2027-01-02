@@ -2,32 +2,33 @@
 
 - Файл роли: `ai/agents/marketing/content-marketing-agent.md`
 - Строк в роли: 67
-- Проверено файлов: 20
-- Проверено строк: 798
+- Проверено файлов: 21
+- Проверено строк: 528
 - Найдено замечаний: 0
 - Статус: OK
 
 ## Проверенные файлы
 - `ai/agents/engineering/qa-engineer.md`
-- `ai/board/skills/startup-financial-modeling/SKILL.md`
-- `ai/work/2026-12-22/design/widget-watermark-qa-agent.md`
-- `ai/work/2026-12-23/post-launch/performance-monitoring-agent.md`
-- `ai/work/2026-12-25/customer-success/vip-care.md`
-- `ai/work/2026-12-26/hardware/hardware-test-agent.md`
-- `ai/work/2026-12-27/sales/account-executive-agent.md`
-- `ai/work/2026-12-29/customer-success/faq-builder-w249768.md`
-- `ai/work/2026-12-30/design/ui-designer-agent.md`
-- `ai/work/2026-12-31/engineering/README.md`
-- `handbook/departments/finance/automation.md`
-- `handbook/departments/strategy/pitching.md`
-- `plans/gw-out/1188.md`
-- `plans/gw-out/962.md`
-- `state/orchestrator/results/2026-12-30T134123/A-134123-033-S1.md`
-- `state/orchestrator/results/2026-12-30T170437/A-170437-090-S1.md`
-- `state/orchestrator/results/2026-12-31T103211/A-103211-007-S1.md`
-- `state/orchestrator/results/2026-12-31T110515/A-110515-108-S1.md`
-- `state/orchestrator/results/2026-12-31T173515/A-173515-135-S1.md`
-- `state/orchestrator/results/2026-12-31T210508/A-210508-009-S1.md`
+- `ai/board/skills/tailwind-v4-shadcn/references/advanced-usage.md`
+- `ai/work/2026-12-22/dev/backup-verifier-agent.md`
+- `ai/work/2026-12-23/product/README.md`
+- `ai/work/2026-12-25/design/README.md`
+- `ai/work/2026-12-26/investor-relations/board-governance-agent.md`
+- `ai/work/2026-12-27/strategy/README.md`
+- `ai/work/2026-12-29/customer-success/onboarding-coach-w249766.md`
+- `ai/work/2026-12-30/devops/release-engineer-agent.md`
+- `ai/work/2026-12-31/engineering/webhook-integrations-agent.md`
+- `ai/work/2027-01-02/finance/accounting-agent.md`
+- `handbook/departments/hr/agents.md`
+- `handbook/standards/README.md`
+- `plans/gw-out/552.md`
+- `runtime/companyos/errors.py`
+- `state/orchestrator/results/2026-12-30T141037/A-141037-013-S1.md`
+- `state/orchestrator/results/2026-12-30T210505/A-210505-002-S2.md`
+- `state/orchestrator/results/2026-12-31T104602/A-104602-027-S1.md`
+- `state/orchestrator/results/2026-12-31T114914/A-114914-016-S1.md`
+- `state/orchestrator/results/2026-12-31T194635/A-194635-039-S1.md`
+- `state/orchestrator/results/2026-12-31T210508/A-210508-062-S1.md`
 
 ## Замечания
 - нет
