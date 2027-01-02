@@ -1,28 +1,15 @@
 {
- "at": "2027-01-02T11:15:59Z",
+ "at": "2027-01-02T11:31:15Z",
  "accounts": {
   "main": {
-   "at": "2027-01-02T11:15:59Z",
+   "at": "2027-01-02T11:31:16Z",
    "account": "main",
    "creator": {
     "ok": true,
     "available": null,
     "providers": {},
-    "buttons": [
-     "Все подписки",
-     "MGRAM (6)",
-     "PiarFlow (3)",
-     "Trafsly (0)",
-     "Darkboost (1)",
-     "Pulsar (0)",
-     "NeoAds (0)",
-     "Flowly (4)",
-     "Trafix (0)",
-     "Boostly (21)",
-     "Задания BotFactory",
-     "⬅️ К заработку"
-    ],
-    "text": "📢 Подписки — выбор источника\nВыберите сервис, где будете выполнять задания.",
+    "buttons": [],
+    "text": "",
     "new": {},
     "is_new": false
    },
@@ -36,7 +23,7 @@
    }
   },
   "sanya": {
-   "at": "2027-01-02T11:16:05Z",
+   "at": "2027-01-02T11:31:21Z",
    "account": "sanya",
    "creator": {
     "ok": true,
@@ -49,7 +36,7 @@
      "📜 История",
      "📊 Статистика"
     ],
-    "text": "💰 Заработок\nВсего: 17,67 ₽\nДоступно к выводу: 0 ₽\nЗаморожено 24 ч: 17,67 ₽\nПрогресс до вывода 50 ₽: 0% · осталось 50,00 ₽\nВыполнено 24 · Доступно 66 · Средняя награда 0,74 ₽\nAdFlows 1 · Boostly 23 · Darkboost 9 · Flowly 4 · MGRAM 22 · NeoAds 1 · PiarFlow 6\nMGRAM · Подписаться · 4,08 ₽\nFlowly · Flowl",
+    "text": "💰 Заработок\nВсего: 17,67 ₽\nДоступно к выводу: 0 ₽\nЗаморожено 24 ч: 17,67 ₽\nПрогресс до вывода 50 ₽: 0% · осталось 50,00 ₽\nВыполнено 24 · Доступно 64 · Средняя награда 0,74 ₽\nAdFlows 1 · Boostly 23 · Darkboost 9 · Flowly 2 · MGRAM 22 · NeoAds 1 · PiarFlow 6\nMGRAM · Подписаться · 4,08 ₽\nFlowly · Flowl",
     "new": {},
     "is_new": false
    },
