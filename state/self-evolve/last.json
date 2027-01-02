@@ -1,7 +1,7 @@
 {
- "at": "2027-01-01T18:59:42Z",
+ "at": "2027-01-02T00:32:48Z",
  "remember": {
-  "facts": 104,
+  "facts": 105,
   "rules": 5
  },
  "reflect": {
@@ -13,8 +13,8 @@
  "verify": {
   "ok": true,
   "files": {
-   "brief.md": 3459,
-   "auto-lessons.md": 524
+   "brief.md": 3250,
+   "auto-lessons.md": 660
   }
  }
 }
