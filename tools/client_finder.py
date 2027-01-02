@@ -48,6 +48,36 @@ TG_CHANNELS = [
 ]
 
 SKIPPED = []  # list of (name, reason)
+PROMO_SKIPPED = 0
+NON_ORDER_SKIPPED = 0
+
+PROMO_SIGNS = [
+    "перейти к боту", "попробуйте бота", "подпишись", "наш канал",
+    "реклама", "заходи в бота", "ссылка здесь", "перейти в бота",
+    "попробуй", "подписывайся", "рекламный", "перейти по ссылке",
+    "жми", "переходи в бота", "жми сюда", "жми по ссылке",
+]
+
+ORDER_SIGNS = [
+    "нужно", "нужен", "нужна", "ищу исполнителя", "требуется",
+    "сделать", "создать", "разработать", "доработать", "заказ", "ищу",
+    "нужно сделать", "нужен бот", "нужен сайт",
+]
+
+
+def is_promo(title, text):
+    low = ((title or "") + " " + (text or "")).lower()
+    return any(w in low for w in PROMO_SIGNS)
+
+
+def has_order_sign(title, text, budget):
+    if budget is not None:
+        return True
+    blob = (title or "") + " " + (text or "")
+    if "₽" in blob or "руб" in blob.lower() or "р." in blob.lower():
+        return True
+    low = blob.lower()
+    return any(w in low for w in ORDER_SIGNS)
 
 
 def now_utc():
@@ -106,6 +136,9 @@ def score_lead(title, text, budget):
     s = (title or "") + " " + (text or "")
     low = s.lower()
     matched = [kw for kw in KEYWORDS if kw in low]
+    order_hits = [w for w in ORDER_SIGNS if w in low]
+    if "₽" in s or "руб" in low:
+        order_hits = order_hits or ["₽"]
     score = 0
     if matched:
         score += min(40, len(matched) * 8)
@@ -129,6 +162,8 @@ def score_lead(title, text, budget):
         budget_note = "крупный бюджет"
     if len(text or "") < 250:
         score += 5
+    if not order_hits:
+        score = min(score, 20)
     score = max(0, min(100, score))
     parts = []
     if matched:
@@ -218,6 +253,14 @@ def fetch_fl_ru():
         low = (title + " " + desc).lower()
         if any(w in low for w in ["закрыт", "архив", "отмен", "истёк", "закрыта", "выполнен"]):
             continue
+        budget = parse_budget(title + " " + desc)
+        global PROMO_SKIPPED, NON_ORDER_SKIPPED
+        if is_promo(title, desc):
+            PROMO_SKIPPED += 1
+            continue
+        if not has_order_sign(title, desc, budget):
+            NON_ORDER_SKIPPED += 1
+            continue
         pub = tag(it, "pubDate")
         published_at = None
         if pub:
@@ -259,6 +302,14 @@ def fetch_freelance_ru():
         desc = htmlmod.unescape(dm.group(1)) if dm else ""
         low = (title + " " + desc).lower()
         if any(w in low for w in ["закрыт", "архив", "отмен", "истёк", "выполнен"]):
+            continue
+        budget = parse_budget(title + " " + desc)
+        global PROMO_SKIPPED, NON_ORDER_SKIPPED
+        if is_promo(title, desc):
+            PROMO_SKIPPED += 1
+            continue
+        if not has_order_sign(title, desc, budget):
+            NON_ORDER_SKIPPED += 1
             continue
         dtm = re.search(r'datetime="([^"]+)"', tpage)
         published_at = None
@@ -312,6 +363,13 @@ def fetch_telegram():
             if len(title) < 8:
                 title = txt[:80].strip()
             budget = parse_budget(txt)
+            global PROMO_SKIPPED, NON_ORDER_SKIPPED
+            if is_promo(title, txt):
+                PROMO_SKIPPED += 1
+                continue
+            if not has_order_sign(title, txt, budget):
+                NON_ORDER_SKIPPED += 1
+                continue
             lead = make_lead(
                 "tg_" + post_id.replace("/", "_"),
                 title, "Telegram " + ch,
@@ -349,6 +407,13 @@ def fetch_github():
             text = (title + " " + body)[:1200]
             low = text.lower()
             if not any(kw in low for kw in KEYWORDS):
+                continue
+            global PROMO_SKIPPED, NON_ORDER_SKIPPED
+            if is_promo(title, body):
+                PROMO_SKIPPED += 1
+                continue
+            if not has_order_sign(title, body, None):
+                NON_ORDER_SKIPPED += 1
                 continue
             published_at = it.get("created_at") or it.get("updated_at")
             lead = make_lead(
@@ -508,6 +573,8 @@ def main():
     print("CLIENT_LEADS_RUN")
     print("total_leads_in_db:", len(merged))
     print("new_this_run:", len(new_leads))
+    print("promo_skipped:", PROMO_SKIPPED)
+    print("non_order_skipped:", NON_ORDER_SKIPPED)
     print("removed_stale:", removed_stale)
     print("sources:")
     for sc in source_counts:

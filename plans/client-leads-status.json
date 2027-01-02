@@ -1,32 +1,32 @@
 {
-  "run_at": "2027-01-02T10:22:04.155255+00:00",
-  "total_leads": 191,
-  "new_this_run": 0,
+  "run_at": "2027-01-02T10:25:57.703250+00:00",
+  "total_leads": 4,
+  "new_this_run": 4,
   "removed_stale": 0,
-  "fresh_new": 0,
+  "fresh_new": 4,
   "sources": [
     {
       "source": "FL.ru",
       "status": "ok",
-      "count": 26,
+      "count": 23,
       "reason": ""
     },
     {
       "source": "Freelance.ru",
       "status": "ok",
-      "count": 24,
+      "count": 6,
       "reason": ""
     },
     {
       "source": "Telegram",
-      "status": "ok",
-      "count": 13,
+      "status": "empty",
+      "count": 0,
       "reason": ""
     },
     {
       "source": "GitHub issues",
-      "status": "ok",
-      "count": 1,
+      "status": "empty",
+      "count": 0,
       "reason": ""
     },
     {
